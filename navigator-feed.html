@@ -50,7 +50,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-WCT2PCQT');</script>
 <!-- End Google Tag Manager -->
 
-<link rel="stylesheet" href="/assets/trajekt-aedf262361.css">
+<link rel="stylesheet" href="/assets/trajekt-33ce2449dd.css">
 <meta name="theme-color" content="#08080a">
 <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a Navigator (DMS) feed?","acceptedAnswer":{"@type":"Answer","text":"Navigator is a dealer management system used by UK vehicle and leisure-vehicle dealers. It publishes a vehicle stock list web service that returns XML or JSON. Trajekt reads that report directly and converts your live stock into the formats Google Vehicle Ads, Meta and other platforms require."}},{"@type":"Question","name":"Do I need a website to advertise from Navigator?","acceptedAnswer":{"@type":"Answer","text":"No. Trajekt connects to your Navigator stock list directly, so your ad feeds are built straight from your DMS rather than scraped back off a website. That removes the website and any middleman as points of failure. You can still add your vehicle landing-page URLs where a platform requires them."}},{"@type":"Question","name":"Are sold vehicles removed automatically?","acceptedAnswer":{"@type":"Answer","text":"Yes. Trajekt reads each vehicle’s status from Navigator. Vehicles marked sold are set to out of stock so they stop being advertised, and part-exchange or reserved stock that isn’t ready is handled separately, so you don’t pay for clicks on vehicles you can’t sell."}},{"@type":"Question","name":"Which platforms can a Navigator feed go to?","acceptedAnswer":{"@type":"Answer","text":"Google Vehicle Ads, Meta (Automotive Inventory Ads / catalogue), and any other channel Trajekt supports. One Navigator connection powers every channel, you don’t re-key your stock for each platform."}},{"@type":"Question","name":"What about vehicle photos?","acceptedAnswer":{"@type":"Answer","text":"A Navigator stock list is inventory data, make, model, price, mileage, status, and typically doesn’t include photos. Trajekt maps everything else automatically; you pair your images by matching your image source or landing-page URLs to each vehicle’s stock number."}},{"@type":"Question","name":"How fresh is the data?","acceptedAnswer":{"@type":"Answer","text":"Trajekt re-reads your Navigator report on a schedule, up to twice daily, so new arrivals appear and sold stock drops out within hours rather than days."}},{"@type":"Question","name":"How does Trajekt read Navigator stock?","acceptedAnswer":{"@type":"Answer","text":"Navigator publishes a vehicle stock list web service, returned as XML or JSON with an API key, which website providers already use. We read the same service, within Navigator's guidance of no more than hourly refreshes, and build the Google and Meta feeds from it."}}]}</script>
@@ -80,7 +80,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  </div>
  <div class="uk-box">
  <h4> One source, fewer things to break</h4>
- <p style="font-size:14px;margin-bottom:0">The usual path is Navigator to your website to a feed plugin to Google. Every hop is a place data goes stale or breaks. Trajekt reads Navigator <strong>directly</strong>, so what's in your DMS is what's in your ads, and sold vehicles stop showing without anyone touching a spreadsheet.</p>
+ <p style="font-size:14px;margin-bottom:0">The usual path is Navigator &gt; your website &gt; a feed plugin &gt; Google. Every hop is a place data goes stale or breaks. Trajekt reads Navigator <strong>directly</strong>, so what's in your DMS is what's in your ads, and sold vehicles stop showing without anyone touching a spreadsheet.</p>
  </div>
  </div>
  </div>
@@ -143,7 +143,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <div class="container">
  <p class="section-label">Why direct</p>
  <h2 class="section-title">A direct link beats the usual chain</h2>
- <p class="section-sub">Most dealers advertise off data that has travelled Navigator to website to middleman to Google. Cutting straight from Navigator to the platform is fresher, simpler and far less likely to break.</p>
+ <p class="section-sub">Most dealers advertise off data that has travelled Navigator &gt; website &gt; middleman &gt; Google. Cutting straight from Navigator to the platform is fresher, simpler and far less likely to break.</p>
  <div class="feat-grid">
  <div class="feat-card">
  <div class="feat-icon fi-amber"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2v5M15 2v5M6 7h12v4a6 6 0 0 1-12 0z"/><path d="M12 17v5"/></svg></div>
@@ -194,7 +194,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <tr><td><span class="field-name">make / model / year / type</span></td><td><span class="field-name">title</span></td><td>Built into a clean title, e.g. &#8220;Used Bailey Unicorn 2024&#8221;.</td></tr>
  <tr><td><span class="field-name">specification</span></td><td><span class="field-name">description</span></td><td>Carried through as the vehicle description.</td></tr>
  <tr><td><span class="field-name">retail</span></td><td><span class="field-name">price</span></td><td>In GBP. &#163;0 / unpriced stock ships no price so it isn&#8217;t advertised at the wrong figure.</td></tr>
- <tr><td><span class="field-name">status</span></td><td><span class="field-name">availability</span></td><td>Sold to out of stock; part-exchange / reserved to preorder; otherwise in stock.</td></tr>
+ <tr><td><span class="field-name">status</span></td><td><span class="field-name">availability</span></td><td>Sold &gt; out of stock; part-exchange / reserved &gt; preorder; otherwise in stock.</td></tr>
  <tr><td><span class="field-name">mileage</span></td><td><span class="field-name">mileage</span></td><td>Formatted in miles for the UK.</td></tr>
  <tr><td><span class="field-name">colour</span></td><td><span class="field-name">colour</span></td><td>Mapped to exterior colour.</td></tr>
  <tr><td><span class="field-name">category</span></td><td><span class="field-name">body_style / type</span></td><td>Motorhome, tourer, campervan, car, van&#8230; used for product type and body style.</td></tr>

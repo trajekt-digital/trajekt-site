@@ -44,7 +44,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-WCT2PCQT');</script>
 <!-- End Google Tag Manager -->
 
-<link rel="stylesheet" href="/assets/trajekt-aedf262361.css">
+<link rel="stylesheet" href="/assets/trajekt-33ce2449dd.css">
 <style>
 .kb-layout{display:grid;grid-template-columns:248px 1fr;gap:48px;max-width:1120px;margin:0 auto;padding:36px 24px 8px}
 .kb-side{align-self:start;position:sticky;top:88px;font-size:13.5px;max-height:calc(100vh - 110px);overflow-y:auto}
@@ -87,6 +87,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </style>
 <meta name="theme-color" content="#08080a">
 <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Trajekt need write access to my shop?","acceptedAnswer":{"@type":"Answer","text":"No. A key with Read permission is all that is required, and you should not grant more. Trajekt only reads products, variations, categories and stock to build your feeds, and a read-only connection cannot change anything in your store."}},{"@type":"Question","name":"Why can't Trajekt connect to my WordPress site?","acceptedAnswer":{"@type":"Answer","text":"Some managed WordPress hosts and security plugins block REST API requests. Check that the WooCommerce REST API is enabled and that your firewall is not blocking requests, then confirm the store URL, Consumer Key and Consumer Secret were entered correctly."}},{"@type":"Question","name":"Is there another option if my host blocks the API?","acceptedAnswer":{"@type":"Answer","text":"Yes. As a fallback, export a product CSV from your store and use Trajekt's file import. A one-off upload will not update on its own, so where possible publish the export at a hosted URL, which Trajekt re-fetches on every run."}}]}</script>
 </head>
 <body>
 <a id="skip-to-content" href="#main-content">Skip to main content</a>
@@ -155,13 +156,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p class="kb-lede">WooCommerce connects to Trajekt through the built-in WooCommerce REST API. You generate a read-only key pair in WordPress and paste it into Trajekt.</p>
 
 <h2>Generate your API keys</h2>
-<p>In WordPress, go to <em>WooCommerce to Settings to Advanced to REST API</em> and add a key with <strong>Read</strong> permission. WordPress gives you a Consumer Key and Consumer Secret, copy both.</p>
+<p>In WordPress, go to <em>WooCommerce &gt; Settings &gt; Advanced &gt; REST API</em> and add a key with <strong>Read</strong> permission. WordPress gives you a Consumer Key and Consumer Secret, copy both.</p>
 <h2>Add the connection to Trajekt</h2>
 <p>Add a WooCommerce source in Trajekt and enter your store URL along with the Consumer Key and Consumer Secret. Trajekt pulls products, variations, categories and stock.</p>
 <h2>If your host blocks the API</h2>
 <p>Some managed WordPress hosts or security plugins block REST API requests. If the connection fails, check that the WooCommerce REST API is enabled and that your firewall isn't blocking requests. As a fallback you can export a product CSV and use Trajekt's <a href="/help/import-from-file">file import</a>.</p>
-<ol class="kb-steps"><li><strong>Open the REST API settings</strong><br>WooCommerce to Settings to Advanced to REST API.</li><li><strong>Add a read key</strong><br>Create a key with Read permission and copy the Consumer Key and Secret.</li><li><strong>Connect in Trajekt</strong><br>Add a WooCommerce source with your store URL and the key pair.</li></ol>
+<ol class="kb-steps"><li><strong>Open the REST API settings</strong><br>WooCommerce &gt; Settings &gt; Advanced &gt; REST API.</li><li><strong>Add a read key</strong><br>Create a key with Read permission and copy the Consumer Key and Secret.</li><li><strong>Connect in Trajekt</strong><br>Add a WooCommerce source with your store URL and the key pair.</li></ol>
 
+<div class="kb-faq"><h2>Common questions</h2><div class="x-faq"><details><summary>Does Trajekt need write access to my shop?</summary><div class="a"><p>No. A key with Read permission is all that is required, and you should not grant more. Trajekt only reads products, variations, categories and stock to build your feeds, and a read-only connection cannot change anything in your store.</p></div></details><details><summary>Why can&#x27;t Trajekt connect to my WordPress site?</summary><div class="a"><p>Some managed WordPress hosts and security plugins block REST API requests. Check that the WooCommerce REST API is enabled and that your firewall is not blocking requests, then confirm the store URL, Consumer Key and Consumer Secret were entered correctly.</p></div></details><details><summary>Is there another option if my host blocks the API?</summary><div class="a"><p>Yes. As a fallback, export a product CSV from your store and use Trajekt&#x27;s file import. A one-off upload will not update on its own, so where possible publish the export at a hosted URL, which Trajekt re-fetches on every run.</p></div></details></div></div>
 <div class="kb-related"><h3>Related articles</h3><a href="/woocommerce-product-feed">WooCommerce feed overview <span style="color:var(--t3)"></span></a><a href="/help/import-from-file">Import from a file <span style="color:var(--t3)"></span></a><a href="/help/quick-start">Quick start <span style="color:var(--t3)"></span></a></div>
 <div class="kb-contact"><div><strong>Still stuck?</strong> We answer fast, and we&#8217;re UK-based.</div><a href="/contact" class="btn btn-primary">Contact support</a></div>
 </article>

@@ -437,3 +437,5 @@ header.has-ph[style]{background:transparent!important}
 @media(max-width:860px){.x-dms-grid{grid-template-columns:1fr;gap:28px}}
 .related-box h2{color:var(--blue);margin:0 0 12px;font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.05em}
 @media(max-width:620px){.x-dms-grid .dline{flex-direction:column;gap:4px;align-items:flex-start}.x-dms-grid .dline>span:first-child{flex:none;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--t3)}.x-dms-grid .dline .v{text-align:left}}
+.kb-faq{margin:44px 0 8px}.kb-faq h2{font-size:22px;font-weight:500;color:#fff;margin:0}.kb-faq .x-faq{margin-top:18px}
+.kb-faq .x-faq summary{font-size:16px}

@@ -1,0 +1,324 @@
+{
+ "blog/magento-product-feed-pitfalls.html": [
+  [
+   "Why is it so difficult to export a clean Magento product feed?",
+   "Magento, now Adobe Commerce, stores product attributes in an Entity Attribute Value (EAV) structure, where attributes sit as separate rows in a shared table rather than fixed columns. The data is rich and flexible but harder to export cleanly, so simple CSV exports often miss attributes, flatten variants incorrectly or include raw HTML in descriptions."
+  ],
+  [
+   "How should Magento configurable products appear in a Google Shopping feed?",
+   "Each simple product child should be its own feed row with its specific attributes, and all children should share an item_group_id matching the parent configurable product ID. Magento's native export often gets this wrong, exporting only the parent, leaving children without the parent's images, or taking the price from the parent range instead of the specific variant."
+  ],
+  [
+   "How should backorder and disabled products be handled in a Magento feed?",
+   "Magento has more inventory states than in stock and out of stock, and each needs the correct Google Shopping availability value. Disabled products should be excluded from the feed entirely, while backorderable products should map to availability: backorder. With Multi-Source Inventory, stock should be aggregated across sources to give the total available quantity across every warehouse, not a per-source figure."
+  ]
+ ],
+ "blog/microsoft-shopping-overlooked.html": [
+  [
+   "Is Microsoft Shopping worth it for UK retailers?",
+   "For many UK retailers it is an overlooked opportunity. Bing reaches 56 million UK users a month, and its audience skews towards professionals aged 35 and over, business owners and Microsoft 365 users. For premium products, home improvement or categories with older, more affluent buyers, that audience can be more valuable than Google's, and Microsoft Shopping CPCs are typically lower than Google Shopping's."
+  ],
+  [
+   "Does Microsoft Shopping have free product listings?",
+   "Yes. Microsoft offers free product listings in the Bing Shopping tab, giving organic placement with no ad spend. If you have a valid Microsoft Merchant Center feed, your products appear in these free listings automatically. For many merchants, this free traffic alone justifies the time it takes to set up Microsoft Shopping."
+  ],
+  [
+   "How do I import my Google Shopping feed into Microsoft Merchant Center?",
+   "Microsoft Merchant Center has a built-in Google Import tool. Create a free Microsoft Advertising account, set up Microsoft Merchant Center, use the Google Import tool with your Google Merchant Center feed URL, then create a Shopping campaign in Microsoft Advertising. For a merchant already running Google Shopping, the whole process can take under an hour."
+  ]
+ ],
+ "blog/onbuy-uk-marketplace-guide.html": [
+  [
+   "How is selling on OnBuy different from Amazon?",
+   "OnBuy is a UK-founded marketplace that charges no listing fees, taking only commission on completed sales, between 5 and 9% depending on category. It does not sell its own products, so every sale goes to a third-party seller, and it focuses exclusively on UK shoppers, which means less international competition and a more focused search experience."
+  ],
+  [
+   "Why does EAN accuracy matter for OnBuy listings?",
+   "OnBuy uses a product catalogue similar to Amazon's ASIN system. When you upload a product with an EAN barcode, OnBuy tries to match it to an existing catalogue entry, and matched listings attach to that product page. An incorrect EAN means you either fail to match the correct entry or create a duplicate, which reduces your listing quality score."
+  ],
+  [
+   "What fields does an OnBuy product feed need?",
+   "The OnBuy CSV centres on a 13-digit EAN barcode for catalogue matching, plus condition (New, Used-Like New, Used-Good or Used-Acceptable), price in GBP as a number, stock quantity, product name, description, brand, image URL and delivery time, which is the dispatch time in days. The EAN matters most because it drives catalogue matching."
+  ]
+ ],
+ "blog/performance-max-feed-guide.html": [
+  [
+   "Do Performance Max campaigns need a separate product feed?",
+   "No. Performance Max and Standard Shopping both draw from the same product data in Google Merchant Center, so there is no separate PMax feed. Your Merchant Center catalogue powers both campaign types at the same time, which means any improvement you make to your feed benefits both of them immediately."
+  ],
+  [
+   "How does Performance Max use product feed data differently from Standard Shopping?",
+   "Standard Shopping relies mainly on title, description and google_product_category for keyword-based query matching, so title optimisation directly affects impression share. Performance Max blends feed data with audience intelligence, creative assets and cross-channel inventory, generating ads across Search, Shopping, YouTube, Display, Discover and Gmail. For PMax, image and description quality matter more, and title keyword density matters less."
+  ],
+  [
+   "Why is Performance Max treating all my products as one pool?",
+   "The most likely cause is missing or inconsistent product_type and custom_label data in your feed. Clean, hierarchical product_type values give PMax useful category context, while custom labels such as hero products, seasonal or clearance let you build separate asset groups, each with tailored creative and bidding. Without them, PMax loses some of its most useful grouping signals."
+  ]
+ ],
+ "blog/pinterest-shopping-uk-guide.html": [
+  [
+   "Which products sell well on Pinterest Shopping in the UK?",
+   "Pinterest is a visual discovery platform, so visually distinctive, aspirational products perform best. Strong categories include home decor, furniture, kitchenware, garden, wedding items, clothing and accessories, craft supplies, beauty and skincare, pet products, and baby and nursery. Electronics, B2B products, fast fashion and commodity products without visual differentiation tend to be weaker."
+  ],
+  [
+   "What image size works best for Pinterest product pins?",
+   "Pinterest's algorithm heavily favours 2:3 vertical images at 1000x1500px, because they take up more screen space in the feed. Lifestyle images that show the product in context, such as a lamp on a styled sideboard or a jacket worn outdoors, tend to perform better for organic discovery than plain white-background product shots."
+  ],
+  [
+   "How do I set up a Pinterest catalogue feed?",
+   "Create a Pinterest Business Account and verify your website, then go to Business Hub, choose Catalogs, create a catalogue and add a data source. Provide a hosted CSV or XML feed URL and set the refresh schedule to daily. The feed needs id, title, description, link, image_link, price and availability, and Pinterest then turns your products into Product Pins."
+  ]
+ ],
+ "blog/product-feed-keyword-research-google-shopping.html": [
+  [
+   "Can you target keywords in Google Shopping?",
+   "Not in the traditional PPC sense, because you do not bid on specific keywords in Google Shopping. Instead, Google matches products to queries based on your feed content, primarily the title and description and secondarily the category and attributes. Keyword research for Shopping is therefore really feed content research: working out which words belong in your product titles and descriptions."
+  ],
+  [
+   "How do I use the Search Terms report to improve a Shopping feed?",
+   "The Search Terms report shows the actual queries that triggered Shopping impressions. Filter it into three lists: high-impression, low-CTR queries, which suggest titles could be more specific or prices are uncompetitive; high-CTR, low-conversion queries, which point to a mismatch with the product page or price; and irrelevant queries, which reveal titles or categories sending the wrong signals to Google."
+  ],
+  [
+   "How do I find Google Shopping keywords my products are missing?",
+   "The Search Terms report only shows queries that already trigger impressions, so combine Google's free Keyword Planner with a feed gap analysis. Look for high-volume queries containing attributes your products have but your titles lack, such as material, fit, use-case or technical specification terms. Feed rules can then add those terms to titles across the catalogue instead of editing each product by hand."
+  ]
+ ],
+ "blog/product-feed-rules-that-improve-roas.html": [
+  [
+   "Which product feed rules improve Google Shopping ROAS?",
+   "Eight rules show consistent impact: prepend the brand to titles, append colour and size from variants, strip HTML from descriptions, map categories to Google product category IDs, set identifier_exists for own-brand products, exclude products below a minimum stock level, add seasonal custom labels, and remove promotional language from titles. Prepending the brand is the single highest-impact title rule."
+  ],
+  [
+   "Why should the brand name be in a Google Shopping title?",
+   "Brand plus product is the most common Shopping query pattern, and if the brand name is not in the title, the product does not appear for brand searches even when you stock the exact item. A feed rule that prepends the brand to any title not already starting with it fixes this automatically on every feed refresh, including for newly added products."
+  ],
+  [
+   "When should I set identifier_exists to no in a Shopping feed?",
+   "Set identifier_exists to no for own-brand and handmade products that do not have manufacturer GTINs. Submitting them without a GTIN generates a missing GTIN warning in Merchant Center. Setting identifier_exists to no tells Google explicitly that no GTIN exists for the product, which suppresses the warning and prevents a negative quality signal."
+  ]
+ ],
+ "blog/product-images-feed-guide.html": [
+  [
+   "What image size does Google Shopping require?",
+   "Google Shopping requires at least 100x100px for non-apparel products and 250x250px for apparel. In practice, at least 800x800px is recommended for Shopping, and 1200x1200px or larger for Performance Max because of its large display formats. Avoid watermarks, promotional text and borders, and show apparel on a model or mannequin against a neutral background."
+  ],
+  [
+   "What image size is best for Meta product catalogue ads?",
+   "Meta enforces a minimum of 500x500px and rejects product images below that size. For Dynamic Product Ads, 1080x1080px square images are recommended. You can add up to 20 images per product using additional_image_link, which gives Meta's algorithm more creative options across its different ad formats on Facebook and Instagram."
+  ],
+  [
+   "What can I do if my product images do not meet a channel's requirements?",
+   "If products have several images at different orientations, feed rules can select the most suitable one per channel, such as a vertical image for Pinterest and a high-resolution square for Performance Max. Additional image links give channels more creative options without changing your primary image, and AI background removal tools can produce clean-background shots for Google and Meta without a new photoshoot."
+  ]
+ ],
+ "blog/product-titles-guide.html": [
+  [
+   "What is the best structure for a Google Shopping product title?",
+   "Strong Shopping titles combine some of seven elements: brand, product name or model, product type, key attribute, colour, size and material. The right order depends on the category. Apparel works well as brand, product name, gender, colour and size, while consumer electronics suits brand, model number, key specification and type. Not every title needs all seven elements."
+  ],
+  [
+   "How long should Google Shopping titles be?",
+   "Google allows 150 characters for titles, yet most merchants use fewer than 70. On mobile, roughly the first 70 characters are visible before truncation, so place the most critical information, such as brand, product name and primary attribute, within that space. Use the remaining characters for secondary attributes like material specifications, available size ranges or compatibility details that refine match quality."
+  ],
+  [
+   "What should you avoid putting in Shopping product titles?",
+   "Avoid marketing words such as \"amazing\" or \"best\", which waste characters and trigger no queries, and do not repeat the brand name. Leave out symbols like pipes, asterisks and exclamation marks, call-to-action phrases such as \"buy now\", which Google penalises as promotional language, and price information, since prices already display separately in Shopping results."
+  ]
+ ],
+ "blog/seasonal-feed-bidding-strategy-google-shopping.html": [
+  [
+   "How far ahead should I prepare Google Shopping for a seasonal peak?",
+   "Lead seasonal changes by two to three weeks. Feed changes take 24 to 72 hours to reach Merchant Center and Shopping results, and Smart Bidding needs one to two weeks of data to optimise for a new seasonal pattern. Updating labels and bids only when the peak starts means missing the early peak and spending its first weeks in the learning phase."
+  ],
+  [
+   "How do I use custom labels for seasonal Shopping bidding?",
+   "Use your Shopify collections or WooCommerce categories as the signal, since they already reflect your merchandising decisions. Feed rules can assign custom labels such as current season, previous season residual, clearance, new arrival and evergreen based on collection names. When products move between collections, the labels update on the next refresh, and campaign bids segmented by those labels follow automatically."
+  ],
+  [
+   "How often should a product feed refresh during Black Friday?",
+   "A standard daily refresh is too slow for peak periods such as Black Friday week, Christmas week and Boxing Day sales, when prices and stock change rapidly. Switching to a twice-daily refresh means a flash sale price reaches Merchant Center the same day rather than the following morning, which can make a significant difference to click-through and conversion rates."
+  ]
+ ],
+ "blog/shopify-feed-management.html": [
+  [
+   "Is Shopify's native Google channel enough for product feed management?",
+   "For simple, single-store setups with small catalogues it works adequately. Its limits show quickly, though: there is no rules engine for title optimisation or custom labels, metafield access is limited, and there is no ChatGPT Shopping support, SFTP delivery or AI enrichment. Each channel also needs its own app, so merchants with larger catalogues or several channels usually need more control."
+  ],
+  [
+   "How should Shopify variants be structured in a product feed?",
+   "All variants of the same product should share an item_group_id, or group_id for ChatGPT, matching the parent product ID, while each variant has its own row-level ID plus colour, size and price fields. Google then groups them as one listing with variant selectors. Listing variants as unrelated products confuses shoppers and creates artificial competition within your own catalogue."
+  ],
+  [
+   "Can Shopify metafields be used in a Google Shopping feed?",
+   "Not through Shopify's native Google integration, which does not pass metafield data through. A feed tool with Admin GraphQL API access can pull metafields such as material composition, care instructions, country of origin, sustainability certifications and technical specifications, then map them to feed attributes with rules. This adds detail that improves Google Shopping match quality and ChatGPT shopping relevance."
+  ]
+ ],
+ "blog/shopify-to-chatgpt-end-to-end.html": [
+  [
+   "How long does it take to get a Shopify store into ChatGPT Shopping?",
+   "Allow around ten days. Merchant registration and verification at chatgpt.com/merchants take up to the first week, connecting the store and mapping fields follow around days seven and eight, and the first SFTP delivery happens on day eight. OpenAI then ingests, validates and indexes the feed, with indexing taking 24 to 48 hours for initial submissions."
+  ],
+  [
+   "What should I monitor after my ChatGPT Shopping feed goes live?",
+   "Watch three things. Keep the validation error rate below 5%, checking for common causes such as URLs returning non-200 responses, HTML in descriptions and price mismatches. Compare the indexed count with the submitted count, since a significant shortfall points to validation failures. Finally, check for product count inflation: an indexed count higher than submitted usually means variant_dict is wrong."
+  ],
+  [
+   "What details do I need to register as a ChatGPT merchant?",
+   "Registration at chatgpt.com/merchants asks for your business name, registered address, company number, website URL, trading categories and average order value. Shopify merchants have a faster path through verification because of the partnership between OpenAI and Shopify. Once approved, you receive SFTP credentials, including the hostname, port, username and password used to deliver your feed."
+  ]
+ ],
+ "blog/shopify-to-chatgpt.html": [
+  [
+   "What is variant_dict in a ChatGPT product feed?",
+   "variant_dict describes the variant dimensions of each item, and it should only include dimensions that genuinely vary within the product group. A t-shirt sold in several colours and sizes needs both colour and size, but a shoe sold only in black needs size alone. Over-specifying dimensions is the most common cause of product count inflation, where far more items appear than were submitted."
+  ],
+  [
+   "How should prices be formatted in a ChatGPT Shopping feed?",
+   "Prices should be written as the numeric amount, a space, then the ISO 4217 currency code, for example \"12.50 GBP\". Formats such as \"£12.50\", a bare \"12.50\" or \"GBP 12.50\" are not correct. Price is one of the 14 mandatory fields in OpenAI's feed specification, so it needs to be formatted this way on every product."
+  ],
+  [
+   "How do you send a product feed to ChatGPT Shopping?",
+   "ChatGPT uses a push model: OpenAI provides an SFTP endpoint and you upload a compressed JSONL file to it on a schedule. Keep the filename consistent so each upload overwrites the last, send full catalogue snapshots rather than incremental updates, and split catalogues above 500,000 products into consistently named shards. Updates can be sent as often as every 15 minutes."
+  ]
+ ],
+ "blog/tiktok-shop-uk-guide.html": [
+  [
+   "How should prices be formatted in a TikTok product feed?",
+   "TikTok requires the price as a numeric value in one column, for example 12.50, and the currency code in a separate currency column, such as GBP for the UK. Unlike Google Shopping or Meta, it does not accept the currency embedded in the price field, and doing so causes TikTok to reject the entire feed with a validation error."
+  ],
+  [
+   "What fields are required for a TikTok Shop product feed?",
+   "TikTok Seller Center requires nine fields on every product: sku_id, title, description, availability, condition, price, currency, link and image_link. The price must be numeric only, with the currency in its own column. Beyond these, TikTok supports 27 optional fields, including sale_price, brand, item_group_id, color, size and video_link, and adding more improves placement and ad targeting."
+  ],
+  [
+   "What is the difference between TikTok Shop and TikTok Catalogue Ads identifiers?",
+   "TikTok Shop, where products can be bought inside the app, uses sku_id as the identifier to match physical inventory to listings. TikTok Catalogue Ads, which are advertising-only and link out to your website, use id instead, and power Dynamic Showcase Ads, Video Shopping Ads and Collection Ads. Using the wrong identifier type causes catalogue sync failures."
+  ]
+ ],
+ "blog/trajekt-for-automotive-what-it-does.html": [
+  [
+   "Should a dealer's vehicle ads feed come from the website or the dealer management system?",
+   "Working from the dealer management system's stock export, rather than scraping the website, makes live stock the source of truth for every ad channel, with no website or middleman in the loop. The same source can produce both a Google Vehicle Ads XML feed and a Meta Automotive Inventory Ads feed without re-keying a single vehicle."
+  ],
+  [
+   "How are sold vehicles removed from Google and Meta vehicle ads?",
+   "The dealer system already records each vehicle's status, so a feed built from it can set sold vehicles to out of stock, which stops them being advertised. Part-exchange or reserved stock that is not yet ready can be handled separately. This avoids paying for clicks on vehicles that cannot be handed over, and nobody has to remember to remove them manually."
+  ],
+  [
+   "Do UK vehicle ads feeds need a VIN?",
+   "In UK vehicle feeds the VIN can be treated as optional, because a VIN is personal data in the UK, so the dealer's internal stock number is used as the identifier instead. Other UK specifics include mileage in miles, prices in GBP, and mapping categories such as motorhome, tourer and campervan to the right vehicle type, details that commonly get feeds disapproved."
+  ]
+ ],
+ "blog/vehicle-ads-google-vs-meta.html": [
+  [
+   "What is the difference between Google Vehicle Ads and Meta Automotive Inventory Ads?",
+   "Google Vehicle Ads reach buyers who are actively searching, so the intent signal is explicit. Meta Automotive Inventory Ads reach people who have shown relevant interest, such as visiting your website or viewing a specific vehicle, so intent is inferred rather than stated. The two serve different stages of the buyer journey, and running both at the same time gives the best results."
+  ],
+  [
+   "Can I use the same vehicle feed for Google and Meta?",
+   "No. The underlying data is the same, such as make (Google calls it brand), model, year, price and images, but the format, field names and delivery method differ. Google Vehicle Ads uses an XML feed in Google Merchant Center, while Meta uses a CSV uploaded to Commerce Manager with a Vehicles catalogue type rather than the standard Products type. Neither platform accepts the other's file."
+  ],
+  [
+   "Should UK car dealers start with Google or Meta vehicle ads?",
+   "If starting from scratch, begin with Google Vehicle Ads: the intent signal is stronger, setup is more straightforward if you already have a Google Merchant Center account, and the path from click to enquiry is shorter. Then add Meta within the first three months, so you can retarget website visitors who arrived from Google ads but did not enquire."
+  ]
+ ],
+ "blog/vehicle-feed-direct-vs-website.html": [
+  [
+   "What goes wrong when a vehicle ads feed is built from the dealer website?",
+   "The usual path runs from the dealer management system to the website, then to a feed plugin, then to Google or Meta: four systems and three handovers. Each handover can leave data stale, mangled or silently broken through lagging syncs, theme changes or missed attributes, so dealers end up paying to advertise vehicles that are wrong, mispriced or already sold."
+  ],
+  [
+   "What are the benefits of feeding vehicle ads directly from a DMS?",
+   "Reading stock straight from the dealer management system means new arrivals and price changes appear on the next read, and sold vehicles drop out of ads automatically because their status is already recorded. There are fewer things to break, since no theme change can affect the feed, and cost price sits alongside retail, allowing margin-based bidding without publishing sensitive data."
+  ],
+  [
+   "Does a DMS stock export include vehicle photos for ads?",
+   "Usually not. A DMS stock list is inventory data, such as make, model, price, mileage and status, and it typically lacks vehicle photos. Some platforms also want a landing page URL for each vehicle. Neither is a blocker: images and URLs can be paired to each vehicle by its stock number once, while the direct feed handles everything else."
+  ]
+ ],
+ "blog/vehicle-id-url-matching-meta.html": [
+  [
+   "Why do Meta dynamic vehicle ads fail to show shoppers the vehicle they viewed?",
+   "The most common reason is an identity mismatch. Meta only retargets a shopper when the content_ids value sent by your Meta Pixel exactly matches the vehicle ID in your catalogue. For vehicles, the feed ID often comes from the dealer management system while the Pixel reports whatever the website puts in the URL, so the two strings differ and Meta finds no matching item."
+  ],
+  [
+   "How do I make my Meta vehicle catalogue ID match the Pixel?",
+   "First confirm the exact content_ids value by opening a live vehicle page and checking Meta's Pixel Helper or the Test Events tab in Events Manager. Then rebuild the feed's id from the vehicle's page URL rather than the raw stock reference, extracting the segment that carries the ID. Derive it from a stable part of the URL so it never changes between feed runs."
+  ],
+  [
+   "How can I check that my Meta catalogue IDs now match?",
+   "Allow a few hours for Meta to re-ingest the catalogue. In Commerce Manager diagnostics, the warning that content IDs from your website do not match your catalogue should clear, and in Events Manager the share of products found in the catalogue should climb towards 100%. If the warning persists, look for small formatting differences such as a prefix, trailing slug or letter case."
+  ]
+ ],
+ "blog/what-is-a-product-feed.html": [
+  [
+   "What is a product feed used for?",
+   "A product feed is a structured file of your product information, organised so that advertising platforms, marketplaces, comparison sites and AI shopping assistants can read, index and display your products. Platforms use it to match products to search queries, decide which products to show which users, judge relevance to conversational queries, generate ad creative automatically and compare your prices against competitors."
+  ],
+  [
+   "What formats can a product feed be in?",
+   "The main formats are XML, the standard for Google Shopping, which uses the g: namespace for Google attributes; CSV or TSV, used by Meta, TikTok, Pinterest and many other channels; and JSONL, one JSON object per line, used by ChatGPT Shopping. The underlying product data stays the same across formats."
+  ],
+  [
+   "How are product feeds delivered to shopping platforms?",
+   "There are three main methods. With a scheduled fetch, you host the file at a stable URL and the platform collects it on a schedule, which is most common for Google Shopping and Meta. With SFTP push, you send the file to the platform's endpoint, as ChatGPT Shopping requires. Direct manual upload suits initial setup and testing but is impractical for daily management."
+  ]
+ ],
+ "blog/why-chatgpt-product-feed-matters.html": [
+  [
+   "Can I submit my Google Shopping feed to ChatGPT?",
+   "No. The ChatGPT product feed is a separate specification that uses JSONL rather than XML and is delivered by SFTP push rather than uploaded to a merchant centre. It also includes fields that do not exist in other feed formats, such as is_eligible_search, variant_dict and listing_has_variations, so a Google Shopping XML file cannot simply be reused."
+  ],
+  [
+   "What are the most common ChatGPT product feed mistakes?",
+   "Four mistakes stand out: HTML markup in descriptions, which causes products to fail validation; an incorrect variant_dict, which can turn a catalogue into thousands of phantom products; non-ASCII characters such as curly quotes and non-breaking spaces, which cause JSONL parsing failures; and static prices that drift from your website, which lowers listing quality because ChatGPT surfaces real-time pricing."
+  ],
+  [
+   "What makes a good ChatGPT product feed?",
+   "A strong ChatGPT feed has clean, factual descriptions covering specifications, materials, use cases and compatibility, without marketing language. Every variant shares a group_id, and variant_dict holds only dimensions that genuinely vary. All 14 required fields are present on every row, since missing fields cause silent rejection, and seller_name, seller_url and return_policy are accurate and consistent across all products."
+  ]
+ ],
+ "blog/why-incorrect-product-data-costs-you.html": [
+  [
+   "What causes incorrect product data in shopping ads?",
+   "Most cases trace back to a product feed that has not been updated. The ad shows data that was accurate at the last feed update, but if the feed has not refreshed for 24, 48 or 72 hours, shoppers can meet ended sale prices, sold-out products shown as in stock, wrong colours or unavailable sizes. Flash sales, fast-moving stock and manual price changes carry the highest risk."
+  ],
+  [
+   "What happens when Google finds a price mismatch in Merchant Center?",
+   "Google crawls product landing pages and compares them with your feed data. When it finds a mismatch, the product receives a price mismatch flag and may be paused automatically, and repeated or widespread mismatches can escalate to account-level warnings. Landing page quality signals also penalise mismatches, reducing impression share. Regular, automated feed updates are the only reliable protection."
+  ],
+  [
+   "Do price mismatches affect channels other than Google Shopping?",
+   "Yes. Meta dynamic product ads can show expired sale prices, TikTok Shop can list out-of-stock products as available, and affiliate publishers can promote old pricing, each creating the same poor shopper experience. Managing feeds centrally, with every channel updated at the same time, removes the problem of working out which channel is showing stale data."
+  ]
+ ],
+ "blog/woocommerce-google-shopping-guide.html": [
+  [
+   "Why is WooCommerce's native Google Shopping integration limited?",
+   "The Google for WooCommerce plugin, formerly Google Listings and Ads, gets products into Merchant Center, but it has no rules engine, does not support custom labels and handles variable products inconsistently. Stores that keep identifiers or other attributes in custom fields also need those mapped. For catalogues of more than a few hundred products, a dedicated feed approach is usually needed."
+  ],
+  [
+   "How do I add GTINs to a WooCommerce Google Shopping feed?",
+   "Recent WooCommerce versions include a GTIN, UPC, EAN or ISBN field on each product's inventory settings. Older stores often keep barcodes in a custom attribute, a plugin or an ACF field instead. Either way, the key step is telling your feed tool which field holds the GTIN and mapping it to the gtin attribute. For products without barcodes, set identifier_exists to no."
+  ],
+  [
+   "How should WooCommerce variable products appear in a Google Shopping feed?",
+   "Each variation should appear as a separate row with its own unique id and a shared item_group_id matching the parent product. If only the parent is included, Google sees no size or colour variants, which limits how well the products can match search queries. Leaving variations out in this way is the most common WooCommerce feed mistake."
+  ]
+ ],
+ "blog/zero-impression-products-google-shopping.html": [
+  [
+   "Why do approved Google Shopping products get zero impressions?",
+   "Approval alone does not guarantee visibility, because approved products still pass through a quality and relevance filter. The three usual causes are a query relevance mismatch, typically a weak title or description; a bid too low to win any auction for eligible queries; and exclusion by campaign structure, such as a product group filter or a campaign that is paused or out of budget."
+  ],
+  [
+   "How do I find zero-impression products in Google Shopping?",
+   "In Google Ads, open the Products tab and filter for zero impressions over the last 90 days, then cross-check the list against the Merchant Center Products tab to confirm they are approved. New products often show no impressions for their first 48 to 72 hours, so only treat products approved and in a live campaign for at least seven days as a problem."
+  ],
+  [
+   "How long after fixing a feed do zero-impression products start showing?",
+   "Allow 24 to 72 hours for Merchant Center to reprocess the feed and for Google's Shopping index to update. Products held back by poor titles typically start receiving impressions within that window. If the title is already good, test raising the bid to two or three times the category average for seven days; impressions at the higher bid point to a bid problem."
+  ]
+ ]
+}

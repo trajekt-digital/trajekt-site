@@ -43,7 +43,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-WCT2PCQT');</script>
 <!-- End Google Tag Manager -->
 
-<link rel="stylesheet" href="/assets/trajekt-aedf262361.css">
+<link rel="stylesheet" href="/assets/trajekt-33ce2449dd.css">
 <style>
 .kb-layout{display:grid;grid-template-columns:248px 1fr;gap:48px;max-width:1120px;margin:0 auto;padding:36px 24px 8px}
 .kb-side{align-self:start;position:sticky;top:88px;font-size:13.5px;max-height:calc(100vh - 110px);overflow-y:auto}
@@ -86,6 +86,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </style>
 <meta name="theme-color" content="#08080a">
 <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What permissions do the API credentials need?","acceptedAnswer":{"@type":"Answer","text":"Read access is enough. For Magento, give the integration read access to catalogue and inventory. For BigCommerce, use read scopes for Products and Inventory. For PrestaShop, generate a webservice key with read permissions. Trajekt does not need write access to orders, customers or checkout."}},{"@type":"Question","name":"Does Trajekt import configurable products and their variants from Magento?","acceptedAnswer":{"@type":"Answer","text":"Yes. Once you add a Magento source with your base URL and the access token from your activated integration, configurable products and their child variants are pulled through. Adobe Commerce stores connect in the same way."}},{"@type":"Question","name":"My platform is not one of these. Can I still use Trajekt?","acceptedAnswer":{"@type":"Answer","text":"Yes. If your store runs on a different platform, you can feed Trajekt a CSV or XML file, or a Google Sheet, instead. A hosted file URL works best, because Trajekt re-fetches it on every run so catalogue updates flow through automatically."}}]}</script>
 </head>
 <body>
 <a id="skip-to-content" href="#main-content">Skip to main content</a>
@@ -154,7 +155,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p class="kb-lede">Magento, BigCommerce and PrestaShop each connect through their own API. The pattern is the same: create read-only credentials in your platform, then add them to a new source in Trajekt.</p>
 
 <h2>Magento / Adobe Commerce</h2>
-<p>Create an integration under <em>System to Extensions to Integrations</em> with read access to catalogue and inventory, then activate it to get an access token. Add a Magento source in Trajekt with your base URL and token. Configurable products and their child variants are pulled through.</p>
+<p>Create an integration under <em>System &gt; Extensions &gt; Integrations</em> with read access to catalogue and inventory, then activate it to get an access token. Add a Magento source in Trajekt with your base URL and token. Configurable products and their child variants are pulled through.</p>
 <h2>BigCommerce</h2>
 <p>In BigCommerce, create a <em>Store-level API account</em> under <em>Settings to API accounts</em> with read scopes for Products and Inventory. Add the API path and access token to a BigCommerce source in Trajekt.</p>
 <h2>PrestaShop</h2>
@@ -163,6 +164,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>If you're on a different platform, you can still use Trajekt by feeding it a <a href="/help/import-from-file">CSV, XML file or Google Sheet</a>.</p>
 
 
+<div class="kb-faq"><h2>Common questions</h2><div class="x-faq"><details><summary>What permissions do the API credentials need?</summary><div class="a"><p>Read access is enough. For Magento, give the integration read access to catalogue and inventory. For BigCommerce, use read scopes for Products and Inventory. For PrestaShop, generate a webservice key with read permissions. Trajekt does not need write access to orders, customers or checkout.</p></div></details><details><summary>Does Trajekt import configurable products and their variants from Magento?</summary><div class="a"><p>Yes. Once you add a Magento source with your base URL and the access token from your activated integration, configurable products and their child variants are pulled through. Adobe Commerce stores connect in the same way.</p></div></details><details><summary>My platform is not one of these. Can I still use Trajekt?</summary><div class="a"><p>Yes. If your store runs on a different platform, you can feed Trajekt a CSV or XML file, or a Google Sheet, instead. A hosted file URL works best, because Trajekt re-fetches it on every run so catalogue updates flow through automatically.</p></div></details></div></div>
 <div class="kb-related"><h3>Related articles</h3><a href="/magento-product-feed">Magento feed overview <span style="color:var(--t3)"></span></a><a href="/bigcommerce-product-feed">BigCommerce feed overview <span style="color:var(--t3)"></span></a><a href="/prestashop-product-feed">PrestaShop feed overview <span style="color:var(--t3)"></span></a></div>
 <div class="kb-contact"><div><strong>Still stuck?</strong> We answer fast, and we&#8217;re UK-based.</div><a href="/contact" class="btn btn-primary">Contact support</a></div>
 </article>

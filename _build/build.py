@@ -21,6 +21,9 @@ import glossary  # noqa: E402
 import structured  # noqa: E402
 import dms  # noqa: E402
 import related  # noqa: E402
+import faqx  # noqa: E402
+import corrections  # noqa: E402
+CORR_MISS = []
 
 ROOT = Path(__file__).resolve().parent.parent
 BUILD = ROOT / "_build"
@@ -146,7 +149,9 @@ def clean_text_token(t):
         return ""
     t = re.sub(rf"^(\s*){ARROWS.pattern}\s*", r"\1", t)
     t = re.sub(rf"\s*{ARROWS.pattern}(\s*)$", r"\1", t)
-    t = re.sub(rf"\s*{ARROWS.pattern}\s*", " to ", t)
+    # two or more arrows in one run of text is a menu path (Settings > Advanced > REST API)
+    sep = " &gt; " if len(ARROWS.findall(t)) >= 2 else " to "
+    t = re.sub(rf"\s*{ARROWS.pattern}\s*", sep, t)
     # remaining emoji are decoration
     t = EMO.sub("", t)
     # bullets / triangular bullets
@@ -601,6 +606,8 @@ def build_page(path):
     h = apply_seo(h, path)
     h = insert_error_library(h, path)
     h = dms.apply(h, path)
+    h = faqx.apply(h, path)
+    h = corrections.apply(h, path, CORR_MISS)
     h = apply_offer(h, path)
     h = add_photos(h, path)
     h = set_og_image(h, path)
@@ -678,6 +685,8 @@ def main():
     (BUILD / "og-cards.json").write_text(json.dumps(cards, indent=1))
     n = write_sitemap(pages)
     print(f"related links added on {n_rel} pages")
+    if CORR_MISS:
+        print("CORRECTIONS NOT APPLIED (source text changed):", CORR_MISS)
     print(f"built {len(pages)} pages  css={len(css)//1024}KB  chrome-miss={miss}  sitemap={n}")
 
 

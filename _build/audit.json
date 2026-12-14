@@ -281,7 +281,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Autologica Sky stock live on Google & Meta"
   ],
-  "words": 641,
+  "words": 645,
   "kw": "autologica sky vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -324,7 +324,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your AutoManager stock live on Google & Meta"
   ],
-  "words": 643,
+  "words": 647,
   "kw": "automanager vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -367,7 +367,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Autopromotor stock live on Google & Meta"
   ],
-  "words": 644,
+  "words": 648,
   "kw": "autopromotor vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -410,7 +410,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your autoX stock live on Google & Meta"
   ],
-  "words": 640,
+  "words": 644,
   "kw": "autox vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -592,9 +592,10 @@
    "The bottom line",
    "Get your leisure-vehicle stock live",
    "Related reading",
-   "Rather we ran your vehicle feeds for you?"
+   "Rather we ran your vehicle feeds for you?",
+   "Frequently asked questions"
   ],
-  "words": 1191,
+  "words": 1414,
   "kw": "advertise caravans, motorhomes & campervans",
   "kw_title_front": true,
   "kw_h1": true,
@@ -603,15 +604,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.42,
+  "density": 0.35,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -637,9 +639,10 @@
    "One feed, every agent",
    "Be ready for agentic commerce",
    "Related reading",
-   "Prefer a specialist to run your feeds?"
+   "Prefer a specialist to run your feeds?",
+   "Frequently asked questions"
   ],
-  "words": 1057,
+  "words": 1271,
   "kw": "what is the agentic commerce protocol (acp)?",
   "kw_title_front": true,
   "kw_h1": true,
@@ -651,12 +654,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -683,9 +687,10 @@
    "The unified feed strategy",
    "Put this into practice with Trajekt",
    "Related reading",
-   "Prefer a specialist to run your feeds?"
+   "Prefer a specialist to run your feeds?",
+   "Frequently asked questions"
   ],
-  "words": 1132,
+  "words": 1273,
   "kw": "optimising your feed for ai shopping channels",
   "kw_title_front": true,
   "kw_h1": false,
@@ -697,12 +702,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 2,
+  "faq_schema": 2,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -726,9 +732,10 @@
    "The opportunity gap",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1043,
+  "words": 1262,
   "kw": "conversational commerce and your product feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -740,12 +747,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -770,9 +778,10 @@
    "Handle edge cases",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1008,
+  "words": 1232,
   "kw": "how to enrich 10,000 product descriptions with ai",
   "kw_title_front": true,
   "kw_h1": true,
@@ -784,12 +793,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -816,9 +826,10 @@
    "Validating AI output",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1096,
+  "words": 1325,
   "kw": "ai rules vs manual rules",
   "kw_title_front": true,
   "kw_h1": true,
@@ -827,15 +838,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.46,
+  "density": 0.38,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -845,8 +857,8 @@
  {
   "path": "blog/ai-product-description-optimisation.html",
   "url": "/blog/ai-product-description-optimisation",
-  "title": "How to optimise product descriptions for AI | Trajekt",
-  "tlen": 53,
+  "title": "Product Descriptions for AI Shopping Assistants | Trajekt",
+  "tlen": 57,
   "desc": "Descriptions written for Google Shopping won't win in ChatGPT or Perplexity. How AI assistants read product data differently, and how to write for them.",
   "dlen": 152,
   "h1": [
@@ -860,26 +872,28 @@
    "Before and after",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1074,
-  "kw": "how to optimise product descriptions for ai",
+  "words": 1277,
+  "kw": "product descriptions for ai shopping assistants",
   "kw_title_front": true,
   "kw_h1": true,
-  "kw_desc": false,
+  "kw_desc": true,
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.65,
+  "density": 0.47,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -904,9 +918,10 @@
    "Common Awin feed problems",
    "Related reading",
    "Want your Awin feed handled end to end?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1058,
+  "words": 1276,
   "kw": "awin affiliate feed setup",
   "kw_title_front": true,
   "kw_h1": true,
@@ -915,15 +930,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.38,
+  "density": 0.31,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -949,9 +965,10 @@
    "What changes when products move between margin tiers",
    "Put this into practice with Trajekt",
    "Related reading",
-   "Prefer a specialist to run your feeds?"
+   "Prefer a specialist to run your feeds?",
+   "Frequently asked questions"
   ],
-  "words": 1075,
+  "words": 1294,
   "kw": "bid by margin in google shopping using custom labels",
   "kw_title_front": true,
   "kw_h1": true,
@@ -960,15 +977,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.84,
+  "density": 0.7,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -996,9 +1014,10 @@
    "What to check before connecting BigCommerce to Trajekt",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 925,
+  "words": 1141,
   "kw": "bigcommerce feed management",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1007,15 +1026,16 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.32,
+  "density": 0.26,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -1041,9 +1061,10 @@
    "What to do now",
    "Get discovered in ChatGPT Shopping",
    "Related reading",
-   "Prefer a specialist to run your feeds?"
+   "Prefer a specialist to run your feeds?",
+   "Frequently asked questions"
   ],
-  "words": 1178,
+  "words": 1387,
   "kw": "openai's chatgpt checkout pivot",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1055,12 +1076,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -1086,9 +1108,10 @@
    "The competitive advantage window",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 977,
+  "words": 1119,
   "kw": "chatgpt processes 50m shopping queries a day",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1100,12 +1123,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 2,
+  "faq_schema": 2,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -1115,8 +1139,8 @@
  {
   "path": "blog/custom-labels-advanced-guide.html",
   "url": "/blog/custom-labels-advanced-guide",
-  "title": "The ultimate guide to Google custom labels for UK | Trajekt",
-  "tlen": 59,
+  "title": "Google Custom Labels: Advanced Guide for UK Stores | Trajekt",
+  "tlen": 60,
   "desc": "Advanced Google custom-label strategies for UK retailers, margin, seasonality and stock-velocity segmentation, set automatically with feed rules.",
   "dlen": 145,
   "h1": [
@@ -1131,10 +1155,11 @@
    "Maintaining label consistency",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 939,
-  "kw": "the ultimate guide to google custom labels for uk",
+  "words": 1151,
+  "kw": "google custom labels",
   "kw_title_front": true,
   "kw_h1": true,
   "kw_desc": false,
@@ -1142,15 +1167,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.96,
+  "density": 0.26,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -1175,9 +1201,10 @@
    "Performance Max vs Demand Gen: which uses your feed better",
    "Put this into practice with Trajekt",
    "Related reading",
-   "Prefer a specialist to run your feeds?"
+   "Prefer a specialist to run your feeds?",
+   "Frequently asked questions"
   ],
-  "words": 852,
+  "words": 1062,
   "kw": "demand gen product feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1186,15 +1213,16 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.47,
+  "density": 0.38,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -1219,9 +1247,10 @@
    "Whatever DMS you run: getting to Google & Meta Vehicle Ads",
    "Related reading",
    "Rather we ran your vehicle feeds for you?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1608,
+  "words": 1823,
   "kw": "uk dealer management systems for vehicle ads (2026)",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1233,12 +1262,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -1268,9 +1298,9 @@
    "What to do with audit findings",
    "Related reading",
    "Prefer a specialist to run your feeds?",
-   "Ready to automate your product feeds?"
+   "Frequently asked questions"
   ],
-  "words": 980,
+  "words": 1191,
   "kw": "the uk ecommerce feed audit checklist",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1282,12 +1312,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -1314,9 +1345,10 @@
    "The feed quality requirement behind all of this",
    "Put this into practice with Trajekt",
    "Related reading",
-   "Prefer a specialist to run your feeds?"
+   "Prefer a specialist to run your feeds?",
+   "Frequently asked questions"
   ],
-  "words": 947,
+  "words": 1158,
   "kw": "segment google shopping campaigns with your feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1328,12 +1360,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -1343,8 +1376,8 @@
  {
   "path": "blog/feed-scheduling-guide.html",
   "url": "/blog/feed-scheduling-guide",
-  "title": "Feed scheduling: how often should you refresh | Trajekt",
-  "tlen": 55,
+  "title": "Feed Scheduling: How Often to Refresh Each Channel | Trajekt",
+  "tlen": 60,
   "desc": "How often should you refresh each channel? The right update frequency for Google Shopping, Meta, ChatGPT, TikTok and Awin, and when hourly is worth it.",
   "dlen": 151,
   "h1": [
@@ -1358,9 +1391,10 @@
    "Event-based refreshes",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 906,
+  "words": 1124,
   "kw": "feed scheduling",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1369,15 +1403,16 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.22,
+  "density": 0.18,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -1404,9 +1439,10 @@
    "Monitoring the ghost campaign structure",
    "Put this into practice with Trajekt",
    "Related reading",
-   "Prefer a specialist to run your feeds?"
+   "Prefer a specialist to run your feeds?",
+   "Frequently asked questions"
   ],
-  "words": 1224,
+  "words": 1446,
   "kw": "ghost campaigns",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1414,16 +1450,17 @@
   "kw_first100": true,
   "kw_h2": true,
   "kw_url": true,
-  "kw_count": 4,
-  "density": 0.65,
+  "kw_count": 5,
+  "density": 0.69,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -1455,7 +1492,7 @@
    "Prefer a specialist to run your feeds?",
    "Look up the exact error you are seeing."
   ],
-  "words": 1244,
+  "words": 1468,
   "kw": "google shopping disapprovals",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1463,16 +1500,17 @@
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": true,
-  "kw_count": 1,
-  "density": 0.24,
+  "kw_count": 2,
+  "density": 0.41,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -1499,9 +1537,10 @@
    "Measuring title improvement",
    "Put this into practice with Trajekt",
    "Related reading",
-   "Prefer a specialist to run your feeds?"
+   "Prefer a specialist to run your feeds?",
+   "Frequently asked questions"
   ],
-  "words": 1069,
+  "words": 1282,
   "kw": "google shopping title formula for uk merchants",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1513,12 +1552,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -1550,7 +1590,7 @@
    "Run Google and Meta together",
    "The shortcut: feed it straight from your DMS"
   ],
-  "words": 2285,
+  "words": 2513,
   "kw": "google vehicle ads uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1562,12 +1602,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -1594,9 +1635,10 @@
    "Related reading",
    "Prefer a specialist to run your feeds?",
    "Look up the exact error you are seeing.",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1180,
+  "words": 1401,
   "kw": "gtin, mpn or ean",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1608,12 +1650,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -1673,8 +1716,8 @@
  {
   "path": "blog/kelkoo-vs-google-shopping.html",
   "url": "/blog/kelkoo-vs-google-shopping",
-  "title": "Kelkoo vs Google Shopping: where UK | Trajekt",
-  "tlen": 45,
+  "title": "Kelkoo vs Google Shopping for UK Retailers | Trajekt",
+  "tlen": 52,
   "desc": "When does Kelkoo beat Google Shopping, which categories suit price-comparison engines, and how to run both channels without doubling your workload.",
   "dlen": 147,
   "h1": [
@@ -1689,26 +1732,28 @@
    "Running both without double workload",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 913,
-  "kw": "kelkoo vs google shopping",
+  "words": 1106,
+  "kw": "kelkoo vs google shopping for uk retailers",
   "kw_title_front": true,
-  "kw_h1": true,
-  "kw_desc": true,
-  "kw_first100": true,
-  "kw_h2": true,
-  "kw_url": true,
-  "kw_count": 2,
-  "density": 0.88,
+  "kw_h1": false,
+  "kw_desc": false,
+  "kw_first100": false,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 0,
+  "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -1734,9 +1779,10 @@
    "Magento feed checklist",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 970,
+  "words": 1181,
   "kw": "magento product feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1744,16 +1790,17 @@
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": true,
-  "kw_count": 1,
-  "density": 0.31,
+  "kw_count": 2,
+  "density": 0.51,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -1763,8 +1810,8 @@
  {
   "path": "blog/microsoft-shopping-overlooked.html",
   "url": "/blog/microsoft-shopping-overlooked",
-  "title": "Microsoft Shopping: the overlooked channel UK | Trajekt",
-  "tlen": 55,
+  "title": "Microsoft Shopping: The Channel UK Retailers Ignore | Trajekt",
+  "tlen": 61,
   "desc": "56M UK Bing users, higher household income than Google, lower CPCs and free listings. Why Microsoft Shopping is the channel UK retailers keep overlooking.",
   "dlen": 154,
   "h1": [
@@ -1778,9 +1825,10 @@
    "The Google import shortcut",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 983,
+  "words": 1181,
   "kw": "microsoft shopping",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1788,16 +1836,17 @@
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": true,
-  "kw_count": 11,
-  "density": 2.24,
+  "kw_count": 15,
+  "density": 2.54,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -1807,8 +1856,8 @@
  {
   "path": "blog/onbuy-uk-marketplace-guide.html",
   "url": "/blog/onbuy-uk-marketplace-guide",
-  "title": "OnBuy product feed setup: capturing the UK | Trajekt",
-  "tlen": 52,
+  "title": "OnBuy Product Feed Setup: UK Marketplace Guide | Trajekt",
+  "tlen": 56,
   "desc": "OnBuy is the UK's fastest-growing marketplace, no listing fees, no own-brand competition. How to set up your OnBuy feed and capture the opportunity early.",
   "dlen": 154,
   "h1": [
@@ -1822,9 +1871,10 @@
    "Pricing strategy for OnBuy",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 621,
+  "words": 811,
   "kw": "onbuy product feed setup",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1833,15 +1883,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.64,
+  "density": 0.49,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -1871,7 +1922,7 @@
    "Related reading",
    "Prefer a specialist to run your feeds?"
   ],
-  "words": 1291,
+  "words": 1290,
   "kw": "openai ads explained",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1914,9 +1965,10 @@
    "PMax feed optimisation checklist",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1111,
+  "words": 1314,
   "kw": "performance max vs standard shopping feeds",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1928,12 +1980,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -1943,8 +1996,8 @@
  {
   "path": "blog/pinterest-shopping-uk-guide.html",
   "url": "/blog/pinterest-shopping-uk-guide",
-  "title": "Pinterest shopping feed: is it worth setting up | Trajekt",
-  "tlen": 57,
+  "title": "Pinterest Shopping Feed: Is It Worth It in the UK? | Trajekt",
+  "tlen": 60,
   "desc": "14M UK Pinterest users, 72% of whom buy what they discover. Is a Pinterest shopping feed worth setting up for your store? An honest guide for UK retailers.",
   "dlen": 155,
   "h1": [
@@ -1958,9 +2011,10 @@
    "The honest verdict",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1038,
+  "words": 1235,
   "kw": "pinterest shopping feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1969,15 +2023,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.29,
+  "density": 0.24,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -2002,9 +2057,10 @@
    "Monitoring keyword adoption",
    "Put this into practice with Trajekt",
    "Related reading",
-   "Prefer a specialist to run your feeds?"
+   "Prefer a specialist to run your feeds?",
+   "Frequently asked questions"
   ],
-  "words": 884,
+  "words": 1101,
   "kw": "find google shopping keyword gaps in your feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2016,12 +2072,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -2053,7 +2110,7 @@
    "Related reading",
    "Prefer a specialist to run your feeds?"
   ],
-  "words": 1204,
+  "words": 1410,
   "kw": "8 product feed rules that improve shopping roas",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2065,12 +2122,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -2080,8 +2138,8 @@
  {
   "path": "blog/product-images-feed-guide.html",
   "url": "/blog/product-images-feed-guide",
-  "title": "Product images in feeds: size, format and quality | Trajekt",
-  "tlen": 59,
+  "title": "Product Feed Image Requirements by Channel | Trajekt",
+  "tlen": 52,
   "desc": "Every Shopping channel has different image rules. The minimum and recommended image specs for Google, ChatGPT, Meta and TikTok, and how to avoid disapprovals.",
   "dlen": 158,
   "h1": [
@@ -2099,26 +2157,28 @@
    "Related reading",
    "Prefer a specialist to run your feeds?",
    "Look up the exact error you are seeing.",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1059,
-  "kw": "product images in feeds",
+  "words": 1258,
+  "kw": "product feed image requirements by channel",
   "kw_title_front": true,
   "kw_h1": true,
   "kw_desc": false,
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
-  "kw_count": 1,
-  "density": 0.38,
+  "kw_count": 0,
+  "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -2146,9 +2206,10 @@
    "Testing title performance",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1167,
+  "words": 1370,
   "kw": "product feed titles",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2157,15 +2218,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.26,
+  "density": 0.22,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -2191,9 +2253,10 @@
    "Post-season clearance: the often-missed feed opportunity",
    "Put this into practice with Trajekt",
    "Related reading",
-   "Prefer a specialist to run your feeds?"
+   "Prefer a specialist to run your feeds?",
+   "Frequently asked questions"
   ],
-  "words": 977,
+  "words": 1188,
   "kw": "seasonal google shopping bidding with your feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2205,12 +2268,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -2238,9 +2302,10 @@
    "Setting up Trajekt with Shopify: the quick guide",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1141,
+  "words": 1355,
   "kw": "shopify product feed management",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2249,15 +2314,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.35,
+  "density": 0.3,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -2267,8 +2333,8 @@
  {
   "path": "blog/shopify-to-chatgpt-end-to-end.html",
   "url": "/blog/shopify-to-chatgpt-end-to-end",
-  "title": "From Shopify to ChatGPT Shopping: the end-to-end | Trajekt",
-  "tlen": 58,
+  "title": "Shopify to ChatGPT Shopping: The Full Feed Journey | Trajekt",
+  "tlen": 60,
   "desc": "The full walkthrough from Shopify store to live ChatGPT Shopping, merchant registration, API connection, JSONL generation and SFTP delivery, step by step.",
   "dlen": 154,
   "h1": [
@@ -2287,10 +2353,10 @@
    "What to expect in the first 30 days after go-live",
    "Related reading",
    "Prefer a specialist to run your feeds?",
-   "Ready to automate your product feeds?"
+   "Frequently asked questions"
   ],
-  "words": 1146,
-  "kw": "from shopify to chatgpt shopping",
+  "words": 1353,
+  "kw": "shopify to chatgpt shopping",
   "kw_title_front": true,
   "kw_h1": true,
   "kw_desc": true,
@@ -2298,15 +2364,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 2,
-  "density": 0.87,
+  "density": 0.59,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -2316,8 +2383,8 @@
  {
   "path": "blog/shopify-to-chatgpt.html",
   "url": "/blog/shopify-to-chatgpt",
-  "title": "How to get your Shopify store into ChatGPT | Trajekt",
-  "tlen": 52,
+  "title": "How to Get Your Shopify Store into ChatGPT Shopping | Trajekt",
+  "tlen": 61,
   "desc": "A step-by-step guide for Shopify merchants who want to appear in ChatGPT Shopping results, from registration to a live, correctly-formatted JSONL feed.",
   "dlen": 151,
   "h1": [
@@ -2333,10 +2400,11 @@
    "Timeline to expect",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1068,
-  "kw": "how to get your shopify store into chatgpt",
+  "words": 1278,
+  "kw": "how to get your shopify store into chatgpt shopping",
   "kw_title_front": true,
   "kw_h1": true,
   "kw_desc": false,
@@ -2344,15 +2412,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.75,
+  "density": 0.7,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -2362,8 +2431,8 @@
  {
   "path": "blog/tiktok-shop-uk-guide.html",
   "url": "/blog/tiktok-shop-uk-guide",
-  "title": "TikTok Shop feed requirements: what UK merchants | Trajekt",
-  "tlen": 58,
+  "title": "TikTok Shop Feed Requirements for UK Merchants | Trajekt",
+  "tlen": 56,
   "desc": "TikTok Shop UK is one of the fastest-growing commerce channels. The exact CSV format TikTok requires, the fields that matter, and how to keep your feed live.",
   "dlen": 157,
   "h1": [
@@ -2379,26 +2448,28 @@
    "Commission and fulfilment expectations",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1040,
-  "kw": "tiktok shop feed requirements",
+  "words": 1248,
+  "kw": "tiktok shop feed requirements for uk merchants",
   "kw_title_front": true,
   "kw_h1": true,
   "kw_desc": false,
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
-  "kw_count": 1,
-  "density": 0.38,
+  "kw_count": 0,
+  "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -2427,9 +2498,10 @@
    "The short version",
    "Related reading",
    "Rather we ran your vehicle feeds for you?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 897,
+  "words": 1114,
   "kw": "what we do for car, caravan and motorhome dealers",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2441,12 +2513,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -2475,9 +2548,10 @@
    "Related reading",
    "Rather we ran your vehicle feeds for you?",
    "Look up the exact error you are seeing.",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1276,
+  "words": 1507,
   "kw": "meta vs google vehicle ads",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2486,15 +2560,16 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.39,
+  "density": 0.33,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -2521,9 +2596,10 @@
    "The takeaway",
    "Related reading",
    "Rather we ran your vehicle feeds for you?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1049,
+  "words": 1268,
   "kw": "your vehicle feed shouldn’t go through your website",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2532,15 +2608,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.76,
+  "density": 0.63,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -2567,9 +2644,10 @@
    "The bigger point",
    "Related reading",
    "Rather we ran your vehicle feeds for you?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1407,
+  "words": 1639,
   "kw": "meta vehicle ads not matching? fix the vehicle id",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2581,12 +2659,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -2615,9 +2694,10 @@
    "The future of product feeds",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1256,
+  "words": 1453,
   "kw": "what is a product feed? the definitive guide",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2626,15 +2706,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.64,
+  "density": 0.55,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -2644,8 +2725,8 @@
  {
   "path": "blog/why-chatgpt-product-feed-matters.html",
   "url": "/blog/why-chatgpt-product-feed-matters",
-  "title": "Why your ChatGPT product feed is the most | Trajekt",
-  "tlen": 51,
+  "title": "Why Your ChatGPT Product Feed Matters Most | Trajekt",
+  "tlen": 52,
   "desc": "ChatGPT handles 50 million shopping queries a day. Merchants without a properly configured feed are invisible to all of it, here's why it matters now.",
   "dlen": 150,
   "h1": [
@@ -2660,26 +2741,28 @@
    "The bottom line",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1041,
-  "kw": "why your chatgpt product feed is the most",
+  "words": 1242,
+  "kw": "why your chatgpt product feed matters most",
   "kw_title_front": true,
-  "kw_h1": true,
+  "kw_h1": false,
   "kw_desc": false,
-  "kw_first100": true,
+  "kw_first100": false,
   "kw_h2": false,
   "kw_url": false,
-  "kw_count": 1,
-  "density": 0.77,
+  "kw_count": 0,
+  "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -2705,9 +2788,10 @@
    "Beyond Google: the cross-channel data accuracy problem",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1133,
+  "words": 1344,
   "kw": "why incorrect product data costs you sales",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2719,12 +2803,13 @@
   "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -2752,9 +2837,10 @@
    "Common WooCommerce-specific disapprovals",
    "Related reading",
    "Prefer a specialist to run your feeds?",
+   "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1171,
+  "words": 1383,
   "kw": "woocommerce to google shopping",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2763,15 +2849,16 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.34,
+  "density": 0.29,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -2797,9 +2884,10 @@
    "What to expect after fixing zero-impression products",
    "Put this into practice with Trajekt",
    "Related reading",
-   "Prefer a specialist to run your feeds?"
+   "Prefer a specialist to run your feeds?",
+   "Frequently asked questions"
   ],
-  "words": 1021,
+  "words": 1249,
   "kw": "zero-impression products",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2807,16 +2895,17 @@
   "kw_first100": true,
   "kw_h2": true,
   "kw_url": true,
-  "kw_count": 7,
-  "density": 1.37,
+  "kw_count": 9,
+  "density": 1.44,
   "schema_types": {
    "BlogPosting": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -2841,7 +2930,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Car Dealer 5 stock live on Google & Meta"
   ],
-  "words": 668,
+  "words": 672,
   "kw": "car dealer 5 vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2888,7 +2977,7 @@
    "Prefer a specialist to run your feeds?",
    "Start getting your products into ChatGPT Shopping today"
   ],
-  "words": 3482,
+  "words": 3481,
   "kw": "chatgpt shopping feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2932,7 +3021,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your ClickDMS stock live on Google & Meta"
   ],
-  "words": 659,
+  "words": 663,
   "kw": "clickdms vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3055,7 +3144,7 @@
    "Prefer a specialist to run your feeds?",
    "Start using custom labels to improve your Google Shopping bids"
   ],
-  "words": 1184,
+  "words": 1178,
   "kw": "custom labels for google shopping",
   "kw_title_front": true,
   "kw_h1": true,
@@ -3144,7 +3233,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your DealerCenter stock live on Google & Meta"
   ],
-  "words": 633,
+  "words": 637,
   "kw": "dealercenter vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3187,7 +3276,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your DealerKit stock live on Google & Meta"
   ],
-  "words": 629,
+  "words": 673,
   "kw": "dealerkit vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3204,8 +3293,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 4,
-  "faq_schema": 4,
+  "faq_visible": 5,
+  "faq_schema": 5,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -3273,7 +3362,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your DragonDMS stock live on Google & Meta"
   ],
-  "words": 655,
+  "words": 659,
   "kw": "dragondms vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3711,7 +3800,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Gemini Evolution stock live on Google & Meta"
   ],
-  "words": 642,
+  "words": 646,
   "kw": "gemini evolution feed for google and meta vehicle ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3830,8 +3919,8 @@
  {
   "path": "google-product-category.html",
   "url": "/google-product-category",
-  "title": "Google Product Category: Mapping Guide for UK | Trajekt",
-  "tlen": 55,
+  "title": "Google Product Category Mapping Guide for UK Stores | Trajekt",
+  "tlen": 61,
   "desc": "Map google_product_category correctly and stop showing for the wrong searches. Numeric IDs, text paths and common UK categories, with rules to do it at scale.",
   "dlen": 158,
   "h1": [
@@ -3848,15 +3937,15 @@
    "Automate your Google product category mapping"
   ],
   "words": 1311,
-  "kw": "google product category",
+  "kw": "google product category mapping guide for uk stores",
   "kw_title_front": true,
-  "kw_h1": true,
-  "kw_desc": true,
-  "kw_first100": true,
-  "kw_h2": true,
-  "kw_url": true,
-  "kw_count": 4,
-  "density": 0.92,
+  "kw_h1": false,
+  "kw_desc": false,
+  "kw_first100": false,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 0,
+  "density": 0.0,
   "schema_types": {
    "WebPage": 1,
    "BreadcrumbList": 1,
@@ -4026,7 +4115,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Goxee Dealer stock live on Google & Meta"
   ],
-  "words": 648,
+  "words": 652,
   "kw": "goxee dealer vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -4152,9 +4241,10 @@
    "Topping up",
    "What uses credits",
    "Keeping costs predictable",
-   "Running low"
+   "Running low",
+   "Common questions"
   ],
-  "words": 193,
+  "words": 367,
   "kw": "managing ai credits and top-ups",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4163,15 +4253,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 2.59,
+  "density": 1.36,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -4192,9 +4283,10 @@
   "h2": [
    "When to use it",
    "Running an enrichment",
-   "Keeping costs down"
+   "Keeping costs down",
+   "Common questions"
   ],
-  "words": 175,
+  "words": 344,
   "kw": "bulk-enrich product descriptions",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4203,15 +4295,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.71,
+  "density": 0.87,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -4233,9 +4326,10 @@
    "What it's for",
    "How credits work",
    "Included on every plan",
-   "It's still under your control"
+   "It's still under your control",
+   "Common questions"
   ],
-  "words": 202,
+  "words": 354,
   "kw": "what ai enrichment does",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4244,15 +4338,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.98,
+  "density": 1.13,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -4273,9 +4368,10 @@
   "h2": [
    "Attributes AI can help with",
    "How it works",
-   "Verify before you rely on it"
+   "Verify before you rely on it",
+   "Common questions"
   ],
-  "words": 175,
+  "words": 336,
   "kw": "fill missing attributes with ai",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4284,15 +4380,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 2.86,
+  "density": 1.49,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -4313,9 +4410,10 @@
   "h2": [
    "Use a manual rule when…",
    "Use an AI rule when…",
-   "Combine them"
+   "Combine them",
+   "Common questions"
   ],
-  "words": 172,
+  "words": 330,
   "kw": "ai rules vs manual rules",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4324,15 +4422,16 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 2.91,
+  "density": 1.52,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -4354,9 +4453,10 @@
    "Your subscription",
    "AI credits",
    "Invoices and receipts",
-   "Failed payments"
+   "Failed payments",
+   "Common questions"
   ],
-  "words": 172,
+  "words": 320,
   "kw": "managing billing and ai credits",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4365,15 +4465,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 2.91,
+  "density": 1.56,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -4394,9 +4495,10 @@
   "h2": [
    "Why it matters",
    "Mapping in Trajekt",
-   "Tips"
+   "Tips",
+   "Common questions"
   ],
-  "words": 187,
+  "words": 346,
   "kw": "map products to google categories",
   "kw_title_front": true,
   "kw_h1": false,
@@ -4408,12 +4510,13 @@
   "density": 0.0,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -4478,9 +4581,10 @@
    "Magento / Adobe Commerce",
    "BigCommerce",
    "PrestaShop",
-   "Not listed?"
+   "Not listed?",
+   "Common questions"
   ],
-  "words": 193,
+  "words": 346,
   "kw": "connect magento, bigcommerce or prestashop",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4489,15 +4593,16 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 2.59,
+  "density": 1.45,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -4562,9 +4667,10 @@
   "h2": [
    "Generate your API keys",
    "Add the connection to Trajekt",
-   "If your host blocks the API"
+   "If your host blocks the API",
+   "Common questions"
   ],
-  "words": 209,
+  "words": 357,
   "kw": "connect your woocommerce store",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4573,16 +4679,17 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.91,
+  "density": 1.12,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
-   "HowTo": 1
+   "HowTo": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -4603,9 +4710,10 @@
   "h2": [
    "What to label",
    "Set them with a rule",
-   "Then use them in campaigns"
+   "Then use them in campaigns",
+   "Common questions"
   ],
-  "words": 194,
+  "words": 357,
   "kw": "set custom labels for smarter bidding",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4614,15 +4722,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 3.09,
+  "density": 1.68,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -4643,9 +4752,10 @@
   "h2": [
    "Feed URL (pull)",
    "SFTP (push)",
-   "Which do I use?"
+   "Which do I use?",
+   "Common questions"
   ],
-  "words": 181,
+  "words": 346,
   "kw": "delivery",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4653,16 +4763,17 @@
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": true,
-  "kw_count": 1,
-  "density": 0.55,
+  "kw_count": 2,
+  "density": 0.58,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -4685,9 +4796,10 @@
    "Processing errors",
    "Delivery errors",
    "Still stuck?",
+   "Common questions",
    "Look up the exact error you are seeing."
   ],
-  "words": 266,
+  "words": 424,
   "kw": "fixing feed errors",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4696,15 +4808,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.13,
+  "density": 0.71,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -4726,9 +4839,10 @@
    "XML",
    "CSV",
    "JSONL",
-   "You don't choose: the channel does"
+   "You don't choose: the channel does",
+   "Common questions"
   ],
-  "words": 185,
+  "words": 348,
   "kw": "feed file formats explained (xml, csv, jsonl)",
   "kw_title_front": true,
   "kw_h1": false,
@@ -4740,12 +4854,13 @@
   "density": 0.0,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -4766,9 +4881,10 @@
   "h2": [
    "Choosing a frequency",
    "Match the channel",
-   "Before a big moment"
+   "Before a big moment",
+   "Common questions"
   ],
-  "words": 166,
+  "words": 318,
   "kw": "feed refresh schedules",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4777,15 +4893,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.81,
+  "density": 0.94,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -4806,9 +4923,10 @@
   "h2": [
    "Common filters",
    "Include vs exclude",
-   "A word of caution"
+   "A word of caution",
+   "Common questions"
   ],
-  "words": 198,
+  "words": 357,
   "kw": "filter and exclude products",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4817,15 +4935,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 2.02,
+  "density": 1.12,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -4846,9 +4965,10 @@
   "h2": [
    "Find & replace",
    "Static values",
-   "Combine with conditions"
+   "Combine with conditions",
+   "Common questions"
   ],
-  "words": 179,
+  "words": 356,
   "kw": "find & replace and static values",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4857,15 +4977,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 3.35,
+  "density": 1.69,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -4888,9 +5009,10 @@
    "Add it to Merchant Center",
    "Get products approved",
    "Optimise once it's live",
+   "Common questions",
    "Look up the exact error you are seeing."
   ],
-  "words": 316,
+  "words": 466,
   "kw": "set up google merchant center",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4903,12 +5025,13 @@
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
-   "HowTo": 1
+   "HowTo": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -4930,9 +5053,10 @@
    "Broken or unreachable image URLs",
    "Low resolution",
    "Promotional overlays",
-   "Missing images"
+   "Missing images",
+   "Common questions"
   ],
-  "words": 188,
+  "words": 356,
   "kw": "fixing product image issues",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4941,15 +5065,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 2.13,
+  "density": 1.12,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -4970,9 +5095,10 @@
   "h2": [
    "Supported sources",
    "Mapping your columns",
-   "Keeping it fresh"
+   "Keeping it fresh",
+   "Common questions"
   ],
-  "words": 229,
+  "words": 402,
   "kw": "import from csv, xml or google sheet",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4981,15 +5107,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 3.06,
+  "density": 1.74,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5055,9 +5182,10 @@
   "h2": [
    "Sending an invite",
    "Access",
-   "For agencies"
+   "For agencies",
+   "Common questions"
   ],
-  "words": 128,
+  "words": 282,
   "kw": "invite your team",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5066,15 +5194,16 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 2.34,
+  "density": 1.06,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5095,9 +5224,10 @@
   "h2": [
    "Manual runs",
    "Partial / filtered runs",
-   "Redo selected products"
+   "Redo selected products",
+   "Common questions"
   ],
-  "words": 183,
+  "words": 339,
   "kw": "manual and partial re-runs",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5106,15 +5236,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 2.19,
+  "density": 1.18,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5135,9 +5266,10 @@
   "h2": [
    "How marketplace feeds differ",
    "Amazon",
-   "eBay & OnBuy"
+   "eBay & OnBuy",
+   "Common questions"
   ],
-  "words": 162,
+  "words": 318,
   "kw": "set up amazon, ebay & onbuy feeds",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5149,12 +5281,13 @@
   "density": 0.0,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5178,9 +5311,10 @@
    "Image issues",
    "Missing required attributes",
    "Policy violations",
+   "Common questions",
    "Look up the exact error you are seeing."
   ],
-  "words": 255,
+  "words": 412,
   "kw": "fixing merchant center disapprovals",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5189,15 +5323,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.57,
+  "density": 0.97,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -5218,9 +5353,10 @@
   "h2": [
    "Generate the Meta feed",
    "Add it in Commerce Manager",
-   "Instagram Shopping"
+   "Instagram Shopping",
+   "Common questions"
   ],
-  "words": 156,
+  "words": 302,
   "kw": "set up a meta (facebook & instagram) catalogue",
   "kw_title_front": true,
   "kw_h1": false,
@@ -5232,12 +5368,13 @@
   "density": 0.0,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5258,9 +5395,10 @@
   "h2": [
    "Generate the feed",
    "Add it in Microsoft Merchant Center",
-   "Tip"
+   "Tip",
+   "Common questions"
   ],
-  "words": 146,
+  "words": 305,
   "kw": "set up a microsoft/bing shopping feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5269,15 +5407,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 4.11,
+  "density": 1.97,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5299,9 +5438,10 @@
    "If you have the GTINs",
    "If a GTIN is invalid",
    "If a product genuinely has no GTIN",
-   "Bulk approach"
+   "Bulk approach",
+   "Common questions"
   ],
-  "words": 197,
+  "words": 352,
   "kw": "missing gtins and identifiers",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5310,15 +5450,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 2.03,
+  "density": 1.14,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5340,9 +5481,10 @@
    "How it's organised",
    "Store allowances by plan",
    "Reusing rules across stores",
-   "Agencies"
+   "Agencies",
+   "Common questions"
   ],
-  "words": 163,
+  "words": 320,
   "kw": "managing multiple stores",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5351,15 +5493,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.84,
+  "density": 0.94,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5381,9 +5524,10 @@
    "A structure that works",
    "Build it with a rule",
    "Channel differences",
-   "Common mistakes to avoid"
+   "Common mistakes to avoid",
+   "Common questions"
   ],
-  "words": 211,
+  "words": 367,
   "kw": "optimise your product titles",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5392,15 +5536,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.9,
+  "density": 1.09,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5421,9 +5566,10 @@
   "h2": [
    "One catalogue, many feeds",
    "Where per-channel rules help",
-   "Reusing work"
+   "Reusing work",
+   "Common questions"
   ],
-  "words": 173,
+  "words": 329,
   "kw": "different rules for different channels",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5432,15 +5578,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 2.89,
+  "density": 1.52,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5461,9 +5608,10 @@
   "h2": [
    "Generate the feed",
    "Add it to Pinterest",
-   "Good to know"
+   "Good to know",
+   "Common questions"
   ],
-  "words": 143,
+  "words": 288,
   "kw": "set up a pinterest feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5472,15 +5620,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 3.5,
+  "density": 1.74,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5502,9 +5651,10 @@
    "The plans",
    "What counts toward your limit",
    "AI is separate",
-   "Changing plan"
+   "Changing plan",
+   "Common questions"
   ],
-  "words": 199,
+  "words": 293,
   "kw": "plans and limits",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5513,15 +5663,16 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 1.51,
+  "density": 1.02,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 2,
+  "faq_schema": 2,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -5543,9 +5694,10 @@
    "Why it happens",
    "The fix: refresh more often",
    "Currency and formatting",
-   "Sale prices"
+   "Sale prices",
+   "Common questions"
   ],
-  "words": 205,
+  "words": 371,
   "kw": "price and availability mismatches",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5554,15 +5706,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.95,
+  "density": 1.08,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -5584,9 +5737,10 @@
    "Start with the run log",
    "Zero products read",
    "Products read but dropping out",
-   "Fix and confirm"
+   "Fix and confirm",
+   "Common questions"
   ],
-  "words": 213,
+  "words": 377,
   "kw": "products dropping out or zero products",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5595,15 +5749,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 2.82,
+  "density": 1.59,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5625,9 +5780,10 @@
    "Create the feed",
    "Run it and check the output",
    "Submit to the channel",
-   "Then let it run itself"
+   "Then let it run itself",
+   "Common questions"
   ],
-  "words": 266,
+  "words": 433,
   "kw": "publish your first feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5636,16 +5792,17 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 1.5,
+  "density": 0.92,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
-   "HowTo": 1
+   "HowTo": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -5666,9 +5823,10 @@
   "h2": [
    "Before you start",
    "The five steps",
-   "Tips for a clean first run"
+   "Tips for a clean first run",
+   "Common questions"
   ],
-  "words": 280,
+  "words": 432,
   "kw": "quick start",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5677,16 +5835,17 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.71,
+  "density": 0.46,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
-   "HowTo": 1
+   "HowTo": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5707,9 +5866,10 @@
   "h2": [
    "Why order matters",
    "A sensible sequence",
-   "Testing"
+   "Testing",
+   "Common questions"
   ],
-  "words": 191,
+  "words": 352,
   "kw": "rule order and how rules combine",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5718,15 +5878,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 3.14,
+  "density": 1.7,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5748,9 +5909,10 @@
    "Rules run on a copy, never your store",
    "The shape of a rule",
    "What rules can do",
-   "They stack"
+   "They stack",
+   "Common questions"
   ],
-  "words": 211,
+  "words": 360,
   "kw": "how the rules engine works",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5759,15 +5921,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 2.37,
+  "density": 1.39,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5788,9 +5951,10 @@
   "h2": [
    "What the log shows",
    "The number to watch",
-   "If a run fails"
+   "If a run fails",
+   "Common questions"
   ],
-  "words": 198,
+  "words": 351,
   "kw": "reading the run log",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5799,15 +5963,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 2.02,
+  "density": 1.14,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5829,9 +5994,10 @@
    "Read-only by design",
    "How credentials are stored",
    "Best practice on your side",
-   "Your data"
+   "Your data",
+   "Common questions"
   ],
-  "words": 200,
+  "words": 356,
   "kw": "security and api credentials",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5840,15 +6006,16 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 2.0,
+  "density": 1.12,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5869,9 +6036,10 @@
   "h2": [
    "Generate the feed",
    "Connect it in TikTok",
-   "Tips"
+   "Tips",
+   "Common questions"
   ],
-  "words": 141,
+  "words": 284,
   "kw": "set up a tiktok shop feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5880,15 +6048,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 4.26,
+  "density": 2.11,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5909,9 +6078,10 @@
   "h2": [
    "Warnings vs errors",
    "Common warnings worth acting on",
-   "Warnings you can usually ignore"
+   "Warnings you can usually ignore",
+   "Common questions"
   ],
-  "words": 201,
+  "words": 361,
   "kw": "understanding validation warnings",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5920,15 +6090,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.49,
+  "density": 0.83,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5949,9 +6120,10 @@
   "h2": [
    "UK-specific handling",
    "Google Vehicle Ads",
-   "Meta Vehicle Ads"
+   "Meta Vehicle Ads",
+   "Common questions"
   ],
-  "words": 150,
+  "words": 289,
   "kw": "set up google & meta vehicle ads",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5960,15 +6132,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 4.67,
+  "density": 2.42,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -5989,9 +6162,10 @@
   "h2": [
    "What white-label covers",
    "Sub-accounts",
-   "Getting set up"
+   "Getting set up",
+   "Common questions"
   ],
-  "words": 135,
+  "words": 266,
   "kw": "white-label for agencies",
   "kw_title_front": true,
   "kw_h1": true,
@@ -6000,15 +6174,16 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 2.22,
+  "density": 1.13,
   "schema_types": {
    "TechArticle": 1,
-   "BreadcrumbList": 1
+   "BreadcrumbList": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -6122,7 +6297,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Incadea stock live on Google & Meta"
   ],
-  "words": 634,
+  "words": 680,
   "kw": "incadea vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6139,8 +6314,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 4,
-  "faq_schema": 4,
+  "faq_visible": 5,
+  "faq_schema": 5,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -6298,7 +6473,7 @@
    "Prefer a specialist to run your feeds?",
    "Get your products listed on Kelkoo today"
   ],
-  "words": 1052,
+  "words": 1055,
   "kw": "kelkoo shopping feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6307,7 +6482,7 @@
   "kw_h2": true,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.29,
+  "density": 0.28,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -6341,7 +6516,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Keyloop stock live on Google & Meta"
   ],
-  "words": 635,
+  "words": 639,
   "kw": "keyloop vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9220,7 +9395,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your MotorDesk stock live on Google & Meta"
   ],
-  "words": 700,
+  "words": 704,
   "kw": "motordesk vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9263,7 +9438,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your MyDealershipView stock live on Google & Meta"
   ],
-  "words": 638,
+  "words": 642,
   "kw": "mydealershipview feed for google and meta vehicle ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9308,7 +9483,7 @@
    "Prefer a specialist to run your feeds?",
    "Advertise straight from Navigator"
   ],
-  "words": 1375,
+  "words": 1379,
   "kw": "navigator dms vehicle feeds for google and meta",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9938,7 +10113,7 @@
    "Prefer a specialist to run your feeds?",
    "Start optimising your product feeds today"
   ],
-  "words": 1298,
+  "words": 1292,
   "kw": "product feed optimisation",
   "kw_title_front": true,
   "kw_h1": true,
@@ -10023,7 +10198,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Reynolds POWER stock live on Google & Meta"
   ],
-  "words": 627,
+  "words": 670,
   "kw": "reynolds power vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10040,8 +10215,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 4,
-  "faq_schema": 4,
+  "faq_visible": 5,
+  "faq_schema": 5,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -10114,7 +10289,7 @@
    "Prefer a specialist to run your feeds?",
    "Connect your Shopify store to every channel today"
   ],
-  "words": 1480,
+  "words": 1479,
   "kw": "shopify product feed for google, meta and chatgpt",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10244,7 +10419,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Tekion ARC stock live on Google & Meta"
   ],
-  "words": 644,
+  "words": 648,
   "kw": "tekion arc vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10330,7 +10505,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Titan DMS stock live on Google & Meta"
   ],
-  "words": 655,
+  "words": 659,
   "kw": "titan dms vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10505,7 +10680,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Vehiso stock live on Google & Meta"
   ],
-  "words": 661,
+  "words": 665,
   "kw": "vehiso vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,

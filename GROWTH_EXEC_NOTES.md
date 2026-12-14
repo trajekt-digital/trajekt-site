@@ -246,7 +246,22 @@ All on growth-exec, NOT deployed. Audits: `python3 _build/audit.py` (per page) a
 - **Internal links** (`_build/related.py`, a pass after the build): related-reading boxes by cluster, weighted towards weakly
   linked pages. Before: 4 pages with no in-body links pointing to them and 45 with only 1 or 2. After: /terms has none and
   /privacy has 2 (both fine). Every page is within 2 clicks of the home page.
-- **FAQs on blog and help pages**: drafted only from each page's own text. See the commit message for coverage.
+- **FAQs on blog and help pages** (`_build/faqx.py`, `_build/data/faq-extra-*.json`): 267 questions on 90 pages, drafted
+  only from each page's own text, then reviewed. Claims that could not be backed up were cut, for example "ChatGPT never
+  crawls", Perplexity's product sources and Kelkoo's "own XML format". Pages with no FAQ went from 102 to 10 (hubs,
+  legal, contact). Pages under 300 words went from 46 to 10. No help page is now over 3% keyword density.
+- **Factual corrections** (`_build/corrections.py`; the build warns if one stops applying): the Google for WooCommerce plugin
+  name, WooCommerce's built-in GTIN field, the unsourced £286bn stat, the Parquet claim, the TikTok Shop UK launch year
+  (2021), and the GTIN rule example (it set identifier_exists=no on branded products, which breaks Google policy).
+  Also Google vehicle fields (color not exterior_color; no fuel or transmission), retired similar audiences, and Google
+  image minimums. Menu paths now render as "Settings > Advanced > REST API" instead of "Settings to Advanced to REST API".
+- **Content for Gav to check (not changed, needs your product knowledge)**: (a) 3 Shopify blog posts still describe the
+  "Develop apps" custom-app token, not the one-click Connect with Shopify app. (b) The openai-ads-explained post says
+  ads sit inside answers, but OpenAI's stated format is labelled ads shown separately. (c) why-chatgpt-product-feed-matters
+  still leans on in-chat checkout. (d) Help pages disagree on plan changes: one says they are prorated immediately, the
+  other says downgrades apply next cycle. (e) Real brand names appear as examples on several posts (Barbour, Nike,
+  Halfords, H&M, and Bailey, Coachman and Swift on the vehicle post). They are not clients, but worth a look.
+  (f) The 90-day banner shows on blog posts, so growth-exec must not go live before the app side of the offer.
 - **Decisions for Gav**: (1) real sameAs profiles (LinkedIn, etc.) and named authors with bios would strengthen E-E-A-T;
   none were invented. (2) The US and overseas DMS pages (AutoManager, DealerCenter, Goxee, Autologica, autoX) have no UK
   presence. Redirect or keep them (section B3). (3) Research flags to check: Spidersnet's 2019 Facebook Marketplace

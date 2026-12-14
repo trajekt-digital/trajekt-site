@@ -1,0 +1,330 @@
+{
+ "blog/advertise-leisure-vehicles-online.html": [
+  [
+   "How can dealers advertise caravans and motorhomes online without relying on classified portals?",
+   "Google Vehicle Ads and Meta Automotive Inventory Ads let a dealer show individual units, with a photo, price and location, in Google's vehicle results and across Facebook and Instagram. They are paid per click rather than per listing, so budget follows genuine interest. Most dealers run them alongside a portal presence and shift budget across as they compare cost per enquiry."
+  ],
+  [
+   "What attributes should a caravan or motorhome ad feed include?",
+   "Leisure buyers search on details a car feed has no field for. Caravan feeds need berths, layout, MTPLM, payload, single or twin axle, fixed bed and end washroom. Motorhome feeds need the body type, such as coachbuilt, A-class or panel van, plus berths, belted seats, mileage and MPG. Campervan feeds should cover base vehicle, conversion, roof type and how many it sleeps."
+  ],
+  [
+   "Should leisure vehicle dealers start with Google or Meta Vehicle Ads?",
+   "Most leisure dealers start with Google Vehicle Ads, because they capture buyers at the high-intent moment when they are actively searching for a specific type of van. Meta Vehicle Ads then suit demand generation and retargeting, reaching Facebook and Instagram users who fit the buyer profile. Both can be generated from the same inventory, so they do not drift out of sync."
+  ]
+ ],
+ "blog/agentic-commerce-protocol-explained.html": [
+  [
+   "What is the Agentic Commerce Protocol?",
+   "The Agentic Commerce Protocol, or ACP, is an open standard co-developed by OpenAI and Stripe that lets an AI agent complete a purchase on a shopper's behalf. It defines how the agent shares the shopper's intent and cart with the merchant, how the merchant confirms availability and price, and how payment is captured securely, without a bespoke integration for every AI assistant."
+  ],
+  [
+   "Do merchants need to implement the Agentic Commerce Protocol themselves?",
+   "No. Merchants do not need to implement the ACP specification directly, because their ecommerce platform and payment provider handle the protocol. What the merchant must supply is the catalogue in the right shape: a structured feed in each AI channel's format, live price and availability, complete identifiers and attributes such as GTIN, brand and variants, and factual, specification-led descriptions."
+  ],
+  [
+   "Is ACP still relevant after ChatGPT moved away from Instant Checkout?",
+   "Yes. OpenAI built ACP to power Instant Checkout in ChatGPT, then pivoted towards discovery, with shoppers buying on the retailer's own site. The protocol still exists, still has backers and still defines how agentic checkout works wherever it happens. Whether a shopper checks out in chat or on the merchant's site, the requirement is the same: a clean, complete, real-time product feed."
+  ]
+ ],
+ "blog/ai-commerce-feed-optimisation-guide.html": [
+  [
+   "How do you optimise a product feed for ChatGPT Shopping?",
+   "ChatGPT Shopping handles natural language queries and judges descriptions against the intent behind them rather than matching keywords. Factual, specific descriptions that name materials, ratings, dimensions and suitable uses are more likely to be surfaced than promotional copy or bare feature lists. The ChatGPT specification asks for descriptions that are informative and accurate, so description quality matters as much as completeness."
+  ],
+  [
+   "Does Google AI Mode use the Google Shopping feed?",
+   "Yes. Google AI Mode surfaces products in AI-generated search responses by drawing on the Google Shopping feed in Merchant Center, the same feed that powers Shopping ads. Traditional feed work such as better titles, complete GTINs and correct categories still matters, but description quality also counts when AI Mode builds a narrative response around products for conversational queries."
+  ]
+ ],
+ "blog/ai-commerce-rise-of-conversational.html": [
+  [
+   "What is conversational commerce?",
+   "Conversational commerce is a model of product discovery in which a person asks an AI assistant, such as ChatGPT, Perplexity or Google AI Mode, and the AI evaluates product data against the intent behind the question. A product either appears in the answer or it does not, and there are no ads to bid into. It is growing alongside traditional keyword search rather than replacing it."
+  ],
+  [
+   "How should product descriptions change for conversational commerce?",
+   "Traditional Shopping rewards title keywords that match query keywords. AI assistants instead rely on factual specificity to match products to context. A precise detail, such as a named waterproof membrane with a stated hydrostatic head, is more useful than the word waterproof, and describing use cases helps the AI match products to situational queries. Marketing copy gives the AI very little to work with."
+  ],
+  [
+   "Can I use my Google Shopping feed for ChatGPT?",
+   "Not as it is. ChatGPT Shopping needs a feed in its own specification, a JSONL file delivered via SFTP, rather than the XML file Google Merchant Center reads. A Google feed can be converted, but descriptions full of HTML or marketing copy often fail validation or give the assistant little to work with, so the conversion is also the moment to clean them up."
+  ]
+ ],
+ "blog/ai-enrich-10000-descriptions.html": [
+  [
+   "How do you write an AI prompt for product description enrichment?",
+   "An effective prompt tells the model to use only the information in the supplied product fields, which prevents invented specifications. It should ask for plain text with no HTML or markdown, state what the product is first, list key specifications, materials and use cases, ban marketing language and superlatives, and require UK spelling. A prompt that produces promotional or generic copy multiplies bad descriptions across a catalogue."
+  ],
+  [
+   "Why does AI description enrichment sometimes produce wrong descriptions?",
+   "The most common failure is a description that reads well but is factually wrong, such as an invented feature, the wrong colour or the wrong variant. The cause is usually thin source data rather than the prompt. Enrichment amplifies what is already there and cannot replace it, so products with very sparse data need descriptions written manually before AI can add value."
+  ],
+  [
+   "How should you test AI-generated product descriptions before a full rollout?",
+   "Process a test set of around 100 products before running the full catalogue, and review the results across different categories. Check that specifications are captured correctly, that the AI stays within the source data and that UK spelling is consistent. Adjust the prompt based on what you find; one iteration typically resolves most issues before enrichment is applied at scale."
+  ]
+ ],
+ "blog/ai-feed-rules-guide.html": [
+  [
+   "What is the difference between AI rules and manual rules in feed management?",
+   "Manual rules are deterministic transformations, like spreadsheet formulas applied to every product on each feed run: the same input always gives the same output, and they are instant and free to run. AI rules use a large language model to generate new content or make nuanced judgements that pattern matching cannot, such as rewriting descriptions or extracting attributes, but their output can vary and needs review."
+  ],
+  [
+   "When should you use manual feed rules instead of AI rules?",
+   "Manual rules suit unambiguous transformations: combining brand, title, colour and size into a title, substituting values, setting custom labels conditionally, stripping HTML or phrases, mapping categories, setting default values and filtering products. They run in milliseconds and give predictable results. For around 80 per cent of feed management tasks, manual rules are the right tool, with AI rules applied afterwards to clean, structured data."
+  ],
+  [
+   "Which products should AI feed rules target?",
+   "AI enrichment pays off most on products with descriptions under 100 characters, HTML-only descriptions, descriptions that simply repeat the title, products added in the last seven days and high-value lines where the return is clearest. Excluding products that do not need enrichment saves credits and focuses the AI on work with measurable impact. A sample of outputs should still be reviewed before full rollout."
+  ]
+ ],
+ "blog/ai-product-description-optimisation.html": [
+  [
+   "What do AI shopping assistants look for in a product description?",
+   "AI assistants such as ChatGPT and Perplexity evaluate meaning rather than matching keywords. For each query they look at factual accuracy, whether the description gives enough detail to judge fit, and whether the product's characteristics match the implied use context. A vague line about a premium jacket for all adventures gives them nothing, while measurable specifications such as waterproof rating and weight do."
+  ],
+  [
+   "What makes a product description AI-ready?",
+   "An AI-ready description combines five elements: factual, measurable specifications such as dimensions, weight and technical ratings; use case context explaining what the product is for and who uses it; material and construction; compatibility and sizing guidance for anything dimensional; and no marketing language, because words like revolutionary or best-in-class reduce AI trust in the description."
+  ],
+  [
+   "Do product descriptions written for Google Shopping work for ChatGPT?",
+   "Often not. Google Shopping description matching has historically been keyword-based, so many descriptions are keyword-rich, benefit-led and full of marketing hyperbole. ChatGPT and Perplexity evaluate meaning instead, so that style gives them little to assess. A factual, specification-led description, covering measurements, materials and suitable conditions, can serve both Google Shopping and AI shopping assistants."
+  ]
+ ],
+ "blog/awin-affiliate-feed-guide.html": [
+  [
+   "What field names does an Awin product feed use?",
+   "Awin uses its own field names rather than Google Shopping ones. Key fields include aw_product_id for the unique identifier, product_name, merchant_image_url, aw_deep_link for the product URL, search_price as a number without a currency symbol, display_price as the formatted price, in_stock as 1 or 0, brand_name, ean and colour. Awin will not import a feed whose field names do not match its specification."
+  ],
+  [
+   "How often should an Awin product feed be updated?",
+   "Daily updates are the minimum. Publishers using the feed for price comparison listings show products around the clock, so if the feed price differs from the live price, for example because a flash sale was not captured, visitors arrive to a different price. That creates complaints and can cause Awin policy issues. Stock status also needs updating so out-of-stock products stop being promoted."
+  ],
+  [
+   "Why are my products not showing on Awin price comparison publishers?",
+   "The most common cause is missing EANs. Price comparison publishers use the ean field, along with search_price and aw_deep_link, to list products against competitors, and without EANs products do not appear in their listings. Using Google field names, such as image_link instead of merchant_image_url or id instead of aw_product_id, is another frequent problem, because Awin will not import mismatched fields."
+  ]
+ ],
+ "blog/bid-by-margin-google-shopping-custom-labels.html": [
+  [
+   "How do you bid by margin in Google Shopping?",
+   "Margin-based bidding needs two things: product margin data and a way to segment products by margin in campaigns. Custom labels in the product feed provide that segmentation. Each product is given a margin tier, such as high, mid or low, in a custom label, and Shopping campaigns are split into product groups by that label, each with its own ROAS target or CPC bid."
+  ],
+  [
+   "How do I get product margin data into my Google Shopping feed?",
+   "Margin data usually lives in an accounting, ERP or inventory system rather than the ecommerce platform. Options include populating Shopify's cost per item field and calculating margin as price minus cost, divided by price; uploading a supplemental spreadsheet of SKUs and margin tiers that merges with the main feed by product ID; or using product category as an approximate proxy for margin."
+  ],
+  [
+   "What ROAS targets should each margin tier have?",
+   "Higher-margin products can sustain a lower ROAS target because each pound of revenue carries more profit, while low-margin products need a higher one. With an overall target of 400 per cent, for example, high-margin products might target 250 per cent, mid-margin 400 per cent and low-margin 600 per cent. Allow 30 days for Smart Bidding to stabilise, then compare tiers on gross profit rather than ROAS."
+  ]
+ ],
+ "blog/bigcommerce-feed-management.html": [
+  [
+   "What are the limitations of BigCommerce Channel Manager for product feeds?",
+   "BigCommerce Channel Manager connects to Google Shopping and Meta through first-party integrations, which can work adequately for straightforward catalogues. It has no rules engine for title optimisation or field transformation, no AI description enrichment, no custom label management and limited support for custom fields in feed output. Several channels, including ChatGPT Shopping, Awin, Kelkoo and Idealo, are not supported natively."
+  ],
+  [
+   "How do you create BigCommerce API credentials for a feed management tool?",
+   "In the BigCommerce admin, go to Settings, then API Accounts, and create an API account. Give it read-only permissions for Products and Inventory, then copy the Client ID, Client Secret and Store Hash. These credentials let a feed tool such as Trajekt fetch the full catalogue, including variants, options, custom fields, images and categories, without changing anything in the store."
+  ],
+  [
+   "Why do BigCommerce variant prices show incorrectly in product feeds?",
+   "BigCommerce option sets create variant SKUs that can carry different prices, but the API's basic response returns the parent product's price. A feed built only from that response can show the same price for every variant. Pulling each variant's individual price from the V3 variants endpoint ensures the feed output carries the correct price for each variant."
+  ]
+ ],
+ "blog/chatgpt-checkout-pivot-what-it-means.html": [
+  [
+   "Why did OpenAI drop Instant Checkout in ChatGPT?",
+   "Adoption was thin: despite headline integrations, only a small number of merchants were genuinely live and transacting. Merchants hesitated over the combined cost of OpenAI's transaction fee and payment processing, and shoppers preferred to pay where they already had an account, saved cards, order history and a returns relationship. OpenAI refocused on helping people discover and compare products in ChatGPT, then buy on the retailer's site."
+  ],
+  [
+   "Does ChatGPT Shopping still matter if shoppers buy on the retailer's own site?",
+   "Yes, arguably more. If ChatGPT owns discovery, being recommended there is what counts, and a structured merchant feed is the most direct way to give it complete, accurate product data. Complete fields plus factual, use-case-led descriptions help decide which products get chosen when shoppers compare options in a conversation."
+  ],
+  [
+   "How do I get my products recommended in ChatGPT?",
+   "Register as an OpenAI merchant at chatgpt.com/merchants, which is free and gets a catalogue into the index. Then generate a JSONL feed that meets the ChatGPT specification from the live catalogue and deliver it via SFTP on a schedule. Enrich descriptions so they are factual and use-case-led, and make sure product pages match the product, price and stock status ChatGPT shows."
+  ]
+ ],
+ "blog/chatgpt-processes-50m-shopping-queries.html": [
+  [
+   "How many shopping queries does ChatGPT handle each day?",
+   "ChatGPT processes over 50 million shopping queries a day, and the figure is growing. These are conversations rather than keyword searches, often including budgets, personal circumstances and constraints, so ChatGPT has to judge whether a product genuinely fits the specific combination of needs a user has described. Brands without a properly configured product feed are invisible to all of those queries."
+  ],
+  [
+   "How does ChatGPT decide which products to recommend?",
+   "ChatGPT evaluates product data for factual accuracy, completeness, specificity and consistency between the feed and the website. A vague, marketing-heavy description will not surface for a specific query, such as one about pronation and trail running, even if the product is a perfect fit. A factual description covering support type, terrain suitability and construction details gives it what it needs."
+  ]
+ ],
+ "blog/custom-labels-advanced-guide.html": [
+  [
+   "What should Google Shopping custom labels be used for?",
+   "A strong setup uses all five labels for different commercial dimensions: custom_label_0 for margin tier, custom_label_1 for seasonality, custom_label_2 for stock velocity, custom_label_3 for promotional status and custom_label_4 for product lifecycle, such as new arrival or end of line. Combined, they show which products deserve aggressive bids at any moment. Margin tier is usually the most impactful label for bid control."
+  ],
+  [
+   "How do you set Google Shopping custom labels automatically?",
+   "Feed rules can set custom labels from product data on every feed refresh. For example, a rule can label a product on-sale when a sale price exists and is lower than the regular price, and full-price otherwise, so labels follow promotions without manual edits. Seasonal labels can follow Shopify collections or WooCommerce categories, updating as products move between collections."
+  ],
+  [
+   "Why are my custom label product groups not working in Google Ads?",
+   "There are two common causes. First, labels are only metadata: a bid differential exists only when the campaign has product group splits that use them. Second, inconsistent values break filtering, because high-margin, High Margin and high margin are three different product group filters. Use lowercase with hyphens for spaces, and set values through rules rather than by hand."
+  ]
+ ],
+ "blog/demand-gen-product-feed-guide.html": [
+  [
+   "What does Google Demand Gen use from the product feed?",
+   "Demand Gen uses the Merchant Center product feed to power dynamic product ads on YouTube Shorts, Gmail, Google Discover and the Display Network. Because these placements are visual, it leans more heavily on images than standard Shopping does, supports lifestyle images through the lifestyle_image_link field, and uses product descriptions more heavily in its AI-generated creative."
+  ],
+  [
+   "What image size is recommended for Demand Gen product ads?",
+   "The recommended minimum for Demand Gen placements is 1200 by 1200 pixels for square images or 1200 by 628 pixels for landscape. Small primary images, such as 500 by 500 pixel thumbnails, will reduce creative quality. Lifestyle images showing the product in use or being worn tend to perform better in Demand Gen than the white-background images Shopping often requires."
+  ],
+  [
+   "What is the difference between Performance Max and Demand Gen for product feeds?",
+   "Performance Max uses the feed mainly for Shopping placements, where purchase intent is high, and optimises towards direct conversion. Demand Gen uses it mainly for upper-funnel placements with product-first creative, optimising towards engagement and awareness that converts later. Both can run together but should be judged differently: Performance Max on ROAS and Demand Gen on incrementality."
+  ]
+ ],
+ "blog/dms-google-meta-vehicle-ads.html": [
+  [
+   "How do I get stock from my dealer management system onto Google Vehicle Ads?",
+   "The route is a feed. Most dealer management systems, or the websites they feed, can produce an export of vehicles. That export becomes the raw material for Google's Vehicle Ads XML feed, which must carry Google's required fields, follow UK conventions and stay current so sold stock drops out. The same export can also power a Meta Automotive Inventory Ads catalogue."
+  ],
+  [
+   "What UK conventions apply to vehicle ad feeds from a DMS?",
+   "UK vehicle feeds for Google and Meta should show mileage in miles and prices in GBP including VAT. A VIN is optional under GDPR, and Google feeds use store_code to tie each vehicle to the right branch, which matters especially for multi-site groups. The feed also needs to refresh regularly so sold vehicles are removed automatically."
+  ],
+  [
+   "Do Google and Meta vehicle ads need separate feeds?",
+   "Yes. Google Vehicle Ads use an XML feed, while Meta Automotive Inventory Ads use a catalogue, and each has its own required fields and conventions. Both can be built from the same DMS or website export, whichever system holds the stock. The main work is mapping vehicles to each platform's specification and keeping both feeds current as stock is sold."
+  ]
+ ],
+ "blog/feed-audit-checklist.html": [
+  [
+   "How often should you audit a product feed?",
+   "A thorough feed audit is worth running quarterly, because feeds are often set up once and left alone until something breaks. Regular audits catch issues that quietly erode performance, such as wrong prices, missing GTINs, thin descriptions and outdated categories. For a mid-size catalogue, a methodical audit covering Google Shopping, Meta and ChatGPT feeds typically takes two to three hours."
+  ],
+  [
+   "What should a product feed audit check?",
+   "A complete audit covers data completeness, data accuracy, title quality, description quality, category mapping, custom labels, feed infrastructure and channel-specific requirements such as ChatGPT's. Typical checks include feed prices matching the website, product and image URLs loading correctly, valid GTINs, no duplicate item IDs, specific Google categories, consistent label values and a scheduled feed that updates at least daily."
+  ],
+  [
+   "Which product feed audit issues should be fixed first?",
+   "Prioritise by impact. Price mismatches, missing required fields, broken URLs and HTML in ChatGPT descriptions are critical and need fixing immediately. Missing GTINs, thin descriptions and missing variant grouping are high priority for the same week. Title optimisation, category refinement and custom label updates can follow within the month. Problems that start in the ecommerce platform, such as wrong prices, must be fixed at source."
+  ]
+ ],
+ "blog/feed-driven-campaign-segmentation-google-shopping.html": [
+  [
+   "Which feed attributes can you use to segment Google Shopping campaigns?",
+   "Besides custom labels, four native feed fields support campaign segmentation: product_type, brand, google_product_category and price. Product groups can be split on these to give different bids or ROAS targets to products with different margins, conversion rates, competition and seasonal patterns. Combining dimensions creates precise commercial profiles, such as high-margin, current-season, premium-priced products from one brand."
+  ],
+  [
+   "Should Shopping campaigns be segmented by product_type or google_product_category?",
+   "Both can work. product_type is a hierarchy you define yourself, so a three-level path running from Mens to Jackets to Wax Jackets can be split and bid at each level. google_product_category uses Google's standard taxonomy, so its values are consistent across the catalogue, which makes it the cleaner choice for catalogues spanning several categories. Hand-entered product_type values can be inconsistent."
+  ],
+  [
+   "How many product groups should a segmented Shopping campaign have?",
+   "There is no need to create a product group for every possible combination of attributes. A practical approach is to identify the five to ten segments that account for most of your revenue, build explicit product groups for those, and let everything else fall into a catch-all group with a conservative bid. This only works if the underlying feed attributes are populated consistently."
+  ]
+ ],
+ "blog/feed-scheduling-guide.html": [
+  [
+   "How often should a Google Shopping feed be updated?",
+   "Daily is the minimum for Google Shopping, and twice daily is recommended for any merchant who changes prices or runs promotions during trading hours. Every hour between a website price change and the feed update is an hour of ads showing incorrect data, which can lead to Merchant Center flags, price mismatch disapprovals, disappointed customers and wasted ad spend."
+  ],
+  [
+   "When is a twice-daily product feed refresh worth it?",
+   "Twice-daily refreshes matter mainly for sale prices. They suit merchants who regularly run flash promotions or time-limited discounts, or who use repricing tools that change prices several times a day. They are also worth switching on temporarily during Black Friday week, Christmas and other peak periods, when stock and prices change quickly and errors cost most. Stable catalogues usually manage with daily."
+  ],
+  [
+   "How often should Meta, TikTok Shop and Awin feeds refresh?",
+   "Meta, TikTok Shop and Awin feeds should all refresh at least daily. Out-of-stock products in Meta dynamic product ads are the most common problem, so timely availability matters. Fashion retailers with fast-moving stock may need hourly TikTok Shop updates, and Awin feeds need daily accuracy because publisher price comparison listings stay live around the clock. Pinterest and Microsoft feeds are typically fine daily."
+  ]
+ ],
+ "blog/ghost-campaigns-google-shopping.html": [
+  [
+   "What is a ghost campaign in Google Shopping?",
+   "A ghost campaign, also called a catch-all campaign, priority campaign or query funnel, is a Shopping campaign structure that uses campaign priority settings and negative keyword lists to route different kinds of search query to different campaigns and bids. Its aim is to capture demand that main campaigns cannot bid on efficiently, including queries that rarely show up in the search terms report."
+  ],
+  [
+   "Which Google Shopping campaign serves when a product is in several campaigns?",
+   "Shopping campaigns have three priority settings: Low, Medium and High. When the same product is eligible in more than one campaign, Google uses priority rather than bid level to decide which campaign enters the auction. High always takes precedence over Medium, and Medium over Low, whatever the bids. Combined with different negative keyword lists, this lets advertisers steer specific queries to specific bids."
+  ],
+  [
+   "Why does feed quality matter for Google Shopping ghost campaigns?",
+   "A catch-all campaign only adds value if products are eligible for a wide range of queries, which depends on specific, complete titles, descriptions and google_product_category values. If titles are manufacturer codes rather than search-friendly descriptions, Google cannot match products to the long tail of queries the structure is meant to capture. The campaign structure channels queries; feed quality decides how many reach it."
+  ]
+ ],
+ "blog/google-shopping-disapprovals.html": [
+  [
+   "What are the most common reasons for Google Shopping disapprovals?",
+   "The most common causes are price mismatches between the feed and landing page, inaccessible landing pages, low-quality or invalid images, missing GTINs on branded products, availability mismatches, titles or descriptions that differ from the product page, policy violations and feed expiry. Most stem from the feed falling out of step with the website, or from fields that are not mapped correctly."
+  ],
+  [
+   "How do I fix a price mismatch in Google Merchant Center?",
+   "Price mismatches happen when the feed price differs from the landing page, for example after a website price change between feed updates, a VAT difference or a flash sale the feed has not caught. Update the feed at least daily, ideally twice daily, show prices consistently including or excluding VAT on both, and trigger a manual feed refresh when a flash sale starts."
+  ],
+  [
+   "How long does it take to recover from a Google Shopping disapproval?",
+   "After fixing the cause, filter Merchant Center products by disapproved status, select the affected items and request a review to speed up re-evaluation. For feed-level fixes, resubmit the feed and allow 24 to 48 hours for processing. If a disapproval persists, check for multiple reasons on the same product, because fixing one issue can reveal another underneath."
+  ]
+ ],
+ "blog/google-shopping-title-formula-uk.html": [
+  [
+   "What is the best Google Shopping title format for UK retailers?",
+   "There is no official Google title format, but a structure that consistently performs well in UK catalogues runs from brand, to gender or age, to product type, to key attribute, to colour, to UK size or specification. Put the most commercially important information first, because the title is the main signal Google uses to match products to search queries."
+  ],
+  [
+   "How long should Google Shopping titles be?",
+   "Titles can be up to 150 characters, but mobile Shopping ads show roughly the first 70 before truncating. The most commercially important details, usually brand, product type and key differentiator, should sit within those first 70 characters. Colour and size can go towards the end, where they still help with query matching even if they are cut off in the display."
+  ],
+  [
+   "What should you leave out of Google Shopping titles?",
+   "Avoid promotional language such as sale or free shipping, words written in capitals, competitor names, your store or website name, vague adjectives such as amazing or luxury, and product codes unless buyers genuinely search by them. UK titles should also use UK terms, such as trainers rather than sneakers, and explicit size notation such as UK 10 rather than a bare number."
+  ]
+ ],
+ "blog/google-vehicle-ads-uk-guide.html": [
+  [
+   "What accounts do you need to run Google Vehicle Ads?",
+   "Google Vehicle Ads rely on three linked Google products. Merchant Center holds the vehicle feed and checks it against Google's policies. Google Ads runs the Performance Max campaign and holds the budget, linked to Merchant Center so it can advertise approved stock. Google Business Profile holds the verified dealership locations, also linked to Merchant Center, which ties each ad to a physical forecourt."
+  ],
+  [
+   "What is store_code in a Google Vehicle Ads feed?",
+   "store_code is the code on each Google Business Profile location that must appear, spelled identically, in the vehicle feed. It joins each vehicle to the branch where it physically sits. If it does not match character for character, vehicles may not serve or may be attributed to the wrong site. Multi-site dealer groups need one store_code per location, carried on every vehicle row."
+  ],
+  [
+   "What landing page rules apply to Google Vehicle Ads?",
+   "Google crawls the page each vehicle links to and compares it with the feed. The price on the page must match the feed price exactly, including VAT, and the page should clearly be about that specific vehicle. If the website and the feed update on different schedules they drift apart, and Google disapproves the mismatched vehicles until they line up again."
+  ]
+ ],
+ "blog/gtin-mpn-ean-which-identifiers.html": [
+  [
+   "What is the difference between a GTIN and an EAN?",
+   "GTIN is the umbrella term for barcode-based product identifiers, and EAN, UPC and ISBN are all types of GTIN. EAN-13 is the 13-digit format used on most UK and European products, and UK codes typically start with the prefix 50. In a Google Shopping feed, the barcode number goes in the gtin field whatever its type."
+  ],
+  [
+   "Can I use an MPN instead of a GTIN in Google Shopping?",
+   "Only as a fallback. If a product has no GTIN but has a manufacturer part number, as is common with automotive parts and electronics components, submit the MPN together with the brand. Google accepts this where the MPN is the standard industry identifier. An MPN is not a global identifier, and two manufacturers could use the same one, so use an EAN whenever one exists."
+  ],
+  [
+   "Why is Google rejecting my EAN barcodes as invalid?",
+   "EAN-13 barcodes end with a check digit calculated from the first 12 digits, so any corruption makes the checksum fail. Common causes are spreadsheets converting the number to scientific notation and numeric database fields stripping leading zeros. Google then rejects the code as invalid. Products with no barcode at all, such as handmade or vintage items, should set identifier_exists to no instead."
+  ]
+ ],
+ "blog/kelkoo-vs-google-shopping.html": [
+  [
+   "What is the difference between Kelkoo and Google Shopping?",
+   "They reach different buyers. Google Shopping reaches people at several stages, from research to comparison to ready to buy, so intent is strong but mixed. Kelkoo reaches shoppers who are already comparing prices, have usually decided what they want and are looking for the cheapest legitimate source. Conversion intent on Kelkoo is high, but merchants who are not price-competitive do not win."
+  ],
+  [
+   "Which products sell best on Kelkoo?",
+   "Kelkoo suits products that can be identified by model number or EAN, where price is the main decision factor, such as electronics and appliances, and where the merchant's price is within roughly 5 to 10 per cent of the market rate. It works less well for fashion, luxury goods, handmade or unique items and products with complex configuration."
+  ],
+  [
+   "Does Kelkoo need EAN barcodes in the product feed?",
+   "Yes. Kelkoo's price comparison engine matches products by EAN barcode. Without an accurate EAN, a product either does not appear in comparison listings or is shown next to a different product. That makes EAN accuracy critical on Kelkoo in a way that is important but optional on some other channels."
+  ]
+ ]
+}

@@ -7,7 +7,7 @@
 },
 "advertise-campervans": {
 "slug": "advertise-campervans",
-"title": "Advertise Campervans Online: Vehicle Ads Feed",
+"title": "Advertise Campervans Online with Vehicle Ads",
 "eyebrow": "Leisure vehicles",
 "photo": "1779293167665-a85241552daa"
 },
@@ -19,7 +19,7 @@
 },
 "advertise-motorhomes": {
 "slug": "advertise-motorhomes",
-"title": "Advertise Motorhomes Online: Vehicle Ads Feed",
+"title": "Advertise Motorhomes Online with Vehicle Ads",
 "eyebrow": "Leisure vehicles",
 "photo": "1511533910568-be3ffdc229bb"
 },
@@ -31,7 +31,7 @@
 },
 "amazon-product-feed": {
 "slug": "amazon-product-feed",
-"title": "Amazon Product Feed: Seller Central Feed Management UK",
+"title": "Amazon Product Feed: Automate UK Flat Files",
 "eyebrow": "Product feed management",
 "photo": "1794941437452-4abd10d9d58a"
 },
@@ -61,7 +61,7 @@
 },
 "awin-product-feed": {
 "slug": "awin-product-feed",
-"title": "Awin Product Feed: Setup, API and Optimisation",
+"title": "Awin Product Data Feeds: API, Setup and Fixes",
 "eyebrow": "Affiliate",
 "photo": "1563013544-824ae1b704d3"
 },
@@ -97,13 +97,13 @@
 },
 "blog-ai-commerce-rise-of-conversational": {
 "slug": "blog-ai-commerce-rise-of-conversational",
-"title": "The rise of conversational commerce and what it means for your product feed",
+"title": "Conversational Commerce and Your Product Feed",
 "eyebrow": "Trajekt blog",
 "photo": "1493514789931-586cb221d7a7"
 },
 "blog-ai-enrich-10000-descriptions": {
 "slug": "blog-ai-enrich-10000-descriptions",
-"title": "How to use AI to enrich 10,000 product descriptions overnight",
+"title": "How to Enrich 10,000 Product Descriptions with AI",
 "eyebrow": "Trajekt blog",
 "photo": "1460925895917-afdab827c52f"
 },
@@ -115,13 +115,13 @@
 },
 "blog-ai-product-description-optimisation": {
 "slug": "blog-ai-product-description-optimisation",
-"title": "How to optimise product descriptions for AI shopping assistants",
+"title": "Product Descriptions for AI Shopping Assistants",
 "eyebrow": "Trajekt blog",
 "photo": "1558494949-ef010cbdcc31"
 },
 "blog-awin-affiliate-feed-guide": {
 "slug": "blog-awin-affiliate-feed-guide",
-"title": "Awin affiliate feed setup: the complete guide for UK merchants",
+"title": "Awin Affiliate Feed Setup: Complete UK Guide",
 "eyebrow": "Trajekt blog",
 "photo": "1513884923967-4b182ef167ab"
 },
@@ -151,13 +151,13 @@
 },
 "blog-custom-labels-advanced-guide": {
 "slug": "blog-custom-labels-advanced-guide",
-"title": "The ultimate guide to Google custom labels for UK retailers",
+"title": "Google Custom Labels: Advanced Guide for UK Stores",
 "eyebrow": "Trajekt blog",
 "photo": "1645451365229-676df30167f0"
 },
 "blog-demand-gen-product-feed-guide": {
 "slug": "blog-demand-gen-product-feed-guide",
-"title": "Demand Gen Campaign Feeds: How Your Product Data Powers Google's Newest Ad Format",
+"title": "Demand Gen Product Feed: What Your Data Needs",
 "eyebrow": "Trajekt blog",
 "photo": "1555066931-4365d14bab8c"
 },
@@ -175,13 +175,13 @@
 },
 "blog-feed-driven-campaign-segmentation-google-shopping": {
 "slug": "blog-feed-driven-campaign-segmentation-google-shopping",
-"title": "Feed-Driven Campaign Segmentation: Beyond Custom Labels",
+"title": "Segment Google Shopping Campaigns with Your Feed",
 "eyebrow": "Trajekt blog",
 "photo": "1760344594784-60ff14035eb0"
 },
 "blog-feed-scheduling-guide": {
 "slug": "blog-feed-scheduling-guide",
-"title": "Feed scheduling: how often should you refresh each channel?",
+"title": "Feed Scheduling: How Often to Refresh Each Channel",
 "eyebrow": "Trajekt blog",
 "photo": "1763831781185-2290dd2ad87f"
 },
@@ -193,7 +193,7 @@
 },
 "blog-google-shopping-disapprovals": {
 "slug": "blog-google-shopping-disapprovals",
-"title": "Google Shopping disapprovals: the 8 most common causes and how to fix them",
+"title": "Google Shopping Disapprovals: 8 Common Causes",
 "eyebrow": "Trajekt blog",
 "photo": "1772862991841-f0e3e1502d7b"
 },
@@ -205,13 +205,13 @@
 },
 "blog-google-vehicle-ads-uk-guide": {
 "slug": "blog-google-vehicle-ads-uk-guide",
-"title": "Google Vehicle Ads: Complete UK Setup Guide (2026)",
+"title": "Google Vehicle Ads UK: Complete Setup Guide (2026)",
 "eyebrow": "Trajekt blog",
 "photo": "1782229060602-4b75e781d149"
 },
 "blog-gtin-mpn-ean-which-identifiers": {
 "slug": "blog-gtin-mpn-ean-which-identifiers",
-"title": "GTIN, MPN, EAN: which product identifiers does your feed actually need?",
+"title": "GTIN, MPN or EAN: Which Does Your Feed Need?",
 "eyebrow": "Trajekt blog",
 "photo": "1451187580459-43490279c0fa"
 },
@@ -223,7 +223,7 @@
 },
 "blog-kelkoo-vs-google-shopping": {
 "slug": "blog-kelkoo-vs-google-shopping",
-"title": "Kelkoo vs Google Shopping: where UK price-conscious shoppers actually are",
+"title": "Kelkoo vs Google Shopping for UK Retailers",
 "eyebrow": "Trajekt blog",
 "photo": "1740842028123-56fd319de33a"
 },
@@ -235,13 +235,13 @@
 },
 "blog-microsoft-shopping-overlooked": {
 "slug": "blog-microsoft-shopping-overlooked",
-"title": "Microsoft Shopping: the overlooked channel UK retailers are ignoring",
+"title": "Microsoft Shopping: The Channel UK Retailers Ignore",
 "eyebrow": "Trajekt blog",
 "photo": "1749836851384-24dbcfa77f08"
 },
 "blog-onbuy-uk-marketplace-guide": {
 "slug": "blog-onbuy-uk-marketplace-guide",
-"title": "OnBuy product feed setup: capturing the UK marketplace opportunity",
+"title": "OnBuy Product Feed Setup: UK Marketplace Guide",
 "eyebrow": "Trajekt blog",
 "photo": "1764795850238-7a024db5e3ee"
 },
@@ -259,7 +259,7 @@
 },
 "blog-pinterest-shopping-uk-guide": {
 "slug": "blog-pinterest-shopping-uk-guide",
-"title": "Pinterest shopping feed: is it worth setting up for UK retailers?",
+"title": "Pinterest Shopping Feed: Is It Worth It in the UK?",
 "eyebrow": "Trajekt blog",
 "photo": "1631856955350-77f4023dff2b"
 },
@@ -277,7 +277,7 @@
 },
 "blog-product-images-feed-guide": {
 "slug": "blog-product-images-feed-guide",
-"title": "Product images in feeds: size, format and quality requirements by channel",
+"title": "Product Feed Image Requirements by Channel",
 "eyebrow": "Trajekt blog",
 "photo": "1784625351922-4927de2334e3"
 },
@@ -301,19 +301,19 @@
 },
 "blog-shopify-to-chatgpt-end-to-end": {
 "slug": "blog-shopify-to-chatgpt-end-to-end",
-"title": "From Shopify to ChatGPT Shopping: the end-to-end feed journey in 2026",
+"title": "Shopify to ChatGPT Shopping: The Full Feed Journey",
 "eyebrow": "Trajekt blog",
 "photo": "1783115259399-3a5a3e0e4592"
 },
 "blog-shopify-to-chatgpt": {
 "slug": "blog-shopify-to-chatgpt",
-"title": "How to get your Shopify store into ChatGPT Shopping results",
+"title": "How to Get Your Shopify Store into ChatGPT Shopping",
 "eyebrow": "Trajekt blog",
 "photo": "1548031061-76f86064a5ff"
 },
 "blog-tiktok-shop-uk-guide": {
 "slug": "blog-tiktok-shop-uk-guide",
-"title": "TikTok Shop feed requirements: what UK merchants need to know in 2026",
+"title": "TikTok Shop Feed Requirements for UK Merchants",
 "eyebrow": "Trajekt blog",
 "photo": "1758351507026-71ad3645cb43"
 },
@@ -349,7 +349,7 @@
 },
 "blog-why-chatgpt-product-feed-matters": {
 "slug": "blog-why-chatgpt-product-feed-matters",
-"title": "Why your ChatGPT product feed is the most important feed you're not running in 2026",
+"title": "Why Your ChatGPT Product Feed Matters Most",
 "eyebrow": "Trajekt blog",
 "photo": "1594915440248-1e419eba6611"
 },
@@ -361,7 +361,7 @@
 },
 "blog-woocommerce-google-shopping-guide": {
 "slug": "blog-woocommerce-google-shopping-guide",
-"title": "WooCommerce to Google Shopping: the complete feed setup guide",
+"title": "WooCommerce to Google Shopping: Complete Guide",
 "eyebrow": "Trajekt blog",
 "photo": "1770226415002-dbbd40327ec7"
 },
@@ -379,7 +379,7 @@
 },
 "chatgpt-product-feed": {
 "slug": "chatgpt-product-feed",
-"title": "ChatGPT Product Feed: Submit Your Products to ChatGPT Shopping",
+"title": "ChatGPT Shopping Feed: Submit Products to ChatGPT",
 "eyebrow": "Product feed management",
 "photo": "1618386230353-3631c1365be2"
 },
@@ -397,7 +397,7 @@
 },
 "criteo-product-feed": {
 "slug": "criteo-product-feed",
-"title": "Criteo Product Feed: Dynamic Retargeting Feed Management UK",
+"title": "Criteo Product Feed for Dynamic Retargeting",
 "eyebrow": "Product feed management",
 "photo": "1441986300917-64674bd600d8"
 },
@@ -439,7 +439,7 @@
 },
 "ebay-product-feed": {
 "slug": "ebay-product-feed",
-"title": "eBay Product Feed: Seller Catalogue Feed Management UK",
+"title": "eBay Product Feed: List Your Catalogue on eBay",
 "eyebrow": "Product feed management",
 "photo": "1785741393025-d6b6ba1d1eee"
 },
@@ -451,7 +451,7 @@
 },
 "feed-disapprovals": {
 "slug": "feed-disapprovals",
-"title": "Fix Google Shopping Feed Disapprovals: Common Causes & Fixes UK",
+"title": "Fix Google Shopping Feed Disapprovals",
 "eyebrow": "Product feed management",
 "photo": "1792164559462-425260f43099"
 },
@@ -463,7 +463,7 @@
 },
 "for-agencies": {
 "slug": "for-agencies",
-"title": "Trajekt for PPC Agencies: Multi-Client Feed Management",
+"title": "Feed Management for PPC Agencies, White-Label",
 "eyebrow": "Managed feed management",
 "photo": "1758640920659-0bb864175983"
 },
@@ -511,13 +511,13 @@
 },
 "google-product-category": {
 "slug": "google-product-category",
-"title": "Google Product Category: Mapping Guide for UK Merchants",
+"title": "Google Product Category Mapping Guide for UK Stores",
 "eyebrow": "Product feed management",
 "photo": "1658660854207-8886b1d69bb8"
 },
 "google-shopping-feed": {
 "slug": "google-shopping-feed",
-"title": "Google Shopping Feed: Product Feed Management UK",
+"title": "Google Shopping Feed Management for UK Stores",
 "eyebrow": "Product feed management",
 "photo": "1688494930045-328d0f95efe9"
 },
@@ -835,7 +835,7 @@
 },
 "idealo-feed": {
 "slug": "idealo-feed",
-"title": "Idealo Product Feed: Price Comparison Feed UK & Europe",
+"title": "Idealo Product Feed for UK Price Comparison",
 "eyebrow": "Product feed management",
 "photo": "1631856955350-77f4023dff2b"
 },
@@ -853,7 +853,7 @@
 },
 "instagram-shopping-feed": {
 "slug": "instagram-shopping-feed",
-"title": "Instagram Shopping Feed: Product Catalogue & Shopping Ads UK",
+"title": "Instagram Product Catalogue Feed for Shopping",
 "eyebrow": "Product feed management",
 "photo": "1774273177345-ff6a25515a3c"
 },
@@ -883,7 +883,7 @@
 },
 "magento-product-feed": {
 "slug": "magento-product-feed",
-"title": "Magento Product Feed: Adobe Commerce Feed Management UK",
+"title": "Magento Product Feed for Google, Meta and AI",
 "eyebrow": "Product feed management",
 "photo": "1784625351922-4927de2334e3"
 },
@@ -1225,25 +1225,25 @@
 },
 "meta-shopping-feed": {
 "slug": "meta-shopping-feed",
-"title": "Meta Shopping Feed: Facebook & Instagram Product Catalogue UK",
+"title": "Facebook Product Feed: Meta Catalogue Setup",
 "eyebrow": "Product feed management",
 "photo": "1764795850238-7a024db5e3ee"
 },
 "meta-vehicle-ads-feed": {
 "slug": "meta-vehicle-ads-feed",
-"title": "Meta Automotive Inventory Ads Feed: UK Dealer Guide",
+"title": "Meta Automotive Inventory Ads: UK Feed Setup",
 "eyebrow": "Automotive",
 "photo": "1485291571150-772bcfc10da5"
 },
 "microsoft-shopping-feed": {
 "slug": "microsoft-shopping-feed",
-"title": "Microsoft Shopping Feed: Bing Shopping Product Feed UK",
+"title": "Bing Shopping Feed: Microsoft Shopping Setup",
 "eyebrow": "Product feed management",
 "photo": "1612817159576-986a0b7a4165"
 },
 "microsoft-vehicle-ads": {
 "slug": "microsoft-vehicle-ads",
-"title": "Microsoft Vehicle Ads: Bing Automotive Ads Feed UK",
+"title": "Microsoft Vehicle Ads: Bing Automotive Feed Setup",
 "eyebrow": "Automotive",
 "photo": "1772440503427-fe71cec89d9b"
 },
@@ -1267,7 +1267,7 @@
 },
 "onbuy-product-feed": {
 "slug": "onbuy-product-feed",
-"title": "OnBuy Product Feed: UK Marketplace Feed Management",
+"title": "OnBuy Product Feed: UK Marketplace Setup",
 "eyebrow": "Product feed management",
 "photo": "1758351507026-71ad3645cb43"
 },
@@ -1279,13 +1279,13 @@
 },
 "perplexity-product-feed": {
 "slug": "perplexity-product-feed",
-"title": "Perplexity Product Feed and Shopping Feed Setup",
+"title": "Perplexity Product Feed: Shopping Feed Setup",
 "eyebrow": "Product feed management",
 "photo": "1544259342-306eccfec481"
 },
 "pinterest-product-feed": {
 "slug": "pinterest-product-feed",
-"title": "Pinterest Product Feed: Shopping Catalogue Setup UK",
+"title": "Pinterest Product Feed: Catalogue Setup Guide",
 "eyebrow": "Product feed management",
 "photo": "1770226415002-dbbd40327ec7"
 },
@@ -1345,7 +1345,7 @@
 },
 "product-feed-management": {
 "slug": "product-feed-management",
-"title": "Product Feed Management Service and Software",
+"title": "Product Feed Management Software and Service",
 "eyebrow": "Product feed management",
 "photo": "1783115259399-3a5a3e0e4592"
 },
@@ -1375,7 +1375,7 @@
 },
 "shopify-product-feed": {
 "slug": "shopify-product-feed",
-"title": "Shopify Product Feed: Feed Management for Shopify Stores UK",
+"title": "Shopify Product Feed for Google, Meta and ChatGPT",
 "eyebrow": "Product feed management",
 "photo": "1612817159576-986a0b7a4165"
 },
@@ -1405,7 +1405,7 @@
 },
 "tiktok-shopping-feed": {
 "slug": "tiktok-shopping-feed",
-"title": "TikTok Shop Product Feed: UK Seller CSV Feed Setup",
+"title": "TikTok Shop Product Feed for UK Sellers",
 "eyebrow": "Product feed management",
 "photo": "1764795850238-7a024db5e3ee"
 },
@@ -1429,7 +1429,7 @@
 },
 "vehicle-ads-guide": {
 "slug": "vehicle-ads-guide",
-"title": "Vehicle Ads UK: Dealer Guide for Google, Meta, Bing",
+"title": "Vehicle Ads UK: Google, Meta and Bing for Dealers",
 "eyebrow": "Automotive",
 "photo": "1593941707874-ef25b8b4a92b"
 },

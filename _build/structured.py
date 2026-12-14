@@ -83,7 +83,7 @@ def schema_faq(h):
 
 def faq_section(pairs, heading="Frequently asked questions"):
     items = "".join(f'<details><summary>{E(_plain(q))}</summary><div class="a"><p>{E(_plain(a))}</p></div></details>' for q, a in pairs)
-    return (f'<section class="x-sec" data-panel="faq"><div class="x-wrap x-narrow"><span class="x-eyebrow">Questions</span>'
+    return (f'<section class="x-sec" data-block="faq"><div class="x-wrap x-narrow"><span class="x-eyebrow">Questions</span>'
             f'<h2 class="x-h2">{heading}</h2><div class="x-faq">{items}</div></div></section>\n')
 
 

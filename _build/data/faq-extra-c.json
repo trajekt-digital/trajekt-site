@@ -1,0 +1,600 @@
+{
+ "help/ai-credits.html": [
+  [
+   "Do unused AI credits expire at the end of the month?",
+   "No. Credits are not tied to a monthly cycle in the way a plan allowance is. Once you add them from your billing area they stay on your balance until they are used, so you can top up in advance without losing anything you do not spend."
+  ],
+  [
+   "Will I be charged again for products that were already enriched?",
+   "Only if the product has changed. Enrichment results are cached, so you are charged when a product is new or its data changes, not on every run. A large catalogue therefore costs to enrich once, and after that only the changed items draw on your balance."
+  ],
+  [
+   "What happens to my feeds if my balance runs out?",
+   "Only AI work is affected: an enrichment run can be skipped when there is not enough balance. Connecting stores, manual rules, and running and delivering feeds are covered by your plan. Turning on the low-balance notification warns you in advance, and topping up never interrupts your feeds."
+  ]
+ ],
+ "help/ai-enrich-descriptions.html": [
+  [
+   "Can AI rewrite thin or missing copy across thousands of products at once?",
+   "Yes. Point an AI rule at the description field, choose the style you want, such as length, tone and what to emphasise, and run it. Trajekt generates a clean description for each product from the data it already holds, across the whole catalogue or a filtered subset."
+  ],
+  [
+   "Is it expensive to keep rewritten copy up to date as my range changes?",
+   "Not usually. Results are cached, so on later runs only new or changed products consume credits. You pay to enrich the catalogue once and day-to-day refreshes stay cheap. To prove the value first, start with a filtered run on your weakest copy before doing everything."
+  ],
+  [
+   "Does rewriting descriptions in Trajekt change the text on my website?",
+   "No. Enrichment produces feed output rather than store changes, so your site copy stays exactly as it is. You can review the results, and because enrichment is rule-driven you decide which products and which fields it touches."
+  ]
+ ],
+ "help/ai-enrichment-overview.html": [
+  [
+   "Which AI model does Trajekt use to improve product data?",
+   "Trajekt uses Claude to improve product data at scale. It can rewrite thin descriptions, fill missing attributes such as material or colour, and generate copy suited to a specific channel, working across thousands of products rather than one at a time."
+  ],
+  [
+   "Do I need a paid plan to use the AI features?",
+   "No. AI is available on every plan, including the Free plan. Rather than being bundled into your subscription, it is billed from pay-as-you-go credits that you top up when needed, so you only pay for the work you actually use."
+  ],
+  [
+   "Will enrichment overwrite the product information in my store?",
+   "No. Enrichment changes your feed output, not your store. You can review what it produces, and because it runs through rules you choose which products and which fields it touches. Your underlying product records stay exactly as they were."
+  ]
+ ],
+ "help/ai-fill-attributes.html": [
+  [
+   "Which product details can AI work out from my titles and descriptions?",
+   "It can infer colour from the title, variant or description, material or fabric where the copy mentions it, gender and age group for apparel categories that need them, and a cleaner product type from messy source data. These are the structured details channels increasingly require."
+  ],
+  [
+   "Will an AI attribute rule overwrite values I already have?",
+   "Not if you scope it. Like any rule, it can be limited to only the products where that attribute is missing, so existing good data is left alone. Where your source already holds the attribute, prefer that value over an inferred one."
+  ],
+  [
+   "How accurate is AI at guessing colour or material?",
+   "Inference is very good but not infallible. Spot-check a sample of the results before you rely on them, particularly for attributes that affect disapprovals or compliance. Where your source data already contains the value, use that instead of an inferred one."
+  ]
+ ],
+ "help/ai-vs-manual-rules.html": [
+  [
+   "Do manual rules use up AI credits?",
+   "No. These rules are free and apply instantly. Credits are only consumed by AI actions such as enriching descriptions, inferring attributes and generating copy. That makes them the right choice for mechanical jobs like joining fields, find and replace, or setting a fixed value."
+  ],
+  [
+   "When is it worth using an AI rule instead?",
+   "Choose AI when the job needs language judgement, such as writing, summarising or rephrasing a description, when you need to infer something that is not explicitly in a field, like colour from free text, or when source data is too inconsistent for a fixed rule."
+  ],
+  [
+   "Should I clean my data before running AI on it?",
+   "Yes. The best feeds use fixed, non-AI rules to structure and tidy the data first, then AI for the parts that need writing or inference. Clean inputs produce better, more cache-friendly AI output, which also helps keep your credit spend down."
+  ]
+ ],
+ "help/billing-and-credits.html": [
+  [
+   "Are my subscription and AI credits charged together?",
+   "No, they are separate. Your plan is a monthly subscription, while credits are topped up whenever you need them and only go down when you run AI enrichment. Both are managed from the same billing area, so you can keep an eye on each in one place."
+  ],
+  [
+   "Where can I find receipts for past payments?",
+   "Every payment, whether a subscription charge or a credit top-up, generates a receipt. You can download each one from the billing area for your records, alongside managing your plan and your credit balance in the same place."
+  ],
+  [
+   "What happens if my card payment fails?",
+   "You will be notified and given a window to update your card before your plan is affected. Your feeds keep running during that window, so channels continue to receive your product data while you sort out the payment details."
+  ]
+ ],
+ "help/category-mapping.html": [
+  [
+   "Why does Google product category matter for Shopping ads?",
+   "It tells Google what a product actually is. If it is wrong, your products can appear for the wrong searches or not at all, and some categories unlock or require extra attributes, such as age group and gender for apparel. Accurate categorisation also helps avoid disapprovals."
+  ],
+  [
+   "Do I have to assign a category to every product individually?",
+   "No. A mapping rule translates your store's product types or collections into Google product categories, so whole groups are covered at once. Map broadly at the collection or product-type level first for coverage, then refine the exceptions and edge cases afterwards."
+  ],
+  [
+   "Is product_type still needed once Google categories are set?",
+   "Yes, keep your own product_type field populated as well, because Google uses it as an additional signal alongside its own taxonomy. If your source data is messy, an AI rule can also produce a cleaner internal product type to use here."
+  ]
+ ],
+ "help/connect-magento-bigcommerce-prestashop.html": [
+  [
+   "What permissions do the API credentials need?",
+   "Read access is enough. For Magento, give the integration read access to catalogue and inventory. For BigCommerce, use read scopes for Products and Inventory. For PrestaShop, generate a webservice key with read permissions. Trajekt does not need write access to orders, customers or checkout."
+  ],
+  [
+   "Does Trajekt import configurable products and their variants from Magento?",
+   "Yes. Once you add a Magento source with your base URL and the access token from your activated integration, configurable products and their child variants are pulled through. Adobe Commerce stores connect in the same way."
+  ],
+  [
+   "My platform is not one of these. Can I still use Trajekt?",
+   "Yes. If your store runs on a different platform, you can feed Trajekt a CSV or XML file, or a Google Sheet, instead. A hosted file URL works best, because Trajekt re-fetches it on every run so catalogue updates flow through automatically."
+  ]
+ ],
+ "help/connect-woocommerce.html": [
+  [
+   "Does Trajekt need write access to my shop?",
+   "No. A key with Read permission is all that is required, and you should not grant more. Trajekt only reads products, variations, categories and stock to build your feeds, and a read-only connection cannot change anything in your store."
+  ],
+  [
+   "Why can't Trajekt connect to my WordPress site?",
+   "Some managed WordPress hosts and security plugins block REST API requests. Check that the WooCommerce REST API is enabled and that your firewall is not blocking requests, then confirm the store URL, Consumer Key and Consumer Secret were entered correctly."
+  ],
+  [
+   "Is there another option if my host blocks the API?",
+   "Yes. As a fallback, export a product CSV from your store and use Trajekt's file import. A one-off upload will not update on its own, so where possible publish the export at a hosted URL, which Trajekt re-fetches on every run."
+  ]
+ ],
+ "help/custom-labels.html": [
+  [
+   "How many custom label slots does each product have?",
+   "There are five slots, numbered 0 to 4. Popular uses include margin band, bestseller status, season, price band and stock level. Labels are never shown to shoppers; they exist purely to help you group and bid on products in Google and Microsoft campaigns."
+  ],
+  [
+   "Can labels be applied automatically instead of tagging products by hand?",
+   "Yes. Create a rule such as IF margin is over 40 percent THEN set custom_label_0 to high-margin. If your source contains the data needed, such as cost, stock or sales, Trajekt derives the label automatically on every run, so it stays current as products change."
+  ],
+  [
+   "How do I use these labels in Google Ads?",
+   "Subdivide your Shopping or Performance Max campaigns by label, then set bids or budgets for each group, for example bidding harder on high-margin lines. The feed does the segmenting and the campaign does the bidding, so your product data drives how spend is allocated."
+  ]
+ ],
+ "help/feed-delivery.html": [
+  [
+   "Does my feed URL change every time the feed refreshes?",
+   "No. Trajekt hosts your generated feed at a stable URL, so you paste it into the channel once and it keeps working. The channel fetches it on its own schedule and always gets the latest build, without you updating anything after each run."
+  ],
+  [
+   "Which channels need files pushed by SFTP?",
+   "ChatGPT Shopping is the notable example. It requires the file to be delivered to its server, so Trajekt pushes it on every run using a stable filename. You enter the SFTP host and credentials the channel provides, and each channel's setup guide states which method it uses."
+  ],
+  [
+   "What should I check if an SFTP upload fails?",
+   "A delivery failure usually means the feed built correctly but could not be published, typically because of an SFTP credential or host problem. Confirm the details the channel gave you are entered exactly, then re-run. The run log names the failure, so you know where to look."
+  ]
+ ],
+ "help/feed-errors.html": [
+  [
+   "Why can't Trajekt read my store catalogue?",
+   "Source errors usually come from an expired or mistyped API token, a store URL entered incorrectly, or a security plugin blocking the API. For Shopify, make sure you use your .myshopify.com domain. Re-check the credential and confirm the source URL loads, then run again."
+  ],
+  [
+   "What does a processing error in the log mean?",
+   "Something went wrong while the feed was being built, often a rule that references a field that does not exist or a source file in an unexpected format. The log names the field or rule involved, so adjust it and re-run."
+  ],
+  [
+   "What information should I send support about a failed run?",
+   "Include the exact error text from the run log. It usually points straight to the cause, whether the source could not be read, the data could not be processed, or the finished feed could not be delivered, and it helps support resolve the problem quickly."
+  ]
+ ],
+ "help/feed-formats.html": [
+  [
+   "Which file format does Google Shopping use?",
+   "Google Shopping and Google Vehicle Ads both use XML, a structured, tag-based format in which each product is an item containing tagged fields. It is verbose but rigid, which is why it validates cleanly. Trajekt produces it automatically when Google is the destination."
+  ],
+  [
+   "Why does ChatGPT Shopping use JSONL rather than CSV?",
+   "JSONL holds one JSON object per line, one line per product, and it handles nested data such as variants more naturally than a flat table. That is why AI channels favour it. Trajekt generates it for ChatGPT from the same catalogue it uses for every other channel."
+  ],
+  [
+   "Do I need to convert my product file for each channel?",
+   "No. Trajekt picks the right format and structure for each destination automatically, so one catalogue becomes XML for Google, CSV for Meta, TikTok and Pinterest, and JSONL for ChatGPT. Knowing the basics still helps when you are reading a feed or debugging a channel."
+  ]
+ ],
+ "help/feed-schedules.html": [
+  [
+   "How often should my feed update?",
+   "Daily is a sensible default for most catalogues. If prices or stock move quickly, for example with flash sales, fast-selling lines or drop-shipping, a more frequent refresh keeps the feed accurate and helps avoid price mismatch disapprovals. More frequent schedules are available on paid plans."
+  ],
+  [
+   "Should the channel's fetch time match my Trajekt schedule?",
+   "Yes. Set the channel's own fetch schedule, in Merchant Center or Commerce Manager for instance, to match or slightly trail your Trajekt refresh. That way the channel always pulls a freshly built file instead of picking up the previous version."
+  ],
+  [
+   "Can I update the feed straight away before a sale starts?",
+   "Yes. Trigger a manual run just before the sale or product drop goes live, so the feed reflects the change immediately instead of waiting for the next scheduled refresh. A manual run rebuilds and delivers the feed on demand."
+  ]
+ ],
+ "help/filtering-products.html": [
+  [
+   "Should I remove out-of-stock items from my Shopping feed?",
+   "Usually, yes. Out-of-stock lines waste ad spend, so a common filter excludes anything with zero available stock. Check that your stock field is being read correctly first, though, because a misread stock value can remove far more products than you intended."
+  ],
+  [
+   "Can I combine more than one condition in a filter?",
+   "Yes. Conditions can be combined with AND or OR for precise control. You can also build the filter either way round, keeping only products that match or removing products that match, so choose whichever gives the result you want most simply."
+  ],
+  [
+   "Why did my product count fall sharply after adding a filter?",
+   "Check the condition. A common cause is a stock or price field not being read the way you assumed. Compare products read with products converted in the run log; if read is normal but converted is low, a filter or rule is the likely culprit."
+  ]
+ ],
+ "help/find-replace-static.html": [
+  [
+   "How do I remove promotional words like SALE from all my titles?",
+   "Use a find and replace rule. It fixes recurring text issues in any field, such as promotional phrases in titles, inconsistent colour spellings, odd supplier wording or stray HTML fragments. You can match plain text or patterns, so one rule tidies the whole catalogue on every run."
+  ],
+  [
+   "Can I set every product's condition to new in one go?",
+   "Yes, with a static value rule, which sets a field to the same value for every product or only for those matching a condition. It is also useful for filling a blank brand or setting a default shipping or age group value that a channel requires."
+  ],
+  [
+   "How do I fill blank brands without overwriting the ones that are correct?",
+   "Make the rule conditional. For example, set brand to your house brand only where brand is empty. Products that already have a brand keep it, and the gaps are filled. Because rules change the feed output rather than your store, nothing in your shop is altered."
+  ]
+ ],
+ "help/google-merchant-center-setup.html": [
+  [
+   "Which fields does the Trajekt Google feed include?",
+   "Trajekt produces a Merchant Center compliant XML feed containing the fields Google needs: id, title, description, link, image, price, availability, GTIN, brand and product category. It sets sensible defaults so the feed is valid from the first run."
+  ],
+  [
+   "How often should Google fetch my feed?",
+   "Set the scheduled fetch frequency to match your Trajekt refresh, or slightly trail it, so Google always pulls a freshly built file. Daily suits most catalogues, while fast-moving prices or stock benefit from more frequent refreshes to avoid price and availability mismatches."
+  ],
+  [
+   "Why are some products not approved after the first upload?",
+   "Google reviews products before they show, and common first-time blockers are missing GTINs, image problems and price or availability mismatches with your landing page. Each has its own fix, and most can be resolved in the feed with rules, without touching your store."
+  ]
+ ],
+ "help/image-issues.html": [
+  [
+   "Why does Google reject product images with a sale badge?",
+   "Text, watermarks, logos or SALE badges burned into an image break Google's rules, so the product gets flagged. Use clean product shots on a plain background in the feed, and keep promotional imagery for your website and social channels instead."
+  ],
+  [
+   "My pictures load on my site, so why does the channel say they are unreachable?",
+   "The feed may be pointing at a staging or password-protected location rather than your live, public image URLs. If an image URL does not load for the channel, the product is rejected. Where your platform serves images through a CDN, use that URL in the feed."
+  ],
+  [
+   "What can I do about products with no image?",
+   "Products without an image cannot be advertised. Either filter them out so they do not cause disapprovals, or add an image at source. Some sources also hold extra pictures in a gallery field, which you can map as a fallback when the main image is missing."
+  ]
+ ],
+ "help/import-from-file.html": [
+  [
+   "Can I use Trajekt without a store platform like Shopify or WooCommerce?",
+   "Yes. You do not need a supported store platform. Point Trajekt at a hosted CSV or XML file, a Google Sheet, or a one-off upload, and it treats that as your catalogue. This suits supplier feeds, dropship catalogues or custom exports from any system."
+  ],
+  [
+   "Will changes to my supplier's file appear in the feed automatically?",
+   "Yes, if the file is published at a web address. Trajekt re-fetches a hosted URL on every run, so schedule the feed to refresh and it always reads the latest version. A one-off upload does not update on its own, so switch to a hosted URL before going live."
+  ],
+  [
+   "How does Trajekt know which column holds the price or image?",
+   "After connecting, you map your columns, telling Trajekt which one is the title, which is the price, which is the image URL and so on. From then on, the same rules and AI enrichment apply exactly as they would for a direct store connection."
+  ]
+ ],
+ "help/invite-team.html": [
+  [
+   "Can colleagues use Trajekt without sharing my password?",
+   "Yes. Invite them by email from your team settings. They receive an invitation, set up their own login and join your account, so nobody needs to share credentials. Everyone then works on the same feeds and rules within your account."
+  ],
+  [
+   "What should I do when a team member leaves?",
+   "Because each person has their own login, you can remove their access cleanly without affecting anyone else. It is also good practice to rotate any store API token they may have had access to in your platform, then paste the new token into Trajekt."
+  ],
+  [
+   "How do agencies give staff access to client work?",
+   "Each staff member gets their own login through team access. Agencies can combine this with multiple stores and white-label, so clients see your branding while your team works across client feeds. White-label and sub-accounts for client separation come with the Agency plan."
+  ]
+ ],
+ "help/manual-reruns.html": [
+  [
+   "When should I run a feed on demand instead of waiting?",
+   "Run it manually after a bulk price change, before a sale launches, or whenever you want the channel to see a change now rather than at the next scheduled refresh. A manual run rebuilds the feed and delivers it immediately."
+  ],
+  [
+   "Can I enrich only a few products rather than the whole catalogue?",
+   "Yes. You can target a filtered subset, for example only products with no description or only one collection. This keeps credit spend focused and lets you prove the value on a small batch before running AI across everything."
+  ],
+  [
+   "Will an unfiltered run charge again for products that have not changed?",
+   "No. AI results are cached, so unchanged products are not charged again even on a full run. Re-running just the affected products after a data change is still worthwhile, though, because a filtered run finishes faster and is easier to review."
+  ]
+ ],
+ "help/marketplace-feeds.html": [
+  [
+   "Do marketplaces need GTINs?",
+   "Usually, yes. Because marketplaces list and sell your products directly, identifiers and category accuracy matter even more than on ad channels. Amazon matching in particular depends on a valid GTIN or EAN, so make sure every product has one before you list."
+  ],
+  [
+   "How do I keep eBay and OnBuy listings in step with my shop?",
+   "Trajekt keeps listing data, including price, stock, title and images, in sync with your store on each refresh. That means you are not maintaining a separate spreadsheet for every marketplace, and changes in your store flow through when the feed next runs."
+  ],
+  [
+   "Can I use the same catalogue for Amazon and my ad channels?",
+   "Yes. Your store connects once, and each feed draws from that same source while keeping its own rules. Trajekt formats your products for each marketplace's listing requirements, so the data behind your Google or Meta feeds also powers your Amazon output."
+  ]
+ ],
+ "help/merchant-center-disapprovals.html": [
+  [
+   "Do I need to edit my store to fix disapproved products?",
+   "Usually not. Almost all disapprovals trace back to feed data you can correct in Trajekt, using rules that change the feed output rather than your shop. Typical fixes include adding missing attributes, cleaning titles, correcting identifiers and filtering out products that cannot be advertised."
+  ],
+  [
+   "How do I stop Google flagging out-of-date prices and stock?",
+   "Mismatches are usually a freshness problem: your store changed, but Google is still reading an older file. Schedule more frequent feed refreshes and set the Merchant Center fetch schedule to match, so the feed and your landing page agree."
+  ],
+  [
+   "Which attributes do clothing products need?",
+   "Apparel needs age group, gender, colour and size, and some categories need more. If your source lacks them, fill the gaps with static value rules, or use AI to infer them from your titles and descriptions, then spot-check a sample before relying on the results."
+  ]
+ ],
+ "help/meta-catalogue-setup.html": [
+  [
+   "Which fields does the Meta CSV contain?",
+   "Trajekt outputs a CSV using Meta's own field names: id, title, description, availability, condition, price, link, image_link and brand. You create a feed with Meta as the destination, and Trajekt builds the file in the format Commerce Manager expects."
+  ],
+  [
+   "Does one catalogue cover both Facebook and Instagram?",
+   "Yes. A single Meta catalogue powers Facebook Shops, Instagram Shopping and dynamic product ads. Once it is populated and your account is approved for Shopping, you can tag products in Instagram posts and stories, and the same feed keeps those tags accurate."
+  ],
+  [
+   "Can my Facebook and Instagram titles differ from my Google titles?",
+   "Yes. Every feed has its own rule set, so a Meta feed can follow a different title formula from your Google feed while drawing on the same source. Changes made to one feed never touch the other."
+  ]
+ ],
+ "help/microsoft-bing-setup.html": [
+  [
+   "Can I reuse my Google Shopping setup for Bing?",
+   "Largely, yes. Microsoft's feed spec closely mirrors Google's, so if you already run Google Shopping you are most of the way there. Create a feed with Microsoft as the destination from the same source, then adjust any rules you want to differ."
+  ],
+  [
+   "Do I need to verify my website for Microsoft Shopping?",
+   "Yes. In the Microsoft Advertising interface, open Merchant Center, create a store, then verify and claim your domain. After that, add your Trajekt feed URL as a catalogue feed with a schedule so Microsoft keeps reading the latest version."
+  ],
+  [
+   "If I import my Google campaigns into Microsoft, do I still need a separate feed?",
+   "Microsoft lets you import Google Shopping campaigns, but the product data should still come from a Trajekt feed. That keeps your information consistent and under your control across both channels, rather than relying on a copy that may fall out of step."
+  ]
+ ],
+ "help/missing-gtins.html": [
+  [
+   "What should I do if a product has no barcode at all?",
+   "Custom-made, handmade and own-brand products may genuinely have no GTIN. In that case, provide brand and MPN instead, and set the identifier exists field to false. That tells the channel not to expect a barcode for that product."
+  ],
+  [
+   "Why is my barcode being flagged as invalid?",
+   "GTINs include a check digit, so a single typo makes the number invalid. Trajekt flags malformed identifiers for you. Correct them at source, or if the same mistake repeats across many products, fix it in bulk with a find and replace rule."
+  ],
+  [
+   "My barcodes are stored in a Shopify metafield. Can Trajekt use them?",
+   "Yes. Make sure the field is read from your source and mapped to the feed's GTIN field. If the codes live in a Shopify metafield or a spare column, point a rule at that field so the values reach your output."
+  ]
+ ],
+ "help/multi-store.html": [
+  [
+   "Do separate stores share rules and feeds?",
+   "No. Each store is a separate source with its own feeds, rule sets and schedules, so nothing bleeds between them. You switch between stores from a single login rather than juggling several accounts, which keeps brands or clients cleanly apart."
+  ],
+  [
+   "Can I copy a rule from one store to another?",
+   "Yes. A title formula or label logic that works can be reused as a starting point on another store, so you do not have to rebuild it from scratch. Then adjust it for that store's own data before running the feed."
+  ],
+  [
+   "Which plans allow more than one store?",
+   "Growth includes three stores, while Pro and Agency allow unlimited stores, with Agency adding white-label and sub-accounts for client work. The plans and limits page has the full comparison, including what the Free plan covers, so you can pick the allowance that fits how many brands or clients you run."
+  ]
+ ],
+ "help/optimise-titles.html": [
+  [
+   "What order should words go in a Shopping title?",
+   "Front-load the terms shoppers search for. A reliable pattern is brand, then product, then key attributes, colour and size. Listings and AI assistants give the opening words the most weight, so avoid leading with a colour or size before the product name itself."
+  ],
+  [
+   "Can I restructure listing names without editing my store?",
+   "Yes. A title rule joins fields such as brand, title, a variant attribute and colour into the order you choose. It can add separators, apply consistent capitalisation and strip noise like internal SKUs, and it changes only the feed, never your shop."
+  ],
+  [
+   "Should TikTok titles be the same as Google ones?",
+   "Not necessarily. Google rewards keyword-rich, structured titles, while social channels such as TikTok often do better with shorter, punchier ones. You can set a different title rule for each channel's feed from the same catalogue, so there is no need to choose."
+  ]
+ ],
+ "help/per-channel-rules.html": [
+  [
+   "If I change a Google feed, will it affect my Meta feed?",
+   "No. Your store connects once, and each feed draws from that source while keeping its own rule set. Changes to a Google feed never touch your Meta or ChatGPT feed, so you can adjust one channel without disturbing the others."
+  ],
+  [
+   "What kinds of rules are worth varying by channel?",
+   "Titles are the obvious one: keyword-rich for Google, short for TikTok and natural for ChatGPT. Filters can advertise a narrower range on an expensive channel, categories and labels follow each channel's taxonomy, and descriptions can lean more heavily on AI enrichment for AI channels."
+  ],
+  [
+   "Do I have to rebuild every rule for each new feed?",
+   "No. When a rule works well, reuse it as a starting point on another feed instead of building it again, then tweak it for that channel's quirks. Each destination can still behave differently without you repeating the groundwork."
+  ]
+ ],
+ "help/pinterest-setup.html": [
+  [
+   "Why is my Pinterest catalogue not being approved?",
+   "Pinterest needs your website claimed and verified before it will approve the catalogue and create Product Pins. Claim your domain in Pinterest Business first, then add your Trajekt feed URL as a data source under Catalogues so it can be ingested."
+  ],
+  [
+   "What makes Product Pins perform better?",
+   "Pinterest is highly visual and lifestyle-led, so high-quality lifestyle imagery and clear, descriptive titles help. Check for image problems such as low resolution, promotional overlays or broken URLs before launch, and use a channel-specific title rule if you want different wording from other channels."
+  ],
+  [
+   "Which file format does Pinterest take?",
+   "Pinterest takes a CSV, a simple table with one row per product and one column per field. Trajekt generates it automatically with the fields Pinterest needs, including product URL, image and price, so you never convert anything yourself."
+  ]
+ ],
+ "help/plans-and-limits.html": [
+  [
+   "Is the Free plan a time-limited trial?",
+   "No. The Free plan is permanent, not a trial. It covers up to 50 products, one store and two feeds, which is plenty to validate your setup. AI enrichment is available on it too, billed from pay-as-you-go credits."
+  ],
+  [
+   "Does my subscription include AI enrichment?",
+   "Every plan, including Free, includes AI enrichment along with all channels and the rules engine. AI usage is billed separately from pay-as-you-go credits, so you only pay for what you actually use rather than for an allowance bundled into your subscription."
+  ]
+ ],
+ "help/price-stock-mismatches.html": [
+  [
+   "My prices are correct in my shop, so why is the channel flagging them?",
+   "Your data is probably right but out of date in the feed. When your store changes a price or sells out, the channel may still be reading an older file, so the feed and page disagree. Refresh more often and match the channel's fetch schedule to it."
+  ],
+  [
+   "How should I show a discounted price in the feed?",
+   "Use the dedicated sale price field rather than overwriting the regular price. That way the channel displays the discount properly and the comparison still matches what shoppers see on your page, which keeps the product clear of mismatch flags."
+  ],
+  [
+   "Can a currency problem cause price errors?",
+   "Yes. A price without a currency, or with a stray symbol, can trigger errors, so prices should carry the right currency, such as GBP, in a valid format. Trajekt formats prices correctly by default, but if you set a price with a rule, keep the format valid."
+  ]
+ ],
+ "help/products-dropping-out.html": [
+  [
+   "How can I tell whether missing products are a source problem or a rule problem?",
+   "Compare products read with products converted in the run log. If the read figure is already low or zero, Trajekt is not getting data from your source. If read looks normal but converted is low, a filter or rule is removing products."
+  ],
+  [
+   "Why would a feed read zero products?",
+   "The usual causes are an expired or wrong API token, an incorrect source URL, or the source returning something unexpected, such as an error page instead of the file. For Shopify, use your .myshopify.com domain; for a file source, check the URL loads and returns data."
+  ],
+  [
+   "Could one rule cause another to remove products?",
+   "Yes. Rules run in order, so a rule earlier in the list can change a value that a later filter then catches. Adjust the suspect rule, re-run and watch the converted count. Change one thing at a time so you know what fixed it."
+  ]
+ ],
+ "help/publish-first-feed.html": [
+  [
+   "What should I check before submitting a new feed to a channel?",
+   "When the run finishes, open the product list and spot-check a handful of products. Confirm titles, prices and images look right before you submit anything. Trajekt sets sensible defaults so the feed is valid from the first run, but a quick review catches surprises."
+  ],
+  [
+   "Where do I put the feed URL once it is generated?",
+   "Most channels accept a feed URL pasted into their own dashboard, such as Google Merchant Center or Meta Commerce Manager. Some, like ChatGPT Shopping, use SFTP instead, and Trajekt pushes the file to the platform for you. Each channel's help guide explains exactly where it goes."
+  ],
+  [
+   "Do I need to re-run the feed every time my products change?",
+   "No. Set a refresh schedule and Trajekt keeps the feed current, picking up new products, price changes and stock updates on every run. You can still trigger a manual run whenever you want a change to reach the channel immediately."
+  ]
+ ],
+ "help/quick-start.html": [
+  [
+   "What do I need before setting up Trajekt?",
+   "Just two things: a store or product file to pull from, and a channel you want to feed. Shopify, WooCommerce, Magento, BigCommerce and PrestaShop stores connect directly, and if you use another platform you can point Trajekt at a CSV, XML file or Google Sheet."
+  ],
+  [
+   "Do I need a developer to get a feed live?",
+   "No. The whole flow is designed to be done without one: connect your source, create a feed, check the field mapping Trajekt sets up automatically, run it, then paste the generated feed URL or SFTP details into the channel."
+  ],
+  [
+   "Which channel should I start with?",
+   "Start with one channel. Google Shopping is the usual first choice, and you can add more in seconds once the source works. Do not worry about perfect titles at this stage; confirm products flow through, then come back and add title rules."
+  ]
+ ],
+ "help/rule-order.html": [
+  [
+   "In what order should I arrange my rules?",
+   "A sensible sequence is to fill gaps first, such as missing brands, conditions and defaults, then clean text with find and replace, then build derived fields like titles, custom labels and category mappings. Put filters last so they act on the final values."
+  ],
+  [
+   "Why does moving a rule up or down change the result?",
+   "Each rule sees the output of the rules above it. If you build a title first and then run a find and replace, the replace acts on the new title rather than the original. Reverse the order and you get a different result."
+  ],
+  [
+   "A rule is giving an unexpected result. How do I troubleshoot it?",
+   "Change one rule at a time, re-run and spot-check a few products. If a result surprises you, it is almost always a rule earlier in the list changing the input the later rule relies on, so look above the rule that misbehaves."
+  ]
+ ],
+ "help/rules-engine-overview.html": [
+  [
+   "Can feed rules change the products in my store?",
+   "No. Every rule transforms the feed output, not your underlying products. You can restructure titles, relabel and filter freely without any risk to your shop, and if you turn a rule off, the next run reverts that change."
+  ],
+  [
+   "What does a typical feed rule look like?",
+   "Most follow an IF condition THEN action pattern. For example, IF product type contains jacket THEN set custom_label_0 to outerwear. Some actions apply to every product, while others only affect the products that match, and each rule reads in plain English."
+  ],
+  [
+   "What jobs can rules handle?",
+   "Rules can rewrite titles into the structure a channel rewards, set custom labels for bidding, map categories to a channel's taxonomy, filter out products you do not want to advertise, find and replace text, and set static values. They are applied on every run, in order."
+  ]
+ ],
+ "help/run-log.html": [
+  [
+   "Does a warning in the log mean a product was left out?",
+   "No. Warnings mark products with issues that were still included, such as a missing recommended field. Errors are different: they stop a product, or the whole run, from completing. Fix errors first, then work through warnings that affect reach or risk disapprovals."
+  ],
+  [
+   "What gap between products read and converted is normal?",
+   "A small gap is expected, because it reflects your filters at work. A large, unexpected drop usually means a filter is too aggressive or a field is not being read the way you assumed, so review the conditions and re-run."
+  ],
+  [
+   "Can I be alerted when a run fails?",
+   "Yes. If you enable feed alerts, you will get a notification when a run fails. The log also names the cause, such as a bad credential, an unreachable source or a delivery problem, so you can fix it and re-run."
+  ]
+ ],
+ "help/security-api-credentials.html": [
+  [
+   "Can Trajekt change orders or customer data in my store?",
+   "No. Trajekt only asks for read access to your catalogue and inventory, and you should not grant write access to orders, customers or checkout. A read-only connection cannot change your store, so it is limited to reading the product data needed to build feeds."
+  ],
+  [
+   "How do I revoke Trajekt's access to my store?",
+   "Update or remove the credential from the feed's settings at any time, which immediately stops Trajekt reading that source. If a colleague with access leaves, rotate the token in your platform and paste the new one into Trajekt."
+  ],
+  [
+   "Can a saved token be viewed again in the browser?",
+   "No. Tokens are stored to run your feeds and are not exposed back to the browser once saved. For extra safety, grant only the minimum scopes, product and inventory read, and give each teammate their own login instead of sharing a single account."
+  ]
+ ],
+ "help/tiktok-shop-setup.html": [
+  [
+   "How do I get my products into TikTok Ads Manager?",
+   "In TikTok Ads Manager or TikTok Shop, add a catalogue and choose to connect by feed URL. Paste your Trajekt feed URL and set the schedule so TikTok keeps reading the latest version of your products."
+  ],
+  [
+   "What kind of titles work best on TikTok?",
+   "TikTok skews younger and mobile, so short, punchy titles tend to perform. You can set a TikTok-specific title rule without changing your Google titles, because every feed keeps its own rules while drawing from the same connected source."
+  ],
+  [
+   "Which file format does TikTok use?",
+   "TikTok reads a CSV, a simple table with one row per product and one column per field, much like Meta. Trajekt maps your catalogue to TikTok's required fields and generates a valid file automatically, so you do not need to convert anything yourself."
+  ]
+ ],
+ "help/validation-warnings.html": [
+  [
+   "Do I have to fix every issue flagged before my feed goes out?",
+   "No. Warnings do not block anything: the product still goes out. They point at a risk, such as a missing recommended field or a very long title. Errors must be fixed because they stop a product or run, but warnings are things to prioritise."
+  ],
+  [
+   "What should I do when titles are flagged as too long?",
+   "The channel will cut long titles off, so tighten them with a title rule. Front-load the terms shoppers search for, such as brand and product, so the most important words come first and survive any truncation."
+  ],
+  [
+   "How can I improve descriptions that are flagged as very short?",
+   "Short descriptions are a good candidate for AI enrichment. Point an AI rule at the description field, choose the length and tone you want, and run it on the affected products only. Results are cached, so unchanged products are not charged again later."
+  ]
+ ],
+ "help/vehicle-ads-setup.html": [
+  [
+   "Does Trajekt support UK mileage and VIN rules?",
+   "Yes. Trajekt uses miles rather than kilometres, handles UK VIN conventions and the GDPR VIN exemption, and maps your stock fields to each platform's required vehicle attributes, including make, model, year, price, mileage, condition and images."
+  ],
+  [
+   "Can one dealership inventory feed both Google and Meta?",
+   "Yes. Trajekt generates the Google vehicle XML for Merchant Center's vehicle programme and the Meta Automotive Inventory Ads CSV from the same source, so your Google and Meta car listings never drift apart as your stock changes."
+  ],
+  [
+   "How are physical dealership locations handled for Google?",
+   "The Google vehicle XML includes correct store_code mapping for your physical locations. Create a feed with Google Vehicle Ads as the destination and Trajekt builds the output for Merchant Center's vehicle programme, ready to add as a feed there."
+  ]
+ ],
+ "help/white-label.html": [
+  [
+   "Which plan includes white-label?",
+   "White-label is part of the Agency plan. It puts your branding on the client-facing experience so the tooling looks like part of your agency's own offering, and it works with sub-accounts to keep each client cleanly separated."
+  ],
+  [
+   "Can my clients see each other's feeds?",
+   "No. With sub-accounts, each client gets their own space, with their stores, feeds and data kept separate from other clients. You manage everything centrally from your account, while each client only ever sees their own."
+  ],
+  [
+   "Can you help move existing client feeds into Trajekt?",
+   "Yes. If you would like help configuring your branding or migrating existing client feeds across, get in touch with the team. Trajekt helps agencies onboard, so you do not have to set everything up on your own."
+  ]
+ ]
+}
