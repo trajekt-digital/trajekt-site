@@ -27,7 +27,8 @@ CORR_MISS = []
 
 ROOT = Path(__file__).resolve().parent.parent
 BUILD = ROOT / "_build"
-BASE = os.environ.get("TRAJEKT_BASE", "main")
+# Source pages = the pre-2026 live site. main now holds BUILT output (deployed 2026-12-14), so never read main.
+BASE = os.environ.get("TRAJEKT_BASE", "8ea369d")
 VER = "2026c"
 CSS_PATH = f"/assets/trajekt-{VER}.css"
 JS_PATH = f"/assets/trajekt-{VER}.js"
