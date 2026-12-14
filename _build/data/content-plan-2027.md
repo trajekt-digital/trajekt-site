@@ -74,6 +74,8 @@ Rotation in `_build/data/REFRESH-ROTATION.json`, log in `_build/data/refresh-log
 5. For the 27 "crawled, not indexed" pages: improves, merges into a stronger page (with a 301), or sets noindex. No thin page is left as it is.
 6. Builds, runs the checks, deploys, and requests indexing for the changed URLs.
 
+**Before editing a page, check `page_actions` in REFRESH-ROTATION.json and section 5 below: if the page has an action (MERGE, IMPROVE, RETITLE, DIFFERENTIATE, ENRICH), carry out that action, confirming with Search Console data first.**
+
 Order: money pages in striking distance first, then the not-indexed pages, then the weak positions. After 12 runs (about 24 days) the rotation restarts with fresh Search Console data.
 
 ## 5. Low-quality page review (SEO), 14 Dec 2026
