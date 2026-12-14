@@ -295,3 +295,126 @@
     });
   });
 })();
+
+/* Google product category finder (/google-product-category#finder): searches Google's en-GB taxonomy
+   (data/google-product-taxonomy-en-GB.json, fetched on first use) in the browser. US words map to the UK
+   file's terms. Events: tool_use (tool=gpc_finder) on the first result, (tool=gpc_finder_copy) on copy. */
+(function () {
+  var q = document.getElementById('gpc-q');
+  if (!q) return;
+  var box = q.closest('.gpc-box');
+  var list = box.querySelector('.gpc-list');
+  var meta = box.querySelector('.gpc-meta');
+  var track = window.trajektTrack || function () {};
+  var rows = null, loading = null, used = false, timer = null;
+  var SYN = { sneaker: ['shoe'], trainer: ['shoe', 'trainer'], couch: ['sofa'], cellphone: ['mobile phone'], cell: ['mobile', 'cell'],
+    faucet: ['tap'], flashlight: ['torch'], cookie: ['biscuit'], purse: ['handbag', 'purse'], sweater: ['jumper'], hoover: ['vacuum'],
+    diaper: ['nappy', 'nappies', 'diaper'], pacifier: ['dummy', 'dummies'], eggplant: ['aubergine'], pants: ['trousers'], stroller: ['pushchair', 'stroller'],
+    trash: ['bin'], tire: ['tyre', 'tire'], color: ['colour'], jewelry: ['jewellery'], closet: ['wardrobe', 'closet'],
+    car: ['car', 'vehicle'], garden: ['garden', 'outdoor'], patio: ['patio', 'outdoor'], van: ['van', 'vehicle'],
+    motorhome: ['motorhome', 'camper van'], campervan: ['camper van'], camper: ['camper'], motorcaravan: ['camper van'],
+    caravan: ['travelling trailer', 'caravan'], rv: ['camper van'] };
+  // Everyday words whose best category does not contain the word (or loses to a niche one): pin it first.
+  var PIN = { car: 916, van: 916, motorhome: 920, campervan: 920, caravan: 4243, tyre: 911, tire: 911, protein: 525,
+    supplement: 525, vitamin: 525, bike: 1026, bicycle: 1026, tshirt: 212, tshirts: 212, hoodie: 212, hoodies: 212, top: 212, shirt: 212 };
+  var STOP = { and: 1, for: 1, of: 1, the: 1, with: 1, a: 1, in: 1, womens: 1, women: 1, mens: 1, men: 1, ladies: 1, gents: 1, unisex: 1, used: 1, new: 1, cheap: 1, best: 1, uk: 1, buy: 1, sale: 1, kids: 1, kid: 1, children: 1, childrens: 1 };
+
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function rx(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+  function stem(t) { return t.length > 4 && /ies$/.test(t) ? t.slice(0, -3) : t.length > 4 && /(ses|xes|ches|shes)$/.test(t) ? t.slice(0, -2) : t.length > 3 && /s$/.test(t) && !/ss$/.test(t) ? t.slice(0, -1) : t; }
+  // One entry per search word: the whole words (and plurals) it may match. The word still being typed
+  // (no trailing space) also matches as a prefix, so results appear while typing.
+  function terms(text) {
+    var toks = text.toLowerCase().replace(/[^a-z0-9& -]+/g, ' ').split(/[\s-]+/).filter(function (t) { return t && t !== '&' && !STOP[t]; });
+    var typing = !/\s$/.test(text);
+    return toks.map(function (t, i) {
+      var s = stem(t), prefix = typing && i === toks.length - 1;
+      var words = SYN[s] || SYN[t] || [t, s].concat(/ies$/.test(t) ? [s + 'y'] : []);
+      var mk = function (w, pre) {
+        var re = new RegExp('(^|[^a-z0-9])' + rx(w) + (pre ? '' : '(s|es)?(?![a-z0-9])'));
+        re.alt = rx(w) + (pre ? '[a-z]*' : '(?:s|es)?(?![a-z0-9])');
+        return re;
+      };
+      var out = words.filter(function (w, j) { return words.indexOf(w) === j; }).map(function (w) { return mk(w, false); });
+      if (prefix && !SYN[s] && !SYN[t]) out.push(mk(t, true));   // only the raw typed word acts as a prefix
+      return out;
+    });
+  }
+  function load() {
+    if (loading) return loading;
+    meta.textContent = 'Loading Google’s categories…';
+    loading = fetch(q.getAttribute('data-src')).then(function (r) { return r.json(); }).then(function (d) {
+      rows = d.c.map(function (r) { var path = r[1], lower = path.toLowerCase(), cut = lower.lastIndexOf(' > '); return { id: r[0], path: path, lower: lower, leaf: cut < 0 ? lower : lower.slice(cut + 3), depth: lower.split(' > ').length }; });
+      meta.textContent = d.c.length.toLocaleString('en-GB') + ' categories loaded (Google file version ' + d.version + ').';
+      if (q.value.trim()) search();
+    }).catch(function () { loading = null; meta.textContent = 'Could not load the category list. Check your connection and try again.'; });
+    return loading;
+  }
+  function pins(text) {
+    var ids = {};
+    text.toLowerCase().replace(/t-shirt/g, 'tshirt').split(/[^a-z0-9]+/).forEach(function (t) { var id = PIN[t] || PIN[stem(t)]; if (id) ids[id] = 1; });
+    return ids;
+  }
+  function score(ts, lowerQ, needAll, pinned) {
+    var hits = [];
+    rows.forEach(function (r) {
+      var s = 0, inLeaf = 0, matched = 0, missing = 0;
+      for (var i = 0; i < ts.length; i++) {
+        if (ts[i][0].test(r.leaf)) { s += 13; inLeaf++; matched++; }   // the word as typed (or its first synonym) beats other synonyms
+        else if (ts[i].some(function (re) { return re.test(r.leaf); })) { s += 10; inLeaf++; matched++; }
+        else if (ts[i].some(function (re) { return re.test(r.lower); })) { s += 2; matched++; }
+        else missing++;
+      }
+      if (pinned[r.id]) { s += 80; matched = matched || 1; }
+      else if (needAll && missing) return;
+      if (!matched) return;
+      if (inLeaf === ts.length) s += 25;
+      if (r.leaf === lowerQ || r.leaf === lowerQ + 's') s += 60;
+      s -= r.depth * 0.8 + r.leaf.length * 0.04;
+      hits.push({ r: r, s: s });
+    });
+    return hits.sort(function (a, b) { return b.s - a.s; });
+  }
+  function search() {
+    var text = q.value;
+    if (!rows) { load(); return; }
+    if (!text.trim()) { list.innerHTML = ''; meta.textContent = rows.length.toLocaleString('en-GB') + ' categories loaded. Type what you sell.'; return; }
+    var hits = [], ts = [], partial = false;
+    if (/^\s*\d+\s*$/.test(text)) {
+      rows.forEach(function (r) { if (String(r.id) === text.trim()) hits.push({ r: r, s: 1 }); });
+    } else {
+      ts = terms(text);
+      if (!ts.length) return;
+      var lowerQ = text.trim().toLowerCase();
+      // A pin applies to a one-word search, or as the fallback when no category has every word.
+      var pinned = pins(text);
+      hits = score(ts, lowerQ, true, ts.length === 1 ? pinned : {});
+      if (!hits.length && ts.length > 1) { hits = score(ts, lowerQ, false, pinned); partial = hits.length > 0; }
+    }
+    var shown = hits.slice(0, 20);
+    meta.textContent = !hits.length ? 'No category matches that. Try a broader word, for example “chairs” rather than “dining chairs”.'
+      : partial ? 'No category has all of those words. Closest matches:'
+      : hits.length > shown.length ? 'Best ' + shown.length + ' of ' + hits.length.toLocaleString('en-GB') + ' matches. Add a word to narrow it down.'
+      : hits.length + (hits.length === 1 ? ' match.' : ' matches.');
+    list.innerHTML = shown.map(function (h) {
+      var parts = h.r.path.split(' > ');
+      var html = parts.map(function (p, i) {
+        var e = esc(p);
+        ts.forEach(function (alts) { alts.forEach(function (re) { e = e.replace(new RegExp('(^|[^a-z0-9>])(' + re.alt + ')', 'gi'), '$1<mark>$2</mark>'); }); });
+        return i === parts.length - 1 ? '<b>' + e + '</b>' : e;
+      }).join(' <span class="gpc-sep">&rsaquo;</span> ');
+      return '<li><span class="gpc-id">' + h.r.id + '</span><span class="gpc-path">' + html + '</span><button type="button" class="gpc-copy" data-id="' + h.r.id + '">Copy ID</button></li>';
+    }).join('');
+    if (hits.length && !used) { used = true; track('tool_use', { tool: 'gpc_finder' }); }
+  }
+  q.addEventListener('focus', load);
+  q.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(search, 120); });
+  list.addEventListener('click', function (e) {
+    var b = e.target.closest('.gpc-copy');
+    if (!b) return;
+    var id = b.getAttribute('data-id');
+    var done = function () { b.textContent = 'Copied'; b.classList.add('done'); setTimeout(function () { b.textContent = 'Copy ID'; b.classList.remove('done'); }, 1600); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(id).then(done, done); else done();
+    track('tool_use', { tool: 'gpc_finder_copy' });
+  });
+})();
