@@ -411,3 +411,17 @@ header.has-ph[style]{background:transparent!important}
 .gt-refused .gt-badge{color:#ffd59a;border-color:rgba(255,190,110,.35)}
 .gt-check .gt-badge{color:var(--accent2);border-color:rgba(171,159,255,.35)}
 .x-tool-out a{color:var(--accent2);white-space:nowrap}
+
+/* Glossary */
+.x-az{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:36px;position:sticky;top:70px;z-index:5;background:rgba(8,8,10,.86);backdrop-filter:blur(8px);padding:10px 0}
+.x-az a{min-width:34px;text-align:center;padding:6px 8px;border:1px solid var(--border);border-radius:6px;color:var(--ink);font-size:14px;text-decoration:none}
+.x-az a:hover{border-color:var(--accent2);color:var(--accent2)}
+.x-letter{scroll-margin-top:140px;margin-top:40px}
+.x-terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:14px}
+.x-term{scroll-margin-top:140px;padding:20px 0;border-bottom:1px solid var(--border)}
+.x-term h3{font-size:19px;font-weight:500;margin:0 0 8px;color:var(--ink)}
+.x-term p{margin:0;color:var(--t2);line-height:1.65}
+.x-term-links{margin-top:10px!important;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px}
+.x-term-links a{color:var(--accent2)}
+.x-term:target{background:linear-gradient(90deg,rgba(111,99,255,.12),transparent);}
+@media(max-width:760px){.x-terms{grid-template-columns:1fr}.x-az{top:60px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-bottom:24px}.x-az::-webkit-scrollbar{display:none}.x-az a{flex:0 0 auto}.x-letter,.x-term{scroll-margin-top:130px}}

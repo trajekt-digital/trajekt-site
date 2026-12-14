@@ -148,6 +148,7 @@ NAV = [
         ("Title checker", "/google-shopping-title-checker", "Free Google Shopping title tool"),
         ("GTIN checker", "/gtin-checker", "Validate EAN and UPC barcodes in bulk"),
         ("Error decoder", "/feed-error-decoder", "Paste a feed error, get the fix"),
+        ("Glossary", "/product-feed-glossary", "Feed terms explained A to Z"),
         ("Compare Trajekt", "/vs/feedonomics", "Against Feedonomics, Channable and others"),
     ]),
 ]

@@ -170,6 +170,16 @@ One page per common Merchant Center product issue: what it means, causes, step-b
 - Misrepresentation: https://www.trajekt.co.uk/merchant-center-errors/misrepresentation
 - Not submitted due to product limit: https://www.trajekt.co.uk/merchant-center-errors/product-limit
 
+## Free tools and reference
+
+- GTIN checker: https://www.trajekt.co.uk/gtin-checker
+  Bulk validator for GTIN, EAN and UPC barcodes. Checks length, GS1 check digit, spreadsheet damage (scientific notation, lost leading zeros) and ranges Google does not accept (in-store codes starting 2, restricted 02 and 04, coupon ranges). Runs in the browser; nothing is uploaded.
+- Feed error decoder: https://www.trajekt.co.uk/feed-error-decoder
+  Paste a Google Merchant Center or Meta catalogue issue and get the matching explanation and fix page from the error library.
+- Product feed glossary: https://www.trajekt.co.uk/product-feed-glossary
+  Plain-English definitions of product feed terms (GTIN, item_group_id, custom labels, supplemental feeds, vehicle ads and more), each linked to a detailed page.
+- Google Shopping title checker: https://www.trajekt.co.uk/google-shopping-title-checker
+
 ## Contact and sign-up
 
 - Website: https://www.trajekt.co.uk
