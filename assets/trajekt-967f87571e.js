@@ -162,7 +162,7 @@
     return '<div class="fc-ring" role="img" aria-label="Feed health score ' + score + ' out of 100">' +
       '<svg viewBox="0 0 128 128"><circle class="trk" cx="64" cy="64" r="54" fill="none" stroke-width="10"/>' +
       '<circle class="val" cx="64" cy="64" r="54" fill="none" stroke-width="10" stroke-linecap="round" stroke="' + tone(score) + '" stroke-dasharray="' + c.toFixed(1) + '" stroke-dashoffset="' + c.toFixed(1) + '" data-off="' + off.toFixed(1) + '"/></svg>' +
-      '<div class="num"><b>' + score + '</b><small>out of 100</small></div></div>';
+      '<div class="fc-num"><b>' + score + '</b><small>out of 100</small></div></div>';
   }
   function head(r) {
     var s = r.source, c = r.counts;
@@ -178,7 +178,7 @@
       (notes.length ? '<p class="fc-note">' + esc(notes.join(' ')) + '</p>' : '') + '</div></div>';
   }
   function dims(r) {
-    return '<div class="fc-dims">' + r.dims.map(function (d) {
+    return '<div class="fc-sub">Coverage by area</div><div class="fc-dims">' + r.dims.map(function (d) {
       return '<div class="fc-dim"><div class="t">' + esc(d.label) + '<span>' + d.score + '%</span></div><div class="bar"><i style="width:' + d.score + '%;background:' + tone(d.score) + '"></i></div><div class="d">' + esc(d.detail) + '</div></div>';
     }).join('') + '</div>';
   }
