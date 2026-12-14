@@ -182,8 +182,15 @@
       return '<div class="fc-dim"><div class="t">' + esc(d.label) + '<span>' + d.score + '%</span></div><div class="bar"><i style="width:' + d.score + '%;background:' + tone(d.score) + '"></i></div><div class="d">' + esc(d.detail) + '</div></div>';
     }).join('') + '</div>';
   }
+  // Point an issue at the free tool that helps fix it.
+  function toolFor(title) {
+    if (/google product category/i.test(title)) return ['/google-product-category#finder', 'Find the right category ID'];
+    if (/gtin/i.test(title)) return ['/gtin-checker', 'Check barcodes with the GTIN checker'];
+    if (/title/i.test(title) && !/no title/i.test(title)) return ['/google-shopping-title-checker', 'Grade titles with the title checker'];
+    return null;
+  }
   function issueRow(i, full) {
-    var ex = '';
+    var ex = '', tool = toolFor(i.title || '');
     if (full && i.examples && i.examples.length) {
       ex = '<details class="fc-ex"><summary>Show affected products</summary><ul>' + i.examples.map(function (e) {
         var t = esc(e.title || e.id || 'Untitled product');
@@ -191,6 +198,7 @@
       }).join('') + (i.count > i.examples.length ? '<li>and ' + n(i.count - i.examples.length) + ' more</li>' : '') + '</ul></details>';
     }
     return '<li><div class="fc-issue"><span class="fc-sev ' + i.sev + '">' + i.sev + '</span><div><h4>' + esc(i.title) + '</h4><p>' + esc(i.detail) + '</p>' +
+      (tool ? '<a class="fc-tool" href="' + tool[0] + '">' + tool[1] + '</a>' : '') +
       (full && i.fixable ? '<span class="fc-fix">Fixable in bulk with a Trajekt rule</span>' : '') + ex + '</div>' +
       '<div class="n">' + n(i.count) + '<small>' + i.pct + '% of products</small></div></div></li>';
   }
