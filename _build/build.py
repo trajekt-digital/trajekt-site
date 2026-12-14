@@ -581,6 +581,70 @@ def apply_offer(h, path):
     return h
 
 
+# ══ Pricing page: managed service first, platform plans second ══════════════════
+MANAGED_PRICING_Q = "How much does managed feed management cost?"
+MANAGED_PRICING_A = ("Managed feed management is priced on scope: how many products or vehicles you have, how many channels "
+                     "you run, where your data comes from and how much optimisation you want. We quote a monthly fee after a "
+                     "free feed audit, so the number reflects your real feed rather than a tier you have to fit into. If you "
+                     "would rather run the feeds yourself, the platform plans below start free.")
+MANAGED_ITEMS = [
+    ("user", "A named specialist", "One person who knows your catalogue and channels, not a ticket queue."),
+    ("settings", "Setup and migration", "Store or DMS connected and every channel built or moved across with no gap."),
+    ("eye", "Daily monitoring and fixes", "Disapprovals and data errors caught by the engine and fixed by a person."),
+    ("clipboard", "A weekly report", "What is live, what changed, what we fixed and what we recommend next."),
+]
+
+
+def apply_managed_pricing(h, path):
+    if path != "pricing.html":
+        return h
+    # Hero: lead with the managed service, offer the platform as the alternative.
+    h = h.replace(">Every plan free for 90 days.</h1>", ">Managed or self-serve. Pick how you want your feeds run.</h1>", 1)
+    h = h.replace("No card needed. Then from £19 a month, or stay on the free plan.</p>",
+                  "Have our specialists run your feeds, priced on the scope of your catalogue. Or run them yourself on "
+                  "the platform: every plan free for 90 days, no card needed, then from £19 a month.</p>", 1)
+    items = "".join(f'<div class="mp-item">{chrome.icon(i)}<div><h3>{t}</h3><p>{d}</p></div></div>' for i, t, d in MANAGED_ITEMS)
+    managed = (
+        '<section class="managed-panel" data-block="managed-pricing" id="managed"><div class="container">'
+        '<div class="mp-head"><span class="eyebrow">Managed service</span><h2>We run your feeds. Priced on scope.</h2>'
+        '<p>A specialist team builds, watches and improves your product and vehicle feeds across Google, Meta, Microsoft, '
+        'Awin and AI shopping. The monthly fee depends on your catalogue size, channels, data sources and how much '
+        'optimisation you want, and we quote it after a free audit of your current feed.</p></div>'
+        f'<div class="mp-grid">{items}</div>'
+        f'<div class="mp-cta"><a class="btn btn-primary btn-lg" href="{chrome.AUDIT_URL}?ref=pricing" data-cta="audit">Book a free feed audit</a>'
+        '<a class="btn btn-outline btn-lg" href="/managed-feed-management">How the managed service works</a></div>'
+        '</div></section>\n'
+        '<section class="section" style="padding-bottom:0"><div class="container" style="text-align:center">'
+        '<span class="eyebrow">Self-serve platform</span>'
+        '<h2 style="margin:14px 0 12px">Prefer to run it yourself?</h2>'
+        '<p style="font-size:17px;color:var(--t2);max-width:640px;margin:0 auto">The same engine our specialists use. '
+        'Every plan free for 90 days, no card needed. Then from £19 a month, or stay on the free plan.</p>'
+        '</div></section>\n'
+    )
+    i = h.find('<div class="plans-grid"')
+    s = h.rfind("<section", 0, i) if i > -1 else -1
+    if s > -1:
+        h = h[:s] + managed + h[s:]
+    else:
+        CORR_MISS.append(("pricing.html", "managed pricing section"))
+    # FAQ: visible + schema
+    h = h.replace('<div class="faq-item open"><button class="faq-q">' + PRICING_FAQ_Q,
+                  f'<div class="faq-item open"><button class="faq-q">{MANAGED_PRICING_Q}</button><div class="faq-a">{MANAGED_PRICING_A}</div></div>\n'
+                  '    <div class="faq-item"><button class="faq-q">' + PRICING_FAQ_Q, 1)
+    def schema(m):
+        data = json.loads(m.group(1))
+        if not any(q["name"] == MANAGED_PRICING_Q for q in data["mainEntity"]):
+            data["mainEntity"].insert(0, {"@type": "Question", "name": MANAGED_PRICING_Q,
+                                          "acceptedAnswer": {"@type": "Answer", "text": MANAGED_PRICING_A}})
+        return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "</script>"
+    h = re.sub(r'<script type="application/ld\+json">(\{"@context":"https://schema.org","@type":"FAQPage".*?)</script>', schema, h, count=1, flags=re.S)
+    # Closing banner: both routes.
+    h = h.replace("<h2>Every plan free for 90 days</h2>", "<h2>Want it handled, or want to drive?</h2>", 1)
+    h = h.replace("<p>No card needed. Then from £19 a month, or stay on the free plan. Connect your store and generate your first feed in under 10 minutes.</p>",
+                  "<p>Book a free audit and we will quote the managed service on your real feed. Or start on the platform: every plan free for 90 days, no card needed.</p>", 1)
+    return h
+
+
 GENERATED = set(errors.paths()) | set(glossary.paths())
 
 
@@ -609,6 +673,7 @@ def build_page(path):
     h = faqx.apply(h, path)
     h = corrections.apply(h, path, CORR_MISS)
     h = apply_offer(h, path)
+    h = apply_managed_pricing(h, path)
     h = add_photos(h, path)
     h = set_og_image(h, path)
     h = structured.sync_faq(h)

@@ -87,7 +87,7 @@ def box(links, title="Related reading"):
 
 
 def insert(h, block):
-    for pat in (r'<section class="managed-panel"', r'<section class="x-sec" data-panel', r'<section class="cta-banner"',
+    for pat in (r'<section class="managed-panel" data-panel', r'<section class="x-sec" data-panel', r'<section class="cta-banner"',
                 r'<section[^>]*class="[^"]*cta-banner', r'<section class="x-band"', r"<footer"):
         m = re.search(pat, h)
         if m:

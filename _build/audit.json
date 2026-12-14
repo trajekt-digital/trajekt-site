@@ -9774,23 +9774,25 @@
  {
   "path": "pricing.html",
   "url": "/pricing",
-  "title": "Pricing: Product Feed Management Plans | Trajekt",
-  "tlen": 48,
-  "desc": "Every plan free for 90 days, no card needed. Then from £19 a month with every channel included, or stay on the free plan. No per-channel fees.",
-  "dlen": 142,
+  "title": "Pricing: Managed Feed Management or Self-Serve | Trajekt",
+  "tlen": 56,
+  "desc": "Managed feed management priced on scope after a free audit, or run it yourself: every platform plan free for 90 days, no card. Then from £19 a month.",
+  "dlen": 149,
   "h1": [
-   "Every plan free for 90 days."
+   "Managed or self-serve. Pick how you want your feeds run."
   ],
   "n_h1": 1,
   "h2": [
+   "We run your feeds. Priced on scope.",
+   "Prefer to run it yourself?",
    "Every plan includes",
    "Pricing FAQ",
    "What’s included in each plan",
    "Learn more",
-   "Every plan free for 90 days",
+   "Want it handled, or want to drive?",
    "Related reading"
   ],
-  "words": 1133,
+  "words": 1404,
   "kw": "pricing",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9799,7 +9801,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 6,
-  "density": 0.53,
+  "density": 0.43,
   "schema_types": {
    "WebPage": 1,
    "SoftwareApplication": 1,
@@ -9808,8 +9810,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 11,
-  "faq_schema": 11,
+  "faq_visible": 12,
+  "faq_schema": 12,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,

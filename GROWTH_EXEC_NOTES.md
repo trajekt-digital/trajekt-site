@@ -191,9 +191,10 @@ This is the evidence base that should drive the build. Done before building furt
 
 ## L. SAVED FOR GAV: 90 days free go-live checklist (2026-12-14)
 
-Site (trajekt-site, branch growth-exec) and app (trajekt-deploy, branch free-90-days, worktree ../trajekt-free90) must go live TOGETHER.
-1. Deploy both at once: merge growth-exec into main (trajekt-site) and free-90-days into main (trajekt-deploy).
-2. Run migrations/2026-12-14-free-period-90-days.sql in staging AND prod (or Admin > Settings: tick the free period, 90 days, save).
+Site (trajekt-site, branch growth-exec) and app (trajekt-deploy, branch **free-90-live**, worktree ../trajekt-free90) must go live TOGETHER.
+free-90-live (2026-12-14) = the offer rebuilt on top of the app's current main (security sweeps #2/#3 and the QA fix sprint), conflicts resolved, plus the audit-request endpoint. The old free-90-days branch is superseded; don't merge it.
+1. Deploy both at once: merge growth-exec into main (trajekt-site) and free-90-live into main (trajekt-deploy).
+2. Run migrations/2026-12-16-free-period-90-days.sql in staging AND prod, AFTER 2026-12-15-qa-D-billing.sql. It also redefines the signup trigger so new accounts start on Free (otherwise qa-D's "trial on signup" would read the same setting and give a second free period). The Admin > Settings toggle alone is NOT enough for this reason.
 3. Stripe dashboard: add `customer.subscription.trial_will_end` to the webhook endpoint's events; in Customer portal settings allow updating payment methods (trial users add a card there).
 4. Shopify Partner Dashboard: paste listing pricing from trajekt-deploy docs/shopify-listing-pricing.md (Free / Starter / Growth / Pro, 90-day trial).
 5. Decide USD prices for non-GBP Shopify shops: currently $25 / $65 / $129 (rounded equivalents of 19 / 49 / 99).
