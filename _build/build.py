@@ -15,6 +15,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import chrome  # noqa: E402
 import shell  # noqa: E402
+import images  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 BUILD = ROOT / "_build"
@@ -291,6 +292,9 @@ LEGACY_TRACKER = re.compile(r"<script>\s*/\* CTA click tracking: fires a GA4 eve
 LEGACY_BURGER = re.compile(r"<script>\s*\(function\(\)\{\s*var burger = document.getElementById\('nav-burger'\);.*?</script>", re.S)
 
 
+ICON_TAGS = '<link rel="icon" type="image/svg+xml" href="/images/trajekt-icon.svg">\n<link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96.png">\n<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">\n<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">'
+
+
 def swap_chrome(h):
     nav = chrome.nav_html()
     h, n1 = re.subn(r'<nav class="nav">.*?</nav>\s*<div class="nav-drawer"[^>]*>.*?</div>', lambda m: nav, h, count=1, flags=re.S)
@@ -303,6 +307,8 @@ def swap_chrome(h):
     h = LEGACY_BURGER.sub("", h)
     if JS_PATH not in h:
         h = h.replace("</body>", f'<script src="{JS_PATH}" defer></script>\n</body>', 1)
+    h = h.replace('<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">', ICON_TAGS)
+    h = h.replace('/images/favicon.svg', '/images/trajekt-logo-512.png')  # schema logo
     if 'name="theme-color"' not in h:
         h = h.replace("</head>", '<meta name="theme-color" content="#08080a">\n</head>', 1)
     return h, n1, n2
@@ -312,6 +318,70 @@ def transform_inline_styles(h):
     h = re.sub(r'style="([^"]*)"', lambda m: f'style="{transform_css(m.group(1))}"', h)
     h = re.sub(r"(<style\b[^>]*>)(.*?)(</style>)", lambda m: m.group(1) + transform_css(m.group(2)) + m.group(3), h, flags=re.S)
     return transform_svg_attrs(h)
+
+
+# ══ Photography ═════════════════════════════════════════════════════════════════
+def _add_class(tag, cls):
+    if re.search(r'\bclass="', tag):
+        return re.sub(r'\bclass="', f'class="{cls} ', tag, count=1)
+    return tag[:-1] + f' class="{cls}">'
+
+
+HERO_OPEN = re.compile(r'<(section|header)\b[^>]*>')
+
+
+def add_photos(h, path):
+    if 'class="x-ph"' in h:
+        return h
+    if "images.unsplash.com" not in h.split("</head>")[0]:
+        h = h.replace("</head>", '<link rel="preconnect" href="https://images.unsplash.com" crossorigin>\n</head>', 1)
+    d = h.find('id="nav-drawer"')
+    after_nav = h.find("</div>", d) + 6 if d > -1 else h.find("</nav>")
+    used = []
+    kb = h.find('<div class="kb-layout">')
+    m = HERO_OPEN.search(h, after_nav)
+    if kb > -1 and (not m or m.start() > kb):
+        # help articles: a cinematic band above the article layout
+        pid, layer = images.hero_layer(path)
+        band = (f'<section class="x-kbband has-ph">{layer}<div class="x-wrap"><p class="x-kbband-k">Trajekt help centre</p>'
+                f'<p class="x-kbband-t">Step-by-step help from the people who run feeds every day.</p></div></section>\n')
+        return h[:kb] + band + h[kb:]
+    hero_end = after_nav
+    if m:
+        pid, layer = images.hero_layer(path)
+        used.append(pid)
+        tag = _add_class(m.group(0), "has-ph")
+        h = h[:m.start()] + tag + layer + h[m.end():]
+        close = "</header>" if m.group(1) == "header" else "</section>"
+        hero_end = h.find(close, m.start()) + len(close)
+    # in-page photography
+    if path.startswith("blog/") and path != "blog/index.html":
+        hs = [x.start() for x in re.finditer(r"<h2\b", h)]
+        hs = [i for i in hs if i > hero_end]
+        if hs:
+            at = hs[1] if len(hs) >= 3 else hs[0]
+            pid, fig = images.inline_figure(path, used, "x-photo x-photo-article")
+            h = h[:at] + fig + h[at:]
+        return h
+    if path in ("privacy.html", "terms.html", "404.html"):
+        return h
+    secs = [x.start() for x in re.finditer(r"<section\b", h)]
+    secs = [i for i in secs if i > hero_end]
+    slots = [2] if len(secs) >= 4 else ([1] if len(secs) >= 2 else ([0] if secs else []))
+    if len(secs) >= 8:
+        slots.append(5)
+    for k, si in enumerate(reversed(slots)):  # insert from the bottom so offsets hold
+        pid, fig = images.inline_figure(path, used, "x-photoband", f"band{k}")
+        used.append(pid)
+        h = h[:secs[si]] + f'<div class="x-photoband-wrap">{fig}</div>\n' + h[secs[si]:]
+    return h
+
+
+def expand_photo_tokens(s):
+    def card(m):
+        pid, alt = m.group(1), m.group(2)
+        return f'<span class="x-route-img">{images.card_img(pid, alt)}</span>'
+    return re.sub(r"\{\{CARDIMG:([0-9a-f-]+)\|([^}]*)\}\}", card, s)
 
 
 # ══ Build ═══════════════════════════════════════════════════════════════════════
@@ -326,6 +396,7 @@ def build_page(path):
     bespoke = BUILD / "pages" / path
     src = shell.shell(bespoke.read_text()) if bespoke.exists() else base_file(path)
     src = re.sub(r"\{\{ICON:([a-z]+)\}\}", lambda m: chrome.icon(m.group(1)), src)
+    src = expand_photo_tokens(src)
     h = src
     if not bespoke.exists():
         h = transform_inline_styles(h)
@@ -335,6 +406,7 @@ def build_page(path):
         h = rework_ctas(h, path)
         h = insert_panel(h, path)
     h = apply_seo(h, path)
+    h = add_photos(h, path)
     # audit form endpoint
     h = h.replace('data-endpoint=""', f'data-endpoint="{AUDIT_API}"')
     return h, (n1, n2)

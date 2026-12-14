@@ -25,7 +25,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->"""
 
 ORG = {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "Trajekt", "url": SITE,
-       "logo": f"{SITE}/images/favicon.svg", "email": "hello@trajekt.co.uk", "areaServed": "GB",
+       "logo": f"{SITE}/images/trajekt-logo-512.png", "email": "hello@trajekt.co.uk", "areaServed": "GB",
        "description": "Specialist product feed management for UK automotive, affiliate and ecommerce brands: managed service and feed platform."}
 
 
@@ -67,7 +67,10 @@ def shell(fragment):
 <meta name="description" content="{e(meta["description"])}">
 <meta name="robots" content="{robots}">
 <link rel="canonical" href="{url}">
-<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="icon" type="image/svg+xml" href="/images/trajekt-icon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
 <meta name="google-site-verification" content="mYo0kZVYjmc0syCSaVZJQ_J5CDAWYcdjkKAEsZ6JhR0">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Trajekt">

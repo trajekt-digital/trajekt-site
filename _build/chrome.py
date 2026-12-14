@@ -95,9 +95,10 @@ def icon(name, cls="ico", size=None):
             f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{path}</svg>')
 
 
-LOGO_MARK = ('<span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 22 22" fill="none">'
-             '<line x1="11" y1="18" x2="11" y2="5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>'
-             '<line x1="5" y1="9" x2="17" y2="9" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span>')
+LOGO_MARK = ('<span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none">'
+             '<circle cx="4.5" cy="19.5" r="1.7" fill="#ab9fff" fill-opacity=".45"/>'
+             '<circle cx="9.6" cy="11.4" r="2.3" fill="#ab9fff" fill-opacity=".7"/>'
+             '<circle cx="18" cy="5.8" r="3.3" fill="#6f63ff"/></svg></span>')
 
 # ── Navigation (mega menu) ─────────────────────────────────────────────────────
 NAV = [

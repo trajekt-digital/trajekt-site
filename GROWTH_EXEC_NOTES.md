@@ -174,3 +174,10 @@ This is the evidence base that should drive the build. Done before building furt
 5. **Pricing decision**: managed pricing is "priced on scope" everywhere (no numbers). Self-serve prices unchanged.
 6. After deploy: resubmit sitemap in Search Console; request indexing for /, /for-automotive, /awin-product-feed,
    /meta-vehicle-ads-feed, /managed-feed-management, /feed-audit.
+
+## K. Photography, logo and favicon (2026-12-14, evening)
+- Every page now carries real photography (Direction A, concept A hero treatment): a full-bleed hero photo with a dark veil on all 191 pages, plus an in-page photo band (or an in-article figure on blog posts). Help articles get a photo band above the article.
+- Library: 177 curated free-licence Unsplash photos in `_build/images.json` (theme + alt + measured brightness). `_build/images.py` picks by page topic (automotive, leisure, retail, people, tech), least-used first, so 164 different photos are spread across the site, max 3 uses each, no neighbouring pages repeat. Hand-picked heroes for the five hub pages. Hotlinked from Unsplash's CDN (auto-format AVIF/WebP, responsive srcset); every URL verified 200.
+- Logo: the stroked "T" tile is replaced by three ascending data points (Gav picked "dots"). Favicon set: /images/trajekt-icon.svg + favicon-32/96 PNG + apple-touch-icon + 512px schema logo. Old /images/favicon.svg overwritten with the new mark.
+- Header CTA is "Start for free" (app). Audit stays in the mobile drawer and Services menu.
+- Open item: the 15 per-page og-*.png share images still carry the old look.
