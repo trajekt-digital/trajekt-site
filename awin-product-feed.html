@@ -107,7 +107,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
  <tr><td><code>rrp_price</code>, <code>product_price_old</code></td><td><span class="x-tag">Recommended</span></td><td>The regular or previous price, so publishers can show the saving.</td></tr>
  <tr><td><code>in_stock</code>, <code>stock_quantity</code></td><td><span class="x-tag">Recommended</span></td><td>1 or 0, plus quantity where you have it. Stops publishers promoting what you cannot sell.</td></tr>
  <tr><td><code>delivery_cost</code></td><td><span class="x-tag">Recommended</span></td><td>Delivery price, used by comparison and cashback sites.</td></tr>
- <tr><td><code>parent_product_id</code></td><td><span class="x-tag">Optional</span></td><td>Groups variants such as sizes and colours under one product.</td></tr>
+ <tr><td><code>parent_product_id</code></td><td><span class="x-tag">Optional</span></td><td>Product ID of other products in a bundle. Not a variant group: send sizes and colours as separate rows.</td></tr>
  <tr><td><code>custom1</code> to <code>custom9</code></td><td><span class="x-tag">Optional</span></td><td>Anything publishers need that has no standard column.</td></tr>
  </tbody>
  </table></div>
@@ -152,7 +152,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
  <div class="x-card"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13 7 4 4"/></svg><h3>Titles publishers can use</h3><p>Brand, product type and the deciding attribute. Avoid internal codes and shouting capitals.</p></div>
  <div class="x-card"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg><h3>Map every category</h3><p>Unmapped categories hide products from publishers who browse by category, and push Feed Health to amber.</p></div>
  <div class="x-card"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg><h3>Stock that is true</h3><p>Send <code>in_stock</code> and remove or flag unavailable products so publishers stop sending traffic you cannot convert.</p></div>
- <div class="x-card"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h14M5 15h14M10 3 8 21M16 3l-2 18"/></svg><h3>Identifiers and variants</h3><p>EAN or GTIN for comparison matching, <code>parent_product_id</code> for variants, and a <code>currency</code> column for every market.</p></div>
+ <div class="x-card"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h14M5 15h14M10 3 8 21M16 3l-2 18"/></svg><h3>Identifiers and variants</h3><p>EAN or GTIN for comparison matching, one row per size and colour with the size and colour columns filled, and a <code>currency</code> column for every market.</p></div>
  </div>
  </div>
 </section>

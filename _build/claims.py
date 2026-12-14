@@ -1,0 +1,909 @@
+"""Unsourced or out-of-date claims on product and landing pages (Dec 2026 claims review).
+
+Same shape as FIX in corrections.py: each entry is (old, new) on the built HTML of that page,
+applied in order. Every number kept or added comes from a primary source or from the researched
+rewrites in _build/blog/*.json (source noted in the comment above each group). Where no source
+exists, the claim is replaced with a qualitative statement or a Trajekt spec stated on /pricing.
+"""
+
+CLAIMS = {
+    # ------------------------------------------------------------------------------------------
+    # Microsoft Shopping. Sources: StatCounter UK search share Nov 2026 (all devices 7.01%,
+    # desktop 20.83%); Microsoft Learn: minimum bid (GBP 0.01 shopping tab), 30-day offer expiry,
+    # Google import, Performance Max in all markets. See _build/blog/microsoft-shopping-overlooked.json.
+    # Removed: 56M UK users, 40% over GBP 75K, 15% / 15-30% lower CPCs (no primary source).
+    # ------------------------------------------------------------------------------------------
+    "microsoft-shopping-feed.html": [
+        ("Microsoft Shopping reaches a distinctly different, higher-value demographic than Google.",
+         "Bing handled 20.83% of UK desktop searches in November 2026, according to StatCounter, and approved products can appear free in the Bing shopping tab."),
+        ("</svg> 56M UK monthly Bing users</span>",
+         "</svg> 20.83% of UK desktop search</span>"),
+        ("</svg> Lower CPCs than Google Shopping</span>",
+         "</svg> UK minimum Shopping bid of £0.01</span>"),
+        ('<span class="hi">56M</span></div><div class="stat-lbl">monthly UK users across Bing and Microsoft properties</div>',
+         '<span class="hi">7.01%</span></div><div class="stat-lbl">Bing share of UK search across all devices, November 2026 (StatCounter)</div>'),
+        ('<span class="hi">40%</span></div><div class="stat-lbl">of Bing UK audience has household income over £75K</div>',
+         '<span class="hi">20.83%</span></div><div class="stat-lbl">Bing share of UK desktop search, November 2026 (StatCounter)</div>'),
+        ('<span class="hi">15%</span></div><div class="stat-lbl">typical CPC reduction on Microsoft vs Google Shopping</div>',
+         '<span class="hi">30 days</span></div><div class="stat-lbl">before Microsoft expires an offer that is not refreshed</div>'),
+        ("The key difference is the audience, Microsoft reaches users who don't use Google, often with higher household income.",
+         "The key difference is reach: Bing took 20.83% of UK desktop searches in November 2026, according to StatCounter, and Google Shopping ads do not appear there."),
+        ("Microsoft UK audience skews toward professionals aged 35+ with higher household income. About 40% earn over £75K annually. CPCs are typically 15-30% lower than Google Shopping.",
+         "Bing's UK audience leans towards desktop: StatCounter puts Bing at 7.01% of UK searches across all devices in November 2026, but 20.83% on desktop. Click prices are set by auction and depend on your category and competitors, and there is no published UK benchmark comparing them with Google, so judge them on your own data."),
+        ("Yes, especially for higher-value products. The lower CPC and higher-income audience often delivers better ROI than Google for certain product categories. Free listings provide additional value with no extra cost.",
+         "For most UK retailers already running Google Shopping well, yes. The extra cost is low: free listings in the Bing shopping tab, a UK minimum bid of £0.01 and an import that reuses your Google data. The limit is scale, since Bing holds about 7% of UK search across devices, so treat it as an addition to Google rather than a replacement."),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Microsoft vehicle ads. Sources: Microsoft Learn "Use automotive ads to showcase your models
+    # and inventory" (hlp_ba_conc_feeds_autos: Search campaign + placeholder RSA, not available in
+    # Shopping campaigns, available globally in English, serves in Search and Audience placements,
+    # no keywords required, feed reusable for dynamic remarketing) and "Automotive listing inventory
+    # ads' dynamic data feeds" (hlp_ba_conc_feedsattributes_autos: CSV/TSV/XLSX/ZIP, required
+    # attributes, image rules 640x360 to 1920x1080), both read 14 Dec 2026; StatCounter UK desktop
+    # share Nov 2026. Removed: 40% over GBP 75K, 15-30% lower CPCs, GBP CPC ranges, free organic
+    # vehicle listings, Merchant Center / Google import / Shopping campaign setup (contradicted by
+    # Microsoft's own pages), MSN Autos / Cars.com audiences (unsourced).
+    # ------------------------------------------------------------------------------------------
+    "microsoft-vehicle-ads.html": [
+        ("with <em>lower CPCs than Google</em>", "with <em>the stock feed you already have</em>"),
+        ("Microsoft Automotive Ads on Bing give UK dealers a cost-effective alternative to Google Vehicle Ads, reaching a demographic of higher-income, professional buyers at typically lower CPCs.",
+         "Microsoft Automotive Ads put UK dealers' stock in front of Bing searchers, who made 20.83% of UK desktop searches in November 2026 according to StatCounter."),
+        ("</svg> 40% higher-income Bing audience</span>", "</svg> 20.83% of UK desktop search</span>"),
+        ("</svg> Lower CPCs than Google</span>", "</svg> Search and Audience placements</span>"),
+        ("</svg> Google format import compatible</span>", "</svg> Microsoft automotive feed format</span>"),
+        ('<span class="hi">40%</span></div><div class="stat-lbl">of Bing UK audience has household income over £75K</div>',
+         '<span class="hi">20.83%</span></div><div class="stat-lbl">Bing share of UK desktop search, November 2026 (StatCounter)</div>'),
+        ('<span class="hi">15-30%</span></div><div class="stat-lbl">lower CPCs on Bing vs Google for automotive searches</div>',
+         '<span class="hi">0</span></div><div class="stat-lbl">keywords to manage: Microsoft builds automotive ads from your feed</div>'),
+        ('<span class="hi">Free</span></div><div class="stat-lbl">organic vehicle listings available in Microsoft Shopping without ad spend</div>',
+         '<span class="hi">2</span></div><div class="stat-lbl">placements, Search and Audience, served from one automotive feed</div>'),
+        ("<h3>Google format compatible</h3><p>Microsoft Advertising can import Google-compatible vehicle feeds. Trajekt's Google Vehicle Ads XML often works directly for Microsoft's automotive campaigns.</p>",
+         "<h3>Microsoft's own feed format</h3><p>Microsoft's automotive ads use a dynamic data feed in CSV, TSV, XLSX or ZIP format, not Google's vehicle XML. Trajekt builds it from the same stock data as your Google feed.</p>"),
+        ("<h3>Lower CPCs</h3><p>Bing automotive CPCs are typically 15-30% lower than Google for equivalent positions, delivering comparable quality clicks at lower cost.</p>",
+         "<h3>No keywords to manage</h3><p>Microsoft generates automotive ads from the attributes in your feed, such as make, model, price and images, so there are no keyword lists to build or maintain.</p>"),
+        ("<h3>Premium demographic</h3><p>Microsoft's UK audience skews toward professionals and business users aged 35+ with higher household income, valuable for premium and prestige vehicle dealers.</p>",
+         "<h3>Desktop reach</h3><p>Bing's share of UK search is far higher on desktop than across all devices: 20.83% against 7.01% in November 2026, according to StatCounter.</p>"),
+        ("<h3>Free listings</h3><p>Like Google's free Shopping listings, Microsoft offers organic vehicle listings in Bing search without ad spend, a free additional traffic source from your feed.</p>",
+         "<h3>Dynamic remarketing</h3><p>Microsoft lets you reuse the same automotive feed in an Audience campaign for dynamic remarketing, so people who viewed your stock can see it again.</p>"),
+        ("Microsoft Automotive Ads target users based on vehicle research behaviour on Bing and MSN properties, similar to Google Vehicle Ads intent signals.",
+         "Microsoft matches automotive ads to vehicle searches using your feed data and serves them in both Search and Audience placements."),
+        ("They use a vehicle-specific feed format and appear in Bing Shopping results for automotive queries.",
+         "They are built from a dynamic data feed attached to a Search campaign, not a Shopping campaign, and Microsoft documents them as available globally in English."),
+        ("Very similar. Microsoft Automotive Ads use a product feed format that closely mirrors Google Shopping feed format. Microsoft Advertising's direct import tool can often import your Google Merchant Center data directly, including vehicle feeds. Trajekt generates a single feed format compatible with both platforms.",
+         "No. Microsoft's automotive ads use their own dynamic data feed: a spreadsheet file (CSV, TSV, XLSX or ZIP) with attributes such as Vehicle ID, Make, Model, Title, Price, Image URLs and Final URL. They are not created through Merchant Center. Trajekt builds this file from the same stock data as your Google vehicle feed."),
+        ("Microsoft's UK Bing audience demographic is particularly attractive for automotive: higher household income (40%+ earn over £75K), professional employment, and age 35+ skew. CPCs are typically 15-30% lower than Google for equivalent automotive searches. Additionally, Microsoft offers free organic vehicle listings, a cost-free traffic source from your vehicle feed.",
+         "Bing handled 20.83% of UK desktop searches in November 2026, according to StatCounter, and Google Vehicle Ads do not reach those searchers. Microsoft builds the ads from your feed with no keywords to manage and serves them in Search and Audience placements. Click prices are auctioned and vary by market, so judge Microsoft on your own cost per enquiry."),
+        ("Register at ads.microsoft.com. Set up Microsoft Merchant Center (Tools > Merchant Center). Upload your vehicle feed (import from Google or submit fresh). Create a Shopping campaign in Microsoft Advertising and enable Automotive Ad Extensions. Configure targeting by location (radius around dealership).",
+         "In Microsoft Advertising, create a Search campaign with a Drive conversions or Generate leads goal and a placeholder Responsive Search ad. Then upload your automotive feed under Tools, Business data, Dynamic data feeds (Autos, Listing inventory), referencing that campaign, and add a schedule with your feed URL so it refreshes automatically. Set location targeting around your dealership."),
+        ("Microsoft Advertising's Google Import tool can import your Google Merchant Center vehicle feed directly. This is the quickest way to get started, if you're already running Google Vehicle Ads via Trajekt, import the same feed URL into Microsoft and you're live. Some Microsoft-specific configuration may still be needed.",
+         "Not as it stands. Microsoft says automotive ads are not available in Shopping campaigns, and they need Microsoft's own dynamic data feed rather than a Merchant Center import. If Trajekt already runs your Google vehicle feed, it can produce the Microsoft file from the same stock source."),
+        ("Microsoft Automotive Audiences are remarketing lists built from users who have visited vehicle-related pages on MSN Autos, Cars.com partner sites, and other automotive content on Microsoft's network. These audiences can be used to retarget automotive researchers with your vehicle inventory ads.",
+         "Microsoft lets you reuse your automotive ads feed for dynamic remarketing: set up an Audience campaign and associate the same feed, so people who have already viewed your vehicles can be shown them again."),
+        ("Yes, especially for dealers in competitive markets where Google Vehicle Ads CPCs are high. The incremental traffic from Microsoft at lower CPCs adds volume without significant additional cost. The premium demographic also tends to result in higher quality enquiries for premium and luxury vehicles.",
+         "For most dealers already running Google Vehicle Ads it is worth testing. Bing took 20.83% of UK desktop searches in November 2026 (StatCounter), and the feed can come from the same stock source. There is no published UK benchmark for automotive click prices on Bing against Google, so measure cost per enquiry on your own account."),
+        ("Yes. Microsoft offers free organic vehicle listings in Bing Shopping similar to Google's free product listings. These appear without any ad spend when you have a valid vehicle feed in Microsoft Merchant Center. This makes Microsoft a cost-free additional traffic source on top of paid campaigns.",
+         "Microsoft's help does not document free listings for vehicles. Automotive ads are paid ads built from a dynamic data feed attached to a Search campaign, and Microsoft says they are not available in Shopping campaigns, which is where its free product listings come from."),
+        ("Microsoft vehicle ads image requirements are similar to Google: clear vehicle images, minimum 200x200px (though larger is better), no promotional text overlays, showing the actual vehicle being advertised. Multiple images are supported and recommended.",
+         "Microsoft asks for image URLs that do not redirect, in formats such as JPEG, PNG or GIF, and recommends a resolution of at least 640 x 360 and at most 1920 x 1080 pixels at 4:3, 1.5:1 or 16:9. Put exterior shots first, then the interior, and avoid people, borders, watermarks and promotional text. Several images can be listed, and placeholder images are disapproved."),
+        ("Automotive CPCs vary significantly by vehicle type and market competition. As a general guideline: Google Vehicle Ads £1.00-£3.00+ per click for cars; Microsoft Vehicle Ads typically £0.70-£2.00 for equivalent searches. The difference is smaller for niche categories (caravans, motorhomes) where overall search volumes are lower.",
+         "Neither Google nor Microsoft publishes UK automotive click prices, and auction prices depend on vehicle type, location and competition. Microsoft lists lower cost per click among the benefits of automotive ads but gives no figure or comparison with Google. Compare cost per enquiry on your own accounts rather than relying on a quoted range."),
+        ("correct field mapping for Microsoft Merchant Center vehicle categories.",
+         "and the attributes Microsoft's automotive feed expects."),
+        ("Microsoft uses its own XML schema for Automotive Ads",
+         "Microsoft uses its own dynamic data feed (CSV, TSV, XLSX or ZIP) for automotive ads"),
+        ("Trajekt generates your Microsoft vehicle feed from the same source as your Google Vehicle Ads, lower CPCs, higher-income demographic, free organic listings included.",
+         "Trajekt generates your Microsoft vehicle feed from the same source as your Google Vehicle Ads, so one stock connection keeps both channels current."),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # ChatGPT product feed. Sources: OpenAI product feed schema
+    # https://developers.openai.com/commerce/specs/file-upload/products (read 14 Dec 2026: required
+    # fields item_id, title, description, url, brand, seller_name, image_url, availability, price,
+    # target_countries, store_country; seller_url, return_policy, is_eligible_search optional;
+    # availability values incl. pre_order and unknown; standard uploads target US; no file-size,
+    # shard or refresh-interval figure published); Ofcom Online Nation 2026 (18.9m UK adults visited
+    # ChatGPT, Aug 2026) and ONS retail sales Oct 2026 (29.2% online), both cited in
+    # _build/blog/why-chatgpt-product-feed-matters.json; OpenAI ads facts from
+    # _build/blog/openai-ads-explained.json. Trajekt schedules match /pricing (Starter daily,
+    # Growth and above twice daily, SFTP on Growth and above).
+    # ------------------------------------------------------------------------------------------
+    "chatgpt-product-feed.html": [
+        ("ChatGPT processes over 50 million shopping queries every day. Trajekt converts your catalogue to OpenAI's JSONL spec and delivers it via SFTP on schedule, no manual work, no errors, no disapprovals.",
+         "Ofcom says 18.9 million UK adults visited ChatGPT in August 2026. Trajekt converts your catalogue to OpenAI's product feed format, checks the required fields and delivers the file on schedule."),
+        ("<span>SFTP delivery included</span>", "<span>SFTP delivery on Growth and above</span>"),
+        ('[<span class="fp-str">"GB"</span>],\n <span class="fp-key">"group_id"</span>',
+         '[<span class="fp-str">"GB"</span>],\n <span class="fp-key">"store_country"</span>: <span class="fp-str">"GB"</span>,\n <span class="fp-key">"seller_name"</span>: <span class="fp-str">"My Store"</span>,\n <span class="fp-key">"group_id"</span>'),
+        (">Trajekt generates this JSONL automatically from your Shopify store</p>",
+         ">Illustrative record showing field shapes. OpenAI's standard upload currently targets the US, so confirm UK support with OpenAI before relying on GB values.</p>"),
+        ('<span class="grad">50M</span></div>\n <div class="stat-lbl">shopping queries processed by ChatGPT every single day</div>',
+         '<span class="grad">18.9M</span></div>\n <div class="stat-lbl">UK adults visited ChatGPT in August 2026 (Ofcom)</div>'),
+        ('<span class="grad">£286B</span></div>\n <div class="stat-lbl">UK ecommerce market in 2026, the 3rd largest in the world</div>',
+         '<span class="grad">29.2%</span></div>\n <div class="stat-lbl">of Great Britain retail sales were made online in October 2026 (ONS)</div>'),
+        ('<span class="grad">500K</span></div>\n <div class="stat-lbl">products per shard file, OpenAI\'s maximum catalogue limit</div>',
+         '<span class="grad">11</span></div>\n <div class="stat-lbl">fields OpenAI\'s product feed schema marks as required, all checked by Trajekt</div>'),
+        ('<span class="grad">15min</span></div>\n <div class="stat-lbl">minimum feed refresh interval, keep stock and prices live</div>',
+         '<span class="grad">2&#215;</span></div>\n <div class="stat-lbl">daily auto-refresh on Growth and above, daily on Starter</div>'),
+        ("Hundreds of millions of people use ChatGPT every week, and more of them are asking it what to buy instead of searching Google. When they do, ChatGPT answers with real products pulled from merchant feeds.",
+         "OpenAI says hundreds of millions of people use ChatGPT to find, understand and compare products. When they ask what to buy, ChatGPT answers with real products, drawn from merchant feeds and the public web."),
+        ("on your chosen schedule, every 30 minutes, twice daily, or daily.",
+         "on your chosen schedule: daily on Starter, or twice daily on Growth and above."),
+        ("Based on the official OpenAI Commerce spec (version 2026-01-30).",
+         "Checked against OpenAI's product feed schema on 14 December 2026."),
+        ('<td><span class="req">Required</span></td><td>in_stock / out_of_stock / preorder / backorder</td>',
+         '<td><span class="req">Required</span></td><td>in_stock / out_of_stock / pre_order / backorder / unknown</td>'),
+        ('<td><span class="req">Required</span></td><td>Merchant storefront URL.</td>',
+         '<td><span class="opt">Optional</span></td><td>Merchant storefront URL.</td>'),
+        ('<td><span class="req">Required</span></td><td>URL of merchant\'s returns policy page.</td>',
+         '<td><span class="opt">Optional</span></td><td>URL of merchant\'s returns policy page.</td>'),
+        ('<td>Array of ISO 3166-1 alpha-2 country codes.</td>',
+         '<td>Array of ISO 3166-1 alpha-2 country codes. Standard uploads currently use US.</td>'),
+        ('<td>Country where the merchant operates from.</td>',
+         '<td>Country of the seller\'s store. Standard uploads currently use US.</td>'),
+        ('<td><span class="req">Required</span></td><td>Boolean. Controls product discoverability in ChatGPT.</td>',
+         '<td><span class="opt">Optional</span></td><td>Boolean. Defaults to true; false hides the item from search.</td>'),
+        ('<td><span class="req">Required</span></td><td>Boolean. Enables Instant Checkout if configured.</td>',
+         '<td><span class="rec">Conditional</span></td><td>Boolean. Only needed to opt into checkout where enabled.</td>'),
+        ('<td><span class="rec">Recommended</span></td><td>Groups variants under the same parent product.</td>',
+         '<td><span class="rec">For variants</span></td><td>Groups variants under the same parent product.</td>'),
+        ('<td><span class="rec">Recommended</span></td><td>JSON object of variant dimensions that actually vary.</td>',
+         '<td><span class="rec">For variants</span></td><td>JSON object of variant dimensions that actually vary.</td>'),
+        ('<td><span class="rec">Recommended</span></td><td>Boolean. True when product has multiple variants.</td>',
+         '<td><span class="rec">For variants</span></td><td>Boolean. True when product has multiple variants.</td>'),
+        ('<td><span class="rec">Recommended</span></td><td>Brand or manufacturer name.</td>',
+         '<td><span class="req">Required</span></td><td>Brand or manufacturer name.</td>'),
+        ('<td><span class="rec">Recommended</span></td><td>Global Trade Item Number (barcode/EAN).</td>',
+         '<td><span class="opt">Optional</span></td><td>Global Trade Item Number (barcode/EAN).</td>'),
+        ('Based on OpenAI Product Feed Specification v2026-01-30. <a href="https://developers.openai.com/commerce/product-feeds/spec"',
+         'Checked against OpenAI\'s product feed schema on 14 December 2026. <a href="https://developers.openai.com/commerce/specs/file-upload/products"'),
+        ("OpenAI's preferred format is Parquet with zstd compression for large catalogues. For most merchants under 50,000 products, compressed JSONL (.jsonl.gz) is the recommended choice, it handles nested variant data cleanly without the escaping headaches that CSV creates. CSV (.csv.gz) also works. All formats must use UTF-8 encoding. Trajekt outputs JSONL by default.",
+         "OpenAI's product feed schema accepts JSONL and delimited files such as CSV or TSV, with one row per item or variant. JSONL handles nested variant data cleanly, while JSON objects inside CSV or TSV cells have to be serialised as JSON. Trajekt outputs JSONL by default."),
+        ("is delivered via SFTP push rather than uploaded to a merchant centre,",
+         "is delivered to OpenAI by upload, hosted URL or SFTP rather than through Google Merchant Center,"),
+        ("Required fields include: item_id, title, description (plain text only), url, image_url, price (with currency code), availability, seller_name, seller_url, return_policy, target_countries, store_country, is_eligible_search, and is_eligible_checkout. Missing any of these will cause the product to be rejected.",
+         "OpenAI's schema marks 11 fields as required: item_id, title, description (plain text only), url, brand, seller_name, image_url, price (with currency code), availability, target_countries and store_country. Variants also need group_id, variant_dict and listing_has_variations. seller_url and return_policy are optional but worth sending."),
+        ("OpenAI accepts updates as frequently as every 15 minutes. Full feed submissions are currently required, there is no support for incremental updates, so the entire catalogue must be resubmitted each time. For most retailers, twice daily is sufficient to keep pricing and availability current. Fashion retailers and those with frequent stock changes should update more often. Trajekt supports any schedule from every 30 minutes to once daily.",
+         "OpenAI does not publish a minimum refresh interval. It asks you to update the feed when data changes, for example when a sale starts or ends, and each delivery is a full snapshot of the catalogue. For most retailers, twice daily keeps pricing and availability current. Trajekt refreshes feeds daily on Starter and twice daily on Growth, Pro and Agency, and on the Free plan you run feeds manually."),
+        ("Organic product discovery in ChatGPT is currently free, products appearing in ChatGPT's shopping results incur no fees. OpenAI's Instant Checkout feature (where users purchase directly inside ChatGPT) may involve a small transaction fee when it becomes widely available, but the current organic programme is free. Trajekt's ChatGPT feed conversion is included in all plans including the free tier.",
+         "OpenAI's merchant page says there are no fees on purchases that start in ChatGPT, and none on purchases made on your own site. OpenAI is moving away from a standalone Instant Checkout, so purchases complete on your own site. ChatGPT ads are a separate, paid option. Trajekt's ChatGPT feed conversion is included in all plans, including the free plan."),
+        ("Organic product discovery in ChatGPT is currently free, there are no fees for products appearing in ChatGPT's shopping results. OpenAI has indicated that Instant Checkout (where users can buy directly inside ChatGPT) may involve a small transaction fee, but organic product recommendations are free. Trajekt's ChatGPT feed conversion is included in all plans.",
+         "OpenAI's merchant page says there are no fees on purchases that start in ChatGPT, and none on purchases made on your own site. OpenAI is moving away from a standalone Instant Checkout, so purchases complete on your own site. ChatGPT ads are a separate, paid option. Trajekt's ChatGPT feed conversion is included in all plans."),
+        ("Organic product discovery in ChatGPT is currently free, there are no fees for products appearing in ChatGPT&#x27;s shopping results. OpenAI has indicated that Instant Checkout (where users can buy directly inside ChatGPT) may involve a small transaction fee, but organic product recommendations are free. Trajekt&#x27;s ChatGPT feed conversion is included in all plans.",
+         "OpenAI&#x27;s merchant page says there are no fees on purchases that start in ChatGPT, and none on purchases made on your own site. OpenAI is moving away from a standalone Instant Checkout, so purchases complete on your own site. ChatGPT ads are a separate, paid option. Trajekt&#x27;s ChatGPT feed conversion is included in all plans."),
+        ("OpenAI supports up to 500,000 products per shard file, with each file targeting under 500MB. If your catalogue exceeds this, split it into multiple consistently-named shard files. There is no stated upper limit on total catalogue size. Trajekt handles large catalogues and automatic sharding, the shard filenames stay consistent across updates so OpenAI's ingestion pipeline treats each as a stable source.",
+         "OpenAI's product feed schema does not publish a per-file product or file-size limit, so check with OpenAI during onboarding if your catalogue is very large. On Trajekt, the number of products depends on your plan, from 50 on Free to unlimited on Agency, and filenames stay consistent across deliveries so each upload replaces the last cleanly."),
+        ("OpenAI supports up to 500,000 products per shard file, with file sizes targeting under 500MB per shard. If your catalogue is larger, you split it into multiple consistent shard files. There is no stated upper limit on total catalogue size. Trajekt handles sharding automatically for large catalogues.",
+         "OpenAI's product feed schema does not publish a per-file product or file-size limit, so check with OpenAI during onboarding if your catalogue is very large. On Trajekt, the number of products depends on your plan, from 50 on Free to unlimited on Agency."),
+        ("ChatGPT Shopping launched with US merchants first in late 2026, with OpenAI confirming international expansion throughout 2026. UK merchants should register at chatgpt.com/merchants now to join the waitlist and secure early access as the programme expands internationally. Preparing your feed now means you can launch the moment UK access opens, Trajekt can generate your compliant JSONL feed immediately, ready to push when your SFTP credentials arrive.",
+         "OpenAI's merchant page says shopping is live for ChatGPT users in the US and will expand to more regions over time, with no UK date given, and its feed schema says the standard upload targets the US. ChatGPT can still read UK product pages through its search crawler, and UK businesses can buy ChatGPT ads self-serve. Trajekt can generate your feed now, so it is ready when OpenAI confirms UK feed support."),
+        ("Shopify merchants have a streamlined path as Shopify is a pre-qualified platform within OpenAI's merchant programme.",
+         "OpenAI's Help Center says Shopify merchants are integrated through Shopify Catalog, so a direct feed is optional and mainly adds control over your data."),
+        ("Shopify merchants have a streamlined path as Shopify is a pre-qualified platform with OpenAI's infrastructure.",
+         "OpenAI's Help Center says Shopify merchants are integrated through Shopify Catalog, so a direct feed is optional and mainly adds control over your data."),
+        ("Shopify merchants have a streamlined path as Shopify is a pre-qualified platform with OpenAI&#x27;s infrastructure.",
+         "OpenAI&#x27;s Help Center says Shopify merchants are integrated through Shopify Catalog, so a direct feed is optional and mainly adds control over your data."),
+        (" No Shopify app needed, just your API credentials.", " Connecting takes one click with Connect with Shopify."),
+        # OpenAI Ads panel: placement, UK status and ranking claims corrected to OpenAI's own pages.
+        ('color:#a79dff">BREAKING</span>', 'color:#a79dff">LIVE IN THE UK</span>'),
+        ("In 2026 OpenAI began testing sponsored product placements within ChatGPT Shopping results, a direct signal that ChatGPT will become a paid advertising channel alongside its organic product discovery layer. For UK ecommerce merchants and agencies, this is as significant as Google launching Shopping ads in 2012. The merchants who are already indexed, with complete feeds and optimised product data, will be first-mover advantages when the ads platform scales.",
+         "OpenAI began testing ads in ChatGPT in the US on 9 February 2026, and its own update of 11 August 2026 records the launch in the UK. Ads sit below ChatGPT's answer, labelled as sponsored and kept separate from it, and Ads Manager has a product feed campaign type that builds ads from your catalogue. For UK merchants, a clean product feed now matters for paid placements as well as organic discovery."),
+        ("What we know (as of mid-2026)", "What OpenAI has published (December 2026)"),
+        ("</span> OpenAI is testing sponsored product placements in ChatGPT</div>", "</span> ChatGPT ads are live in the UK, bought self-serve in Ads Manager</div>"),
+        ("</span> Ads appear within conversational shopping responses</div>", "</span> Ads appear below the answer, labelled and separate from it</div>"),
+        ("</span> Product data comes from the same merchant feed</div>", "</span> Product feed campaigns build ads from your catalogue</div>"),
+        ("</span> Feed quality is central to both organic and paid placement</div>", "</span> Ads show only to logged-in adults on the Free and Go plans</div>"),
+        ("</span> UK rollout is expanding, early access for registered merchants</div>", "</span> Organic feed uploads still target the US by default</div>"),
+        ("</span> Your JSONL feed is the product data source for OpenAI Ads</div>", "</span> Ads Manager feeds follow OpenAI's product feed schema</div>"),
+        ("</span> Feed quality affects both organic ranking and ad quality scores</div>", "</span> Organic results are ranked on availability, price, quality and seller type</div>"),
+        ("</span> Factual, specific descriptions improve placement in both surfaces</div>", "</span> Accurate prices and stock matter on both surfaces</div>"),
+        ("</span> Merchants already in the index will get early ads access</div>", "</span> Ad landing pages must not block OAI-AdsBot or OAI-SearchBot</div>"),
+        ("How OpenAI Ads are expected to work</h3>", "How ChatGPT ads work</h3>"),
+        ("Based on what OpenAI has disclosed and what we know from their merchant documentation, sponsored placements in ChatGPT work differently from Google Shopping ads in a few important ways.",
+         "Based on OpenAI's Help Center, developer documentation and ad policies, ChatGPT ads differ from Google Shopping ads in a few important ways."),
+        ("""<strong>Context-native placement.</strong> Rather than a dedicated "Shopping" tab, OpenAI Ads appear inline within ChatGPT's conversational responses. When a user asks "what's the best waterproof jacket under £150 for hiking?", ChatGPT generates a response that may include both organically-selected products and sponsored placements, but the sponsored items must still be relevant to the query. Irrelevant sponsored products are filtered out by the LLM layer, which means bid alone doesn't win placement. Feed quality and relevance matter.""",
+         """<strong>Below the answer, not inside it.</strong> OpenAI shows ads below ChatGPT's response, visually separated and labelled as sponsored. Products recommended inside the answer are organic: OpenAI's shopping help page states that product results are not ads. Ads are matched to the conversation, and when several advertisers match, the most relevant is shown first."""),
+        ("""<strong>Feed-driven, not keyword-driven.</strong> OpenAI Ads are not keyword campaigns in the Google Ads sense. You don't bid on individual keywords, the system uses your product feed data to determine which queries your products are eligible to appear for, then applies bid logic within those eligible placements. This is closer to Google Shopping's structure than Google Search: your product data determines eligibility, your bid determines priority within eligible placements.""",
+         """<strong>Context, not keywords.</strong> ChatGPT ads are not keyword campaigns in the Google Ads sense. PPC Land reports that ad groups use context hints in place of keyword lists, and Ads Manager offers CPM, CPC and conversion-optimised bidding. A product feed campaign builds its ads from your catalogue, so the feed decides what can be shown."""),
+        ("""<strong>Description quality as a ranking signal.</strong> OpenAI's product selection model evaluates description quality as a primary relevance signal. For organic results, this means better descriptions to more placements. For sponsored results, the model will likely use a quality score analogous to Google's Ad Rank, a combination of bid and relevance. A poor description at a high bid may lose to a well-written description at a lower bid. This is the single most important implication for feed optimisation: description quality is not just a nice-to-have for ChatGPT, it is, effectively, your quality score.""",
+         """<strong>No published auction formula.</strong> OpenAI has not published how bids and relevance combine, so claims that your product description acts as a quality score are speculation. What OpenAI does publish is how organic shopping results are ranked: availability, price, quality and whether you are the maker or primary seller. Accurate, specific product data serves both."""),
+        ("The parallel with Google Shopping 2012</h3>", "Is this Google Shopping in 2012 again?</h3>"),
+        ("When Google launched paid Shopping ads in 2012, merchants with well-optimised product feeds already in Google's index had a massive advantage. They could move budget into the new paid surface immediately, with product data that was already optimised. Merchants who were starting from scratch had to build that foundation first. The ChatGPT Ads opportunity is structurally identical, being in the index now, with quality feed data, is the competitive moat that enables rapid deployment when UK paid access widens.",
+         "Some coverage compares ChatGPT ads with Google's move to paid Shopping in 2012. The comparison has limits: ChatGPT's organic product results are not an auction, and OpenAI ranks merchants on current availability, price, quality and seller type rather than on how long they have been listed. The practical lesson still holds: a complete, accurate feed is the part you can prepare before you spend."),
+        ('<div style="font-size:24px;margin-bottom:10px">1️⃣</div>', '<div style="font-size:24px;margin-bottom:10px">1</div>'),
+        ('<div style="font-size:24px;margin-bottom:10px">2️⃣</div>', '<div style="font-size:24px;margin-bottom:10px">2</div>'),
+        ('<div style="font-size:24px;margin-bottom:10px">3️⃣</div>', '<div style="font-size:24px;margin-bottom:10px">3</div>'),
+        ("Get your store into OpenAI's merchant programme now. Early registration means you're in the index before UK paid access opens. chatgpt.com/merchants is the registration point.",
+         "Apply through chatgpt.com/merchants. OpenAI has not given a UK date for feed-driven shopping, but applying now means your details are in place when it does."),
+        ("Optimise descriptions for LLM relevance</h4>", "Write factual, specific descriptions</h4>"),
+        ("Rewrite product descriptions to be factual, specific, and use-case-led. Trajekt's AI enrichment layer does this automatically using Claude, your descriptions are rebuilt for AI-channel quality scoring.",
+         "Rewrite product descriptions to be factual, specific and use-case-led. Trajekt's AI Rules can rewrite descriptions in bulk to that standard."),
+        ("Trajekt connects your store to OpenAI's merchant programme, generates your JSONL feed, delivers via SFTP, and enriches your descriptions for AI-channel relevance. The merchants setting this up in 2026 are the ones who'll own ChatGPT Shopping when UK paid access scales.",
+         "Trajekt connects your store, generates your OpenAI product feed, delivers it on schedule and can enrich descriptions with AI Rules, so your catalogue is ready for organic ChatGPT shopping and for ads."),
+        (">The 50M daily queries article</a>", ">How big is ChatGPT shopping?</a>"),
+        ("Join UK merchants already preparing for the AI commerce revolution. Connect your store, set your schedule, and Trajekt handles everything else, JSONL conversion, SFTP delivery, and automatic updates.",
+         "Connect your store, set your schedule, and Trajekt handles the rest: conversion to OpenAI's format, delivery and regular updates."),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # OpenAI Ads. Sources: _build/blog/openai-ads-explained.json (OpenAI Help Center, ads announcements
+    # and update of 11 Aug 2026 recording the UK launch; placement below the answer; Free and Go plans;
+    # GBP 15 minimum daily budget; CPM/CPC/conversion bidding; Ads Manager feed as CSV/TXT, hosted URL or
+    # SFTP, separate from organic; no published auction formula; OAI-AdsBot rule) and OpenAI product feed
+    # schema (required fields). Removed: 50M daily queries, UK rollout in progress, inline placement,
+    # relevance-score formula, 2012 CPA claims, 'first UK platform' claims (unverifiable).
+    # ------------------------------------------------------------------------------------------
+    'openai-ads.html': [
+        ('<meta name="description" content="What UK merchants need to know about OpenAI Ads, how ChatGPT advertising works, what your feed needs, and how to get in front of 50M daily shopping queries.">',
+         '<meta name="description" content="ChatGPT ads for UK merchants: where they appear, UK self-serve status, product feed campaigns, budgets and what your feed needs before you spend.">'),
+        ('<meta name="twitter:description" content="OpenAI Ads bring sponsored product placements to ChatGPT. Here\'s what UK merchants need to know about ChatGPT advertising, how the feed works, and how to get your products in front of 50M daily shopping queries.">',
+         '<meta name="twitter:description" content="ChatGPT ads for UK merchants: where they appear, UK self-serve status, product feed campaigns, budgets and what your feed needs before you spend.">'),
+        ('<meta property="og:description" content="OpenAI Ads bring sponsored product placements to ChatGPT. What UK merchants need to know, and how to prepare with Trajekt.">',
+         '<meta property="og:description" content="ChatGPT ads for UK merchants: where they appear, UK self-serve status, product feed campaigns, budgets and what your feed needs before you spend.">'),
+        ('Emerging channel, UK rollout in progress',
+         'Live in the UK, self-serve in Ads Manager'),
+        ('Sponsored product placements inside ChatGPT conversations. 50 million daily shopping queries. A platform that selects products by relevance and description quality, not just bid. For UK ecommerce merchants, this is the most significant new advertising channel since Google Shopping launched paid placements in 2012.',
+         "Paid ads shown below ChatGPT's answers, labelled as sponsored and kept separate from the answer itself. OpenAI's own update of 11 August 2026 records the UK launch, and UK businesses can buy the ads self-serve in Ads Manager. For retailers, the part that matters most is the product feed campaign type, which builds ads from your catalogue."),
+        ("Trajekt connects your Shopify or WooCommerce store to OpenAI's merchant programme, generating your JSONL feed, delivering via SFTP, enriching descriptions for LLM quality scoring, and keeping everything updated automatically.",
+         "Trajekt connects your Shopify or WooCommerce store, generates product feeds in OpenAI's format, delivers them on schedule and can rewrite descriptions with AI Rules, so the data behind your ads stays accurate."),
+        ('letter-spacing:-1px">50M+</div><div style="font-size:13px;color:rgba(255,255,255,.5);margin-top:4px">daily shopping queries in ChatGPT</div>',
+         'letter-spacing:-1px">£15</div><div style="font-size:13px;color:rgba(255,255,255,.5);margin-top:4px">minimum daily budget for a sterling-billed ads account</div>'),
+        ('margin-top:4px">OpenAI Ads beta launch</div>',
+         'margin-top:4px">UK launch recorded by OpenAI on 11 August</div>'),
+        ('letter-spacing:-1px">1st</div><div style="font-size:13px;color:rgba(255,255,255,.5);margin-top:4px">Trajekt: early UK platform with ChatGPT JSONL</div>',
+         'letter-spacing:-1px">2</div><div style="font-size:13px;color:rgba(255,255,255,.5);margin-top:4px">ChatGPT plans that show ads: Free and Go</div>'),
+        ('Bid dominates placement, higher bid wins in similar quality',
+         "Placement set by bid and Google's own relevance signals"),
+        ('Context-native, appear inside conversational AI responses',
+         "Shown below ChatGPT's answer, labelled as sponsored"),
+        ('Semantic matching, LLM understands query intent, not just keywords',
+         'Matched to the conversation, with context hints instead of keyword lists'),
+        ('Relevance score (from description quality) combines with bid',
+         'No published auction formula; CPM, CPC and conversion bidding'),
+        ('Description is the primary signal, the LLM reads and evaluates it',
+         'Product feed ads take titles and descriptions straight from your feed'),
+        ('Product must genuinely answer the user&#8217;s specific query',
+         'When several advertisers match, the most relevant is shown first'),
+        ('Feed completeness across all fields improves eligibility',
+         'Landing pages must not block OAI-AdsBot or OAI-SearchBot'),
+        ('The key implication: description quality is your quality score',
+         'The key implication: your feed is your ad copy'),
+        ('In Google Ads, quality score is a combination of expected CTR, ad relevance, and landing page experience. In OpenAI Ads, the equivalent signal is how well your product description answers the user&#8217;s specific conversational query, evaluated by the same LLM that generated the response.',
+         'OpenAI&#8217;s product feed ads show product images, titles, star ratings, prices, sale prices and brand, and the ad template lets you choose only the image field. Titles and descriptions come straight from your feed. OpenAI has not published how bids and relevance combine, so treat any claim that descriptions act as a quality score as speculation.'),
+        ('A vague description ("great jacket, multiple colours") at a high bid will lose to a specific description ("waterproof Pertex Equilibrium nylon shell with 15,000mm HH rating, taped seams, adjustable storm hood, packable to chest pocket, designed for sustained rain in UK upland conditions") at a lower bid. This is fundamentally unlike any other advertising channel and requires a different approach to feed optimisation.',
+         'A vague description ("great jacket, multiple colours") tells a shopper nothing when it appears in an ad. A specific one ("waterproof nylon shell with taped seams, adjustable storm hood, packs into its chest pocket") does the selling for you, and the same copy serves organic ChatGPT results and Google Shopping.'),
+        ('The same JSONL feed used for organic ChatGPT Shopping powers OpenAI Ads. But certain fields matter significantly more in a paid context.',
+         "Ads Manager product feeds follow OpenAI's product feed schema and are uploaded as CSV or TXT, from a hosted HTTPS URL or by SFTP. They are separate from organic ChatGPT shopping: products uploaded only to an Ads Manager feed do not appear in organic conversations."),
+        (' item_id<br>title<br>description<br>link<br>image_link<br>price<br>availability\n',
+         ' item_id<br>title<br>description<br>url<br>brand<br>image_url<br>price<br>availability<br>seller_name<br>target_countries<br>store_country\n'),
+        ('Missing any of these = product excluded entirely. Trajekt validates all rows before delivery.',
+         "The fields OpenAI's product feed schema marks as required. Trajekt checks them on every row before delivery."),
+        ('Fields that improve relevance scoring',
+         'Fields shown in the ad'),
+        (' description <br>brand<br>condition<br>gtin<br>product_type<br>color / size<br>material\n',
+         ' title<br>image_url<br>price<br>sale_price<br>brand<br>star_rating\n'),
+        ('Description quality is disproportionately important. The LLM evaluates it for query relevance.',
+         "OpenAI's product feed ads show images, titles, star ratings, prices, sale prices and brand, taken straight from your feed."),
+        ('Fields that separate you from competitors',
+         'Fields that make records complete'),
+        (' additional_image_link<br>sale_price<br>shipping<br>item_group_id<br>age_group<br>gender\n',
+         ' additional_image_urls<br>group_id<br>variant_dict<br>gtin<br>return_policy<br>ads_metadata\n'),
+        ('Complete catalogue data gives the LLM more to match against, and more confidence in recommending your product.',
+         'Fuller records help shoppers compare, and ads_metadata carries values such as custom labels. OpenAI warns not to invent keys.'),
+        ('POOR, fails LLM relevance scoring',
+         'POOR, tells the shopper nothing'),
+        ('Vague, promotional, no specs. LLM cannot match to specific queries.',
+         'Vague, promotional, no specs. Nothing a shopper can compare.'),
+        ('STRONG, high LLM relevance score',
+         'STRONG, specific and factual'),
+        ('Specific, factual, use-case-led. LLM matches to: waterproof rating queries, hiking jacket queries, lightweight jacket queries, trail running queries.',
+         'Specific, factual, use-case-led. It answers what shoppers ask: how waterproof, how heavy and what it is for.'),
+        ('Trajekt is the only UK-built feed tool with full OpenAI JSONL support, SFTP delivery, and AI description enrichment optimised for LLM quality scoring.',
+         "Trajekt generates feeds in OpenAI's format, delivers them by SFTP on Growth and above, and can rewrite descriptions with AI Rules."),
+        ('AI description enrichment for LLM quality scoring',
+         'AI description enrichment'),
+        ('AI description enrichment for LLM scoring',
+         'AI description enrichment'),
+        ('150&#8211;300 words',
+         '150 to 300 words'),
+        ('Trajekt delivers your JSONL file to OpenAI&#8217;s SFTP endpoint on a daily schedule.',
+         'Trajekt delivers your feed file to OpenAI&#8217;s SFTP endpoint twice a day on Growth and above, the plans that include SFTP delivery.'),
+        ('Price changes, stock changes, and new products are all reflected in OpenAI&#8217;s index on the next daily feed run.',
+         'Price changes, stock changes and new products are picked up on the next scheduled feed run.'),
+        ('Daily refresh keeps your index current',
+         'Scheduled refresh keeps your feed current'),
+        ('The first-mover window is open right now',
+         'Is there a first-mover window?'),
+        ('When Google launched paid Shopping placements in 2012, most UK merchants were slow to adopt. Those who moved early, with well-optimised feeds already in Google&#8217;s index, dominated category CPAs for the next two years before competitive pressure normalised the channel.',
+         'Some coverage compares ChatGPT ads with Google&#8217;s move to paid Shopping in 2012 and promises early movers lower costs for years. There is no evidence for that yet: OpenAI has not published an auction formula, and there is no independent UK performance benchmark.'),
+        ('The ChatGPT Ads opportunity follows the same pattern. UK access is in rollout. The ads platform is in beta. Competition for placement is minimal. The merchants who get their JSONL feeds live, get their descriptions optimised for LLM scoring, and get their stores registered in OpenAI&#8217;s merchant programme in 2026 are building the structural advantage that will be very hard to replicate when the channel becomes competitive.',
+         'What is true is that ChatGPT ads are live in the UK now, bought self-serve in Ads Manager with a minimum daily budget of £15 for a sterling-billed account. Whether product feed campaigns are open to UK accounts is not confirmed publicly, so check your own account, and treat early UK results as your own test.'),
+        ('The cost to prepare is the same as Trajekt&#8217;s standard feed management subscription. The upside is being indexed and optimised when UK ChatGPT Ads scale. There is no rational argument for waiting.',
+         'The feed work is the same whatever the ads timing: accurate prices, stock, titles and descriptions help organic ChatGPT results, Google Shopping and any ads you run.'),
+        ('Early movers owned the channel for 2+ years. Late adopters paid 3&#8211;5x higher CPAs.',
+         'Often cited as proof that early movers win. No published data shows a lasting cost advantage for early adopters.'),
+        ('Brands on TikTok Shop in 2022 built audiences and reviews that are now effectively permanent advantages.',
+         'Brands that joined early built audiences and reviews that still count in their favour.'),
+        ('UK rollout in progress. Feed setup takes hours with Trajekt. First-mover window is closing as each month passes.',
+         'Live in the UK, self-serve in Ads Manager. A Trajekt feed can be set up in hours.'),
+        ('OpenAI Ads (also referred to as ChatGPT Ads or ChatGPT Shopping Ads) are sponsored product placements that appear within ChatGPT&#8217;s responses to shopping-related queries. When a user asks ChatGPT to recommend products, relevant sponsored listings appear alongside organic results. The ads platform uses the same JSONL product feed as ChatGPT&#8217;s organic shopping layer.',
+         'ChatGPT Ads (also called OpenAI Ads) are paid placements that OpenAI shows below ChatGPT&#8217;s answer, labelled as sponsored and run on systems separate from the model that writes the answer. They appear only to logged-in adults on the Free and Go plans. For retailers, Ads Manager has a product feed campaign type that builds ads from your catalogue, using a feed that is separate from organic ChatGPT shopping.'),
+        ('OpenAI Ads (also referred to as ChatGPT Ads or ChatGPT Shopping Ads) are sponsored product placements that appear within ChatGPT’s responses to shopping-related queries. When a user asks ChatGPT to recommend products, relevant sponsored listings appear alongside organic results. The ads platform uses the same JSONL product feed as ChatGPT’s organic shopping layer.',
+         'ChatGPT Ads (also called OpenAI Ads) are paid placements that OpenAI shows below ChatGPT’s answer, labelled as sponsored and run on systems separate from the model that writes the answer. They appear only to logged-in adults on the Free and Go plans. For retailers, Ads Manager has a product feed campaign type that builds ads from your catalogue, using a feed that is separate from organic ChatGPT shopping.'),
+        ('As of mid-2026, OpenAI&#8217;s shopping features and sponsored placements are rolling out globally with UK access expanding. Merchants registered in the OpenAI merchant programme are positioned to receive early access as UK paid placements become available. Getting registered and indexed now is the critical first step.',
+         'Yes. OpenAI&#8217;s own update of 11 August 2026 records the launch in the UK, and its Help Center lists the United Kingdom for self-serve Ads Manager, provided the billed legal entity is based in the UK. Whether product feed campaigns are open to UK accounts is not confirmed publicly, so check your own account.'),
+        ('As of mid-2026, OpenAI’s shopping features and sponsored placements are rolling out globally with UK access expanding. Merchants registered in the OpenAI merchant programme are positioned to receive early access as UK paid placements become available. Getting registered and indexed now is the critical first step.',
+         'Yes. OpenAI’s own update of 11 August 2026 records the launch in the UK, and its Help Center lists the United Kingdom for self-serve Ads Manager, provided the billed legal entity is based in the UK. Whether product feed campaigns are open to UK accounts is not confirmed publicly, so check your own account.'),
+        ('The process has three steps: (1) Register your store at chatgpt.com/merchants to join OpenAI&#8217;s merchant programme and receive SFTP credentials. (2) Generate a JSONL product feed from your Shopify or WooCommerce store, Trajekt does this automatically. (3) Configure SFTP delivery so your feed is uploaded to OpenAI&#8217;s endpoint on a daily schedule. Trajekt handles steps 2 and 3 automatically once you add your OpenAI SFTP credentials.',
+         'For ads, open an Ads Manager account at ads.openai.com, go to Tools, Feeds, Create Feed and choose a manual CSV or TXT upload, a hosted HTTPS URL or SFTP. Then create a campaign with the type set to Product feed and pick the feed in an ad group. Organic ChatGPT shopping is separate: Shopify merchants are covered through Shopify Catalog, and others can apply for a direct feed at chatgpt.com/merchants. Trajekt generates the feed and handles SFTP delivery.'),
+        ('The process has three steps: (1) Register your store at chatgpt.com/merchants to join OpenAI’s merchant programme and receive SFTP credentials. (2) Generate a JSONL product feed from your Shopify or WooCommerce store, Trajekt does this automatically. (3) Configure SFTP delivery so your feed is uploaded to OpenAI’s endpoint on a daily schedule. Trajekt handles steps 2 and 3 automatically once you add your OpenAI SFTP credentials.',
+         'For ads, open an Ads Manager account at ads.openai.com, go to Tools, Feeds, Create Feed and choose a manual CSV or TXT upload, a hosted HTTPS URL or SFTP. Then create a campaign with the type set to Product feed and pick the feed in an ad group. Organic ChatGPT shopping is separate: Shopify merchants are covered through Shopify Catalog, and others can apply for a direct feed at chatgpt.com/merchants. Trajekt generates the feed and handles SFTP delivery.'),
+        ('Google Shopping primarily matches products to queries via title keywords and GTIN completeness. ChatGPT Shopping evaluates product descriptions using the same LLM that processes the user&#8217;s query, meaning description quality, specificity, and factual accuracy are the primary relevance signals, not keyword density. A detailed, factual description that genuinely explains what the product is, what it&#8217;s made of, what it&#8217;s used for, and who it suits will significantly outperform a keyword-stuffed title with a thin description in ChatGPT placements.',
+         'Google Shopping matches products to searches from your feed data, with titles carrying much of the weight. OpenAI ranks organic ChatGPT shopping results on availability, price, quality and whether you are the maker or primary seller, and its product feed ads take titles and descriptions straight from your feed. A detailed, factual description that explains what the product is, what it is made of, what it is for and who it suits therefore works as ad copy as well as product data.'),
+        ('Google Shopping primarily matches products to queries via title keywords and GTIN completeness. ChatGPT Shopping evaluates product descriptions using the same LLM that processes the user’s query, meaning description quality, specificity, and factual accuracy are the primary relevance signals, not keyword density. A detailed, factual description that genuinely explains what the product is, what it’s made of, what it’s used for, and who it suits will significantly outperform a keyword-stuffed title with a thin description in ChatGPT placements.',
+         'Google Shopping matches products to searches from your feed data, with titles carrying much of the weight. OpenAI ranks organic ChatGPT shopping results on availability, price, quality and whether you are the maker or primary seller, and its product feed ads take titles and descriptions straight from your feed. A detailed, factual description that explains what the product is, what it is made of, what it is for and who it suits therefore works as ad copy as well as product data.'),
+        ('Yes. Trajekt was the first UK feed management platform to support the OpenAI JSONL format. We generate spec-compliant JSONL from your store data, deliver via SFTP automatically, validate every row before delivery, and enrich descriptions using Claude for LLM-optimised quality scoring. All plans include ChatGPT Shopping JSONL generation, including the free plan (up to 50 products).',
+         "Yes. Trajekt generates feeds in OpenAI's product feed format from your store data, checks every row before delivery, delivers by SFTP on Growth and above, and can rewrite descriptions with AI Rules. Every plan includes ChatGPT feed generation, including the free plan (up to 50 products)."),
+        ('The cost structure for OpenAI Ads had not been publicly detailed as of mid-2026, the platform was in beta with a limited set of partner merchants. The expectation, based on OpenAI&#8217;s statements, is that OpenAI Ads will operate on a cost-per-click or revenue-share model. Trajekt&#8217;s role is feed management, the feed cost is Trajekt&#8217;s subscription (starting at £0). OpenAI Ads spend itself will be a separate billing relationship with OpenAI.',
+         'You set your own budget in Ads Manager. Campaigns bill per 1,000 impressions (CPM) or per click (CPC), or optimise towards conversions while billing on clicks or impressions. The minimum daily budget for an account billed in sterling is £15. Trajekt&#8217;s part is the feed, covered by your Trajekt plan from £0; ad spend is billed separately by OpenAI.'),
+        ('The cost structure for OpenAI Ads had not been publicly detailed as of mid-2026, the platform was in beta with a limited set of partner merchants. The expectation, based on OpenAI’s statements, is that OpenAI Ads will operate on a cost-per-click or revenue-share model. Trajekt’s role is feed management, the feed cost is Trajekt’s subscription (starting at £0). OpenAI Ads spend itself will be a separate billing relationship with OpenAI.',
+         'You set your own budget in Ads Manager. Campaigns bill per 1,000 impressions (CPM) or per click (CPC), or optimise towards conversions while billing on clicks or impressions. The minimum daily budget for an account billed in sterling is £15. Trajekt’s part is the feed, covered by your Trajekt plan from £0; ad spend is billed separately by OpenAI.'),
+        ('OpenAI uses JSONL format (JSON Lines, one JSON object per line, one product per line) delivered via SFTP. The required fields are: item_id, title, description, link, image_link, price, and availability. Additional recommended fields include brand, condition, gtin, and product_type. Trajekt generates this format automatically from your Shopify or WooCommerce product data and validates each row against the spec before SFTP delivery.',
+         "OpenAI's product feed schema accepts JSONL and delimited files such as CSV, and Ads Manager feeds are uploaded as CSV or TXT, from a hosted HTTPS URL or by SFTP. The required fields are item_id, title, description, url, brand, seller_name, image_url, price, availability, target_countries and store_country. Trajekt generates this format from your Shopify or WooCommerce product data and checks each row before delivery."),
+        ("OpenAI Ads are sponsored product placements that appear within ChatGPT shopping responses. When a user asks ChatGPT for product recommendations, sponsored listings may appear alongside organic results. The product data comes from merchants' JSONL product feeds submitted to OpenAI's merchant programme.",
+         "OpenAI Ads are paid placements shown below ChatGPT's answer, labelled as sponsored and kept separate from it. Products recommended inside the answer are organic, not ads. Product feed ads are built from a catalogue feed uploaded to Ads Manager."),
+        ('OpenAI Ads are sponsored product placements that appear within ChatGPT shopping responses. When a user asks ChatGPT for product recommendations, sponsored listings may appear alongside organic results. The product data comes from merchants&#x27; JSONL product feeds submitted to OpenAI&#x27;s merchant programme.',
+         'OpenAI Ads are paid placements shown below ChatGPT&#x27;s answer, labelled as sponsored and kept separate from it. Products recommended inside the answer are organic, not ads. Product feed ads are built from a catalogue feed uploaded to Ads Manager.'),
+        ('OpenAI Ads appear within conversational AI responses rather than a dedicated shopping tab. Placement eligibility is determined by product feed data and LLM relevance scoring rather than keyword bidding. Description quality functions like a quality score, well-written, factual descriptions improve both organic and paid placement.',
+         'ChatGPT ads appear below the answer rather than in a dedicated shopping tab, and they are matched to the conversation rather than to keyword lists. OpenAI has not published an auction formula. Product feed ads take titles and descriptions straight from your feed, so clear, factual descriptions matter.'),
+        ('OpenAI Ads use the same JSONL product feed as organic ChatGPT Shopping. Required fields include: item_id, title, description, link, image_link, price, and availability. The feed is delivered to OpenAI via SFTP on a scheduled basis. Trajekt generates and delivers this feed automatically from your Shopify or WooCommerce store.',
+         "Product feed ads use a feed uploaded to Ads Manager as CSV or TXT, from a hosted HTTPS URL or by SFTP, following OpenAI's product feed schema. Required fields include item_id, title, description, url, brand, image_url, price and availability. It is separate from organic ChatGPT shopping. Trajekt generates and delivers this feed from your Shopify or WooCommerce store."),
+        ("Trajekt connects your ecommerce store to OpenAI's merchant programme: it generates a spec-compliant JSONL product feed, delivers it via SFTP on a daily schedule, validates each row against OpenAI's spec before delivery, and enriches product descriptions using AI for better LLM relevance scoring in both organic and paid ChatGPT placements.",
+         "Trajekt connects your store, generates a product feed in OpenAI's format, checks each row before delivery, delivers it by SFTP on Growth and above, and can rewrite product descriptions with AI Rules so the copy that appears in your ads is clear and factual."),
+        ('Trajekt connects your ecommerce store to OpenAI&#x27;s merchant programme: it generates a spec-compliant JSONL product feed, delivers it via SFTP on a daily schedule, validates each row against OpenAI&#x27;s spec before delivery, and enriches product descriptions using AI for better LLM relevance scoring in both organic and paid ChatGPT placements.',
+         'Trajekt connects your store, generates a product feed in OpenAI&#x27;s format, checks each row before delivery, delivers it by SFTP on Growth and above, and can rewrite product descriptions with AI Rules so the copy that appears in your ads is clear and factual.'),
+        ('Get into OpenAI Ads before your competitors do',
+         'Get your feed ready for ChatGPT ads'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # AI feed rules. Removed '30% average CTR improvement' and '10,000 products enriched per hour'
+    # (no source, no benchmark). Replaced with Trajekt product facts stated on /pricing (AI Rules on every
+    # plan as pay-as-you-go credits; cached results, unchanged products use no credits).
+    # ------------------------------------------------------------------------------------------
+    'ai-product-feed-rules.html': [
+        ('<span class="hi">30%</span></div><div class="stat-lbl">average CTR improvement from AI-enriched product titles and descriptions</div>',
+         '<span class="hi">Every plan</span></div><div class="stat-lbl">includes AI Rules, Free and Starter too, billed as pay-as-you-go credits</div>'),
+        ('<span class="hi">10,000</span></div><div class="stat-lbl">products enriched per hour with Trajekt\'s AI Rules engine</div>',
+         '<span class="hi">Cached</span></div><div class="stat-lbl">results are reused, so unchanged products never use credits</div>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Pinterest. Sources: DataReportal 'Pinterest users, stats, data and trends' (18.2m UK ad reach,
+    # Oct 2026) and Pinterest Business Help Centre 'Data source specification' (7 required fields,
+    # item_group_id for variants, main image at least 1000 x 1500), via
+    # _build/blog/pinterest-shopping-uk-guide.json. Removed: 14M UK users, 72% purchased (untraceable),
+    # 100x100 minimum (out of date), 'vertical outperforms square' (unsourced).
+    # ------------------------------------------------------------------------------------------
+    'pinterest-product-feed.html': [
+        ('Pinterest reaches 14 million UK users each month, with 72% reporting a purchase they discovered on the platform.',
+         "Pinterest's ad tools showed 18.2 million UK users reachable with ads in October 2026, according to DataReportal."),
+        ('</svg> 14M UK Pinterest users monthly</span>',
+         '</svg> 18.2M UK ad reach (DataReportal)</span>'),
+        ('<span class="hi">14M</span></div><div class="stat-lbl">monthly active Pinterest users in the UK</div>',
+         '<span class="hi">18.2M</span></div><div class="stat-lbl">UK users reachable with Pinterest ads, October 2026 (DataReportal)</div>'),
+        ('<span class="hi">72%</span></div><div class="stat-lbl">of Pinterest users have bought something they discovered on the platform</div>',
+         '<span class="hi">7</span></div><div class="stat-lbl">required catalogue fields, plus item_group_id for variants</div>'),
+        ('recommended image ratio, vertical images outperform square on Pinterest',
+         'recommended image ratio for Pinterest shopping ads (1000 x 1500 pixels)'),
+        ('Minimum: 100x100px (too small for performance).',
+         "Pinterest's specification sets a minimum of 1000 x 1500 pixels for the main image, so smaller square packshots fall short."),
+        ('Strongly recommended: google_product_category, item_group_id,',
+         'item_group_id is required for variants. Strongly recommended: google_product_category,'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Feed disapprovals. Sources: Google Merchant Center Help (image_link spec: 500 x 500 minimum from
+    # 31 Jan 2027; website check up to 12 hours; account reviews 3 to 7 working days / up to 7 days),
+    # via _build/blog/google-shopping-disapprovals.json. Removed: '60% from 3 issues', '24-48h review',
+    # '24-72 hours', 100x100 / 250x250 minimums, '0 disapprovals' guarantee (unsourced).
+    # ------------------------------------------------------------------------------------------
+    'feed-disapprovals.html': [
+        ('<span class="hi">60%</span></div><div class="stat-lbl">of product disapprovals are caused by just 3 issues: price, availability, and image quality</div>',
+         '<span class="hi">500 x 500</span></div><div class="stat-lbl">pixel image minimum for all products from 31 January 2027 (Google)</div>'),
+        ('<span class="hi">24-48h</span></div><div class="stat-lbl">typical review time after fixing a disapproval and resubmitting</div>',
+         '<span class="hi">12 hours</span></div><div class="stat-lbl">maximum wait for a website check you request after fixing a price, stock or page issue</div>'),
+        ('<span class="hi">0</span></div><div class="stat-lbl">disapprovals Trajekt allows through from avoidable field issues</div>',
+         '<span class="hi">3 to 7</span></div><div class="stat-lbl">working days for a typical account review, per Google\'s help pages</div>'),
+        ('Most Google Merchant Center disapprovals are caused by the same 10 issues.',
+         'Most Google Merchant Center disapprovals come from a short list of causes.'),
+        ('image is smaller than the minimum (100x100px for non-apparel, 250x250px for apparel),',
+         "image is smaller than Google's minimum (Google's image_link page now states 500 x 500 pixels for all products from 31 January 2027),"),
+        ('After fixing a disapproval and resubmitting your feed, Google typically reviews within 24-48 hours for most disapproval types. Policy-related disapprovals (prohibited products, misrepresentation) may take longer. Item-level fixes through Merchant Center UI can sometimes process faster than full feed resubmissions.',
+         "It depends on the issue. For price, availability or landing page issues you can request a website check from the product's Needs attention section, and Google says it can take up to 12 hours. Product data fixes clear after Google next processes your updated feed and recrawls the page. Account reviews take longer: Google's pages give 3 to 7 working days, or up to about 7 days."),
+        ('After fixing the underlying issue and submitting an updated feed, Merchant Center processes most disapprovals within 24-72 hours. Policy violations requiring a formal review request take longer, typically 3-7 business days.',
+         "Data fixes clear after Google next processes your updated feed and recrawls the page, and a requested website check takes up to 12 hours. Account reviews take longer: Google's pages give 3 to 7 working days, or up to about 7 days."),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # OnBuy. Sources: OnCommerce UK seller pricing page (15% standard sales fee from 4 Feb 2026, 7% to
+    # 20% by category, GBP 0.25 minimum, plans GBP 25 / 69 / 249, no listing fees) and OnBuy press office
+    # (21 markets), via _build/blog/onbuy-uk-marketplace-guide.json. Removed: 5-9% commission, UK-only,
+    # 38M / 35M products, 5M+ buyers, 'fastest-growing' (company claims or out of date).
+    # ------------------------------------------------------------------------------------------
+    'onbuy-product-feed.html': [
+        ("List your products on OnBuy, the UK's fastest-growing online marketplace.",
+         'List your products on OnBuy, the UK-founded marketplace that now sells into 21 markets.'),
+        ("Get your products on the <em>UK's fastest-growing marketplace</em>",
+         'Get your products on <em>OnBuy</em>'),
+        ("OnBuy is a UK-founded, UK-focused marketplace with 38 million products and growing. Unlike Amazon, OnBuy charges no listing fees and doesn't sell its own products.",
+         'OnBuy is a UK-founded marketplace that now lists into 21 markets from one seller account. It sells no stock of its own and charges no listing fees: you pay a monthly plan and a fee on each sale.'),
+        ('<span class="hi">38M</span></div><div class="stat-lbl">products listed on OnBuy across all categories</div>',
+         '<span class="hi">15%</span></div><div class="stat-lbl">standard OnBuy sales fee since 4 February 2026, 7% to 20% by category</div>'),
+        ('<span class="hi">0%</span></div><div class="stat-lbl">listing fees, OnBuy charges commission on sales only</div>',
+         '<span class="hi">£0</span></div><div class="stat-lbl">listing fees. Plans run from £25 a month, plus a fee on each sale</div>'),
+        ('<span class="hi">5M+</span></div><div class="stat-lbl">registered UK buyers on OnBuy</div>',
+         '<span class="hi">21</span></div><div class="stat-lbl">markets reachable from one OnCommerce seller account</div>'),
+        ("OnBuy is a UK-founded online marketplace launched in 2016. Unlike Amazon, OnBuy doesn't sell its own products, every item is sold by third-party merchants. OnBuy charges no listing fees, only a commission on sales (typically 5-9% depending on category). It focuses exclusively on the UK market with 5 million+ registered buyers.",
+         "OnBuy is a UK-founded online marketplace launched in 2016. Unlike Amazon, OnBuy doesn't sell its own products, every item is sold by third-party merchants. It charges no listing fees: sellers pay a monthly plan from £25 and a sales fee, 15% for most products since 4 February 2026. It is now run by OnCommerce and sells into 21 markets."),
+        ('OnBuy commission rates vary by category: electronics typically 5%, fashion 8-9%, sports & outdoors 7%, home & garden 8%. OnBuy charges no monthly fee or listing fee, only a percentage of each completed sale. This makes it low-risk to list your entire catalogue.',
+         'The standard sales fee is 15% of the total price including delivery, effective from 4 February 2026. Some categories differ, from 7% for consumer electronic devices and large appliances to 20% for jewellery, with a minimum of £0.25 per product. There are no listing fees, but every seller pays a monthly plan: Standard £25, Partner £69 or Professional £249.'),
+        ('Yes, OnBuy is growing fast in the UK as an Amazon alternative. Its no-listing-fee model means low risk to list. It attracts price-conscious UK buyers and has partnerships with Google Shopping and cashback sites. For merchants already selling on Amazon, OnBuy is a natural complement with minimal additional setup effort.',
+         "It can be, if your products have clean barcodes. OnBuy's standard 15% fee matches Amazon UK's everything else rate, so the case is extra demand rather than lower cost. OnBuy positions itself as a cashback marketplace and now reaches 21 markets from one account. For merchants already selling on Amazon, the same barcoded product data carries across with little extra setup."),
+        ('OnBuy is currently UK-only. All listings are in GBP and target UK buyers. There is no international expansion announced yet, making it exclusively a UK channel.',
+         'No. OnBuy added 12 European markets in September 2025 and 8 more in March 2026, so a seller account now reaches 21 countries. OnCommerce, the company that runs OnBuy, also lets eligible sellers list on easyShop and Comet from the same account.'),
+        ('Lite, Standard, or Advanced)',
+         'Standard, Partner or Professional)'),
+        ("OnBuy is the UK's fastest-growing marketplace with 35 million products.",
+         'OnBuy is a UK-founded marketplace that now sells into 21 markets.'),
+        ('OnBuy is the UK&#x27;s fastest-growing marketplace with 35 million products.',
+         'OnBuy is a UK-founded marketplace that now sells into 21 markets.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Vehicle ads guide. Sources: Google Merchant Center Help on vehicle ads (open beta in UK, 10 eligible
+    # vehicles, review up to 5 business days, data quality review 3 to 5 working days, image rules,
+    # categories 920 / 4243, US-only trailer expansion May 2026) and Meta Automotive Ads reference
+    # (vehicle_id required, vin optional, up to 20 images, rv_camper / trailer types), via
+    # _build/blog/google-vehicle-ads-uk-guide.json, vehicle-ads-google-vs-meta.json and
+    # advertise-leisure-vehicles-online.json. Removed: 73%, 30%, 24-48h, GBP 0.50-3.00 CPCs,
+    # 1200x900 minimum, 'tested with UK caravan dealer data'.
+    # ------------------------------------------------------------------------------------------
+    'vehicle-ads-guide.html': [
+        ('<span class="hi">73%</span></div><div class="stat-lbl">of UK car buyers use Google to research their purchase</div>',
+         '<span class="hi">10</span></div><div class="stat-lbl">eligible vehicles Google needs before its initial policy review</div>'),
+        ('<span class="hi">30%</span></div><div class="stat-lbl">of UK car buyers research on social media before purchasing</div>',
+         '<span class="hi">20 vs 11</span></div><div class="stat-lbl">maximum images per vehicle: Meta vs Google (1 main plus 10)</div>'),
+        ('<span class="hi">24-48h</span></div><div class="stat-lbl">review time for new Google Vehicle Ads after feed submission</div>',
+         '<span class="hi">5 days</span></div><div class="stat-lbl">typical upper limit for Google\'s initial policy review, in business days</div>'),
+        ('Running both consistently outperforms either alone.',
+         'Running both covers buyers who are searching and buyers who are still browsing.'),
+        ('For Meta, VIN is required in the spec but UK dealers typically use an internal reference. Trajekt handles this automatically.',
+         'For Meta, vehicle_id is required and vin is optional, so UK dealers can use their stock number. Trajekt handles this automatically.'),
+        ('Google Merchant Center account with Vehicle Ads enabled, Google Business Profile',
+         "a dedicated Google Merchant Center account allowlisted for vehicle ads (the UK is an open beta, so you apply through Google's contact form), Google Business Profile"),
+        ('make, model, year, condition, price, image_link, store_code, and unique vehicle ID. The store_code must match your Business Profile location.',
+         "brand (the make), model, year, condition, price, image_link, store_code and a unique vehicle id. The store_code must match your Business Profile location, and Google's initial review needs at least 10 eligible vehicles."),
+        ("Yes. Both Google Vehicle Ads and Meta Automotive Inventory Ads support all vehicle types including caravans, motorhomes, campervans, and other recreational vehicles. They're not limited to cars and trucks. Trajekt has been specifically tested with UK caravan and motorhome dealer inventory data.",
+         "Mostly. Meta's vehicles catalogue has native rv_camper and trailer types, so motorhomes, campervans and caravans all fit. Google's vehicle spec lists camper vans (920) and travel trailers (4243) as supported categories, but its only dated expansion to towed trailers was for the US, so confirm which leisure types are eligible when you apply for the UK open beta."),
+        ('Google Vehicle Ads use a CPC model within Google Ads campaigns. You set bids at the vehicle group level (similar to product groups in Shopping campaigns). Pricing depends on competition in your market, car dealer CPCs typically range from £0.50 to £3.00+ per click depending on vehicle type and location.',
+         'Google Vehicle Ads run in Performance Max or Standard Shopping campaigns, and you pay through the auction like other Google Ads. Google does not publish UK vehicle click prices, and they depend on vehicle type, location and competition, so set bids from your own cost per enquiry.'),
+        ('For Google Vehicle Ads: exterior front three-quarter view on a clean background, at least 1200x900px. For Meta: exterior shots from multiple angles, interior, and detail shots. Include as many high-quality images as each platform supports, Google accepts up to 10 additional images; Meta accepts image[0] through image[2] as standard.',
+         'For Google Vehicle Ads: a front-to-side exterior view at roughly 45 degrees as the main image, at least 500 x 500 pixels and ideally 1500 x 1500 or larger, with no watermarks, logos or text. For Meta: exterior shots from multiple angles, interior and detail shots. Google accepts up to 10 additional images; Meta accepts up to 20 images per vehicle.'),
+        ('Google Vehicle Ads: after submitting your feed, allow 24-48 hours for review and indexing. New vehicle listings after that point typically go live within a few hours. Meta AIA: catalogue processing is typically same-day, but ad delivery optimisation may take a few days to warm up.',
+         'Google Vehicle Ads: once allowlisted, the initial policy review needs at least 10 eligible vehicles and typically takes up to 5 business days, and a separate data quality review can take 3 to 5 working days from upload. After that, new vehicles are picked up as your feed refreshes. Meta needs no allowlist for the standard website destination, but delivery depends on pixel events matching your catalogue.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # WooCommerce to Google Shopping. Sources: WooCommerce 9.2 release (Aug 2024, core 'GTIN, UPC, EAN or
+    # ISBN' field), WooCommerce variable product docs (variations do not inherit GTIN) and Google for
+    # WooCommerce plugin docs (attribute mapping, names sent unchanged, no custom labels, no feed URL),
+    # via _build/blog/woocommerce-google-shopping-guide.json. Removed: 'no native barcode field' and
+    # 'plugin does not export custom attribute GTINs' (out of date since 2024).
+    # ------------------------------------------------------------------------------------------
+    'woocommerce-google-shopping.html': [
+        ("WooCommerce's native Google integration misses GTINs, custom attributes, and proper variable product handling.",
+         'The free Google for WooCommerce plugin sends your product names unchanged, has no custom labels and gives you no feed URL for other channels.'),
+        ('</span> Custom attribute GTINs/EANs not exported</div>',
+         '</span> Product names sent unchanged</div>'),
+        ('</span> Variable products handled inconsistently</div>',
+         '</span> No feed URL for other channels</div>'),
+        ("WooCommerce doesn't have a native barcode field, so most stores add GTINs via a custom attribute that doesn't flow through to basic feed exports.",
+         "WooCommerce 9.2 (August 2024) added a core GTIN, UPC, EAN or ISBN field, but many stores still hold barcodes in a custom attribute or an older plugin field, and a variation does not inherit its parent's GTIN."),
+        ("WooCommerce's built-in Google Listings & Ads plugin syncs basic product data but doesn't access custom attributes (where most stores put GTINs and brand data), has no rules engine for title optimisation, doesn't support custom labels, and handles variable products inconsistently.",
+         "The free Google for WooCommerce plugin (formerly Google Listings & Ads) syncs product data, including the core GTIN field, but sends product names unchanged, has no rules engine for title optimisation, doesn't support custom labels and produces no feed URL for other channels."),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # BigCommerce. Growth plan limit aligned with /pricing (25,000 products; Agency unlimited). Removed
+    # '60K+ BigCommerce stores in the UK' (unsourced); replaced with BigCommerce's 600-variant limit
+    # (BigCommerce Help Center, via _build/blog/bigcommerce-feed-management.json).
+    # ------------------------------------------------------------------------------------------
+    'bigcommerce-product-feed.html': [
+        ('<span class="hi">60K+</span></div><div class="stat-lbl">BigCommerce stores in the UK</div>',
+         '<span class="hi">600</span></div><div class="stat-lbl">maximum variants per BigCommerce product, each a separate feed row</div>'),
+        ('<span class="hi">50K</span></div><div class="stat-lbl">products per feed supported on Growth plan</div>',
+         '<span class="hi">25,000</span></div><div class="stat-lbl">products on the Growth plan, unlimited on Agency</div>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Awin. Awin's column descriptions define parent_product_id as the product ID of other bundled
+    # products, not a variant group (via _build/blog/awin-affiliate-feed-guide.json). No '225,000+
+    # publishers' or '3 to 5 business day review' claims found on this page.
+    # ------------------------------------------------------------------------------------------
+    'awin-product-feed.html': [
+        ('<td>Groups variants such as sizes and colours under one product.</td>',
+         '<td>Product ID of other products in a bundle. Not a variant group: send sizes and colours as separate rows.</td>'),
+        ('<h3>Identifiers and variants</h3><p>EAN or GTIN for comparison matching, <code>parent_product_id</code> for variants, and a <code>currency</code> column for every market.</p>',
+         '<h3>Identifiers and variants</h3><p>EAN or GTIN for comparison matching, one row per size and colour with the size and colour columns filled, and a <code>currency</code> column for every market.</p>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Perplexity. Sources: Perplexity 'Shop like a Pro' (18 Nov 2024) and 'Shopping that puts you first'
+    # (25 Nov 2025) posts and Perplexity crawler docs, via _build/blog/ai-commerce-rise-of-conversational.json:
+    # free Merchant Program via sign-up form, US first, no published feed specification, robots.txt
+    # changes about 24 hours. Removed: 'accepts Google Shopping XML', 15M+ users, 40% commercial intent,
+    # '15 million to 100+ million', 'fastest-growing', first-mover claims (unsourced).
+    # ------------------------------------------------------------------------------------------
+    'perplexity-product-feed.html': [
+        ("Trajekt prepares your product feed for Perplexity's merchant programme, using Google.",
+         "Trajekt prepares your product feed for Perplexity's merchant programme."),
+        ("Perplexity AI is one of the fastest-growing AI search engines, processing millions of shopping queries daily. Unlike ChatGPT's proprietary JSONL format, Perplexity accepts the standard Google Shopping feed format, meaning your existing Google feed can power Perplexity commerce with minimal extra work.",
+         'Perplexity shows shoppable products and runs a free Merchant Program, joined through a sign-up form. It has not published a product feed specification or a UK shopping date, so confirm the format it accepts when you apply. Trajekt builds that feed from the same store data as your Google Shopping feed.'),
+        ('</svg> Google Shopping format accepted</span>',
+         '</svg> Free Merchant Program</span>'),
+        ('</svg> Fastest-growing AI search engine</span>',
+         '</svg> Crawler access checked</span>'),
+        ('</svg> No separate format needed</span>',
+         '</svg> Same source as your Google feed</span>'),
+        ('<span class="hi">15M+</span></div><div class="stat-lbl">monthly active users on Perplexity AI globally</div>',
+         '<span class="hi">24 hours</span></div><div class="stat-lbl">for a robots.txt change to apply, according to Perplexity</div>'),
+        ('<span class="hi">40%</span></div><div class="stat-lbl">of Perplexity queries have commercial intent</div>',
+         '<span class="hi">Nov 2025</span></div><div class="stat-lbl">shopping relaunched free for all US users, with PayPal-powered checkout</div>'),
+        ('<span class="hi">Same format</span></div><div class="stat-lbl">as Google Shopping, minimal extra work to add Perplexity</div>',
+         '<span class="hi">Not published</span></div><div class="stat-lbl">Perplexity feed specification, so confirm the format when you apply</div>'),
+        ("<h3>Google format accepted</h3><p>Perplexity's merchant programme accepts Google Shopping format feeds, your existing Trajekt Google Shopping XML can power Perplexity commerce without a separate format.</p>",
+         '<h3>Format confirmed on application</h3><p>Perplexity has not published a feed specification. Trajekt generates feeds from the same store data as your Google Shopping feed, so a Perplexity feed starts from clean data.</p>'),
+        ("Perplexity's merchant programme accepts Google Shopping format feeds, specifically the RSS XML format used by Google Merchant Center. This is a significant advantage: if you're already running Google Shopping via Trajekt, your existing feed URL may be compatible with Perplexity's merchant programme with little additional work.",
+         'Perplexity has not published a product feed specification. Its announcements describe a free Merchant Program joined through a sign-up form, with product discovery drawing on Shopify-powered stores and the web. If you apply, confirm the accepted format with Perplexity directly. A clean Google Shopping feed from Trajekt is a sensible starting point.'),
+        ("ChatGPT Shopping uses OpenAI's proprietary JSONL format delivered via SFTP. Perplexity accepts Google Shopping XML format. This makes adding Perplexity much easier for merchants already on Google Shopping, one additional channel from your existing feed. ChatGPT requires a separate feed specification and SFTP setup.",
+         'ChatGPT has a published product feed schema: JSONL or delimited files, delivered by upload, hosted URL or SFTP. Perplexity has not published one, so its accepted format has to be confirmed when you apply. In both cases the same clean product data does most of the work.'),
+        ('Perplexity is growing fast, from 15 million to 100+ million users within a year. As AI search adoption grows, its commerce functionality will become increasingly important. Early adoption while the programme is new provides first-mover advantage, similar to early Google Shopping adoption in 2012.',
+         'Not yet a proven one. Perplexity launched shopping in November 2024 and relaunched it as free for all US users in November 2025, but neither announcement names a UK date. Treat it as a channel to prepare for: allow PerplexityBot in robots.txt and keep your product pages and data accurate.'),
+        ("Perplexity's merchant programme pricing model is evolving. As of 2026, there is no public pricing for organic product listings, Perplexity is focused on growing its commerce ecosystem.",
+         'Perplexity describes its Merchant Program as free, and it has published no pricing for product listings.'),
+        ("perplexity.ai/merchant or contact Perplexity's commerce team. The programme is expanding, early adoption is valuable for first-mover advantage as Perplexity's user base grows. Provide your Google Shopping compatible feed URL as part of the application.",
+         "Perplexity's Merchant Program sign-up form, linked from its shopping announcements. Ask which feed format it accepts and whether UK stores are eligible yet, as its shopping features launched for US users first."),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Google AI Mode. Sources: Google announcement of AI Mode UK rollout (28 Jul 2025), Google Search
+    # Central 'AI features and your website' (Merchant Center feeds help, no special markup, inclusion
+    # not guaranteed) and Ofcom 2026 (64% of UK adults used an AI chatbot in the last six months), via
+    # _build/blog/ai-commerce-rise-of-conversational.json. Removed: '25% of UK searches', '3x more
+    # likely to click', 'schema boosts AI Overview inclusion' (unsourced / contradicted by Google).
+    # ------------------------------------------------------------------------------------------
+    'google-ai-mode-feed.html': [
+        ('AI Overviews now surface product recommendations directly in search results, powered by the same Google Merchant Center feed as standard Shopping ads.',
+         'Google says AI Overviews and AI Mode can include product listings, and that Merchant Center feeds help products appear, the same feed as standard Shopping ads.'),
+        ('</svg> Structured data matters more</span>',
+         '</svg> No special AI markup needed</span>'),
+        ('<span class="hi">25%</span></div><div class="stat-lbl">of UK Google searches now return AI Overview results</div>',
+         '<span class="hi">64%</span></div><div class="stat-lbl">of UK adults used an AI chatbot in the last six months (Ofcom, 2026)</div>'),
+        ('<span class="hi">3×</span></div><div class="stat-lbl">more likely to click AI-recommended products with complete feed data</div>',
+         '<span class="hi">Jul 2025</span></div><div class="stat-lbl">Google began rolling out AI Mode in the UK (28 July)</div>'),
+        ('<span class="hi">Schema</span></div><div class="stat-lbl">structured data on product pages boosts AI Overview inclusion</div>',
+         '<span class="hi">No</span></div><div class="stat-lbl">special schema markup needed for AI features, per Google Search Central</div>'),
+        ("Google's AI Overviews pull product data from Merchant Center. Your existing Trajekt Google Shopping feed already powers AI Mode product recommendations.",
+         'Google Search Central says Merchant Center feeds can help products appear in AI Overviews and AI Mode, though inclusion is not guaranteed. Your Trajekt Google Shopping feed is that route in.'),
+        ('Google AI Mode is rolling out globally including the UK. AI Overviews with product recommendations have been appearing in UK Google searches since 2024 and are expanding. UK merchants should ensure their Merchant Center feeds are optimised now as AI Mode becomes more prevalent.',
+         'Yes. Google announced on 28 July 2025 that AI Mode was rolling out in the UK, as a tab on the results page and in the Google app. Google says AI Overviews and AI Mode draw on the Search index and that Merchant Center feeds help products appear, so a clean Merchant Center feed is the way in. In-chat checkout through AI Mode has not been announced for the UK.'),
+        ('accepting Google format feeds)',
+         'which has not published a feed specification)'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Caravans. Sources: Google vehicle data specification (category 4243 travel trailers), Google vehicle
+    # ads overview (UK open beta) and 'Expansion to ATVs and non-motorised vehicles' (May 2026, US only);
+    # Meta Automotive Ads reference (vehicle_type trailer, no VIN for trailers), via
+    # _build/blog/advertise-leisure-vehicles-online.json. Removed: unqualified 'yes' on Google caravan
+    # eligibility and 'most dealers reach more buyers for less' (unsourced).
+    # ------------------------------------------------------------------------------------------
+    'advertise-caravans.html': [
+        ('and you pay for clicks, not per-listing classified fees.',
+         'and you pay for clicks, not per-listing classified fees. Meta supports caravans as a vehicle type today; on Google, UK Vehicle Ads is an allowlisted open beta and towed caravans need confirming when you apply.'),
+        ("Yes. Caravans are handled under the vehicle/other-inventory feed rather than the car VIN flow, so a registration plate isn't required. Trajekt maps caravan-specific fields (berths, layout, MTPLM) and handles the identifiers each channel needs.",
+         "Possibly, but confirm it first. Google's vehicle spec lists travel trailers (category 4243) as supported, but UK Vehicle Ads is an allowlisted open beta and Google's only dated expansion to towed trailers, in May 2026, was for the US. Ask which leisure types are eligible when you apply. Meta is simpler: its vehicles catalogue has a trailer type and needs no VIN for trailers. Trajekt maps caravan-specific fields (berths, layout, MTPLM) and handles the identifiers each channel needs."),
+        ('Most dealers find they reach more of the right buyers for less, and keep full control of the budget.',
+         'You set the budget and can see exactly what each enquiry costs, so you can compare it with what the portals charge.'),
+        ('Vehicle XML with correct UK handling. <span style="color:var(--blue)">Learn more',
+         'Vehicle XML with correct UK handling. UK access is an open beta, so confirm caravan eligibility when you apply. <span style="color:var(--blue)">Learn more'),
+        ('Automotive Inventory Ads from the same stock. <span style="color:var(--blue)">Learn more',
+         'Automotive Inventory Ads from the same stock, using Meta\'s trailer vehicle type for caravans. <span style="color:var(--blue)">Learn more'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Kelkoo. Sources: Kelkoo Group company and product pages (founded in France 1999; 29 markets incl.
+    # UK; Kelkoo, LeGuide, Ciao; Premium CSS Partner; lower-CPC claim with no figure; 3,000-character
+    # description limit), via _build/blog/kelkoo-vs-google-shopping.json. Removed: 40M+ visitors, 90% in
+    # purchase mode, 15 markets, '10-40p' CPC ranges, 'typically cheaper than Google', 'UK's leading'.
+    # ------------------------------------------------------------------------------------------
+    'kelkoo-feed.html': [
+        ("Submit your products to Kelkoo, the UK's leading price comparison shopping engine.",
+         'Submit your products to Kelkoo, the price comparison and shopping network that covers the UK.'),
+        ("Kelkoo is one of the UK's largest price comparison and shopping discovery platforms, reaching millions of UK price-conscious shoppers every month.",
+         'Kelkoo Group runs comparison sites and a publisher network, lists the United Kingdom among its 29 markets, and can also place your Google Shopping ads as a Premium CSS Partner.'),
+        ('<span class="hi">40M+</span></div><div class="stat-lbl">monthly visitors across Kelkoo\'s European shopping network</div>',
+         '<span class="hi">29</span></div><div class="stat-lbl">markets Kelkoo Group says it operates in, including the UK</div>'),
+        ('<span class="hi">90%</span></div><div class="stat-lbl">of Kelkoo users are in active purchase decision mode</div>',
+         '<span class="hi">1999</span></div><div class="stat-lbl">year Kelkoo was founded in France</div>'),
+        ('<span class="hi">15</span></div><div class="stat-lbl">European markets available through Kelkoo\'s network</div>',
+         '<span class="hi">3,000</span></div><div class="stat-lbl">character limit for Kelkoo descriptions (Google allows 5,000)</div>'),
+        ('Kelkoo operates in 15 European markets. From one Trajekt connection, generate country-specific Kelkoo feeds for different European markets with localised pricing.',
+         'Kelkoo Group says it operates in 29 markets. From one Trajekt connection, generate country-specific Kelkoo feeds with localised pricing.'),
+        ('Yes. Kelkoo operates in 15 European markets: UK, France, Germany, Italy, Spain, Netherlands, Belgium, Sweden, Norway, Denmark, Finland, Austria, Switzerland, Poland, and Portugal.',
+         'Yes. Kelkoo Group says it operates in 29 markets, including the UK.'),
+        ('Kelkoo is a European price comparison shopping engine founded in France and operating in 15 European markets including the UK. It aggregates product listings from retailers and presents them to shoppers comparing prices. Unlike Google Shopping, Kelkoo specialises exclusively in price comparison and is particularly strong in the UK, France, Germany, and Scandinavia.',
+         'Kelkoo is a price comparison and shopping network founded in France in 1999. Kelkoo Group runs comparison sites including Kelkoo, LeGuide and Ciao, sells traffic to retailers through its publisher network, and lists the UK among its 29 markets. It can also place Shopping ads on Google as a comparison shopping service (CSS).'),
+        ("Kelkoo typically reaches more price-sensitive buyers who are further along in the purchase decision. Both charge CPC, but Kelkoo's inventory is typically cheaper than Google Shopping for the same categories.",
+         "Kelkoo's own pages promise lower CPCs through its CSS bidding advantage but give no figure, so treat any saving as a sales claim until you see it in your own account."),
+        ("CPC bids vary significantly by category. Electronics: 10-40p per click. Fashion: 15-50p. Sports: 15-40p. Home & garden: 10-30p. Start with Kelkoo's recommended bids for your category and optimise based on conversion rate.",
+         "Kelkoo does not publish CPC ranges by category, and prices depend on your category and competition. Start with Kelkoo's recommended bids for your category and optimise based on conversion rate."),
+        ('damaging your Kelkoo quality score and costing you',
+         'costing you'),
+        ("<em>UK's leading price comparison engine</em>",
+         '<em>Kelkoo price comparison network</em>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Custom labels. Google Merchant Center 'Custom label 0 to 4' says values are not case-sensitive;
+    # Microsoft Advertising requires an exact match (via _build/blog/custom-labels-advanced-guide.json).
+    # No '20 to 40% ROAS' or '60 to 80% impression share' claims found on non-blog pages.
+    # ------------------------------------------------------------------------------------------
+    'custom-labels-guide.html': [
+        ('Values are case-sensitive. Keep values simple and consistent:',
+         'Merchant Center does not treat values as case-sensitive, but Microsoft Advertising needs an exact match, so keep values simple and consistent:'),
+        ('<span class="hi">30%</span></div><div class="stat-lbl">average improvement in campaign efficiency from proper bid segmentation</div>',
+         '<span class="hi">100</span></div><div class="stat-lbl">maximum characters per custom label value, with up to 1,000 unique values per label</div>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Sweep. ChatGPT claim. Source: Ofcom (18.9 million UK adults visited ChatGPT, August 2026). Removed unsourced '50M daily shopping queries', 'before any competitor' and 'already in the index'.
+    # ------------------------------------------------------------------------------------------
+    'about.html': [
+        ('We launched ChatGPT Shopping JSONL feed support before any competitor. 50M daily shopping queries. UK rollout expanding through 2026. Trajekt merchants are already in the index.',
+         "Trajekt builds OpenAI's product feed format alongside Google and Meta. Ofcom says 18.9 million UK adults visited ChatGPT in August 2026."),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Sweep. ChatGPT claim (Ofcom 18.9 million, August 2026); stats strip 8h/40% (no source) replaced with Trajekt plan specs from /pricing.
+    # ------------------------------------------------------------------------------------------
+    'for-agencies.html': [
+        ('ChatGPT processes 50 million shopping queries every day. UK access is rolling out in 2026.',
+         'Ofcom says 18.9 million UK adults visited ChatGPT in August 2026. ChatGPT ads are now live in the UK.'),
+        ('<span class="hi">8h</span></div><div class="stat-lbl">average hours per week agencies spend on manual feed management tasks</div>',
+         '<span class="hi">Unlimited</span></div><div class="stat-lbl">products on the Agency plan, refreshed twice daily</div>'),
+        ('<span class="hi">40%</span></div><div class="stat-lbl">of PPC agencies say feed quality is the biggest barrier to Shopping performance</div>',
+         '<span class="hi">90 days</span></div><div class="stat-lbl">free on every paid plan, no card needed</div>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Sweep. ChatGPT claim (Ofcom); Awin '225,000+ UK publishers' removed (no current Awin source); stat 8h (no source) replaced with the 90-day free offer from /pricing.
+    # ------------------------------------------------------------------------------------------
+    'for-ecommerce.html': [
+        ('ChatGPT Shopping is emerging rapidly, 50M daily queries with UK rollout in 2026.',
+         'ChatGPT is a newer channel: Ofcom says 18.9 million UK adults visited it in August 2026.'),
+        ('Awin extends reach across 225,000+ UK publishers.',
+         'Awin adds reach through its network of affiliate publishers.'),
+        ('<span class="hi">8h</span></div><div class="stat-lbl">average hours per week ecommerce managers spend on feed management</div>',
+         '<span class="hi">90 days</span></div><div class="stat-lbl">free on every paid plan, no card needed</div>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Sweep. Channel list and TikTok FAQ. Sources: Ofcom Online Nation 2026 (TikTok 29.7m UK adults), DataReportal (Pinterest 18.2m UK ad reach), Ofcom (ChatGPT 18.9m), TikTok catalogue spec (sku_id, price with currency code, 150-character titles). Removed 67%, 20M, 14M, 225K+, 50M daily queries, separate currency column, 60-character titles.
+    # ------------------------------------------------------------------------------------------
+    'for-fashion.html': [
+        ('#fyp fashion, 20M UK users',
+         'short video, 29.7M UK adults (Ofcom, May 2026)'),
+        ('2:3 vertical images, 14M UK users',
+         '2:3 vertical images, 18.2M UK ad reach (DataReportal)'),
+        ('225K+ UK publishers, fashion blogs',
+         'affiliate publishers and fashion blogs'),
+        ('50M daily queries, UK rollout 2026',
+         '18.9M UK adults visited in August 2026 (Ofcom)'),
+        ('TikTok Shop is particularly effective for fashion, 67% of UK TikTok users report the app influenced a purchase decision, and fashion is one of the top-performing categories. Trajekt generates TikTok Shop CSV with the correct format (separate currency column, 60-character optimised titles, video_link field support)',
+         "Ofcom puts TikTok's UK adult reach at 29.7 million in May 2026, and fashion suits its short-video format. Trajekt generates the TikTok catalogue feed in the correct format (sku_id as the identifier, prices with a currency code, titles within the 150-character limit, video_link support)"),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Sweep. CSS saving. Google says its own CSS keeps a margin but does not publish it; the '20%' figure is CSS sales material (via _build/blog/kelkoo-vs-google-shopping.json).
+    # ------------------------------------------------------------------------------------------
+    'google-merchant-center.html': [
+        ('receive a CPC reduction that passes approximately 20% savings to the advertiser.',
+         "can pay less per click, because Google Shopping, Google's own CSS, keeps a margin that other CSSs do not. Google does not publish the size of that margin, so treat any quoted saving as a sales claim until you see it in your own account."),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Sweep. Removed unsourced '25-35% CTR' research claim and '50M daily queries'; ChatGPT reach from Ofcom (18.9 million UK adults, August 2026).
+    # ------------------------------------------------------------------------------------------
+    'product-feed-management-software.html': [
+        ('Research consistently shows 25-35% CTR improvements from feed optimisation alone.',
+         'Better titles, identifiers and categories help Google match products to more relevant searches.'),
+        ('50M daily queries, most tools miss this entirely.',
+         'Ofcom says 18.9 million UK adults visited ChatGPT in August 2026.'),
+        ('With 50M daily ChatGPT shopping queries and UK rollout in progress, this is the most important channel most feed tools are missing.',
+         "With 18.9 million UK adults visiting ChatGPT in August 2026 (Ofcom), it is worth checking whether your feed tool supports OpenAI's product feed format."),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Sweep. Removed unsourced 30%+ impressions, 25-40% CTR, 30% CTR stat, '60% misled' (no source found per _build/blog/why-incorrect-product-data-costs-you.json), GBP 286B, 50M. Replacements: Google 150-character titles and 500 x 500 image minimum from 31 January 2027 (Google Merchant Center Help via blog JSON), ONS 29.2% online share October 2026 (fetched), Ofcom ChatGPT 18.9m.
+    # ------------------------------------------------------------------------------------------
+    'product-feed-optimisation.html': [
+        ('can increase impressions by 30%+ and significantly improve CTR.',
+         'helps Google match the product to more relevant searches.'),
+        ('Research consistently shows 25-40% CTR improvement from title optimisation alone.',
+         'Clear titles help shoppers and Google understand the product.'),
+        ('<span class="hi">30%</span></div><div class="stat-lbl">average CTR increase from optimised product titles and descriptions</div>',
+         '<span class="hi">150</span></div><div class="stat-lbl">characters Google allows in a product title, room for the words shoppers search</div>'),
+        ('<span class="hi">60%</span></div><div class="stat-lbl">of UK shoppers felt misled after encountering incorrect product data</div>',
+         '<span class="hi">500 x 500</span></div><div class="stat-lbl">pixel minimum for Google product images from 31 January 2027</div>'),
+        ('<span class="hi">£286B</span></div><div class="stat-lbl">UK ecommerce market in 2026, feed quality directly impacts your share</div>',
+         '<span class="hi">29.2%</span></div><div class="stat-lbl">of GB retail sales were made online in October 2026 (ONS)</div>'),
+        ('<span class="hi">50M</span></div><div class="stat-lbl">ChatGPT shopping queries daily, each needs clean, structured product data</div>',
+         '<span class="hi">18.9M</span></div><div class="stat-lbl">UK adults visited ChatGPT in August 2026 (Ofcom), another channel that reads your feed</div>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Sweep. Stats strip: 30% CTR, GBP 906B and '60% misled' had no source. Replaced with Google 150-character titles, ONS 29.2% (October 2026, fetched) and Google 500 x 500 image minimum from 31 January 2027.
+    # ------------------------------------------------------------------------------------------
+    'google-shopping-feed.html': [
+        ('<span class="hi">30%</span></div><div class="stat-lbl">average CTR increase from optimised Google Shopping titles and descriptions</div>',
+         '<span class="hi">150</span></div><div class="stat-lbl">characters Google allows in a product title, room for the words shoppers search</div>'),
+        ('<span class="hi">£906B</span></div><div class="stat-lbl">projected UK ecommerce market by 2030, Shopping ads drive a huge share</div>',
+         '<span class="hi">29.2%</span></div><div class="stat-lbl">of GB retail sales were made online in October 2026 (ONS)</div>'),
+        ('<span class="hi">60%</span></div><div class="stat-lbl">of customers felt misled after encountering incorrect product data online</div>',
+         '<span class="hi">500 x 500</span></div><div class="stat-lbl">pixel minimum for Google product images from 31 January 2027</div>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Sweep. Removed unsourced '25-40%' and '30%+' CTR claims and the 30% stat; Meta 200-character title limit from _build/blog/product-titles-guide.json.
+    # ------------------------------------------------------------------------------------------
+    'product-title-optimisation.html': [
+        ('Studies show 25-40% CTR improvement from properly structured titles. The title',
+         'Titles matter more than most fields. The title'),
+        ('The best merchants optimise titles specifically for Shopping, and see 30%+ CTR improvements as a result.',
+         'The best merchants write titles specifically for Shopping.'),
+        ('<span class="hi">30%</span></div><div class="stat-lbl">average CTR improvement from well-optimised Google Shopping titles</div>',
+         '<span class="hi">200</span></div><div class="stat-lbl">character title limit in Meta catalogues, so one title rarely suits every channel</div>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Sweep. Stats 30% match quality and 60% of disapprovals had no source. Replaced with Google identifier specs from _build/blog/gtin-mpn-ean-which-identifiers.json.
+    # ------------------------------------------------------------------------------------------
+    'gtin-mpn-ean-guide.html': [
+        ('<span class="hi">30%</span></div><div class="stat-lbl">improvement in match quality when GTINs are submitted correctly</div>',
+         '<span class="hi">14</span></div><div class="stat-lbl">maximum GTIN digits Google accepts (8, 12, 13 or 14)</div>'),
+        ('<span class="hi">60%</span></div><div class="stat-lbl">of Google Shopping disapprovals involve incorrect or missing identifiers</div>',
+         '<span class="hi">70</span></div><div class="stat-lbl">maximum characters for brand and mpn in Google</div>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Sweep. Stats 3.5B, 30% ROAS and 60% social discovery had no source. Replaced with Meta catalogue specs from _build/blog/product-titles-guide.json (200-character titles) and product-images-feed-guide.json (50 extra images).
+    # ------------------------------------------------------------------------------------------
+    'meta-shopping-feed.html': [
+        ('<span class="hi">3.5B</span></div><div class="stat-lbl">daily active users across Meta\'s family of apps</div>',
+         '<span class="hi">2</span></div><div class="stat-lbl">apps, Facebook and Instagram, served from one catalogue</div>'),
+        ('<span class="hi">30%</span></div><div class="stat-lbl">average ROAS improvement from accurate, complete catalogues</div>',
+         '<span class="hi">200</span></div><div class="stat-lbl">character title limit in Meta catalogues</div>'),
+        ('<span class="hi">60%</span></div><div class="stat-lbl">of UK shoppers discover new products via social media</div>',
+         '<span class="hi">50</span></div><div class="stat-lbl">extra images Meta\'s catalogue accepts per item</div>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Sweep. '250K+ SKUs in Trajekt's largest plan' contradicted /pricing (Agency is unlimited); '29% of top 10,000 sites' had no source. Adobe 2.4.7 support date from _build/blog/magento-product-feed-pitfalls.json.
+    # ------------------------------------------------------------------------------------------
+    'magento-product-feed.html': [
+        ('<span class="hi">250K+</span></div><div class="stat-lbl">product SKUs supported in Trajekt\'s largest plan</div>',
+         '<span class="hi">Unlimited</span></div><div class="stat-lbl">products on the Agency plan, 100,000 on Pro</div>'),
+        ('<span class="hi">29%</span></div><div class="stat-lbl">of top 10,000 ecommerce sites globally use Magento or Adobe Commerce</div>',
+         '<span class="hi">31 May 2027</span></div><div class="stat-lbl">end of standard support for Adobe Commerce 2.4.7, per Adobe</div>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Sweep. 'Unlimited products on Growth and Pro' contradicted /pricing (25,000 and 100,000). '28%' and '1M+ UK stores' had no source.
+    # ------------------------------------------------------------------------------------------
+    'woocommerce-product-feed.html': [
+        ('<span class="hi">Unlimited</span></div><div class="stat-lbl">products supported, no catalogue size limits on Growth and Pro plans</div>',
+         '<span class="hi">100,000</span></div><div class="stat-lbl">products on Pro and unlimited on Agency (25,000 on Growth)</div>'),
+        ('<span class="hi">28%</span></div><div class="stat-lbl">of all ecommerce websites globally run on WooCommerce</div>',
+         '<span class="hi">2&#215;</span></div><div class="stat-lbl">daily automatic refresh on Growth and above</div>'),
+        ('<span class="hi">1M+</span></div><div class="stat-lbl">WooCommerce stores in the UK</div>',
+         '<span class="hi">90 days</span></div><div class="stat-lbl">free on every paid plan, no card needed</div>'),
+        ('WooCommerce doesn&#8217;t have a native barcode field in all versions. Trajekt maps your custom barcode/EAN attribute directly to the gtin feed field via a rule.',
+         'WooCommerce 9.2 (August 2024) added a core GTIN, UPC, EAN or ISBN field, but many stores still hold barcodes in a custom attribute or plugin field. Trajekt maps whichever field holds the barcode to gtin via a rule.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Sweep. '500K+ UK stores, the UK's largest ecommerce platform' and '7,000+ metafields' had no source. Shopify limits from _build/blog/shopify-feed-management.json.
+    # ------------------------------------------------------------------------------------------
+    'shopify-product-feed.html': [
+        ('<span class="hi">500K+</span></div><div class="stat-lbl">Shopify stores in the UK, the UK\'s largest ecommerce platform</div>',
+         '<span class="hi">2,048</span></div><div class="stat-lbl">maximum variants per Shopify product, across up to 3 options</div>'),
+        ('<span class="hi">7,000+</span></div><div class="stat-lbl">metafields Trajekt can access via the Admin GraphQL API</div>',
+         '<span class="hi">20</span></div><div class="stat-lbl">barcodes Shopify now allows on a single product or variant</div>'),
+        ('Shopify doesn&#8217;t have a native barcode field in all versions. Trajekt maps your custom barcode/EAN attribute directly to the gtin feed field via a rule.',
+         'Shopify has a barcode field on every variant, but some stores leave it empty, hold internal codes there or keep EANs in a metafield. Trajekt maps whichever field holds the real barcode to gtin via a rule.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Sweep. '300K+ PrestaShop stores' had no source; replaced with the Trajekt refresh spec from /pricing.
+    # ------------------------------------------------------------------------------------------
+    'prestashop-product-feed.html': [
+        ('<span class="hi">300K+</span></div><div class="stat-lbl">PrestaShop stores across Europe</div>',
+         '<span class="hi">2&#215;</span></div><div class="stat-lbl">daily automatic refresh on Growth and above</div>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Sweep. '92% of advertisers', '3x ROAS', '700 million daily users', '700M+ profiles' and '20K+ publishers' had no source.
+    # ------------------------------------------------------------------------------------------
+    'criteo-product-feed.html': [
+        ('<span class="hi">92%</span></div><div class="stat-lbl">of Criteo advertisers report improved ROAS vs standard display</div>',
+         '<span class="hi">2&#215;</span></div><div class="stat-lbl">daily feed refresh on Growth and above, so prices and stock stay current</div>'),
+        ('<span class="hi">3×</span></div><div class="stat-lbl">average return on ad spend for Criteo dynamic retargeting in retail</div>',
+         '<span class="hi">90 days</span></div><div class="stat-lbl">free on every paid plan, no card needed</div>'),
+        ("Criteo's network reaches over 700 million daily active users across 20,000+ publishers.",
+         'Criteo shows ads across a large network of publisher websites and apps.'),
+        ("This data is matched to Criteo's network of 700M+ identified shopper profiles.",
+         "This data is matched to Criteo's shopper data."),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Sweep. '5x more likely to purchase' had no source.
+    # ------------------------------------------------------------------------------------------
+    'snapchat-product-feed.html': [
+        ('<span class="hi">5×</span></div><div class="stat-lbl">more likely to purchase from brands they discover on Snapchat vs other platforms</div>',
+         '<span class="hi">90 days</span></div><div class="stat-lbl">free on every paid plan, no card needed</div>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Sweep. CPC comparisons ('15-25% lower', 'typically lower', category pence ranges, 'higher conversion') had no source.
+    # ------------------------------------------------------------------------------------------
+    'idealo-feed.html': [
+        ('<span class="hi">Average</span></div><div class="stat-lbl">15-25% lower CPC than Google Shopping for comparable product categories</div>',
+         '<span class="hi">2×</span></div><div class="stat-lbl">daily feed refresh on Growth and above, so Idealo prices match your site</div>'),
+        ('Idealo buyers are typically further in the purchase funnel, making conversion rates higher for price-competitive products. CPCs on Idealo are typically lower than Google Shopping.',
+         'Idealo shoppers are comparing prices, so it suits price-competitive products. Compare your cost per sale with Google Shopping before scaling spend.'),
+        ('CPC rates are typically lower than Google Shopping. Electronics: 5-25p. Appliances: 10-30p. Sports: 8-20p.',
+         'Idealo does not publish CPC ranges by category here, and rates depend on category and competition.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # TikTok. Sources: TikTok Ads Manager Help 'Catalog product parameters' (9 required + 27 optional,
+    # sku_id required, price as number plus currency code, title up to 150, video 9:16 at least
+    # 720 x 1280), TikTok Shop Academy UK (9% commission incl. VAT; Shop title guidance 25 to 80),
+    # Retail Gazette (UK launch 2021), Ofcom Online Nation 2026 (29.7m UK adults, 59%), via
+    # _build/blog/tiktok-shop-uk-guide.json. Refresh aligned with /pricing (no hourly plan).
+    # Removed: separate currency column, id for ads catalogues, 60-char truncation, 2-5% commission,
+    # 20M users, 67% purchase influence, 'fastest-growing'.
+    # ------------------------------------------------------------------------------------------
+    'tiktok-shopping-feed.html': [
+        ("TikTok Shop is the fastest-growing commerce channel in the UK. Trajekt converts your products to TikTok's CSV format, with the separate currency column TikTok requires (not embedded in price like Google), 60-char optimised titles, and video link support.",
+         "Ofcom puts TikTok's UK adult reach at 29.7 million in May 2026. Trajekt converts your products to TikTok's catalogue format, with sku_id as the identifier, prices written with a currency code, titles within TikTok's 150-character limit, and video link support."),
+        ('</svg> Separate currency column auto-added</span>',
+         "</svg> Price with currency code, as TikTok's spec shows</span>"),
+        ('</svg> Hourly refresh available</span>',
+         '</svg> Twice-daily refresh on Growth and above</span>'),
+        ('<span class="hi">67%</span></div><div class="stat-lbl">of TikTok users say the app influenced a purchase decision</div>',
+         '<span class="hi">9%</span></div><div class="stat-lbl">standard TikTok Shop UK commission, stated as inclusive of VAT</div>'),
+        ('<span class="hi">20M+</span></div><div class="stat-lbl">UK TikTok users, one of the highest penetration rates in Europe</div>',
+         '<span class="hi">29.7M</span></div><div class="stat-lbl">UK adults on TikTok in May 2026, 59% of online adults (Ofcom)</div>'),
+        ('<span class="hi">60</span></div><div class="stat-lbl">character title length TikTok algorithmically favours on the FYP</div>',
+         '<span class="hi">150</span></div><div class="stat-lbl">maximum title length in characters in TikTok\'s ads catalogue spec</div>'),
+        ('<h3>60-char title optimisation</h3><p>TikTok FYP truncates titles aggressively. Trajekt applies a 60-char title preference, short punchy names outperform long descriptive ones on TikTok.</p>',
+         "<h3>Title limits handled</h3><p>TikTok's ads catalogue allows titles of up to 150 characters, and its Shop guidance suggests 25 to 80. Trajekt rules front-load the important words, as TikTok's best-practice page advises.</p>"),
+        ('<h3>Currency column fix</h3><p>Most common TikTok feed error: embedding "GBP" in the price field. TikTok requires a separate currency column. Trajekt emits both columns correctly.</p>',
+         "<h3>Price and currency</h3><p>TikTok's catalogue spec writes price as a number with an ISO currency code, such as 15.00 GBP, and defaults to the catalogue currency. Keep GBP on every price and match your catalogue's currency.</p>"),
+        ('Trajekt correctly uses sku_id for TikTok Shop (in-app commerce) and id for advertising-only catalogues, using the wrong identifier causes catalogue sync failures.',
+         "TikTok's ads catalogue spec requires sku_id as the identifier, so a Google-style id column is renamed while keeping the same value. TikTok Shop listings use Seller Center's product and SKU model instead of feed columns."),
+        ('white-space:nowrap">id</td>',
+         'white-space:nowrap">sku_id</td>'),
+        ('Max 60 chars, truncated on TikTok',
+         'Max 150 characters, no promotional text'),
+        ('>279.00</td>',
+         '>279.00 GBP</td>'),
+        ('Numeric only, currency in separate column',
+         'Number plus ISO currency code'),
+        ('white-space:nowrap">currency</td>',
+         'white-space:nowrap">item_group_id</td>'),
+        ('white-space:nowrap">GBP</td>',
+         'white-space:nowrap">BEAUFORT-NAVY</td>'),
+        ('Separate currency column required',
+         'Same value on every variant'),
+        ('Optional, boosts visibility',
+         'Optional, vertical 9:16, at least 720 x 1280'),
+        ('Why does TikTok require a separate currency column?',
+         'Does TikTok need a separate currency column?'),
+        ('TikTok requires the currency code (GBP) as a separate column, not embedded in the price field like Google accepts. Feeds imported from Google-compatible CSV often fail because they include \\"12.50 GBP\\" in the price field. Trajekt emits a numeric-only price column and a separate currency column.',
+         "No. TikTok's catalogue parameters page shows price as a number with a currency code, such as 15.00 GBP, and says currency defaults to the catalogue's target country. Keep GBP on every price and match your catalogue currency."),
+        ('TikTok requires the currency code (GBP) as a separate column, not embedded in the price field like Google accepts. Feeds imported from Google-compatible CSV often fail because they include "12.50 GBP" in the price field. Trajekt emits a numeric-only price column and a separate currency column.',
+         "No. TikTok's catalogue parameters page shows price as a number with a currency code, such as 15.00 GBP, and says currency defaults to the catalogue's target country. Keep GBP on every price and match your catalogue currency."),
+        ("60 characters is TikTok's algorithmic preference for FYP cards. TikTok's UI truncates titles aggressively and favours short, punchy names over long descriptive ones. Trajekt applies a 60-char truncation rule for TikTok feeds, different from your Google or Meta title strategy.",
+         "TikTok's ads catalogue allows up to 150 characters, and TikTok Shop guidance suggests more than 25 and ideally 80 or fewer. No TikTok page we read gives a 60-character cut-off, so front-load the important words, as TikTok's best-practice page advises."),
+        ('9 required fields: sku_id (or id for ads-only), title, description, availability, condition, price, currency (separate column), link, and image_link. TikTok supports up to 27 fields total.',
+         '9 required fields: sku_id, title, description, availability, condition, price (with currency code), link, image_link and brand. TikTok lists 27 optional fields on top.'),
+        ('Use sku_id for TikTok Shop (in-app commerce). Use id for advertising-only catalogues not linked to TikTok Shop. Using the wrong identifier causes catalogue sync failures.',
+         "In TikTok's ads catalogue specification, sku_id is the required identifier, so rename a Google-style id column and keep the same value so pixel events still match. TikTok Shop listings do not use feed columns: they use Seller Center's product and SKU model."),
+        ('TikTok Shop charges a platform commission on each sale, typically 2-5% for most UK categories. There are no fees to list products or maintain your catalogue.',
+         "TikTok Shop UK's standard commission is 9%, stated as inclusive of VAT, charged on the item price plus customer-paid shipping. Build your margin model on 9% rather than a launch or promotional rate."),
+        ('TikTok Shop accepts a CSV product feed with specific field requirements including a separate currency column, optimised 60-character titles, and a video_link field for product videos. Trajekt generates TikTok-specific CSV from your Shopify or WooCommerce data.',
+         "TikTok's ads catalogue takes a product feed with 9 required fields, sku_id as the identifier, prices written with a currency code and an optional video_link field. TikTok Shop itself takes listings through Seller Center, a batch template, a connector or the API. Trajekt generates the catalogue feed from your Shopify or WooCommerce data."),
+        ('TikTok has over 20 million monthly active UK users. TikTok Shop launched in the UK in 2023 and has become',
+         "Ofcom puts TikTok's UK adult reach at 29.7 million in May 2026, 59% of online adults. TikTok Shop launched in the UK in 2021 and has become"),
+        ('Trajekt generates your TikTok-ready CSV, correct currency column, 60-char titles, video links, and all 27 optional fields for maximum FYP placement.',
+         "Trajekt generates your TikTok catalogue feed with sku_id, prices with a currency code, titles within the 150-character limit, video links and TikTok's 27 optional fields."),
+    ],
+}

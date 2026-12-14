@@ -23,6 +23,7 @@ import dms  # noqa: E402
 import related  # noqa: E402
 import faqx  # noqa: E402
 import corrections  # noqa: E402
+import claims  # noqa: E402
 CORR_MISS = []
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -994,6 +995,12 @@ def build_page(path):
     h = structured.enrich_schema(h, path, TODAY)
     # audit form endpoint
     h = h.replace('data-endpoint=""', f'data-endpoint="{AUDIT_API}"')
+    # Sourced-claims sweep (claims.py): written against the final built page, so it runs last.
+    for _old, _new in claims.CLAIMS.get(path, []):
+        if _old in h:
+            h = h.replace(_old, _new)
+        elif _new not in h:
+            CORR_MISS.append((path, 'claim: ' + _old[:60]))
     return h, (n1, n2)
 
 
