@@ -76,6 +76,8 @@
   var ref = (q.get('ref') || '').toLowerCase();
   var guess = q.get('v') || (/vehicle|automotive|dms|dealer|motorhome|caravan|campervan/.test(ref) ? (/motorhome|caravan|campervan|leisure/.test(ref) ? 'leisure' : 'auto') : /awin|affiliate/.test(ref) ? 'awin' : /agenc/.test(ref) ? 'agency' : '');
   if (vertical && vmap[guess]) vertical.value = vmap[guess];
+  var svc = form.querySelector('[name="service"]');
+  if (svc && q.get('service') === 'custom') svc.value = 'Custom feed build';
 
   var status = form.querySelector('.form-status');
   var btn = form.querySelector('button[type="submit"]');

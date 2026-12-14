@@ -408,6 +408,12 @@
   "photo": "1461749280684-dccba630e2f6"
  },
  {
+  "slug": "custom-product-feed",
+  "title": "Custom Product Feeds for Any Platform",
+  "eyebrow": "Product feed management",
+  "photo": "1544259342-306eccfec481"
+ },
+ {
   "slug": "dealercenter-vehicle-feed",
   "title": "DealerCenter Vehicle Feed for Google and Meta Ads",
   "eyebrow": "Automotive",
@@ -495,7 +501,7 @@
   "slug": "google-merchant-center",
   "title": "Google Merchant Center Setup UK: Complete Guide",
   "eyebrow": "Product feed management",
-  "photo": "1544259342-306eccfec481"
+  "photo": "1483104879057-379b6c2fe5a2"
  },
  {
   "slug": "google-product-category",
@@ -507,7 +513,7 @@
   "slug": "google-shopping-feed",
   "title": "Google Shopping Feed: Product Feed Management UK",
   "eyebrow": "Product feed management",
-  "photo": "1483104879057-379b6c2fe5a2"
+  "photo": "1688494930045-328d0f95efe9"
  },
  {
   "slug": "google-shopping-title-checker",
@@ -537,7 +543,7 @@
   "slug": "help-ai-credits",
   "title": "Managing AI Credits and Top-Ups",
   "eyebrow": "Help centre",
-  "photo": "1688494930045-328d0f95efe9"
+  "photo": "1451187580459-43490279c0fa"
  },
  {
   "slug": "help-ai-enrich-descriptions",
@@ -753,7 +759,7 @@
   "slug": "help-publish-first-feed",
   "title": "Publish Your First Feed",
   "eyebrow": "Help centre",
-  "photo": "1451187580459-43490279c0fa"
+  "photo": "1597733336794-12d05021d510"
  },
  {
   "slug": "help-quick-start",
@@ -771,7 +777,7 @@
   "slug": "help-rules-engine-overview",
   "title": "How the Rules Engine Works",
   "eyebrow": "Help centre",
-  "photo": "1597733336794-12d05021d510"
+  "photo": "1688494930045-328d0f95efe9"
  },
  {
   "slug": "help-run-log",
@@ -795,7 +801,7 @@
   "slug": "help-validation-warnings",
   "title": "Understanding Validation Warnings",
   "eyebrow": "Help centre",
-  "photo": "1688494930045-328d0f95efe9"
+  "photo": "1515879218367-8466d910aaa4"
  },
  {
   "slug": "help-vehicle-ads-setup",
@@ -807,7 +813,7 @@
   "slug": "help-white-label",
   "title": "White-Label for Agencies",
   "eyebrow": "Help centre",
-  "photo": "1515879218367-8466d910aaa4"
+  "photo": "1658660854207-8886b1d69bb8"
  },
  {
   "slug": "how-it-works",
@@ -879,7 +885,7 @@
   "slug": "merchant-center-errors-automatic-updates-mismatched-price",
   "title": "Automatic Item Updates Mismatched Price: Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1658660854207-8886b1d69bb8"
+  "photo": "1506747111041-18b1844bf60f"
  },
  {
   "slug": "merchant-center-errors-broken-image-link",
@@ -891,7 +897,7 @@
   "slug": "merchant-center-errors-duplicate-variant",
   "title": "Duplicate variant in Merchant Center: How to Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1506747111041-18b1844bf60f"
+  "photo": "1461749280684-dccba630e2f6"
  },
  {
   "slug": "merchant-center-errors-excessive-capitalization",
@@ -1005,7 +1011,7 @@
   "slug": "merchant-center-errors-missing-variant-attribute",
   "title": "Missing Variant Attribute Value: How to Fix It",
   "eyebrow": "Merchant Center errors",
-  "photo": "1461749280684-dccba630e2f6"
+  "photo": "1504384308090-c894fdcc538d"
  },
  {
   "slug": "merchant-center-errors-product-limit",
@@ -1155,7 +1161,7 @@
   "slug": "product-feed-fields",
   "title": "Google Shopping Feed Fields: Complete Attribute Reference",
   "eyebrow": "Product feed management",
-  "photo": "1504384308090-c894fdcc538d"
+  "photo": "1636190742981-8a2e4885da65"
  },
  {
   "slug": "product-feed-management-software",
@@ -1173,13 +1179,13 @@
   "slug": "product-feed-optimisation",
   "title": "Product Feed Optimisation: The Complete UK Guide",
   "eyebrow": "Product feed management",
-  "photo": "1636190742981-8a2e4885da65"
+  "photo": "1758873268695-1b55590e507a"
  },
  {
   "slug": "product-title-optimisation",
   "title": "Product Title Optimisation: Google Shopping Title Guide UK",
   "eyebrow": "Product feed management",
-  "photo": "1758873268695-1b55590e507a"
+  "photo": "1603201667141-5a2d4c673378"
  },
  {
   "slug": "reynolds-power-vehicle-feed",
@@ -1275,13 +1281,13 @@
   "slug": "vs-feedonomics",
   "title": "Feedonomics Alternative: Trajekt vs Feedonomics",
   "eyebrow": "Compare",
-  "photo": "1603201667141-5a2d4c673378"
+  "photo": "1522071820081-009f0129c71c"
  },
  {
   "slug": "vs-feedoptimise",
   "title": "Feedoptimise Alternative: Trajekt vs Feedoptimise",
   "eyebrow": "Compare",
-  "photo": "1522071820081-009f0129c71c"
+  "photo": "1521737604893-d14cc237f11d"
  },
  {
   "slug": "vs-feedseo",

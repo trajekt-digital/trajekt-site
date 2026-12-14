@@ -130,6 +130,10 @@ A: Yes. Trajekt has been tested with UK caravan and motorhome dealer data and ha
 Q: Is there a free plan?
 A: Yes. Permanent free plan with up to 50 products, 1 store, and 2 feeds. No credit card required. No time limit.
 
+## Custom feeds
+
+- Custom product feeds for any platform, marketplace or partner, built to its specification and maintained: https://www.trajekt.co.uk/custom-product-feed
+
 ## Google Merchant Center error library
 
 One page per common Merchant Center product issue: what it means, causes, step-by-step fix, feed example and prevention, based on Google Merchant Center Help.

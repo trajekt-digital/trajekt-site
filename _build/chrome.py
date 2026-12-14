@@ -106,6 +106,7 @@ NAV = [
         ("Managed feed management", "/managed-feed-management", "We build, run and optimise your feeds"),
         ("Free feed audit", AUDIT_URL, "A specialist review of your live feed"),
         ("For agencies", "/for-agencies", "White-label feed management for clients"),
+        ("Custom feeds", "/custom-product-feed", "A feed for any platform, built for you"),
         ("Self-serve platform", "/how-it-works", "Run your own feeds on Trajekt"),
         ("Rules and AI", "/ai-product-feed-rules", "What the feed engine can do"),
     ]),
@@ -136,6 +137,7 @@ NAV = [
         ("ChatGPT shopping", "/chatgpt-product-feed", None),
         ("Perplexity", "/perplexity-product-feed", None),
         ("Google AI Mode", "/google-ai-mode-feed", None),
+        ("Custom feed for any platform", "/custom-product-feed", None),
         ("All integrations", "/integrations", None),
     ]),
     ("Resources", [

@@ -1,0 +1,159 @@
+<!--META
+{
+ "title": "Custom Product Feeds for Any Platform | Trajekt",
+ "description": "Need your product data in a format nobody else supports? We build custom product feeds for any platform, marketplace or partner, then run and maintain them.",
+ "path": "/custom-product-feed",
+ "breadcrumb": [["Home", "/"], ["Custom product feeds", "/custom-product-feed"]],
+ "schema": [
+  {"@type": "Service", "@id": "https://www.trajekt.co.uk/custom-product-feed#service", "name": "Custom product feed build",
+   "serviceType": "Custom product data feed development and management", "provider": {"@id": "https://www.trajekt.co.uk/#organization"},
+   "areaServed": {"@type": "Country", "name": "United Kingdom"},
+   "description": "Custom product and vehicle feeds built to any platform's specification: any field names, structure, file format and delivery method, mapped from your store or stock data and maintained when the specification changes."},
+  {"@type": "FAQPage", "mainEntity": [
+   {"@type": "Question", "name": "Can you build a feed for a platform that is not on your list?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. If a platform publishes a feed specification, or can send you a sample file, we can build a feed for it. Send us the spec, a sample or just the platform name and we will tell you what is involved."}},
+   {"@type": "Question", "name": "Which file formats can a custom feed use?", "acceptedAnswer": {"@type": "Answer", "text": "Custom feeds can be delimited text such as CSV, TSV or pipe-separated, XML in whatever structure the platform expects, or JSON and JSON Lines. Field names, field order, encoding and date and price formats are all set to match the specification."}},
+   {"@type": "Question", "name": "How is a custom feed delivered?", "acceptedAnswer": {"@type": "Answer", "text": "Most platforms fetch the feed from a stable hosted URL on a schedule. Where a platform needs the file pushed to it, we deliver by SFTP. The schedule is set to how often your prices and stock change."}},
+   {"@type": "Question", "name": "What happens when the platform changes its specification?", "acceptedAnswer": {"@type": "Answer", "text": "On the managed service we keep the feed up to date. When a platform adds, renames or retires a field, we update the mapping and test the output before it goes live."}},
+   {"@type": "Question", "name": "Do I need a developer?", "acceptedAnswer": {"@type": "Answer", "text": "No. We connect to your store, stock system or existing file, and do the mapping, rules and testing ourselves. You only need to tell us where the feed has to go and share any specification the platform gave you."}},
+   {"@type": "Question", "name": "How much does a custom feed cost?", "acceptedAnswer": {"@type": "Answer", "text": "Custom feeds are priced on scope: how many feeds, how complex the mapping is and how often they run. Tell us what you need and we will give you a clear quote before any work starts."}}
+  ]}
+ ]
+}
+-->
+<section class="x-hero">
+ <div class="x-wrap">
+  {{BREADCRUMB}}
+  <span class="pill"><span class="d"></span>Custom feeds, built for you</span>
+  <h1 class="x-h1">A product feed for any platform. If it needs one, we build it.</h1>
+  <p class="x-lead">Marketplaces, comparison sites, affiliate networks, retail partners and in-house systems all want your product data in their own format. Send us the specification, a sample file or just the platform name. We map your data to it, test it, deliver it and keep it running.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=custom-product-feed&amp;service=custom" data-cta="audit">Tell us what you need</a><a class="btn btn-outline btn-lg" href="mailto:hello@trajekt.co.uk?subject=Custom%20feed">Email the team</a></div>
+  <div class="x-micro"><span>{{ICON:check}}Any field names and structure</span><span>{{ICON:check}}CSV, TSV, XML, JSON</span><span>{{ICON:check}}Built, tested and maintained</span></div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap x-narrow">
+  <div class="x-callout" style="margin-top:0">{{ICON:puzzle}}<div><strong>In short:</strong> a custom product feed is a file of your products built to one platform's exact specification: its field names, its structure, its file format and its rules. We build it from the data you already have, whether that is Shopify, WooCommerce, Magento, a DMS or a spreadsheet, and we keep it accurate as your prices and stock change.</div></div>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Who it is for</span>
+  <h2 class="x-h2">When the standard channels are not enough.</h2>
+  <p class="x-sub">Google, Meta, Microsoft, TikTok, Awin and the AI shopping assistants are covered as standard. Custom feeds are for everywhere else your product data needs to go.</p>
+  <div class="x-grid3">
+   <div class="x-card">{{ICON:store}}<h3>Marketplaces and comparison sites</h3><p>Regional marketplaces, price comparison engines and niche retail platforms that publish their own feed template.</p></div>
+   <div class="x-card">{{ICON:link}}<h3>Affiliate networks and publishers</h3><p>Networks beyond Awin, and publishers or cashback sites that ask for a direct feed in their own layout.</p></div>
+   <div class="x-card">{{ICON:truck}}<h3>Retail partners and resellers</h3><p>Stockists, dropshippers and wholesale partners who need your catalogue, prices and stock levels in their format.</p></div>
+   <div class="x-card">{{ICON:car}}<h3>Vehicle portals and classifieds</h3><p>Dealer stock sent to automotive portals, classified sites and manufacturer programmes, alongside your Meta and Google vehicle feeds.</p></div>
+   <div class="x-card">{{ICON:cpu}}<h3>Your own systems</h3><p>Clean product data for a PIM, ERP, reporting tool or internal dashboard, built from the same source as your channel feeds.</p></div>
+   <div class="x-card">{{ICON:target}}<h3>Ad and retail media platforms</h3><p>Newer ad platforms and retail media networks that take a catalogue upload before a standard integration exists.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">What we can build</span>
+  <h2 class="x-h2">Their specification, your data.</h2>
+  <p class="x-sub">Every part of a custom feed is set to match what the receiving platform expects, so it is accepted first time and stays accepted.</p>
+  <div class="x-grid2">
+   <div class="x-card">{{ICON:layers}}<h3>Fields and structure</h3><p>Any field names, any order, required and optional columns, nested XML elements, repeated values such as multiple images, and parent and variant structures.</p></div>
+   <div class="x-card">{{ICON:folder}}<h3>File format</h3><p>CSV, TSV or pipe-separated text, XML to the platform's own schema, or JSON and JSON Lines. Encoding, delimiters, quoting and headers set exactly.</p></div>
+   <div class="x-card">{{ICON:settings}}<h3>Rules and transformations</h3><p>Category mapping to the platform's own taxonomy, price and currency formats, unit conversions, calculated fields, filters and exclusions, all with our rules engine.</p></div>
+   <div class="x-card">{{ICON:refresh}}<h3>Delivery and schedule</h3><p>A stable hosted URL the platform fetches on a schedule, or SFTP delivery where the file has to be pushed. Refreshed as often as your prices and stock change.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap x-split">
+  <div class="x-txt">
+   <span class="x-eyebrow">Example</span>
+   <h2 class="x-h2">How a mapping comes together.</h2>
+   <p>Most specifications ask for the same information under different names, in a different shape. Here is a typical example: a partner's template on the left, where each value comes from on the right.</p>
+   <p>Where your data does not hold something the platform requires, we derive it with rules or fill it with AI enrichment, and we flag anything that needs your input before the feed goes live.</p>
+  </div>
+  <div class="x-vis" aria-label="Example custom feed mapping">
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>Their field</th><th>From your data</th></tr></thead>
+    <tbody>
+     <tr><td><code>ProductCode</code></td><td>SKU</td></tr>
+     <tr><td><code>Title</code></td><td>Brand + product name + colour</td></tr>
+     <tr><td><code>PriceIncVAT</code></td><td>Price, formatted <code>24.99</code></td></tr>
+     <tr><td><code>StockQty</code></td><td>Inventory, summed across locations</td></tr>
+     <tr><td><code>Category</code></td><td>Your product type, mapped to their list</td></tr>
+     <tr><td><code>Image1</code> to <code>Image5</code></td><td>Product images, in order</td></tr>
+     <tr><td><code>DeliveryDays</code></td><td>Rule: in stock = 2, otherwise 7</td></tr>
+    </tbody>
+   </table></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">How it works</span>
+  <h2 class="x-h2">From specification to live feed.</h2>
+  <div class="x-steps">
+   <div class="x-step"><span class="n">01</span><h3>Send us the spec</h3><p>A specification document, a sample file, a link to the platform's help pages, or just its name. We work out the rest.</p></div>
+   <div class="x-step"><span class="n">02</span><h3>We map your data</h3><p>We connect your store or stock source and build the mapping, rules and formats the platform needs.</p></div>
+   <div class="x-step"><span class="n">03</span><h3>We test it</h3><p>We check the output against the specification, and against the platform's own validator where it has one, before anything goes live.</p></div>
+   <div class="x-step"><span class="n">04</span><h3>We run it</h3><p>The feed refreshes on schedule, we monitor it, and we update it when your catalogue or the platform's rules change.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap x-split rev">
+  <div class="x-txt">
+   <span class="x-eyebrow">Part of the managed service</span>
+   <h2 class="x-h2">One team for every feed you run.</h2>
+   <p>Custom feeds sit alongside your Google, Meta, Awin and vehicle feeds, built from the same clean source data and looked after by the same named specialist. One place to fix a price, one place to add a product, every feed updated.</p>
+   <ul class="x-list">
+    <li>A named specialist who knows your catalogue</li>
+    <li>Every feed monitored, with problems fixed before they cost you sales</li>
+    <li>Specification changes handled for you</li>
+    <li>A clear quote before any work starts, priced on scope</li>
+   </ul>
+   <div class="x-cta" style="margin-top:28px"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=custom-product-feed&amp;service=custom" data-cta="audit">Tell us what you need</a><a class="btn btn-outline btn-lg" href="/managed-feed-management">The managed service</a></div>
+  </div>
+  <div class="x-vis" aria-label="Feeds from one source">
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>Feed</th><th>Format</th><th>Delivery</th></tr></thead>
+    <tbody>
+     <tr><td>Google Shopping</td><td>XML</td><td>Hosted URL</td></tr>
+     <tr><td>Meta catalogue</td><td>CSV</td><td>Hosted URL</td></tr>
+     <tr><td>Awin</td><td>CSV</td><td>Hosted URL</td></tr>
+     <tr><td>Partner marketplace</td><td>XML, own schema</td><td>SFTP</td></tr>
+     <tr><td>Reseller stock file</td><td>CSV, own columns</td><td>Hosted URL</td></tr>
+    </tbody>
+   </table></div>
+   <p class="x-micro" style="margin-top:12px">Example only.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap x-narrow">
+  <span class="x-eyebrow">Questions</span>
+  <h2 class="x-h2">Custom feeds, answered.</h2>
+  <div class="x-faq">
+   <details open><summary>Can you build a feed for a platform that is not on your list?</summary><div class="a"><p>Yes. If a platform publishes a feed specification, or can send you a sample file, we can build a feed for it. Send us the spec, a sample or just the platform name and we will tell you what is involved.</p></div></details>
+   <details><summary>Which file formats can a custom feed use?</summary><div class="a"><p>Custom feeds can be delimited text such as CSV, TSV or pipe-separated, XML in whatever structure the platform expects, or JSON and JSON Lines. Field names, field order, encoding and date and price formats are all set to match the specification.</p></div></details>
+   <details><summary>How is a custom feed delivered?</summary><div class="a"><p>Most platforms fetch the feed from a stable hosted URL on a schedule. Where a platform needs the file pushed to it, we deliver by SFTP. The schedule is set to how often your prices and stock change.</p></div></details>
+   <details><summary>What happens when the platform changes its specification?</summary><div class="a"><p>On the managed service we keep the feed up to date. When a platform adds, renames or retires a field, we update the mapping and test the output before it goes live.</p></div></details>
+   <details><summary>Do I need a developer?</summary><div class="a"><p>No. We connect to your store, stock system or existing file, and do the mapping, rules and testing ourselves. You only need to tell us where the feed has to go and share any specification the platform gave you.</p></div></details>
+   <details><summary>How much does a custom feed cost?</summary><div class="a"><p>Custom feeds are priced on scope: how many feeds, how complex the mapping is and how often they run. Tell us what you need and we will give you a clear quote before any work starts.</p></div></details>
+  </div>
+ </div>
+</section>
+
+<section class="x-band">
+ <div class="x-wrap">
+  <h2 class="x-h2">Got a platform in mind?</h2>
+  <p class="x-lead">Tell us where your product data needs to go. We will look at the specification and come back with exactly what is involved.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=custom-product-feed&amp;service=custom" data-cta="audit">Tell us what you need</a><a class="btn btn-outline btn-lg" href="/product-feed-management">Product feed management</a></div>
+ </div>
+</section>
