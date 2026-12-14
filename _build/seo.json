@@ -217,5 +217,8 @@
  "perplexity-product-feed.html": {
   "title": "Perplexity Product Feed and Shopping Feed Setup | Trajekt",
   "description": "How to get your products into Perplexity shopping: the product feed it reads, the fields that matter, and how to keep it accurate. Set it up yourself or we run it."
+ },
+ "pricing.html": {
+  "description": "Every plan free for 90 days, no card needed. Then from £19 a month with every channel included, or stay on the free plan. No per-channel fees."
  }
 }

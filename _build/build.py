@@ -482,6 +482,83 @@ def page_list():
     return sorted(set(pages) | set(extra) | set(errors.paths()))
 
 
+# ── Offer: "Every plan free for 90 days. No card needed. Then from £19 a month, or stay on the free plan."
+# Agreed with Gav 2026-12-14. Matches the app (Stripe + Shopify Billing + Admin > Settings). The permanent
+# free plan still exists, so statements about it stay; only the call-to-action microcopy and the pricing
+# page change.
+OFFER = "Every plan free for 90 days. No card needed. Then from £19 a month, or stay on the free plan."
+OFFER_SHORT = "Every plan free for 90 days. No card needed."
+OFFER_SWAPS = [
+    ("Free plan available, no credit card needed.", OFFER_SHORT),
+    ("Free plan available, no card needed.", OFFER_SHORT),
+    ("Free plan, no card needed.", OFFER_SHORT),
+    ("Free plan, no credit card, no time limit.", "Every plan free for 90 days, or stay on the free plan for good. No card needed."),
+    ("Free plan, no credit card. Starter £19/mo.", "Every plan free for 90 days, no card needed. Then Starter £19/mo."),
+    ("Free plan, no credit card.", OFFER_SHORT),
+    ("see the difference. No credit card required.", "see the difference. " + OFFER_SHORT),
+    ("same connection. Free plan available.</p>", "same connection. " + OFFER_SHORT + "</p>"),
+    ("REST API connection. Free plan available.</p>", "REST API connection. " + OFFER_SHORT + "</p>"),
+    ("AI description enrichment. Free plan available.</p>", "AI description enrichment. " + OFFER_SHORT + "</p>"),
+    ("Free plan available. Paid plans from £19/month", "Every plan free for 90 days, no card needed. Paid plans from £19/month"),
+    ("</svg> No credit card required<", "</svg> Every plan free for 90 days, no card needed<"),
+]
+PRICING_FAQ_Q = "Is every plan really free for 90 days?"
+PRICING_FAQ_A = ("Yes. Every paid plan starts with 90 days free, and you do not need a card to start. Pick Starter, Growth or Pro "
+                 "and use it in full. Add a card before the 90 days are up to stay on that plan, from £19 a month. If you do not, "
+                 "your account moves to the free plan automatically and your feeds and settings are kept. You get the 90 days once "
+                 "per account, and switching plan during them keeps the days you have left. Shopify App Store installs get the "
+                 "same 90 days through Shopify billing.")
+FREE_PLAN_A = ("Yes. Alongside the 90 days free on every paid plan, Trajekt has a permanent free plan with up to 50 products, "
+               "1 store and 2 feeds, with no card and no time limit. Use it for as long as you like, or upgrade when you need more.")
+
+
+def apply_offer(h, path):
+    for a, b in OFFER_SWAPS:
+        h = h.replace(a, b)
+    if path != "pricing.html":
+        return h
+    # Hero
+    h = h.replace(">Start free. Scale when you need to.</h1>", ">Every plan free for 90 days.</h1>", 1)
+    h = re.sub(r'(<p style="font-size:17px;[^"]*">)All plans include every channel, Google Shopping, ChatGPT, Meta, TikTok, Awin, and more\. No per-channel fees, no hidden costs\.(</p>\s*<p style="font-size:13px;color:var\(--t3\)">)Prices in GBP\. Billed monthly\. Cancel anytime\.</p>',
+               lambda m: m.group(1) + "No card needed. Then from £19 a month, or stay on the free plan." + m.group(2)
+               + "Every channel on every plan, no per-channel fees. Prices in GBP, billed monthly, cancel any time.</p>", h, count=1)
+    # Paid plan cards: Starter, Growth, Pro (Agency is by enquiry)
+    n = 0
+    def card(m):
+        nonlocal n
+        n += 1
+        return m.group(0) + ('<div class="plan-free">Free for 90 days</div>' if n <= 3 else "")
+    h = re.sub(r'<div class="plan-per">per month</div>', card, h)
+    h = re.sub(r'>Start (Starter|Growth|Pro)</a>', '>Start 90 days free</a>', h)
+    # FAQ: visible
+    h = re.sub(r'(<button class="faq-q">Is there a free plan\?</button><div class="faq-a">).*?(</div>)',
+               lambda m: m.group(1) + FREE_PLAN_A + m.group(2), h, count=1, flags=re.S)
+    h = h.replace('<div class="faq-item open"><button class="faq-q">Do all plans include all channels?',
+                  f'<div class="faq-item open"><button class="faq-q">{PRICING_FAQ_Q}</button><div class="faq-a">{PRICING_FAQ_A}</div></div>\n'
+                  '    <div class="faq-item"><button class="faq-q">Do all plans include all channels?', 1)
+    # FAQ: schema
+    def schema(m):
+        data = json.loads(m.group(1))
+        if data.get("@type") != "FAQPage":
+            return m.group(0)
+        for q in data["mainEntity"]:
+            if q["name"] == "Is there a free plan?":
+                q["acceptedAnswer"]["text"] = FREE_PLAN_A
+            if q["name"] == "What does Trajekt cost?":
+                t = q["acceptedAnswer"]["text"]
+                q["acceptedAnswer"]["text"] = "Every paid plan is free for the first 90 days, with no card needed. " + t
+        if not any(q["name"] == PRICING_FAQ_Q for q in data["mainEntity"]):
+            data["mainEntity"].insert(0, {"@type": "Question", "name": PRICING_FAQ_Q,
+                                          "acceptedAnswer": {"@type": "Answer", "text": PRICING_FAQ_A}})
+        return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "</script>"
+    h = re.sub(r'<script type="application/ld\+json">(\{"@context":"https://schema.org","@type":"FAQPage".*?)</script>', schema, h, count=1, flags=re.S)
+    # Closing banner
+    h = re.sub(r"<h2>Start free today: no credit card needed</h2>\s*<p>Connect your store and generate your first feed in under 10 minutes\. Free plan available forever\. Upgrade when you're ready\.</p>",
+               "<h2>Every plan free for 90 days</h2>\n    <p>No card needed. Then from £19 a month, or stay on the free plan. Connect your store and generate your first feed in under 10 minutes.</p>", h, count=1)
+    h = h.replace(">Create free account</a>", ">Start 90 days free</a>", 1)
+    return h
+
+
 GENERATED = set(errors.paths())
 
 
@@ -504,6 +581,7 @@ def build_page(path):
         h = insert_panel(h, path)
     h = apply_seo(h, path)
     h = insert_error_library(h, path)
+    h = apply_offer(h, path)
     h = add_photos(h, path)
     h = set_og_image(h, path)
     # audit form endpoint

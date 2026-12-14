@@ -31,7 +31,9 @@ Trajekt handles the technical complexity of product feed management: different c
 
 ## Pricing
 
-- Free: up to 50 products, 1 store, 2 feeds: permanent free plan, no trial. Includes the full rules engine and AI enrichment.
+Every plan free for 90 days. No card needed. Then from £19 a month, or stay on the free plan. The 90 days apply once per account to Starter, Growth and Pro, through Stripe or through Shopify billing for Shopify App Store installs.
+
+- Free: up to 50 products, 1 store, 2 feeds: permanent free plan, no time limit. Includes the full rules engine and AI enrichment.
 - Starter: £19/month: up to 2,000 products, 1 store, all channels, AI enrichment
 - Growth: £49/month: up to 25,000 products, 3 stores, all channels (most popular)
 - Pro: £99/month: up to 100,000 products, unlimited stores, all channels
