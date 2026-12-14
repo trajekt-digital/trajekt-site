@@ -134,3 +134,164 @@
       .catch(fallback);
   });
 })();
+
+/* ── Instant feed checker (/feed-audit) ──
+   POSTs the feed link to the app's /api/feed-check. The first answer is a teaser (score, dimensions,
+   top issues, locked counts) plus a sealed token; posting the token with a name and email returns the
+   full report. Events: tool_use (tool=feed_check) on a result, generate_lead on unlock. */
+(function () {
+  var form = document.getElementById('feed-check');
+  var out = document.getElementById('fc-result');
+  if (!form || !out) return;
+  var track = window.trajektTrack || function () {};
+  var endpoint = form.getAttribute('data-endpoint');
+  var btn = form.querySelector('button[type="submit"]');
+  var status = form.querySelector('.form-status');
+  var token = null, teaser = null, started = Date.now();
+
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function n(x) { return Number(x || 0).toLocaleString('en-GB'); }
+  function tone(p) { return p >= 90 ? 'var(--green)' : p >= 70 ? 'var(--amber)' : 'var(--red)'; }
+  function post(body) {
+    return fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+      .then(function (r) { return r.json().catch(function () { return { ok: false, error: 'Something went wrong. Try again.' }; }); });
+  }
+
+  function ring(score) {
+    var c = 2 * Math.PI * 54, off = c * (1 - Math.max(0, Math.min(100, score)) / 100);
+    return '<div class="fc-ring" role="img" aria-label="Feed health score ' + score + ' out of 100">' +
+      '<svg viewBox="0 0 128 128"><circle class="trk" cx="64" cy="64" r="54" fill="none" stroke-width="10"/>' +
+      '<circle class="val" cx="64" cy="64" r="54" fill="none" stroke-width="10" stroke-linecap="round" stroke="' + tone(score) + '" stroke-dasharray="' + c.toFixed(1) + '" stroke-dashoffset="' + c.toFixed(1) + '" data-off="' + off.toFixed(1) + '"/></svg>' +
+      '<div class="num"><b>' + score + '</b><small>out of 100</small></div></div>';
+  }
+  function head(r) {
+    var s = r.source, c = r.counts;
+    var name = s.storeName || s.host;
+    var notes = [];
+    if (s.note) notes.push(s.note);
+    if (s.sampled) notes.push('Your feed is large, so the first 20,000 products were checked.');
+    else if (s.truncated) notes.push('Your feed is large, so we checked the part that downloaded in time.');
+    notes.push('Scored strictly: every issue costs points, and a critical issue caps the score at 45.');
+    return '<div class="fc-head">' + ring(r.score) + '<div><span class="x-eyebrow">Feed health score' + (r.grade ? ': ' + esc(r.grade) : '') + '</span><h3>' + esc(name) + '</h3>' +
+      '<p>' + n(r.total) + ' products checked against ' + esc(s.channelLabel) + '. ' +
+      c.critical + ' critical, ' + c.warning + ' warning' + (c.warning === 1 ? '' : 's') + ' and ' + c.info + ' notice' + (c.info === 1 ? '' : 's') + ' found.</p>' +
+      (notes.length ? '<p class="fc-note">' + esc(notes.join(' ')) + '</p>' : '') + '</div></div>';
+  }
+  function dims(r) {
+    return '<div class="fc-dims">' + r.dims.map(function (d) {
+      return '<div class="fc-dim"><div class="t">' + esc(d.label) + '<span>' + d.score + '%</span></div><div class="bar"><i style="width:' + d.score + '%;background:' + tone(d.score) + '"></i></div><div class="d">' + esc(d.detail) + '</div></div>';
+    }).join('') + '</div>';
+  }
+  function issueRow(i, full) {
+    var ex = '';
+    if (full && i.examples && i.examples.length) {
+      ex = '<details class="fc-ex"><summary>Show affected products</summary><ul>' + i.examples.map(function (e) {
+        var t = esc(e.title || e.id || 'Untitled product');
+        return '<li>' + (e.link ? '<a href="' + esc(e.link) + '" target="_blank" rel="noopener nofollow">' + t + '</a>' : t) + '</li>';
+      }).join('') + (i.count > i.examples.length ? '<li>and ' + n(i.count - i.examples.length) + ' more</li>' : '') + '</ul></details>';
+    }
+    return '<li><div class="fc-issue"><span class="fc-sev ' + i.sev + '">' + i.sev + '</span><div><h4>' + esc(i.title) + '</h4><p>' + esc(i.detail) + '</p>' +
+      (full && i.fixable ? '<span class="fc-fix">Fixable in bulk with a Trajekt rule</span>' : '') + ex + '</div>' +
+      '<div class="n">' + n(i.count) + '<small>' + i.pct + '% of products</small></div></div></li>';
+  }
+  function lockedRow(l) {
+    return '<li class="fc-lock"><div class="fc-issue"><span class="fc-sev ' + l.sev + '">' + l.sev + '</span><div><h4 aria-hidden="true">Hidden issue, unlock to see it</h4></div>' +
+      '<div class="n">' + n(l.count) + '<small>products</small></div></div></li>';
+  }
+  function cta(r) {
+    return '<div class="fc-cta"><a class="btn btn-primary btn-lg" href="https://app.trajekt.co.uk" data-fc="signup">Fix these free for 90 days</a>' +
+      '<a class="btn btn-outline btn-lg" href="#request" data-fc="specialist">Have a specialist review it</a></div>';
+  }
+  function animate() {
+    var v = out.querySelector('.fc-ring .val');
+    if (v) requestAnimationFrame(function () { requestAnimationFrame(function () { v.style.strokeDashoffset = v.getAttribute('data-off'); }); });
+  }
+  function bindCta(r) {
+    out.querySelectorAll('[data-fc]').forEach(function (a) {
+      a.addEventListener('click', function () {
+        var kind = a.getAttribute('data-fc');
+        if (kind === 'signup') track('sign_up_click', { link_text: a.textContent, destination: 'app', tool: 'feed_check' });
+        if (kind === 'specialist') {
+          var site = document.querySelector('#audit-form [name="website"]');
+          if (site && !site.value) site.value = r.source.host;
+          var msg = document.querySelector('#audit-form [name="message"]');
+          if (msg && !msg.value) msg.value = 'Ran the instant feed check (' + r.source.channelLabel + '): ' + r.score + '/100 on ' + n(r.total) + ' products.';
+        }
+      });
+    });
+  }
+
+  function renderTeaser(r) {
+    var shown = r.issues.map(function (i) { return issueRow(i, false); }).join('');
+    var locked = (r.locked || []).map(lockedRow).join('');
+    var gate = '';
+    if ((r.locked || []).length || r.issues.length) {
+      gate = '<div class="fc-gate"><h4>' + ((r.locked || []).length ? 'Unlock the other ' + r.locked.length + ' issue' + (r.locked.length === 1 ? '' : 's') + ' and the products affected' : 'See the products affected and how to fix them') + '</h4>' +
+        '<p>Add your details to see every issue, example products for each one and which fields are filled. It stays on this page; we do not email it out.</p>' +
+        '<form novalidate><input name="name" autocomplete="name" placeholder="Your name" required maxlength="120" aria-label="Your name">' +
+        '<input name="email" type="email" autocomplete="email" placeholder="Work email" required maxlength="160" aria-label="Work email">' +
+        '<input name="company" autocomplete="organization" placeholder="Company" maxlength="160" aria-label="Company">' +
+        '<div class="hp" aria-hidden="true" style="position:absolute;left:-9999px"><input name="hp" tabindex="-1" autocomplete="off"></div>' +
+        '<button type="submit" class="btn btn-primary">Unlock full report</button></form>' +
+        '<p class="form-status" role="status" aria-live="polite"></p>' +
+        '<p class="fine">We use your details to follow up about your feed. See our <a href="/privacy">privacy policy</a>.</p></div>';
+    }
+    out.innerHTML = head(r) + dims(r) +
+      (r.issues.length ? '<div class="fc-sub">Top issues</div><ul class="fc-issues">' + shown + locked + '</ul>' : '<p style="margin-top:26px">No issues found for this channel. Nice work.</p>') +
+      gate + cta(r);
+    out.hidden = false;
+    animate(); bindCta(r);
+    var g = out.querySelector('.fc-gate form');
+    if (g) g.addEventListener('submit', unlock);
+  }
+
+  function renderFull(r) {
+    var fields = (r.fields || []).filter(function (f) { return f.required; });
+    out.innerHTML = head(r) + dims(r) +
+      (r.issues.length ? '<div class="fc-sub">All issues</div><ul class="fc-issues">' + r.issues.map(function (i) { return issueRow(i, true); }).join('') + '</ul>' : '<p style="margin-top:26px">No issues found for this channel.</p>') +
+      (fields.length ? '<div class="fc-sub">Required fields for ' + esc(r.source.channelLabel) + '</div><div class="fc-fields">' + fields.map(function (f) {
+        return '<div><code>' + esc(f.key) + '</code><span style="color:' + tone(f.pct) + '">' + f.pct + '% filled</span></div>';
+      }).join('') + '</div>' : '') +
+      (r.titles ? '<div class="fc-sub">Titles</div><p style="color:var(--t2);font-size:14.5px">Average ' + r.titles.avg + ' characters (median ' + r.titles.median + '). ' + n(r.titles.short) + ' under 30 characters, ' + n(r.titles.long) + ' over 150, ' + n(r.titles.dupes) + ' sharing a title with another product.</p>' : '') +
+      cta(r);
+    animate(); bindCta(r);
+  }
+
+  function unlock(e) {
+    e.preventDefault();
+    var g = e.target, st = g.parentNode.querySelector('.form-status'), b = g.querySelector('button');
+    var body = { token: token, name: g.name.value.trim(), email: g.email.value.trim(), company: g.company.value.trim(), hp: g.hp.value };
+    if (!body.name) { st.textContent = 'Please add your name.'; return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(body.email)) { st.textContent = 'Please add a valid work email.'; return; }
+    b.disabled = true; b.textContent = 'Unlocking...'; st.textContent = '';
+    post(body).then(function (res) {
+      if (!res.ok) { b.disabled = false; b.textContent = 'Unlock full report'; st.textContent = res.error || 'Something went wrong. Try again.'; return; }
+      track('generate_lead', { service: 'Feed check', vertical: '', spend: '', tool: 'feed_check', avg_score: teaser ? teaser.score : '' });
+      renderFull(res.report);
+    }).catch(function () { b.disabled = false; b.textContent = 'Unlock full report'; st.textContent = 'Could not connect. Check your connection and try again.'; });
+  }
+
+  var started_tracked = false;
+  form.addEventListener('focusin', function () { if (!started_tracked) { started_tracked = true; track('tool_use', { tool: 'feed_check_start' }); } });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var url = form.url.value.trim();
+    if (!url) { status.className = 'form-status warn'; status.textContent = 'Paste your feed link or your store address.'; return; }
+    if (form.hp.value) return;
+    btn.disabled = true; btn.textContent = 'Checking...';
+    status.className = 'form-status'; status.textContent = 'Reading your feed. Large feeds can take up to 30 seconds.';
+    out.hidden = true; token = null;
+    post({ url: url, channel: form.channel.value }).then(function (res) {
+      btn.disabled = false; btn.textContent = 'Check my feed';
+      if (!res.ok) { status.className = 'form-status warn'; status.textContent = res.error || 'Something went wrong. Try again.'; return; }
+      status.textContent = '';
+      token = res.token; teaser = res.report;
+      renderTeaser(res.report);
+      out.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      track('tool_use', { tool: 'feed_check', items: res.report.total, avg_score: res.report.score, matched: res.report.source.kind });
+    }).catch(function () {
+      btn.disabled = false; btn.textContent = 'Check my feed';
+      status.className = 'form-status warn'; status.textContent = 'Could not connect to the checker. Try again in a moment.';
+    });
+  });
+})();

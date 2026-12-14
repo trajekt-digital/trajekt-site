@@ -1,7 +1,7 @@
 <!--META
 {
  "title": "Free Product Feed Audit: Google, Meta and Awin | Trajekt",
- "description": "Get a free specialist audit of your product or vehicle feed. We review disapprovals, missing attributes, titles and mapping across Google, Meta and Awin.",
+ "description": "Check your product feed free in seconds, or get a specialist audit. Scores titles, identifiers, pricing, images and required fields for Google, Meta and Awin.",
  "path": "/feed-audit",
  "breadcrumb": [["Home", "/"], ["Free feed audit", "/feed-audit"]],
  "schema": [
@@ -11,6 +11,7 @@
    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP", "availability": "https://schema.org/InStock"}},
   {"@type": "FAQPage", "mainEntity": [
    {"@type": "Question", "name": "Is the feed audit really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There is no charge and no obligation. We review your feed, write up what we find and walk you through it. If fixing it yourself is the right answer, we will say so."}},
+   {"@type": "Question", "name": "What does the instant feed check look at?", "acceptedAnswer": {"@type": "Answer", "text": "It reads your feed once and scores it against the channel you pick: required fields, titles, identifiers and brand, categories, images, pricing, descriptions and availability. You see the score and the top issues straight away, and the full list with the products affected when you add your email. We do not store your feed."}},
    {"@type": "Question", "name": "What access do you need for a feed audit?", "acceptedAnswer": {"@type": "Answer", "text": "Usually just your website and, if you have one, your feed URL. For channel diagnostics we can work from screenshots or from read-only user access that you grant through Merchant Center, Commerce Manager or Awin. We never ask for passwords."}},
    {"@type": "Question", "name": "Do I need to be a Trajekt customer?", "acceptedAnswer": {"@type": "Answer", "text": "No. We audit feeds wherever they are built: your platform's own app, another feed tool, a DMS export or a hand-made spreadsheet."}},
    {"@type": "Question", "name": "Which channels can you audit?", "acceptedAnswer": {"@type": "Answer", "text": "Google Shopping and Merchant Center, Google Vehicle ads, Meta catalogues and Automotive Inventory Ads, Microsoft Shopping, Awin and other affiliate networks, TikTok, Pinterest, price comparison sites and AI shopping feeds such as ChatGPT and Perplexity."}},
@@ -22,14 +23,37 @@
 <section class="x-hero">
  <div class="x-wrap">
   {{BREADCRUMB}}
-  <span class="pill"><span class="d"></span>Free, no obligation</span>
-  <h1 class="x-h1">Get a specialist to look at your feed.</h1>
-  <p class="x-lead">Tell us where you advertise. A feed specialist reviews your live product or vehicle feed and the channel diagnostics behind it, then walks you through what is costing you, in plain English.</p>
-  <div class="x-micro"><span>{{ICON:clock}}Reply within one working day</span><span>{{ICON:shield}}No passwords, ever</span><span>{{ICON:user}}Reviewed by a person, not a bot</span></div>
+  <span class="pill"><span class="d"></span>Free, instant, no sign-up to start</span>
+  <h1 class="x-h1">Audit your product feed, free.</h1>
+  <p class="x-lead">Paste your feed link and get a health score in seconds, from the same checks Trajekt runs on every feed it builds. Want a person to go through it with you? Ask for a specialist audit further down.</p>
+  <div class="x-micro"><span>{{ICON:clock}}Results in seconds</span><span>{{ICON:shield}}Nothing stored, no passwords</span><span>{{ICON:user}}Specialist review on request</span></div>
+ </div>
+</section>
+
+<section class="x-sec tight" id="check">
+ <div class="x-wrap">
+  <form class="fc-form" id="feed-check" data-endpoint="https://app.trajekt.co.uk/api/feed-check" novalidate>
+   <label for="fc-url">Your feed link or Shopify store</label>
+   <div class="fc-bar">
+    <input id="fc-url" name="url" inputmode="url" autocomplete="url" spellcheck="false" placeholder="yourstore.co.uk/products.json" required maxlength="2000">
+    <select id="fc-channel" name="channel" aria-label="Channel to check against">
+     <option value="google">Google Shopping</option><option value="meta">Meta catalogue</option><option value="chatgpt">ChatGPT and AI shopping</option><option value="google_vehicles">Google Vehicle ads</option><option value="awin">Awin</option>
+    </select>
+    <button type="submit" class="btn btn-primary btn-lg">Check my feed</button>
+   </div>
+   <p class="fc-hint">Works with XML, CSV and JSON feed links. On Shopify, enter your store address, for example <code>yourstore.co.uk/products.json</code>.</p>
+   <div class="hp" aria-hidden="true"><label for="fc-hp">Leave this empty</label><input id="fc-hp" name="hp" tabindex="-1" autocomplete="off"></div>
+   <p class="form-status" role="status" aria-live="polite"></p>
+  </form>
+  <div class="fc-result" id="fc-result" hidden></div>
  </div>
 </section>
 
 <section class="x-sec tight" id="request">
+ <div class="x-wrap fc-reqhead">
+  <span class="x-eyebrow">Specialist audit</span>
+  <h2 class="x-h2">Prefer a specialist to go through it?</h2>
+ </div>
  <div class="x-wrap x-formwrap">
   <form class="x-form" id="audit-form" data-endpoint="" novalidate>
    <div class="fields">
@@ -116,9 +140,10 @@
 <section class="x-sec alt">
  <div class="x-wrap">
   <span class="x-eyebrow">Questions</span>
-  <h2 class="x-h2">Before you send it.</h2>
+  <h2 class="x-h2">Before you run it.</h2>
   <div class="x-faq">
    <details open><summary>Is the feed audit really free?</summary><div class="a"><p>Yes. There is no charge and no obligation. We review your feed, write up what we find and walk you through it. If fixing it yourself is the right answer, we will say so.</p></div></details>
+   <details><summary>What does the instant feed check look at?</summary><div class="a"><p>It reads your feed once and scores it against the channel you pick: required fields, titles, identifiers and brand, categories, images, pricing, descriptions and availability. You see the score and the top issues straight away, and the full list with the products affected when you add your email. We do not store your feed.</p></div></details>
    <details><summary>What access do you need?</summary><div class="a"><p>Usually just your website and, if you have one, your feed URL. For channel diagnostics we can work from screenshots, or from read-only user access that you grant through Merchant Center, Commerce Manager or Awin. We never ask for passwords.</p></div></details>
    <details><summary>Do I need to be a Trajekt customer?</summary><div class="a"><p>No. We audit feeds wherever they are built: your platform's own app, another feed tool, a DMS export or a hand-made spreadsheet.</p></div></details>
    <details><summary>Which channels can you audit?</summary><div class="a"><p>Google Shopping and Merchant Center, Google Vehicle ads, Meta catalogues and Automotive Inventory Ads, Microsoft Shopping, Awin and other affiliate networks, TikTok, Pinterest, price comparison sites and AI shopping feeds such as ChatGPT and Perplexity.</p></div></details>
