@@ -93,3 +93,22 @@ def apply(h, path, warn):
         elif new not in h:
             warn.append((path, old[:60]))
     return h
+
+
+# Overnight 15 Dec 2026: internal links to under-linked commercial pages (each anchor sits in visible
+# copy only, never inside JSON-LD; each `old` occurs once on its page).
+_L = '<a href="/product-feed-management-software">'
+_E = '<a href="/for-ecommerce">'
+for _path, _pairs in {
+    "about.html": [('margin-bottom:28px">Trajekt is a product feed management platform built',
+                    'margin-bottom:28px">Trajekt is a ' + _L + 'product feed management platform</a> built')],
+    "blog/kelkoo-vs-google-shopping.html": [('This is the problem a feed management tool solves.',
+                    'This is the problem a ' + _L + 'feed management tool</a> solves.')],
+    "blog/microsoft-shopping-overlooked.html": [('pointing directly to your feed management tool, separate',
+                    'pointing directly to your ' + _L + 'feed management tool</a>, separate')],
+    "vs/simprosys.html": [('Trajekt is a platform-agnostic feed management tool with',
+                    'Trajekt is a platform-agnostic ' + _L + 'feed management tool</a> with')],
+    "product-feed-management-software.html": [('<div class="faq-a">Modern product feed management software is designed for ecommerce managers and marketers',
+                    '<div class="faq-a">Modern product feed management software is designed for ' + _E + 'ecommerce managers and marketers</a>')],
+}.items():
+    FIX.setdefault(_path, []).extend(_pairs)
