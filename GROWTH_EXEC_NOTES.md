@@ -168,7 +168,7 @@ This is the evidence base that should drive the build. Done before building furt
    (default info@trajekt.digital). Without it the form still works: it falls back to a pre-filled email.
    NOTE: trajekt-deploy has ~10 uncommitted `api/*.js` modifications that are NOT from this work. Check them before deploying.
 3. **GTM (2 minutes)**: add a GA4 Event tag, trigger = Custom Event, regex
-   `^(sign_up_click|sign_in_click|audit_cta_click|audit_form_start|generate_lead|email_click|booking_click|audit_form_fallback)$`,
+   `^(sign_up_click|sign_in_click|audit_cta_click|audit_form_start|generate_lead|email_click|booking_click|audit_form_fallback|tool_use)$`,
    event name `{{Event}}`. Publish. Then in GA4 mark `generate_lead` and `sign_up_click` as key events.
 4. **Confirm wording**: the audit page promises "reply within one working day". Change in `_build/pages/feed-audit.html` if not.
 5. **Pricing decision**: managed pricing is "priced on scope" everywhere (no numbers). Self-serve prices unchanged.
@@ -198,3 +198,24 @@ Site (trajekt-site, branch growth-exec) and app (trajekt-deploy, branch free-90-
 4. Shopify Partner Dashboard: paste listing pricing from trajekt-deploy docs/shopify-listing-pricing.md (Free / Starter / Growth / Pro, 90-day trial).
 5. Decide USD prices for non-GBP Shopify shops: currently $25 / $65 / $129 (rounded equivalents of 19 / 49 / 99).
 6. After deploy: click through Billing as a test account in staging (Stripe test mode): start a plan (no card), switch plan, check "Free until" in Billing and Admin > Users.
+
+## M. SEO build, second pass (2026-12-14, late)
+
+All on growth-exec, NOT deployed.
+- **Free tools** (plan PT-05, PT-15): `/gtin-checker` (bulk GTIN/EAN/UPC: length, GS1 check digit, scientific-notation
+  and lost-zero damage, restricted 2/02/04 and coupon 05/99/981-984 ranges, duplicates, CSV export) and
+  `/feed-error-decoder` (paste an error, ranked matches across both error libraries; index embedded at build time).
+  Both run fully in the browser. Both push a `tool_use` dataLayer event (added to the GTM regex in section J).
+- **Glossary** (S-31): `/product-feed-glossary`, 53 terms from `_build/data/glossary.json` via `_build/glossary.py`,
+  DefinedTermSet schema, every term anchored and linked to its owning page. Add terms by editing the JSON.
+- **Meta catalogue error library**: `/meta-catalogue-errors` hub + 25 pages (product and vehicle catalogues) from
+  `_build/data/meta-errors.json`. Meta publishes no vehicle issue names, so those 7 entries are named by what goes
+  wrong (stated on the hub). Unverified points (vin required or not, extra body_style values) are stated in the pages.
+  Error panel now also on 5 Meta pages (`META_ERRLIB_PAGES` in build.py).
+- **Hubs** (IA plan D4, D5): `/tools` and `/vs` (comparisons hub with a managed vs self-serve table). Resources menu
+  regrouped: tools sit behind "Free tools".
+- **Fixed, also broken on the live site**: `/free-product-feed-tool` title was truncated ("Permanent Free Plan, No |
+  Trajekt"); new title and description in seo.json.
+- **Cache safety**: `/assets/` is served immutable for a year, but the file name was fixed (`trajekt-2026c`), so any later
+  CSS/JS change would never have reached returning visitors. Asset names are now content hashes, set by the build.
+- Error page descriptions are now whole sentences, 110 to 160 characters.

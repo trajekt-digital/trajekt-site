@@ -330,7 +330,7 @@
   </url>
   <url>
     <loc>https://www.trajekt.co.uk/free-product-feed-tool</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://www.trajekt.co.uk/gemini-evolution-vehicle-feed</loc>
@@ -713,6 +713,110 @@
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/advertising-restriction</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/broken-link</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/description-uppercase-or-same-as-title</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/duplicate-ids</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/feed-file-cannot-be-accessed</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/id-conflicts-with-group-id</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/image-too-small</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/incorrect-number-of-columns</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/incorrect-product-data</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/invalid-gtin</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/invalid-product-category</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/low-catalogue-match-rate</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/missing-or-invalid-image</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/missing-or-invalid-price</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/missing-required-field</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/policy-violation</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/universal-identifier-missing</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/unsupported-file-format</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-image-issues</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-invalid-body-style</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-invalid-state-of-vehicle</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-invalid-vin</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-missing-mileage</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-missing-required-fields</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-price-format</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://www.trajekt.co.uk/meta-shopping-feed</loc>
     <lastmod>2026-08-12</lastmod>
   </url>
@@ -841,6 +945,10 @@
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
+    <loc>https://www.trajekt.co.uk/tools</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://www.trajekt.co.uk/used-car-dealer-feed</loc>
     <lastmod>2026-08-12</lastmod>
   </url>
@@ -850,6 +958,10 @@
   </url>
   <url>
     <loc>https://www.trajekt.co.uk/vehiso-vehicle-feed</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/vs</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>

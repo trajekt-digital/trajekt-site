@@ -144,12 +144,11 @@ NAV = [
         ("Blog", "/blog", "Guides and analysis"),
         ("Help centre", "/help", "Setup and troubleshooting"),
         ("Merchant Center errors", "/merchant-center-errors", "Every Google issue, explained and fixed"),
-        ("Feed audit checklist", "/blog/feed-audit-checklist", "Check your own feed"),
-        ("Title checker", "/google-shopping-title-checker", "Free Google Shopping title tool"),
-        ("GTIN checker", "/gtin-checker", "Validate EAN and UPC barcodes in bulk"),
-        ("Error decoder", "/feed-error-decoder", "Paste a feed error, get the fix"),
+        ("Meta catalogue errors", "/meta-catalogue-errors", "Product and vehicle catalogue issues"),
+        ("Free tools", "/tools", "Error decoder, GTIN and title checkers"),
         ("Glossary", "/product-feed-glossary", "Feed terms explained A to Z"),
-        ("Compare Trajekt", "/vs/feedonomics", "Against Feedonomics, Channable and others"),
+        ("Feed audit checklist", "/blog/feed-audit-checklist", "Check your own feed"),
+        ("Compare Trajekt", "/vs", "Against Feedonomics, Channable and others"),
     ]),
 ]
 

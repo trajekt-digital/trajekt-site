@@ -487,7 +487,7 @@
  },
  {
   "slug": "free-product-feed-tool",
-  "title": "Free Product Feed Tool: Permanent Free Plan, No Trial",
+  "title": "Free Product Feed Tool: A Free Plan, Not a Trial",
   "eyebrow": "Product feed management",
   "photo": "1638376776402-9a4b75fe21bb"
  },
@@ -1068,6 +1068,162 @@
   "photo": "1516321318423-f06f85e504b3"
  },
  {
+  "slug": "meta-catalogue-errors-advertising-restriction",
+  "title": "Meta Commerce Account Disabled or Restricted",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1758873268695-1b55590e507a"
+ },
+ {
+  "slug": "meta-catalogue-errors-broken-link",
+  "title": "Broken Links in Meta Catalogue: How to Fix",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1521737604893-d14cc237f11d"
+ },
+ {
+  "slug": "meta-catalogue-errors-description-uppercase-or-same-as-title",
+  "title": "Meta Description Uppercase or Same as Title",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1503945438517-f65904a52ce6"
+ },
+ {
+  "slug": "meta-catalogue-errors-duplicate-ids",
+  "title": "Meta Catalogue Duplicate IDs: How to Fix",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1763568258143-904ea924ac53"
+ },
+ {
+  "slug": "meta-catalogue-errors-feed-file-cannot-be-accessed",
+  "title": "Meta Data Feed File Couldn't Be Accessed: Fix",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1580863651130-346cbc74189f"
+ },
+ {
+  "slug": "meta-catalogue-errors-id-conflicts-with-group-id",
+  "title": "Meta ID Conflicts With Group ID: How to Fix",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1603201667141-5a2d4c673378"
+ },
+ {
+  "slug": "meta-catalogue-errors-image-too-small",
+  "title": "Meta Catalogue Image Too Small: How to Fix",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1603201667230-bd139210db18"
+ },
+ {
+  "slug": "meta-catalogue-errors-incorrect-number-of-columns",
+  "title": "Meta Feed Incorrect Number of Columns: Fix",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1588620353536-ded12e518f45"
+ },
+ {
+  "slug": "meta-catalogue-errors-incorrect-product-data",
+  "title": "Meta Ads Showing Wrong Product Data: Fix",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1766066014237-00645c74e9c6"
+ },
+ {
+  "slug": "meta-catalogue-errors",
+  "title": "Meta Catalogue Errors: Commerce Manager Fix Guide",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1675100328680-c953220a0143"
+ },
+ {
+  "slug": "meta-catalogue-errors-invalid-gtin",
+  "title": "Invalid GTIN in Meta Catalogue: How to Fix",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1695668548342-c0c1ad479aee"
+ },
+ {
+  "slug": "meta-catalogue-errors-invalid-product-category",
+  "title": "Meta Invalid Product Category: How to Fix",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1576975220179-dd57b19f7537"
+ },
+ {
+  "slug": "meta-catalogue-errors-low-catalogue-match-rate",
+  "title": "Low Meta Catalogue Match Rate: How to Fix",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1584169417032-d34e8d805e8b"
+ },
+ {
+  "slug": "meta-catalogue-errors-missing-or-invalid-image",
+  "title": "Meta Catalogue Missing or Invalid Images: Fix",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1658660854207-8886b1d69bb8"
+ },
+ {
+  "slug": "meta-catalogue-errors-missing-or-invalid-price",
+  "title": "Meta Catalogue Price or Currency Errors: Fix",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1506399558188-acca6f8cbf41"
+ },
+ {
+  "slug": "meta-catalogue-errors-missing-required-field",
+  "title": "Meta Catalogue: A Required Field Is Missing",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1792164559462-425260f43099"
+ },
+ {
+  "slug": "meta-catalogue-errors-policy-violation",
+  "title": "Meta Catalogue Policy Violations: How to Fix",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1594915440248-1e419eba6611"
+ },
+ {
+  "slug": "meta-catalogue-errors-universal-identifier-missing",
+  "title": "Meta Universal Identifier Missing: Fix",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1645451365229-676df30167f0"
+ },
+ {
+  "slug": "meta-catalogue-errors-unsupported-file-format",
+  "title": "Meta Feed HTML Format Isn't Supported: Fix",
+  "eyebrow": "Meta catalogue errors",
+  "photo": "1591960058276-b524ab3d402d"
+ },
+ {
+  "slug": "meta-catalogue-errors-vehicle-image-issues",
+  "title": "Meta Vehicle Catalogue Image Errors: Fix",
+  "eyebrow": "Automotive",
+  "photo": "1777175013302-eaf4b3ef785a"
+ },
+ {
+  "slug": "meta-catalogue-errors-vehicle-invalid-body-style",
+  "title": "Meta Vehicle Feed Invalid body_style: Fix",
+  "eyebrow": "Automotive",
+  "photo": "1666919643134-d97687c1826c"
+ },
+ {
+  "slug": "meta-catalogue-errors-vehicle-invalid-state-of-vehicle",
+  "title": "Meta Invalid state_of_vehicle Value: Fix",
+  "eyebrow": "Automotive",
+  "photo": "1739161763677-5bd1c510cd68"
+ },
+ {
+  "slug": "meta-catalogue-errors-vehicle-invalid-vin",
+  "title": "Meta Vehicle Ads VIN Missing or Invalid: Fix",
+  "eyebrow": "Automotive",
+  "photo": "1618418721668-0d1f72aa4bab"
+ },
+ {
+  "slug": "meta-catalogue-errors-vehicle-missing-mileage",
+  "title": "Meta Vehicle Feed Missing Mileage: How to Fix",
+  "eyebrow": "Automotive",
+  "photo": "1574023278969-abb7ab49945c"
+ },
+ {
+  "slug": "meta-catalogue-errors-vehicle-missing-required-fields",
+  "title": "Meta Vehicle Catalogue Missing Required Field",
+  "eyebrow": "Automotive",
+  "photo": "1545642412-2fb9732aac99"
+ },
+ {
+  "slug": "meta-catalogue-errors-vehicle-price-format",
+  "title": "Meta Vehicle Feed Price Errors: How to Fix",
+  "eyebrow": "Automotive",
+  "photo": "1532268116505-8c59cc37d2e6"
+ },
+ {
   "slug": "meta-shopping-feed",
   "title": "Meta Shopping Feed: Facebook & Instagram Product Catalogue UK",
   "eyebrow": "Product feed management",
@@ -1077,7 +1233,7 @@
   "slug": "meta-vehicle-ads-feed",
   "title": "Meta Automotive Inventory Ads Feed: UK Dealer Guide",
   "eyebrow": "Automotive",
-  "photo": "1574023278969-abb7ab49945c"
+  "photo": "1485291571150-772bcfc10da5"
  },
  {
   "slug": "microsoft-shopping-feed",
@@ -1095,7 +1251,7 @@
   "slug": "motordesk-vehicle-feed",
   "title": "MotorDesk Vehicle Feed for Google and Meta Ads",
   "eyebrow": "Automotive",
-  "photo": "1777175013302-eaf4b3ef785a"
+  "photo": "1621808752171-531c30903889"
  },
  {
   "slug": "mydealershipview-vehicle-feed",
@@ -1125,7 +1281,7 @@
   "slug": "perplexity-product-feed",
   "title": "Perplexity Product Feed and Shopping Feed Setup",
   "eyebrow": "Product feed management",
-  "photo": "1695668548342-c0c1ad479aee"
+  "photo": "1544259342-306eccfec481"
  },
  {
   "slug": "pinterest-product-feed",
@@ -1149,61 +1305,61 @@
   "slug": "pricing",
   "title": "Trajekt Pricing: Product Feed Management Plans",
   "eyebrow": "Product feed management",
-  "photo": "1503945438517-f65904a52ce6"
+  "photo": "1758873269013-d914addd5d3b"
  },
  {
   "slug": "privacy",
   "title": "Privacy Policy | Trajekt Product Feed Management",
   "eyebrow": "Product feed management",
-  "photo": "1591960058276-b524ab3d402d"
+  "photo": "1624280433509-b01afeaf68e5"
  },
  {
   "slug": "product-feed-automation",
   "title": "Automated Product Feed Management: Set It Once, Every Channel",
   "eyebrow": "Product feed management",
-  "photo": "1758873268695-1b55590e507a"
+  "photo": "1633218388467-539651dcf81f"
  },
  {
   "slug": "product-feed-errors",
   "title": "Product Feed Errors: Diagnosis and Fixes for Google Shopping",
   "eyebrow": "Product feed management",
-  "photo": "1580863651130-346cbc74189f"
+  "photo": "1597733336794-12d05021d510"
  },
  {
   "slug": "product-feed-fields",
   "title": "Google Shopping Feed Fields: Complete Attribute Reference",
   "eyebrow": "Product feed management",
-  "photo": "1521737604893-d14cc237f11d"
+  "photo": "1749836851384-24dbcfa77f08"
  },
  {
   "slug": "product-feed-glossary",
   "title": "Product Feed Glossary: Feed Terms Explained A to Z",
   "eyebrow": "Product feed management",
-  "photo": "1603201667230-bd139210db18"
+  "photo": "1506747111041-18b1844bf60f"
  },
  {
   "slug": "product-feed-management-software",
   "title": "Product Feed Management Software UK: From \u00a30/month",
   "eyebrow": "Product feed management",
-  "photo": "1675100328680-c953220a0143"
+  "photo": "1772214832215-5597cc76876e"
  },
  {
   "slug": "product-feed-management",
   "title": "Product Feed Management Service and Software",
   "eyebrow": "Product feed management",
-  "photo": "1588620353536-ded12e518f45"
+  "photo": "1783115259399-3a5a3e0e4592"
  },
  {
   "slug": "product-feed-optimisation",
   "title": "Product Feed Optimisation: The Complete UK Guide",
   "eyebrow": "Product feed management",
-  "photo": "1603201667141-5a2d4c673378"
+  "photo": "1760344594784-60ff14035eb0"
  },
  {
   "slug": "product-title-optimisation",
   "title": "Product Title Optimisation: Google Shopping Title Guide UK",
   "eyebrow": "Product feed management",
-  "photo": "1763568258143-904ea924ac53"
+  "photo": "1542831371-29b0f74f9713"
  },
  {
   "slug": "reynolds-power-vehicle-feed",
@@ -1233,13 +1389,13 @@
   "slug": "supplemental-feed",
   "title": "Supplemental Feed Google Shopping: Complete Guide",
   "eyebrow": "Product feed management",
-  "photo": "1766066014237-00645c74e9c6"
+  "photo": "1523374228107-6e44bd2b524e"
  },
  {
   "slug": "tekion-vehicle-feed",
   "title": "Tekion ARC Vehicle Feed for Google and Meta Ads",
   "eyebrow": "Automotive",
-  "photo": "1485291571150-772bcfc10da5"
+  "photo": "1594467426116-d6736feaff3b"
  },
  {
   "slug": "terms",
@@ -1258,6 +1414,12 @@
   "title": "Titan DMS Vehicle Feed for Google and Meta Ads",
   "eyebrow": "Automotive",
   "photo": "1736277660719-fa2a2bb16b8d"
+ },
+ {
+  "slug": "tools",
+  "title": "Free Product Feed Tools: Checkers and Error Guides",
+  "eyebrow": "Product feed management",
+  "photo": "1548031061-76f86064a5ff"
  },
  {
   "slug": "used-car-dealer-feed",
@@ -1312,6 +1474,12 @@
   "title": "FeedSEO Alternative: Trajekt vs FeedSEO Compared",
   "eyebrow": "Compare",
   "photo": "1516321318423-f06f85e504b3"
+ },
+ {
+  "slug": "vs",
+  "title": "Trajekt vs Other Feed Tools: Comparisons",
+  "eyebrow": "Compare",
+  "photo": "1580863651130-346cbc74189f"
  },
  {
   "slug": "vs-shoptimised",

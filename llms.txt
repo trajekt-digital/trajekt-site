@@ -170,6 +170,36 @@ One page per common Merchant Center product issue: what it means, causes, step-b
 - Misrepresentation: https://www.trajekt.co.uk/merchant-center-errors/misrepresentation
 - Not submitted due to product limit: https://www.trajekt.co.uk/merchant-center-errors/product-limit
 
+## Meta catalogue error library
+
+Hub: https://www.trajekt.co.uk/meta-catalogue-errors
+One page per Meta Commerce Manager catalogue issue, for product catalogues and vehicle catalogues (Automotive Inventory Ads): what it means, common causes, step-by-step fix, feed example, prevention and UK notes, based on Meta's Business Help Centre and developer documentation. Meta does not publish names for vehicle catalogue issues, so those entries are named by what goes wrong.
+- A required field is missing: https://www.trajekt.co.uk/meta-catalogue-errors/missing-required-field
+- Missing or invalid price or currency errors: https://www.trajekt.co.uk/meta-catalogue-errors/missing-or-invalid-price
+- IDs can't be duplicated: https://www.trajekt.co.uk/meta-catalogue-errors/duplicate-ids
+- ID conflicts with group ID: https://www.trajekt.co.uk/meta-catalogue-errors/id-conflicts-with-group-id
+- Universal identifier missing: https://www.trajekt.co.uk/meta-catalogue-errors/universal-identifier-missing
+- Invalid GTIN: https://www.trajekt.co.uk/meta-catalogue-errors/invalid-gtin
+- Missing or invalid images: https://www.trajekt.co.uk/meta-catalogue-errors/missing-or-invalid-image
+- The image is too small: https://www.trajekt.co.uk/meta-catalogue-errors/image-too-small
+- Broken links: https://www.trajekt.co.uk/meta-catalogue-errors/broken-link
+- Description in uppercase or same as title: https://www.trajekt.co.uk/meta-catalogue-errors/description-uppercase-or-same-as-title
+- Invalid Google or Facebook product category: https://www.trajekt.co.uk/meta-catalogue-errors/invalid-product-category
+- Policy violations: https://www.trajekt.co.uk/meta-catalogue-errors/policy-violation
+- Disabled or restricted account: https://www.trajekt.co.uk/meta-catalogue-errors/advertising-restriction
+- Low catalogue match rate: https://www.trajekt.co.uk/meta-catalogue-errors/low-catalogue-match-rate
+- Incorrect or outdated product data shown in ads: https://www.trajekt.co.uk/meta-catalogue-errors/incorrect-product-data
+- Your data feed file couldn't be accessed: https://www.trajekt.co.uk/meta-catalogue-errors/feed-file-cannot-be-accessed
+- Incorrect number of columns: https://www.trajekt.co.uk/meta-catalogue-errors/incorrect-number-of-columns
+- HTML format isn't supported: https://www.trajekt.co.uk/meta-catalogue-errors/unsupported-file-format
+- Vehicle missing a required field: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-missing-required-fields
+- VIN missing or not 17 characters: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-invalid-vin
+- Missing or invalid mileage: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-missing-mileage
+- Invalid body_style value: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-invalid-body-style
+- Invalid state_of_vehicle value: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-invalid-state-of-vehicle
+- Missing or invalid vehicle price: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-price-format
+- Missing or invalid vehicle images: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-image-issues
+
 ## Free tools and reference
 
 - GTIN checker: https://www.trajekt.co.uk/gtin-checker
@@ -179,6 +209,8 @@ One page per common Merchant Center product issue: what it means, causes, step-b
 - Product feed glossary: https://www.trajekt.co.uk/product-feed-glossary
   Plain-English definitions of product feed terms (GTIN, item_group_id, custom labels, supplemental feeds, vehicle ads and more), each linked to a detailed page.
 - Google Shopping title checker: https://www.trajekt.co.uk/google-shopping-title-checker
+- All free tools: https://www.trajekt.co.uk/tools
+- Trajekt compared with other feed tools: https://www.trajekt.co.uk/vs
 
 ## Contact and sign-up
 

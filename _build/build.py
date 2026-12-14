@@ -384,27 +384,38 @@ ERRLIB_PAGES = {"product-feed-errors.html", "feed-disapprovals.html", "google-me
                 "help/feed-errors.html", "help/google-merchant-center-setup.html", "help/merchant-center-disapprovals.html", "google-shopping-feed.html", "supplemental-feed.html"}
 ERRLIB_PICK = ["missing-gtin", "mismatched-price", "mismatched-availability", "image-too-small", "missing-shipping",
                "product-page-unavailable", "invalid-product-category", "text-on-image", "misrepresentation"]
+META_ERRLIB_PAGES = {"meta-shopping-feed.html", "meta-vehicle-ads-feed.html", "instagram-shopping-feed.html",
+                     "vehicle-ads-guide.html", "blog/vehicle-ads-google-vs-meta.html"}
+META_ERRLIB_PICK = ["vehicle-missing-required-fields", "vehicle-invalid-vin", "vehicle-invalid-body-style", "vehicle-image-issues",
+                    "missing-or-invalid-price", "duplicate-ids", "low-catalogue-match-rate", "policy-violation", "feed-file-cannot-be-accessed"]
 
 
 def insert_error_library(h, path):
-    if path not in ERRLIB_PAGES or 'data-panel="errlib"' in h:
+    if 'data-panel="errlib"' in h:
         return h
-    by = {e["slug"]: e for e in errors.load()}
-    items = [by[s] for s in ERRLIB_PICK if s in by]
+    if path in ERRLIB_PAGES:
+        base, pick, name, src = errors.BASE, ERRLIB_PICK, "Merchant Center", "Google's own help pages"
+    elif path in META_ERRLIB_PAGES:
+        base, pick, name, src = "meta-catalogue-errors", META_ERRLIB_PICK, "Meta catalogue", "Meta's own documentation"
+    else:
+        return h
+    by = {e["slug"]: e for e in errors.load(base)}
+    items = [by[s] for s in pick if s in by]
     if not items:
         return h
-    links = "".join(f'<a class="x-card" href="/{errors.BASE}/{e["slug"]}"><span class="x-tag">{errors.E(e.get("attribute") or "page / account")}</span>'
+    links = "".join(f'<a class="x-card" href="/{base}/{e["slug"]}"><span class="x-tag">{errors.E(e.get("attribute") or "page / account")}</span>'
                     f'<h3>{errors.E(e["error"])}</h3></a>' for e in items)
-    panel = (f'<section class="x-sec" data-panel="errlib"><div class="x-wrap"><p class="x-eyebrow">Merchant Center error library</p>'
+    panel = (f'<section class="x-sec" data-panel="errlib"><div class="x-wrap"><p class="x-eyebrow">{name} error library</p>'
              f'<h2 class="x-h2">Look up the exact error you are seeing.</h2>'
-             f'<p class="x-lead" style="max-width:680px">Each one explained with causes, a step-by-step fix and a feed example, based on Google\'s own help pages.</p>'
+             f'<p class="x-lead" style="max-width:680px">Each one explained with causes, a step-by-step fix and a feed example, based on {src}.</p>'
              f'<div class="x-grid3" style="margin-top:28px">{links}</div>'
-             f'<p style="margin-top:26px"><a class="x-more" href="/{errors.BASE}">See all {len(by)} Merchant Center errors</a></p></div></section>\n')
-    i = h.find('class="cta-banner"')
-    if i > -1:
-        s0 = h.rfind("<section", 0, i)
-        if s0 > -1:
-            return h[:s0] + panel + h[s0:]
+             f'<p style="margin-top:26px"><a class="x-more" href="/{base}">See all {len(by)} {name} errors</a></p></div></section>\n')
+    for marker in ('class="cta-banner"', '<section class="x-band"'):
+        i = h.find(marker)
+        if i > -1:
+            s0 = i if marker.startswith("<section") else h.rfind("<section", 0, i)
+            if s0 > -1:
+                return h[:s0] + panel + h[s0:]
     j = h.find("<footer")
     return h[:j] + panel + h[j:] if j > -1 else h
 

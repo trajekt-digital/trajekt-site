@@ -1,0 +1,1104 @@
+{
+  "updated": "2026-12-14",
+  "errors": [
+    {
+      "slug": "missing-required-field",
+      "error": "A required field is missing",
+      "aka": [
+        "Missing title, description, price, availability, product link, condition or image link",
+        "A required field is missing: price.",
+        "Not eligible",
+        "Items invalid"
+      ],
+      "attribute": "title, description, availability, condition, price, link, image_link, brand",
+      "severity": "disapproved",
+      "summary": "One or more of the fields Meta requires for every product is empty or absent. Meta's required product fields are id, title, description, availability, condition, price, link, image_link and brand. Without them the product may not be shown in your ads or shop, the Products tab marks it Not eligible, and Ads Manager can show an Items invalid warning or error in the Delivery column. A missing price is treated as fatal: the item cannot be taken into the catalogue at all.",
+      "causes": [
+        "The feed template was built for another channel and leaves out a field Meta needs, such as brand or condition.",
+        "Column headers do not exactly match Meta's field names, so the values are not recognised. Field names must be in US English.",
+        "A product in the shop has a blank description or no main image, and the export passes the blank straight through.",
+        "Variants inherit values from the parent product in the shop platform, but the export only writes them on the parent row."
+      ],
+      "fix_steps": [
+        "In Commerce Manager, select your catalogue, open the Catalogue tab and go to Products. Click Add filter and filter by Issues, or by the Not eligible status.",
+        "Click an affected product and open its Actions tab to see which attribute is missing.",
+        "Add the missing value in the data source that supplies the product: the feed file, the connected partner platform such as Shopify, or the API. The product details page shows which source added it.",
+        "For a data feed, update the file from the feed's Settings tab, or re-save it on your host and let the next scheduled upload fetch it.",
+        "Open the feed under Data sources and use Download issue report to confirm the error has cleared."
+      ],
+      "feed_example": {
+        "bad": "id,title,description,availability,condition,price,link,image_link,brand\nSKU-1042,Waterproof Walking Jacket,,in stock,new,,https://www.mystore.co.uk/products/walking-jacket,https://www.mystore.co.uk/img/walking-jacket.jpg,",
+        "good": "id,title,description,availability,condition,price,link,image_link,brand\nSKU-1042,Waterproof Walking Jacket,Lightweight waterproof walking jacket with taped seams and a packable hood.,in stock,new,89.99 GBP,https://www.mystore.co.uk/products/walking-jacket,https://www.mystore.co.uk/img/walking-jacket.jpg,Example Brand"
+      },
+      "prevent": [
+        "Check every row for all of the required fields before the feed is published, and stop the run if any are blank.",
+        "Map fields once, by exact Meta field name, and keep one template per catalogue.",
+        "Treat a blank description or missing main image in the shop as a listing error to fix at source, not something to patch in the feed."
+      ],
+      "uk_notes": "Field names and some values must be in US English even in a UK catalogue, for example color rather than colour as a column name and in stock as an availability value. The text inside title and description can be written in en-GB. Prices need the GBP currency code.",
+      "related": [
+        "missing-or-invalid-price",
+        "missing-or-invalid-image",
+        "broken-link",
+        "universal-identifier-missing",
+        "vehicle-missing-required-fields"
+      ],
+      "trajekt_help": "We map each shop field to its exact Meta field name and stop a feed run when a required field is empty, so gaps are fixed at source before Meta sees them.",
+      "sources": [
+        "https://www.facebook.com/business/help/1168881033546362",
+        "https://www.facebook.com/business/help/120325381656392",
+        "https://www.facebook.com/business/help/2041876302542944",
+        "https://www.facebook.com/business/help/1406482412767183",
+        "https://developers.facebook.com/docs/marketing-api/catalog/support"
+      ]
+    },
+    {
+      "slug": "missing-or-invalid-price",
+      "error": "Missing or invalid price or currency errors",
+      "aka": [
+        "A required field is missing: price.",
+        "Invalid price range, price too high, price too low or price can't be zero",
+        "Item currency and storefront dominant currency mismatch"
+      ],
+      "attribute": "price",
+      "severity": "disapproved",
+      "summary": "The price field is empty or not in the format Meta accepts: a number, a space, then the three-letter ISO 4217 currency code, with a full stop as the decimal point and no currency symbol. Meta also flags prices outside its supported range of 0.50 to 10,000, and, for Shops, products priced in a different currency from most of the shop.",
+      "causes": [
+        "The price is exported with a currency symbol, such as £24.99, instead of 24.99 GBP.",
+        "A comma is used as the decimal point, such as 24,99 GBP.",
+        "Some variants have a blank or zero price, often products sold on request.",
+        "The main feed mixes currencies, such as GBP and EUR, instead of using a country feed for other markets.",
+        "A sale price is placed in price, or sale_price is equal to or higher than price, so the discount is not shown."
+      ],
+      "fix_steps": [
+        "Open the feed under Data sources and download the issue report, or filter the Products tab by the price issue.",
+        "Format every price as number, space, currency code, for example 24.99 GBP.",
+        "If commas were used as decimal points, fix them at source or add a data rule in Commerce Manager that changes , to . in the price field.",
+        "Keep one currency per data file. To show prices in other currencies, upload a country feed.",
+        "Put discounts in sale_price, which must be lower than price, and add sale_price_effective_date so the sale starts and ends on time.",
+        "Edit any price that is zero or outside the 0.50 to 10,000 range Meta supports."
+      ],
+      "feed_example": {
+        "bad": "id\tprice\tsale_price\nSKU-2210\t£24.99\t\nSKU-2211\t24,99 GBP\t\nSKU-2212\t19.99 GBP\t24.99 GBP",
+        "good": "id\tprice\tsale_price\nSKU-2210\t24.99 GBP\t\nSKU-2211\t24.99 GBP\t\nSKU-2212\t24.99 GBP\t19.99 GBP"
+      },
+      "prevent": [
+        "Build the price string in the feed, not from the shop theme, so display formatting such as the £ sign never reaches Meta.",
+        "Flag any blank or zero price before upload.",
+        "Use country feeds rather than adding a second currency to the main file."
+      ],
+      "uk_notes": "Use the GBP code, never the £ symbol, and a full stop before the pence: 24.99 GBP. If you also sell to Ireland or the eurozone, send EUR prices in a country feed rather than the main GBP file.",
+      "related": [
+        "missing-required-field",
+        "incorrect-product-data",
+        "vehicle-price-format"
+      ],
+      "trajekt_help": "We format every price as number, space, GBP when the feed is built and hold back items with blank or zero prices, so a change to the shop theme cannot break the feed.",
+      "sources": [
+        "https://www.facebook.com/business/help/2041876302542944",
+        "https://www.facebook.com/business/help/120325381656392",
+        "https://www.facebook.com/business/help/1168881033546362",
+        "https://developers.facebook.com/docs/marketing-api/catalog/support",
+        "https://developers.facebook.com/docs/marketing-api/catalog/reference"
+      ]
+    },
+    {
+      "slug": "duplicate-ids",
+      "error": "IDs can't be duplicated",
+      "aka": [],
+      "attribute": "id",
+      "severity": "disapproved",
+      "summary": "Two or more items share the same content ID. Every id must be used only once in the catalogue and must also differ from every item_group_id. IDs are case-sensitive, so abc123 and ABC123 count as two different items. In vehicle catalogues Meta ignores every instance of a vehicle_id that appears more than once, so all copies drop out, not just the extras.",
+      "causes": [
+        "The parent product ID is used for every variant instead of a unique variant ID or SKU.",
+        "The same product appears twice in the export, for example once in its normal collection and once in a sale collection.",
+        "A dealer system reuses an old stock number for a re-listed or part-exchanged vehicle.",
+        "IDs that differ only by case or trailing spaces in the source are normalised to the same value during the export."
+      ],
+      "fix_steps": [
+        "Download the issue report for the feed under Data sources, or search the Products tab for the repeated ID.",
+        "Give each variant its own id, ideally the SKU, and put the shared parent value in item_group_id.",
+        "Remove true duplicate rows so each product appears once.",
+        "For vehicles, use a value that is unique to each vehicle. Meta says the VIN can be used as vehicle_id.",
+        "Keep the corrected IDs stable, and make sure the pixel sends the same values in content_ids so events still match."
+      ],
+      "feed_example": {
+        "bad": "id,item_group_id,title,size\nTEE-100,TEE-GRP,Organic Cotton T-Shirt,S\nTEE-100,TEE-GRP,Organic Cotton T-Shirt,M",
+        "good": "id,item_group_id,title,size\nTEE-100-S,TEE-GRP,Organic Cotton T-Shirt,S\nTEE-100-M,TEE-GRP,Organic Cotton T-Shirt,M"
+      },
+      "prevent": [
+        "Check for repeated IDs in every feed build and stop the run if any are found.",
+        "Use the SKU or variant ID as id and never reuse it for a different product.",
+        "For vehicle stock, use the VIN or an internal stock ID that is never reused."
+      ],
+      "uk_notes": "UK dealer systems often key stock on the registration number (VRM), which can change if a private plate is moved. A VIN or a never-reused stock ID is a steadier vehicle_id.",
+      "related": [
+        "id-conflicts-with-group-id",
+        "low-catalogue-match-rate",
+        "vehicle-missing-required-fields"
+      ],
+      "trajekt_help": "We check every feed run for repeated IDs and stop the upload if any appear, because in a vehicle catalogue a single duplicate takes every copy of that vehicle out of your ads.",
+      "sources": [
+        "https://www.facebook.com/business/help/2041876302542944",
+        "https://www.facebook.com/business/help/120325381656392",
+        "https://developers.facebook.com/docs/marketing-api/auto-ads/reference"
+      ]
+    },
+    {
+      "slug": "id-conflicts-with-group-id",
+      "error": "ID conflicts with group ID",
+      "aka": [],
+      "attribute": "item_group_id",
+      "severity": "disapproved",
+      "summary": "A product's content ID (id) is also being used as the group ID (item_group_id) of one or more other products. Meta requires every content ID and group ID in the catalogue to be unique, and IDs are case-sensitive.",
+      "causes": [
+        "The feed sets item_group_id to the parent SKU, and the parent product is also exported as an item with that SKU as its id.",
+        "Group IDs are built from a short code that happens to match another product's SKU.",
+        "A partial export changed group IDs without checking them against existing content IDs."
+      ],
+      "fix_steps": [
+        "In the Products tab, click the affected product and copy its content ID.",
+        "Paste the content ID into the search bar at the top of the Products tab to find products using it as their group ID. Check their Item group ID to confirm.",
+        "Change the group IDs of those other products so they differ from the affected product's content ID, at the data source.",
+        "If your pixel sends group IDs, update the group IDs in the pixel code on your product pages too, so they still match the catalogue."
+      ],
+      "feed_example": {
+        "bad": "id,item_group_id,title,color\nBOOT-200,BOOT-200,Leather Walking Boot,Brown\nBOOT-200-BLK,BOOT-200,Leather Walking Boot,Black",
+        "good": "id,item_group_id,title,color\nBOOT-200-BRN,BOOT-200-GRP,Leather Walking Boot,Brown\nBOOT-200-BLK,BOOT-200-GRP,Leather Walking Boot,Black"
+      },
+      "prevent": [
+        "Add a fixed suffix such as -GRP to group IDs so they can never collide with a SKU.",
+        "Export variants only, not the parent product as a separate item.",
+        "When the pixel sends group IDs with content_type product_group, change the pixel and the feed together."
+      ],
+      "uk_notes": "No UK specific rules. Note that the column name is color, in US English, even in a UK feed.",
+      "related": [
+        "duplicate-ids",
+        "low-catalogue-match-rate"
+      ],
+      "trajekt_help": "We build group IDs in a separate pattern from SKUs, so a variant group can never share an ID with a product.",
+      "sources": [
+        "https://www.facebook.com/business/help/1168881033546362",
+        "https://www.facebook.com/business/help/2041876302542944",
+        "https://www.facebook.com/business/help/644889989181423"
+      ]
+    },
+    {
+      "slug": "universal-identifier-missing",
+      "error": "Universal identifier missing",
+      "aka": [
+        "Universal IDs are missing"
+      ],
+      "attribute": "brand, gtin, mpn",
+      "severity": "disapproved",
+      "summary": "The product has none of brand, gtin or mpn. Meta asks for at least one of the three to help identify or classify each product, and lists this among the issues that stop products appearing in ads or a shop. Meta's developer reference adds that for catalogue ads you can instead set identifier_exists to no or false when none applies.",
+      "causes": [
+        "The shop stores the brand as vendor or manufacturer, and that field is not mapped to brand.",
+        "Own-label products have no GTIN and the brand field is left blank.",
+        "Supplier imports arrive without barcodes or manufacturer part numbers."
+      ],
+      "fix_steps": [
+        "Filter the Products tab by Issues to list affected products, or download the feed's issue report.",
+        "Map the shop's brand, vendor or manufacturer field to brand (100 characters maximum). For own-label goods, send your own brand name.",
+        "Add gtin where you have the manufacturer barcode, and mpn where you have the manufacturer part number.",
+        "Use identifier_exists set to no only for products that genuinely have no brand, GTIN or MPN.",
+        "Re-upload the feed and check that the issue clears."
+      ],
+      "feed_example": {
+        "bad": "id,title,brand,gtin,mpn\nCAN-330,Insulated Camping Mug 350ml,,,",
+        "good": "id,title,brand,gtin,mpn\nCAN-330,Insulated Camping Mug 350ml,Example Brand,5012345678900,"
+      },
+      "prevent": [
+        "Make brand a required field when products are created in the shop.",
+        "Map the vendor field to brand in the feed template so it is never left behind.",
+        "Keep a list of own-label lines so they always carry your brand name."
+      ],
+      "uk_notes": "Most UK retail barcodes are 13-digit EANs, which Meta accepts as gtin. Send brand as well, even when you also send a GTIN.",
+      "related": [
+        "invalid-gtin",
+        "missing-required-field"
+      ],
+      "trajekt_help": "We map the shop's vendor or manufacturer field to brand and fill gtin from variant barcodes, so every product carries at least one identifier.",
+      "sources": [
+        "https://www.facebook.com/business/help/1168881033546362",
+        "https://www.facebook.com/business/help/2041876302542944",
+        "https://www.facebook.com/business/help/120325381656392",
+        "https://developers.facebook.com/docs/marketing-api/catalog/reference"
+      ]
+    },
+    {
+      "slug": "invalid-gtin",
+      "error": "Invalid GTIN",
+      "aka": [
+        "GTIN is incorrectly formatted"
+      ],
+      "attribute": "gtin",
+      "severity": "warning",
+      "summary": "The gtin value is not in a format Meta accepts. Meta supports UPC (12 digits), EAN (13), JAN (8 or 13), ISBN-13 and ITF-14 (14), entered as digits only with no dashes or spaces. Meta's developer documentation lists this as a warning rather than a fatal error, so the item can still upload, but the identifier is not usable until it is fixed.",
+      "causes": [
+        "Barcodes lose leading zeros when the export passes through a spreadsheet that treats them as numbers.",
+        "The number contains spaces or dashes.",
+        "Books are sent with ISBN-10 values, which must be converted to ISBN-13.",
+        "Internal SKUs or supplier codes have been typed into the barcode field."
+      ],
+      "fix_steps": [
+        "Download the issue report for the feed under Data sources to list the affected products.",
+        "Remove spaces and dashes so the GTIN is digits only, and restore any leading zeros.",
+        "Convert ISBN-10 values to ISBN-13.",
+        "Remove values that are not real GTINs. Meta's guidance is to provide a GTIN only if you are sure it is correct, and to rely on brand and mpn otherwise.",
+        "Re-upload the feed."
+      ],
+      "feed_example": {
+        "bad": "id,brand,gtin\nCAN-330,Example Brand,501-2345-678900\nBOOK-12,Example Press,0-306-40615-2",
+        "good": "id,brand,gtin\nCAN-330,Example Brand,5012345678900\nBOOK-12,Example Press,9780306406157"
+      },
+      "prevent": [
+        "Store barcodes as text, not numbers, so leading zeros survive every export.",
+        "Check GTIN length and check digit in the feed build before upload.",
+        "Keep supplier codes in their own field, never in the barcode field."
+      ],
+      "uk_notes": "Most UK retail goods carry 13-digit EANs (GTIN-13). Keep the manufacturer's GTIN on imported branded stock rather than adding codes of your own.",
+      "related": [
+        "universal-identifier-missing"
+      ],
+      "trajekt_help": "We check every GTIN's length and check digit in the feed build and drop invalid values rather than sending them, falling back to brand and mpn.",
+      "sources": [
+        "https://www.facebook.com/business/help/2041876302542944",
+        "https://developers.facebook.com/docs/marketing-api/catalog/support",
+        "https://developers.facebook.com/docs/marketing-api/catalog/reference"
+      ]
+    },
+    {
+      "slug": "missing-or-invalid-image",
+      "error": "Missing or invalid images",
+      "aka": [
+        "Missing or invalid image",
+        "The image link is broken",
+        "The image is in the wrong format or blank",
+        "Meta is blocked from accessing the image",
+        "There's an issue with your website server",
+        "The image download timed out"
+      ],
+      "attribute": "image_link",
+      "severity": "disapproved",
+      "summary": "Meta could not download or use the product's main image, so the product cannot be displayed. Meta's catalogue error list gives this a high priority. Images must be JPEG or PNG, less than 8 MB and at least 500 x 500 pixels, and the link must lead directly to the image file.",
+      "causes": [
+        "The image link is broken, points to a web page rather than an image, or contains unencoded spaces.",
+        "The web server was down, or the download was too slow and timed out.",
+        "A firewall or protection service such as Cloudflare or CloudFront blocks Meta's crawler.",
+        "The image is password-protected, or its HTTP content type is text/html instead of an image type.",
+        "Images hosted on Google Drive, OneDrive or Dropbox are linked as preview pages, not raw image files.",
+        "The site redirects by location and the image is not reachable from Meta's servers."
+      ],
+      "fix_steps": [
+        "Paste the image link into a browser and check that it opens the image itself.",
+        "Remove or encode spaces in the link (replace each space with %20).",
+        "Allow Meta's crawler through any bot protection. Meta asks you to allow the Meta-ExternalAds user agent so it can fetch images.",
+        "Remove password protection from image files, and make sure the server returns an image content type such as image/jpeg, not text/html.",
+        "For files on an online drive, use the raw image link, not the preview link.",
+        "If you replace an image, save it at a new URL and update image_link. Meta only re-fetches an image when the link changes."
+      ],
+      "feed_example": {
+        "bad": "id,image_link\nSKU-1042,https://www.mystore.co.uk/products/walking-jacket\nSKU-1043,https://www.mystore.co.uk/img/walking jacket blue.jpg",
+        "good": "id,image_link\nSKU-1042,https://www.mystore.co.uk/img/walking-jacket-red.jpg\nSKU-1043,https://www.mystore.co.uk/img/walking%20jacket%20blue.jpg"
+      },
+      "prevent": [
+        "Test each new image URL from outside your own network before it goes into the feed.",
+        "Keep Meta's crawlers on the allow list of any CDN or bot protection service.",
+        "Never reuse an image URL for a different picture, and do not upload placeholders such as Image coming soon."
+      ],
+      "uk_notes": "If your site redirects visitors by location, for example between a .com and a .co.uk domain, check that the image link still works after the redirect, because Meta's download requests can come from servers around the world.",
+      "related": [
+        "image-too-small",
+        "broken-link",
+        "vehicle-image-issues"
+      ],
+      "trajekt_help": "We fetch every image_link from outside the shop's network on each run and flag dead, blocked or non-image responses before the feed goes to Meta.",
+      "sources": [
+        "https://www.facebook.com/business/help/1168881033546362",
+        "https://www.facebook.com/business/help/5203151363141674",
+        "https://www.facebook.com/business/help/686259348512056",
+        "https://developers.facebook.com/documentation/ads-commerce/commerce-platform/partners/catalog-integration"
+      ]
+    },
+    {
+      "slug": "image-too-small",
+      "error": "The image is too small",
+      "aka": [
+        "The image file is larger than 8 MB",
+        "IMAGE_RESOLUTION_LOW"
+      ],
+      "attribute": "image_link",
+      "severity": "disapproved",
+      "summary": "The main image is below Meta's minimum size or above its file size limit. Meta requires product images to be at least 500 x 500 pixels and less than 8 MB, and recommends 1024 x 1024 pixels for Shops, which show product images square (1:1).",
+      "causes": [
+        "The feed points at a theme thumbnail rather than the full-size image.",
+        "Small supplier images are used unchanged.",
+        "Very large uncompressed files from a photo studio exceed 8 MB."
+      ],
+      "fix_steps": [
+        "Open the image link in a browser, save the file and check its pixel dimensions and file size.",
+        "Replace small images with versions of at least 500 x 500 pixels, ideally 1024 x 1024.",
+        "Reduce any file over 8 MB. Meta recommends JPEG over PNG where possible.",
+        "Save the new image at a new URL and update image_link, so Meta recognises the change and downloads it again."
+      ],
+      "feed_example": {
+        "bad": "id,image_link\nSKU-1042,https://www.mystore.co.uk/img/walking-jacket_100x100.jpg",
+        "good": "id,image_link\nSKU-1042,https://www.mystore.co.uk/img/walking-jacket_1024x1024.jpg"
+      },
+      "prevent": [
+        "Point the feed at the original image, never at a resized theme version.",
+        "Check dimensions and file size during the feed build.",
+        "Use one aspect ratio, 1:1 or 4:5, across the catalogue so carousel ads do not adjust images automatically."
+      ],
+      "uk_notes": "No UK specific rules.",
+      "related": [
+        "missing-or-invalid-image",
+        "vehicle-image-issues"
+      ],
+      "trajekt_help": "We resolve shop image URLs to their full-size originals and check pixel size and file size on every run, so thumbnails never reach the catalogue.",
+      "sources": [
+        "https://www.facebook.com/business/help/686259348512056",
+        "https://www.facebook.com/business/help/1168881033546362",
+        "https://www.facebook.com/business/help/5203151363141674",
+        "https://developers.facebook.com/docs/marketing-api/catalog/reference",
+        "https://developers.facebook.com/documentation/ads-commerce/commerce-platform/partners/catalog-integration"
+      ]
+    },
+    {
+      "slug": "broken-link",
+      "error": "Broken links",
+      "aka": [
+        "URL incorrectly formatted"
+      ],
+      "attribute": "link",
+      "severity": "disapproved",
+      "summary": "The product's link to its page on your website is broken or not valid. Links must begin with http:// or https:// and lead to the specific page where people can buy that exact item, not the home page. For Shops, links must also be on your own business domain and cannot point to a Meta domain such as a Facebook Page.",
+      "causes": [
+        "The feed sends relative paths such as /products/walking-jacket instead of full URLs.",
+        "The product page has been deleted or unpublished but the item is still in the feed.",
+        "The link goes to a category page or the home page instead of the product.",
+        "Links still point to a staging or old domain after a site move."
+      ],
+      "fix_steps": [
+        "Download the feed's issue report or filter the Products tab by the broken link issue.",
+        "Open each link in a browser and check that it loads the right product page.",
+        "Send the full URL, beginning with https://, for the exact product or variant.",
+        "Remove products from the feed when their page is taken down.",
+        "Re-upload the feed or wait for the next scheduled upload."
+      ],
+      "feed_example": {
+        "bad": "id,link\nSKU-1042,/products/walking-jacket\nSKU-1043,https://www.mystore.co.uk/",
+        "good": "id,link\nSKU-1042,https://www.mystore.co.uk/products/walking-jacket\nSKU-1043,https://www.mystore.co.uk/products/walking-jacket-blue"
+      },
+      "prevent": [
+        "Generate links from each product's canonical URL.",
+        "Drop items from the feed as soon as their page is unpublished.",
+        "Check a sample of links on every run for 404 and server errors."
+      ],
+      "uk_notes": "Use the full https:// address of the page UK shoppers buy from, on your own domain.",
+      "related": [
+        "missing-required-field",
+        "missing-or-invalid-image",
+        "incorrect-product-data"
+      ],
+      "trajekt_help": "We build links from each product's canonical URL and check them on every run, removing items whose pages return errors.",
+      "sources": [
+        "https://www.facebook.com/business/help/1168881033546362",
+        "https://www.facebook.com/business/help/2041876302542944",
+        "https://www.facebook.com/business/help/120325381656392"
+      ]
+    },
+    {
+      "slug": "description-uppercase-or-same-as-title",
+      "error": "Description in uppercase or same as title",
+      "aka": [
+        "Field can't be all uppercase letters",
+        "Description in uppercase",
+        "Description same as title"
+      ],
+      "attribute": "description",
+      "severity": "disapproved",
+      "summary": "The description is written in all capital letters, or is identical to the title. Meta does not support all-caps descriptions and requires the description to differ from the title. Descriptions must be plain text between 30 and 9,999 characters; HTML belongs in the separate rich_text_description field, which Shops use but ads do not.",
+      "causes": [
+        "Supplier descriptions arrive in capital letters.",
+        "The export falls back to the title when the shop description is empty.",
+        "Very short product names are used as both title and description.",
+        "HTML copied from the shop into description, which can also trigger Meta's Invalid HTML, HTML attributes unsupported or Disallowed HTML tags errors."
+      ],
+      "fix_steps": [
+        "Filter the Products tab by the description issue, or download the feed's issue report.",
+        "Rewrite affected descriptions in sentence case. If the issue affects many products, add a data rule in Commerce Manager to change capitalisation in bulk.",
+        "Write a description that is longer than the title and adds product details.",
+        "Send plain text in description. If you sell in Shops, put formatted text in rich_text_description, which supports only the p, b, i, ul and li tags.",
+        "Re-upload the feed."
+      ],
+      "feed_example": {
+        "bad": "id,title,description\nSKU-5501,Folding Camping Chair,FOLDING CAMPING CHAIR",
+        "good": "id,title,description\nSKU-5501,Folding Camping Chair,Lightweight folding camping chair with a steel frame and carry bag. Holds up to 120 kg."
+      },
+      "prevent": [
+        "Never fall back to the title when a description is missing. Flag the product instead.",
+        "Convert all-caps supplier text to sentence case in the feed build.",
+        "Keep descriptions to product facts. Meta asks you not to include links, delivery details or contact information."
+      ],
+      "uk_notes": "Descriptions can be written in en-GB spelling, such as colour and aluminium. Only the field names need to be US English.",
+      "related": [
+        "missing-required-field",
+        "invalid-product-category"
+      ],
+      "trajekt_help": "We convert capitalised supplier copy to sentence case and strip HTML from description in the feed build, and we flag products with no real description rather than copying the title.",
+      "sources": [
+        "https://www.facebook.com/business/help/1168881033546362",
+        "https://www.facebook.com/business/help/2041876302542944",
+        "https://www.facebook.com/business/help/2302017289821154",
+        "https://www.facebook.com/business/help/2104231189874655",
+        "https://www.facebook.com/business/help/120325381656392"
+      ]
+    },
+    {
+      "slug": "invalid-product-category",
+      "error": "Invalid Google or Facebook product category",
+      "aka": [],
+      "attribute": "google_product_category, fb_product_category",
+      "severity": "warning",
+      "summary": "The google_product_category or fb_product_category value is not on Meta's supported list. Both fields are optional, but a valid category can make ad recommendations more relevant, lets you build product sets by category and decides whether a product needs a size in Shops. A wrong category can also cause a Missing size issue on products that do not have sizes.",
+      "causes": [
+        "Category names typed by hand that do not exactly match the official list.",
+        "The shop's own product_type is sent in google_product_category.",
+        "A category that has been retired from the list is still in the feed.",
+        "Meta has inferred a clothing or shoe category for a product with no category, so it now asks for a size."
+      ],
+      "fix_steps": [
+        "Download the supported list for the field you use from Meta's category help page.",
+        "Enter the most specific category possible, at least two to three levels deep.",
+        "Use either the category name exactly as listed or its ID number. Names are not case-sensitive.",
+        "If products wrongly ask for a size, give them the correct category so the size requirement no longer applies.",
+        "Facebook product categories can also be set manually in Commerce Manager; Google product categories cannot."
+      ],
+      "feed_example": {
+        "bad": "id\tgoogle_product_category\nSKU-5501\tCamping Chairs",
+        "good": "id\tgoogle_product_category\nSKU-5501\tSporting Goods > Outdoor Recreation > Camping & Hiking > Camp Furniture"
+      },
+      "prevent": [
+        "Assign categories by ID from the official list rather than free text.",
+        "Keep a category map per product type and review it when the list changes."
+      ],
+      "uk_notes": "Meta's downloadable category lists are in US English, and Facebook product categories are also offered in English (UK). Using the numeric ID avoids any spelling differences.",
+      "related": [
+        "universal-identifier-missing",
+        "missing-required-field"
+      ],
+      "trajekt_help": "We assign categories from the official taxonomy by ID rather than free text, so a category name can never fail to match.",
+      "sources": [
+        "https://www.facebook.com/business/help/2041876302542944",
+        "https://www.facebook.com/business/help/526764014610932",
+        "https://www.facebook.com/business/help/1168881033546362",
+        "https://developers.facebook.com/docs/marketing-api/catalog/reference"
+      ]
+    },
+    {
+      "slug": "policy-violation",
+      "error": "Policy violations",
+      "aka": [
+        "Not approved",
+        "Rejected"
+      ],
+      "attribute": "",
+      "severity": "disapproved",
+      "summary": "The product failed Meta's automatic policy review and is rejected. Products that break the Meta Advertising Standards cannot appear in ads; products that break the Commerce Policies cannot appear in a shop or be tagged. The two sets of rules differ, so a product can be allowed in ads but not in a shop. The Products tab shows these items as Not approved.",
+      "causes": [
+        "The product is in a category the Commerce Policies do not allow for sale, such as alcohol, medical and healthcare products or animal products, even though ads for some of these are allowed with restrictions.",
+        "Images or text include content the policies do not allow.",
+        "The automatic review has misread the product, for example from an ambiguous title or image."
+      ],
+      "fix_steps": [
+        "In Commerce Manager, go to Catalogue then Products. Under Filters find Issues, click Advantage+ catalogue ads or Shops and Marketplace, and select Policy violations.",
+        "Check the Policy issues column to see which policy each product breaks.",
+        "Either edit the product at its original data source so it complies, which triggers a new review automatically, or request a review if you think it was rejected in error.",
+        "To request a review, select up to 100 products, click Request review, then Submit. You can submit up to 5,000 products for review every seven days.",
+        "Reviews typically take up to a few days. Editing a product cancels a pending review, so wait for the decision before making further changes."
+      ],
+      "feed_example": null,
+      "prevent": [
+        "Check products against both the Advertising Standards and the Commerce Policies before adding them.",
+        "Keep lines that cannot be sold through Shops out of any Shops catalogue.",
+        "Write factual titles and use clean product images."
+      ],
+      "uk_notes": "Meta's Platform to Business Notice sets out complaint and mediation options for business users in the EU and UK.",
+      "related": [
+        "advertising-restriction",
+        "missing-or-invalid-image"
+      ],
+      "trajekt_help": "We check rejected items against both policy sets before acting, and we either edit or appeal, not both, because an edit cancels a review already in progress.",
+      "sources": [
+        "https://www.facebook.com/business/help/2741254916111768",
+        "https://www.facebook.com/business/help/4718253321552152",
+        "https://www.facebook.com/business/help/1168881033546362",
+        "https://www.facebook.com/business/help/1406482412767183"
+      ]
+    },
+    {
+      "slug": "advertising-restriction",
+      "error": "Disabled or restricted account",
+      "aka": [
+        "Advertising restrictions"
+      ],
+      "attribute": "",
+      "severity": "account suspension",
+      "summary": "An account-level restriction, not a product error. Meta can restrict a business portfolio, ad account, Page or personal profile when an advertiser breaks the Community Standards, Advertising Standards, Commerce Policies or other terms, or when it sees signs of a hacked account, missing two-factor authentication or unusual payment activity. A restricted portfolio or ad account cannot advertise, so every catalogue ad stops.",
+      "causes": [
+        "Severe or repeated policy violations, including in catalogue products and ads.",
+        "The business portfolio or its assets appear to have been compromised.",
+        "Two-factor authentication requirements have not been met.",
+        "High rates of failed or disputed payments, or other unusual account activity."
+      ],
+      "fix_steps": [
+        "On a computer, go to Meta Business Support Home and open Account overview.",
+        "Click the restricted account and read the What you can do section.",
+        "Complete the steps Meta asks for, which can include confirming your identity, completing verification, securing the account or requesting a review. You must be an admin on the account to request a review.",
+        "Before requesting a review, fix the underlying problems, such as products rejected for policy violations.",
+        "Act promptly. Meta says an ad account disabled for a policy violation that stays ineligible for six months cannot be reinstated, and unused prepaid funds may be forfeited where the law allows."
+      ],
+      "feed_example": null,
+      "prevent": [
+        "Turn on two-factor authentication for everyone with access to the business portfolio.",
+        "Clear catalogue policy rejections rather than leaving them to build up.",
+        "Keep payment methods current to avoid failed payments."
+      ],
+      "uk_notes": "Meta's Platform to Business Notice sets out complaint and mediation options for business users in the EU and UK.",
+      "related": [
+        "policy-violation"
+      ],
+      "trajekt_help": "We cannot lift a restriction on your behalf, but we clear the catalogue side first so that any review you request is made on a clean account.",
+      "sources": [
+        "https://www.facebook.com/business/help/975570072950669",
+        "https://www.facebook.com/business/help/422289316306981",
+        "https://www.facebook.com/business/help/2741254916111768"
+      ]
+    },
+    {
+      "slug": "low-catalogue-match-rate",
+      "error": "Low catalogue match rate",
+      "aka": [
+        "Missing, invalid or deleted content IDs",
+        "Invalid content type",
+        "Catalogue match rate is paused"
+      ],
+      "attribute": "id",
+      "severity": "limited performance",
+      "summary": "Catalogue match rate is the share of content IDs sent by your pixel or app events that match products in your catalogue. Meta recommends keeping it above 75 percent, and ideally above 90 percent. When IDs do not match, ads that retarget people with the products they viewed cannot find those products. Match rate covers the last 28 days and updates with a 48-hour delay.",
+      "causes": [
+        "The pixel sends different IDs from the feed, for example a parent product ID while the catalogue uses variant SKUs.",
+        "The parameter is spelt content_id instead of content_ids.",
+        "IDs are badly formatted, for example ['12345,67890'], which Meta reads as one product.",
+        "Products the pixel reports have been deleted from the catalogue or were never added.",
+        "content_type does not match what is sent: product for item IDs, product_group for group IDs, vehicle for vehicles.",
+        "Low website traffic, or the pixel is not connected to the catalogue."
+      ],
+      "fix_steps": [
+        "Open the Events tab in Commerce Manager to see match rate and download the issues report.",
+        "Use Meta Ads Data Advisor, a Chrome extension, to check that ViewContent, AddToCart and Purchase events fire with the right parameters.",
+        "Make content_ids exactly match the id (or item_group_id) values in the catalogue, formatted as ['12345'] or ['12345','67890'].",
+        "Set content_type to match what you send, or leave it out.",
+        "Add any missing products to the catalogue.",
+        "If match rate is paused because the catalogue has not been used for ads in 28 days, click Resume matching or start running ads again.",
+        "Allow up to 48 hours for fixes to show."
+      ],
+      "feed_example": {
+        "bad": "fbq('track', 'ViewContent', {content_id: 'SKU-1042', content_type: 'product'});",
+        "good": "fbq('track', 'ViewContent', {content_ids: ['SKU-1042'], content_type: 'product'});"
+      },
+      "prevent": [
+        "Take pixel IDs and feed IDs from the same field in the shop or dealer system.",
+        "Check match rate after any theme, platform or ID change.",
+        "Change feed IDs and pixel IDs together, never one without the other."
+      ],
+      "uk_notes": "On dealer websites, send content_type 'vehicle' and put the catalogue's vehicle_id in content_ids on each vehicle details page. If you use the VIN as vehicle_id, send the VIN in the pixel too, not the registration number.",
+      "related": [
+        "duplicate-ids",
+        "id-conflicts-with-group-id",
+        "vehicle-invalid-vin"
+      ],
+      "trajekt_help": "We compare the IDs the site's pixel sends with the IDs in the feed and fix whichever side has drifted, so retargeting ads can find the products people actually viewed.",
+      "sources": [
+        "https://www.facebook.com/business/help/644889989181423",
+        "https://www.facebook.com/business/help/207429093215167",
+        "https://developers.facebook.com/documentation/ads-commerce/marketing-api/auto-ads/guides/events"
+      ]
+    },
+    {
+      "slug": "incorrect-product-data",
+      "error": "Incorrect or outdated product data shown in ads",
+      "aka": [],
+      "attribute": "price, availability, image_link",
+      "severity": "warning",
+      "summary": "Ads or a shop show the wrong price, availability or image for a product. Meta's help centre treats this as a data problem in the catalogue rather than a separate issue type: the catalogue holds outdated or conflicting data. Each attribute shows which data source last updated it, and two sources, such as a pixel source and a scheduled feed, can overwrite each other. Meta's automatic updates from your website do not change title, price, availability or quantity.",
+      "causes": [
+        "The scheduled feed runs before the shop's own stock or price update, so it uploads yesterday's data.",
+        "A pixel data source and a scheduled feed both update the same products and overwrite each other.",
+        "A product image was replaced at the same URL, so Meta never re-downloaded it.",
+        "A sale_price was left in the feed after the sale ended, with no sale_price_effective_date to end it.",
+        "A partner platform sync has not yet reached the catalogue."
+      ],
+      "fix_steps": [
+        "In the Products tab, open the product and check Added by and, where shown, Last updated by for each attribute.",
+        "Correct the data in the source that last updated it: the feed, the partner platform, the API or a manual edit.",
+        "Schedule feed uploads to run after you normally update the file on your host.",
+        "If several sources update the same products, set which source has priority for attributes such as price, availability and images, or limit the pixel source to certain attributes.",
+        "To change an image, save it at a new URL and update the link."
+      ],
+      "feed_example": {
+        "bad": "id,price,sale_price,sale_price_effective_date\nSKU-1042,89.99 GBP,69.99 GBP,",
+        "good": "id,price,sale_price,sale_price_effective_date\nSKU-1042,89.99 GBP,69.99 GBP,2026-11-27T00:00+00:00/2026-12-01T23:59+00:00"
+      },
+      "prevent": [
+        "Match the feed schedule to how often prices and stock change. Meta allows hourly, daily or weekly scheduled uploads.",
+        "Give one data source responsibility for each attribute.",
+        "Always pair sale_price with sale_price_effective_date."
+      ],
+      "uk_notes": "sale_price_effective_date needs a UTC offset: +00:00 while the UK is on GMT and +01:00 during British Summer Time, so UK sales start and end at the right local time.",
+      "related": [
+        "missing-or-invalid-price",
+        "missing-or-invalid-image",
+        "vehicle-price-format"
+      ],
+      "trajekt_help": "We time feed runs to follow the shop's own update cycle and keep one source in charge of each attribute, so prices and stock in ads track the website.",
+      "sources": [
+        "https://www.facebook.com/business/help/867365410484801",
+        "https://www.facebook.com/business/help/887775018036966",
+        "https://www.facebook.com/business/help/456992089774836",
+        "https://www.facebook.com/business/help/120325381656392",
+        "https://www.facebook.com/business/help/143781049600895"
+      ]
+    },
+    {
+      "slug": "feed-file-cannot-be-accessed",
+      "error": "Your data feed file couldn't be accessed",
+      "aka": [
+        "Failed to connect to server",
+        "Fetching feed from server failed",
+        "internal server error",
+        "HTTP authentication failed",
+        "Your data feed can't be empty"
+      ],
+      "attribute": "",
+      "severity": "disapproved",
+      "summary": "Meta could not fetch the data feed from its URL, so the upload failed and the products in that feed were not added or updated. These errors affect the whole feed rather than single products. If a scheduled feed fails several times, Meta may pause its schedule.",
+      "causes": [
+        "The URL leads to a web page, a 404 or a 503 error instead of the file itself.",
+        "The server or robots.txt blocks Meta's crawler, facebookexternalhit.",
+        "The username or password in the feed settings is wrong, or login details were added for a file that is not protected.",
+        "A Google Sheets feed is set to Restricted rather than Anyone with the link.",
+        "For API uploads, UTF-8 was set in the Content-Encoding header instead of Content-Type.",
+        "The file contains no products."
+      ],
+      "fix_steps": [
+        "Paste the feed URL into a browser and check it opens or downloads the file. It must begin with http://, https://, ftp:// or sftp://.",
+        "Make sure robots.txt does not disallow the user agent facebookexternalhit/1.1, and add it to the allow list.",
+        "Check the login details in the feed settings, or remove them if the file is not password-protected.",
+        "For Google Sheets, set sharing to Anyone with the link.",
+        "If the schedule has been paused, go to the feed's Settings tab, find Schedules and click Resume.",
+        "If you meant to remove every product, delete the feed instead of uploading an empty file."
+      ],
+      "feed_example": {
+        "bad": "Feed URL: https://www.mystore.co.uk/feeds/\nrobots.txt:\nUser-agent: facebookexternalhit\nDisallow: /",
+        "good": "Feed URL: https://www.mystore.co.uk/feeds/meta-products.csv\nrobots.txt:\nUser-agent: facebookexternalhit\nAllow: /feeds/"
+      },
+      "prevent": [
+        "Host the feed at a fixed URL and filename that never changes.",
+        "Check Data sources after any hosting, CDN or security change.",
+        "Watch for failed uploads so a paused schedule is noticed."
+      ],
+      "uk_notes": "No UK specific rules.",
+      "related": [
+        "unsupported-file-format",
+        "incorrect-number-of-columns"
+      ],
+      "trajekt_help": "We host feeds at stable URLs that Meta's crawler can reach and monitor every scheduled fetch, so a failed or paused schedule is picked up quickly.",
+      "sources": [
+        "https://www.facebook.com/business/help/2041876302542944",
+        "https://www.facebook.com/business/help/120325381656392"
+      ]
+    },
+    {
+      "slug": "incorrect-number-of-columns",
+      "error": "Incorrect number of columns",
+      "aka": [],
+      "attribute": "",
+      "severity": "disapproved",
+      "summary": "Some rows in a CSV or TSV feed have a different number of fields from the header row, so values land in the wrong columns. It is usually caused by a comma inside a value that was not wrapped in double quotes, which splits the field in two.",
+      "causes": [
+        "The CSV was written by a text editor or custom script that does not quote fields containing commas.",
+        "Double quotes inside a quoted field were not doubled.",
+        "The header has extra columns, or some rows have trailing separators.",
+        "Tabs inside text in a TSV file."
+      ],
+      "fix_steps": [
+        "Count the field names in the header row and check that every product row has the same number of fields.",
+        "Wrap any field that contains a comma in double quotes. To use a double quote inside a quoted field, write two in a row.",
+        "Remove fields you are not using.",
+        "If you build the file in Excel or Google Sheets and export it, the quoting is handled for you.",
+        "Keep each row under Meta's line limit of 5,242,880 characters. Very long links in image or link fields can push a row over it."
+      ],
+      "feed_example": {
+        "bad": "id,title,description,price\nSKU-5501,Folding Camping Chair,Steel frame, carry bag included,34.99 GBP",
+        "good": "id,title,description,price\nSKU-5501,Folding Camping Chair,\"Steel frame, carry bag included\",34.99 GBP"
+      },
+      "prevent": [
+        "Generate CSV with a proper CSV library rather than joining strings.",
+        "Check the column count of every row before upload.",
+        "Consider XML for feeds with long free-text descriptions."
+      ],
+      "uk_notes": "No UK specific rules.",
+      "related": [
+        "unsupported-file-format",
+        "feed-file-cannot-be-accessed"
+      ],
+      "trajekt_help": "We write feeds with a standards-compliant CSV writer and check the column count of every row before upload, so a stray comma cannot shift data into the wrong field.",
+      "sources": [
+        "https://www.facebook.com/business/help/2041876302542944",
+        "https://www.facebook.com/business/help/120325381656392"
+      ]
+    },
+    {
+      "slug": "unsupported-file-format",
+      "error": "HTML format isn't supported",
+      "aka": [],
+      "attribute": "",
+      "severity": "disapproved",
+      "summary": "The file Meta fetched is not a supported data feed format. Meta accepts CSV, TSV, XLSX, XML (RSS or ATOM) and Google Sheets. This error usually means the feed URL returned a web page, such as a login or error page, instead of the feed file.",
+      "causes": [
+        "The feed URL opens a web page rather than downloading the file.",
+        "The file is in a format Meta does not accept, such as a JSON feed made for another channel.",
+        "An XML feed does not begin with a valid <?xml declaration.",
+        "The file is over the size limit: 100 MB for a one-off upload or 4 GB for a scheduled feed."
+      ],
+      "fix_steps": [
+        "Open the feed URL in a browser and confirm it downloads the feed file, not a page.",
+        "Convert the file to CSV, TSV, XLSX, XML or Google Sheets.",
+        "Start XML files with a valid <?xml declaration and put one field per line.",
+        "Compress files over 1 GB as ZIP or GZIP, or split them into several feeds.",
+        "For API uploads, set UTF-8 as the charset in the Content-Type header."
+      ],
+      "feed_example": {
+        "bad": "<!DOCTYPE html>\n<html><head><title>Log in</title></head>",
+        "good": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss xmlns:g=\"http://base.google.com/ns/1.0\" version=\"2.0\">\n<channel>\n<item>\n<g:id>SKU-1042</g:id>\n<g:price>89.99 GBP</g:price>\n</item>\n</channel>\n</rss>"
+      },
+      "prevent": [
+        "Serve the feed from a URL that does not need a login.",
+        "Keep each feed under the recommended one million items.",
+        "Check the first lines of the file after any change to how it is generated."
+      ],
+      "uk_notes": "No UK specific rules. Save files as UTF-8 so the £ sign and accented characters in text survive, even though prices themselves use the GBP code.",
+      "related": [
+        "feed-file-cannot-be-accessed",
+        "incorrect-number-of-columns"
+      ],
+      "trajekt_help": "We publish each feed in the format Meta expects, at a URL with no login, and check the file header on every run.",
+      "sources": [
+        "https://www.facebook.com/business/help/2041876302542944",
+        "https://www.facebook.com/business/help/120325381656392"
+      ]
+    },
+    {
+      "slug": "vehicle-missing-required-fields",
+      "error": "Vehicle missing a required field",
+      "aka": [
+        "A required field is missing"
+      ],
+      "attribute": "vehicle_id, title, description, url, make, model, year, exterior_color, address, latitude, longitude",
+      "severity": "disapproved",
+      "summary": "A vehicle in an automotive catalogue is missing one of the fields Meta's vehicle specification marks as required. Meta asks for all required fields for every vehicle you want to advertise: vehicle_id, title, description, url, make, model, year, mileage.value, mileage.unit, at least one image, body_style, price, exterior_color and state_of_vehicle, plus the dealership address, latitude and longitude. Vehicle catalogues use vehicle_id, not id.",
+      "causes": [
+        "The feed was built from a product catalogue template, so it sends id and condition instead of vehicle_id and state_of_vehicle.",
+        "The dealer system export has no exterior colour, or no latitude and longitude for the dealership.",
+        "Make and model appear only in the title, not in their own fields.",
+        "year is not a four-digit year.",
+        "The dealership address is sent both as a single address field and as separate address fields. Meta says using both formats causes an error."
+      ],
+      "fix_steps": [
+        "Check that the catalogue was created with the Auto type and then Vehicles in Commerce Manager.",
+        "Download the feed's issue report under Data sources to see which fields are missing.",
+        "Add vehicle_id, make, model and a four-digit year as separate fields, plus exterior_color.",
+        "Send the dealership address in one format only: either address or the separate address.city, address.region and address.country fields. Add latitude and longitude.",
+        "Re-upload the feed, or let the next scheduled upload fetch it."
+      ],
+      "feed_example": {
+        "bad": "vehicle_id,title,make,model,year,exterior_color\nSTK1042,2019 Ford Focus Titanium 1.0 EcoBoost,,,69 plate,",
+        "good": "vehicle_id,title,make,model,year,exterior_color\nSTK1042,2019 Ford Focus Titanium 1.0 EcoBoost,Ford,Focus,2019,Blue"
+      },
+      "prevent": [
+        "Map the dealer system export to Meta's vehicle field names once and keep the mapping under review.",
+        "Check year, make and model on every vehicle before upload.",
+        "Store the dealership's coordinates once rather than relying on each export to provide them."
+      ],
+      "uk_notes": "UK plate age identifiers such as 69 or 19 are not years: year must be the four-digit year, such as 2019. Meta accepts a county in address.region. Meta's title guidance for vehicles is to include year, make, model and trim.",
+      "related": [
+        "vehicle-missing-mileage",
+        "vehicle-invalid-body-style",
+        "vehicle-invalid-state-of-vehicle",
+        "vehicle-price-format",
+        "vehicle-image-issues",
+        "missing-required-field"
+      ],
+      "trajekt_help": "We map each dealer system export to Meta's vehicle fields, including a fixed dealership location, and hold back any vehicle that is missing a required value.",
+      "sources": [
+        "https://developers.facebook.com/docs/marketing-api/auto-ads/reference",
+        "https://www.facebook.com/business/help/143781049600895",
+        "https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/product-catalog/vehicles"
+      ]
+    },
+    {
+      "slug": "vehicle-invalid-vin",
+      "error": "VIN missing or not 17 characters",
+      "aka": [
+        "Invalid values"
+      ],
+      "attribute": "vin",
+      "severity": "warning",
+      "summary": "The vin field holds something other than a 17-character Vehicle Identification Number. Meta's vehicle feed reference lists vin as optional, but says the VIN must be exactly 17 characters. It is not required for pre-1983 vehicles, and boats have fewer characters while some vehicles such as trailers do not need one. Meta's Graph API vehicle reference does mark vin as required, and Meta lists vin among the recommended pixel parameters for automotive ads.",
+      "causes": [
+        "The registration number (VRM) is sent in vin.",
+        "Only the last few characters of the VIN are exported.",
+        "Spaces or dashes have been added to the VIN.",
+        "A placeholder value is used for vehicles with no VIN."
+      ],
+      "fix_steps": [
+        "Export the full 17-character VIN from the vehicle record, with no spaces.",
+        "Leave vin empty for vehicles that do not have one, such as pre-1983 classics or trailers, rather than sending a placeholder.",
+        "If you use the VIN as vehicle_id, use the same VIN in the pixel's content_ids so events match.",
+        "Re-upload the feed."
+      ],
+      "feed_example": {
+        "bad": "vehicle_id,vin\nSTK1042,AB19 CDE\nSTK1043,3W000001",
+        "good": "vehicle_id,vin\nSTK1042,WVWZZZ1JZ3W000001\nSTK1043,WVWZZZ1KZ8W000002"
+      },
+      "prevent": [
+        "Keep VIN and registration in separate fields in every export.",
+        "Check that every non-empty vin is exactly 17 characters before upload."
+      ],
+      "uk_notes": "UK dealer systems usually identify stock by registration number (VRM), which is not a VIN. Meta's sample vehicle feeds include a vehicle_registration_plate column, but it is not in the documented field table, so do not rely on it in place of vin.",
+      "related": [
+        "vehicle-missing-required-fields",
+        "duplicate-ids",
+        "low-catalogue-match-rate"
+      ],
+      "trajekt_help": "We take the VIN from the vehicle record rather than the registration, check it is 17 characters, and leave it blank for exempt vehicles instead of sending a placeholder.",
+      "sources": [
+        "https://developers.facebook.com/docs/marketing-api/auto-ads/reference",
+        "https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/product-catalog/vehicles",
+        "https://www.facebook.com/business/help/207429093215167",
+        "https://developers.facebook.com/documentation/ads-commerce/marketing-api/auto-ads/guides/events"
+      ]
+    },
+    {
+      "slug": "vehicle-missing-mileage",
+      "error": "Missing or invalid mileage",
+      "aka": [
+        "A required field is missing",
+        "Invalid values"
+      ],
+      "attribute": "mileage.value, mileage.unit",
+      "severity": "disapproved",
+      "summary": "Both mileage fields are required for every vehicle. mileage.value is a whole number: the current mileage for used vehicles and 0 for new ones. mileage.unit must be MI (miles) or KM (kilometres). In XML the two fields sit inside a mileage element.",
+      "causes": [
+        "Mileage is exported with separators or words, such as 34,500 miles.",
+        "New vehicles are sent with a blank mileage instead of 0.",
+        "mileage.unit is missing or uses a value other than MI or KM."
+      ],
+      "fix_steps": [
+        "Strip commas, spaces and words so mileage.value is digits only.",
+        "Set mileage.value to 0 for new vehicles.",
+        "Set mileage.unit to MI or KM on every vehicle.",
+        "Re-upload the feed and check the issue report."
+      ],
+      "feed_example": {
+        "bad": "vehicle_id,mileage.value,mileage.unit\nSTK1042,\"34,500 miles\",\nSTK1043,,MI",
+        "good": "vehicle_id,mileage.value,mileage.unit\nSTK1042,34500,MI\nSTK1043,0,MI"
+      },
+      "prevent": [
+        "Read mileage from a numeric field in the dealer system, not a display field.",
+        "Default new stock to 0 rather than blank."
+      ],
+      "uk_notes": "UK odometers read in miles, so mileage.unit is MI for UK stock. For an import with a kilometre odometer, send KM with the kilometre reading, or convert it; never send a kilometre reading labelled MI.",
+      "related": [
+        "vehicle-missing-required-fields",
+        "vehicle-invalid-state-of-vehicle"
+      ],
+      "trajekt_help": "We strip separators and units from dealer system mileage, send it as a whole number with MI, and set new stock to 0, so every vehicle passes the mileage check.",
+      "sources": [
+        "https://developers.facebook.com/docs/marketing-api/auto-ads/reference",
+        "https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/product-catalog/vehicles"
+      ]
+    },
+    {
+      "slug": "vehicle-invalid-body-style",
+      "error": "Invalid body_style value",
+      "aka": [
+        "Invalid values"
+      ],
+      "attribute": "body_style",
+      "severity": "disapproved",
+      "summary": "body_style is required and must be one of Meta's values: CONVERTIBLE, COUPE, HATCHBACK, MINIVAN, TRUCK, SUV, SEDAN, VAN, WAGON, CROSSOVER, SMALL_CAR or OTHER. Meta says enum fields are not case-sensitive. Meta's Graph API vehicle reference lists further values, including SALOON, ESTATE, MPV, SUPERMINI and PICKUP, but the feed field reference lists only the shorter set above.",
+      "causes": [
+        "UK body type wording such as Saloon, Estate or MPV is sent unchanged.",
+        "Door counts or descriptions are included, such as 5 Door Hatchback.",
+        "body_style is left blank for some stock."
+      ],
+      "fix_steps": [
+        "List the body types your dealer system uses.",
+        "Map each one to a Meta value, for example Saloon to SEDAN, Estate to WAGON, MPV to MINIVAN and Pick-up to TRUCK.",
+        "Use OTHER for anything that does not fit.",
+        "Re-upload the feed."
+      ],
+      "feed_example": {
+        "bad": "vehicle_id,body_style\nSTK1042,Estate\nSTK1043,5 Door Hatchback",
+        "good": "vehicle_id,body_style\nSTK1042,WAGON\nSTK1043,HATCHBACK"
+      },
+      "prevent": [
+        "Keep a mapping table from dealer system body types to Meta values.",
+        "Fall back to OTHER rather than sending an unmapped value."
+      ],
+      "uk_notes": "Saloon, estate and MPV are UK terms; the feed reference's equivalents are SEDAN, WAGON and MINIVAN. For leisure vehicles, set vehicle_type as well, for example rv_camper for motorhomes and campervans or trailer for towed units, and use OTHER in body_style where no body style fits.",
+      "related": [
+        "vehicle-missing-required-fields",
+        "vehicle-invalid-state-of-vehicle"
+      ],
+      "trajekt_help": "We keep a mapping from UK body type wording to Meta's values, so a new label from the dealer system falls back to OTHER instead of failing.",
+      "sources": [
+        "https://developers.facebook.com/docs/marketing-api/auto-ads/reference",
+        "https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/product-catalog/vehicles"
+      ]
+    },
+    {
+      "slug": "vehicle-invalid-state-of-vehicle",
+      "error": "Invalid state_of_vehicle value",
+      "aka": [
+        "Invalid values"
+      ],
+      "attribute": "state_of_vehicle",
+      "severity": "disapproved",
+      "summary": "state_of_vehicle is required and must be New, Used or CPO (certified pre-owned). It is separate from the optional condition field, which in vehicle catalogues takes EXCELLENT, GOOD, FAIR, POOR or OTHER, not the new and used values of a product catalogue.",
+      "causes": [
+        "The product catalogue field condition is sent with used, and state_of_vehicle is left blank.",
+        "Trade terms such as Nearly New, Ex-Demo, Pre-Registered or Approved Used are sent unchanged."
+      ],
+      "fix_steps": [
+        "Add state_of_vehicle to every vehicle with New, Used or CPO.",
+        "Map trade terms to one of the three values. Meta has no separate value for ex-demonstrator or pre-registered cars, so choose New or Used to match how you sell them, and keep mileage.value accurate.",
+        "If you send condition, use EXCELLENT, GOOD, FAIR, POOR or OTHER.",
+        "Re-upload the feed."
+      ],
+      "feed_example": {
+        "bad": "vehicle_id,condition,state_of_vehicle\nSTK1042,used,\nSTK1043,,Approved Used",
+        "good": "vehicle_id,condition,state_of_vehicle\nSTK1042,GOOD,Used\nSTK1043,EXCELLENT,CPO"
+      },
+      "prevent": [
+        "Map stock types once in the feed build rather than relying on free-text labels.",
+        "Check that every vehicle has one of the three values before upload."
+      ],
+      "uk_notes": "Meta defines CPO as certified pre-owned. In the UK the closest match is a manufacturer approved used programme; use CPO only where the vehicle is genuinely certified under such a scheme.",
+      "related": [
+        "vehicle-invalid-body-style",
+        "vehicle-missing-mileage",
+        "vehicle-missing-required-fields"
+      ],
+      "trajekt_help": "We map each dealer stock type to New, Used or CPO in the feed build and agree the rules for ex-demo and pre-registered stock with the dealer up front.",
+      "sources": [
+        "https://developers.facebook.com/docs/marketing-api/auto-ads/reference",
+        "https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/product-catalog/vehicles"
+      ]
+    },
+    {
+      "slug": "vehicle-price-format",
+      "error": "Missing or invalid vehicle price",
+      "aka": [
+        "Missing or invalid price or currency errors",
+        "A required field is missing: price."
+      ],
+      "attribute": "price",
+      "severity": "disapproved",
+      "summary": "price is required for every vehicle and must be the cost followed by a space and the ISO currency code, for example 18000 USD. Meta's own sample vehicle feeds include UK prices written as 22495.00 GBP and 9490 GBP. sale_price, if used, takes the same format.",
+      "causes": [
+        "The price is sent with a pound sign and comma, such as £22,495.",
+        "Vehicles priced on application are sent with POA or Call for price.",
+        "A monthly finance figure is sent in price instead of the cash price.",
+        "The currency code is missing."
+      ],
+      "fix_steps": [
+        "Send the cash price as a number with a full stop for any pence, followed by a space and GBP.",
+        "Leave vehicles without a price out of the feed until they have one, rather than sending text.",
+        "Keep finance figures out of the price field.",
+        "Put any reduction in sale_price, below price, and re-upload the feed."
+      ],
+      "feed_example": {
+        "bad": "vehicle_id,price,sale_price\nSTK1042,\"£22,495\",\nSTK1043,POA,\nSTK1044,289 GBP,",
+        "good": "vehicle_id,price,sale_price\nSTK1042,22495.00 GBP,\nSTK1043,18750.00 GBP,\nSTK1044,15995.00 GBP,14995.00 GBP"
+      },
+      "prevent": [
+        "Read price from the dealer system's numeric cash price field, not a display field.",
+        "Hold back vehicles with no price rather than sending placeholders."
+      ],
+      "uk_notes": "Use GBP, never the £ sign. The 0.50 to 10,000 price range Meta lists for products appears in its product catalogue help, not in the vehicle field reference.",
+      "related": [
+        "missing-or-invalid-price",
+        "vehicle-missing-required-fields",
+        "incorrect-product-data"
+      ],
+      "trajekt_help": "We take the cash price from the dealer system, format it as number, space, GBP, and keep unpriced vehicles out of the feed until they have a price.",
+      "sources": [
+        "https://developers.facebook.com/docs/marketing-api/auto-ads/reference",
+        "https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/product-catalog/vehicles",
+        "https://www.facebook.com/business/help/2041876302542944",
+        "https://www.facebook.com/business/help/1168881033546362"
+      ]
+    },
+    {
+      "slug": "vehicle-image-issues",
+      "error": "Missing or invalid vehicle images",
+      "aka": [
+        "Missing or invalid images",
+        "The image link is broken",
+        "The image download timed out"
+      ],
+      "attribute": "image[0].url",
+      "severity": "disapproved",
+      "summary": "Every vehicle needs at least one image, sent as image[0].url, image[1].url and so on, up to 20 images of up to 4 MB each. Meta's recommended sizes are 600 x 600 pixels (1:1) for carousel ads and 1200 x 630 pixels (1.91:1) for single-vehicle ads. Images can be tagged, for example Exterior, Interior or StockImage.",
+      "causes": [
+        "The image column uses a product catalogue name such as image_link instead of image[0].url.",
+        "Images hosted by the dealer system or a listings provider block Meta's crawler.",
+        "Full-resolution forecourt photos exceed 4 MB.",
+        "A photos coming soon placeholder is sent until real photos are taken."
+      ],
+      "fix_steps": [
+        "Send images as image[0].url, image[1].url and so on, with the best exterior shot first.",
+        "Open each image link in a browser to check it loads the image file directly.",
+        "Make sure the image host allows Meta's crawler, and reduce any file over 4 MB.",
+        "Avoid placeholders. Meta's catalogue guidance is that a changed image needs a new URL before it is downloaded again.",
+        "Re-upload the feed."
+      ],
+      "feed_example": {
+        "bad": "vehicle_id,image_link\nSTK1042,https://images.mydealership.co.uk/stk1042/coming-soon.png",
+        "good": "vehicle_id,image[0].url,image[0].tag[0],image[1].url,image[1].tag[0]\nSTK1042,https://images.mydealership.co.uk/stk1042/front.jpg,Exterior,https://images.mydealership.co.uk/stk1042/dash.jpg,Interior"
+      },
+      "prevent": [
+        "Hold vehicles out of the feed until their real photos are uploaded.",
+        "Resize forecourt photos below 4 MB as part of the photo upload.",
+        "Keep Meta's crawlers on the image host's allow list."
+      ],
+      "uk_notes": "UK dealer images are often served by the dealer management system or a listings provider rather than your own site, so check with them that Meta's crawler is not blocked.",
+      "related": [
+        "missing-or-invalid-image",
+        "image-too-small",
+        "vehicle-missing-required-fields"
+      ],
+      "trajekt_help": "We send every available photo in Meta's image[n].url format, check each link and file size on every run, and hold back vehicles that only have a placeholder.",
+      "sources": [
+        "https://developers.facebook.com/docs/marketing-api/auto-ads/reference",
+        "https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/product-catalog/vehicles",
+        "https://www.facebook.com/business/help/5203151363141674"
+      ]
+    }
+  ]
+}
