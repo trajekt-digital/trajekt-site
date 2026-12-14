@@ -32,9 +32,9 @@
    "/used-car-dealer-feed"
   ],
   [
-   "/gtin-mpn-ean-guide",
-   "/custom-labels-guide",
-   "/product-feed-errors"
+   "/feed-error-decoder",
+   "/blog/gtin-mpn-ean-which-identifiers",
+   "/blog/custom-labels-advanced-guide"
   ],
   [
    "/bigcommerce-google-shopping",
@@ -102,9 +102,9 @@
  ],
  "note": "Blog posts in the not-indexed list were rewritten on 2026-12-14 (after Google's last crawl); give them until mid-January before merging or noindexing.",
  "page_actions": {
-  "/gtin-mpn-ean-guide": "MERGE into /blog/gtin-mpn-ean-which-identifiers (301), move unique content",
-  "/custom-labels-guide": "MERGE into /blog/custom-labels-advanced-guide (301)",
-  "/product-feed-errors": "MERGE into /feed-error-decoder (301)",
+  "/gtin-mpn-ean-guide": "DONE 15 Dec 2026: merged into /blog/gtin-mpn-ean-which-identifiers (301 in vercel.json, MERGED in build.py)",
+  "/custom-labels-guide": "DONE 15 Dec 2026: merged into /blog/custom-labels-advanced-guide (301 in vercel.json, MERGED in build.py)",
+  "/product-feed-errors": "DONE 15 Dec 2026: merged into /feed-error-decoder (301 in vercel.json, MERGED in build.py)",
   "/bigcommerce-google-shopping": "MERGE into /bigcommerce-product-feed (301)",
   "/shopify-google-shopping": "MERGE into /shopify-product-feed (301)",
   "/magento-google-shopping": "MERGE into /magento-product-feed (301) if under 20 impressions in 3 months, else improve",
@@ -117,6 +117,7 @@
   "/advertise-caravans": "DIFFERENTIATE: rewrite the shared middle (46% overlap with siblings)",
   "/advertise-motorhomes": "DIFFERENTIATE",
   "/advertise-campervans": "DIFFERENTIATE",
-  "dms pages": "ENRICH each provider page with its confirmed export route and fields from _build/data/dms-facts.json; providers without a confirmed route fold into /dms-vehicle-feeds (301)"
+  "dms pages": "ENRICH each provider page with its confirmed export route and fields from _build/data/dms-facts.json; providers without a confirmed route fold into /dms-vehicle-feeds (301)",
+  "/feed-error-decoder": "Absorbed /product-feed-errors: make sure it answers \"product feed errors\" and \"products disappeared from Google Shopping\" (link to /blog/google-shopping-disapprovals)"
  }
 }

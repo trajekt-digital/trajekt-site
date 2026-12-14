@@ -504,7 +504,7 @@ def page_list():
     pages = [n for n in names if n.endswith(".html") and not n.startswith("_") and "/_" not in n]
     extra = [str(p.relative_to(BUILD / "pages")) for p in (BUILD / "pages").rglob("*.html")] if (BUILD / "pages").exists() else []
     news = {f"blog/{s}.html" for s in NEW_POSTS}
-    return sorted((set(pages) | set(extra) | news | set(errors.paths()) | set(glossary.paths())) - {r + ".html" for r in REMOVED})
+    return sorted((set(pages) | set(extra) | news | set(errors.paths()) | set(glossary.paths())) - {r + ".html" for r in REMOVED} - {m + ".html" for m in MERGED})
 
 
 # ── Offer: "Every plan free for 90 days. No card needed. Then from £19 a month, or stay on the free plan."
@@ -703,6 +703,26 @@ def apply_author(h, path):
 # ══ Removed pages (Gav, 2026-12-14: no UK presence). 301 to /dms-vehicle-feeds in vercel.json. ═══
 REMOVED = {"automanager-vehicle-feed", "dealercenter-vehicle-feed", "goxee-vehicle-feed",
            "autologica-vehicle-feed", "autox-vehicle-feed"}
+# Thin duplicates merged into the stronger page (15 Dec 2026 quality review, content-plan-2027.md section 5).
+# The source page stops being built, links to it are rewritten to the target, and vercel.json 301s it.
+MERGED = {
+    "gtin-mpn-ean-guide": "blog/gtin-mpn-ean-which-identifiers",
+    "custom-labels-guide": "blog/custom-labels-advanced-guide",
+    "product-feed-errors": "feed-error-decoder",
+}
+
+
+def rewrite_merged(h, path):
+    for src, dst in MERGED.items():
+        h = re.sub(r'href="(?:https://www\.trajekt\.co\.uk)?/' + re.escape(src) + r'(?=["#?])', 'href="/' + dst, h)
+        if path == dst + ".html":
+            # The merge target would now link to itself: drop list items that were only that link,
+            # and unwrap any other self-link to plain text.
+            h = re.sub(r'<li>\s*<a\b[^>]*href="/' + re.escape(dst) + r'"[^>]*>.*?</a>\s*</li>\s*', '', h, flags=re.S)
+            h = re.sub(r'<a\b[^>]*href="/' + re.escape(dst) + r'"[^>]*>(.*?)</a>', r'\1', h, flags=re.S)
+    return h
+
+
 REMOVED_H3 = ["Autologica Sky", "autoX (IntelliSoft)", "DealerCenter", "AutoManager", "Goxee Dealer"]
 
 
@@ -1050,6 +1070,8 @@ def build_page(path):
             h = h.replace(_old, _new)
         elif _new not in h:
             CORR_MISS.append((path, 'claim: ' + _old[:60]))
+    # Merged pages (MERGED): runs last so links added by blog rewrites and claims are caught too.
+    h = rewrite_merged(h, path)
     return h, (n1, n2)
 
 
@@ -1103,7 +1125,7 @@ def main():
     (ROOT / CSS_PATH.lstrip("/")).write_text(css)
     (ROOT / JS_PATH.lstrip("/")).write_text(js)
     pages = page_list()
-    for r in REMOVED:
+    for r in list(REMOVED) + list(MERGED):
         (ROOT / (r + ".html")).unlink(missing_ok=True)
     miss = []
     for p in pages:

@@ -72,6 +72,21 @@
       "source": "/autox-vehicle-feed",
       "destination": "/dms-vehicle-feeds",
       "permanent": true
+    },
+    {
+      "source": "/gtin-mpn-ean-guide",
+      "destination": "/blog/gtin-mpn-ean-which-identifiers",
+      "permanent": true
+    },
+    {
+      "source": "/custom-labels-guide",
+      "destination": "/blog/custom-labels-advanced-guide",
+      "permanent": true
+    },
+    {
+      "source": "/product-feed-errors",
+      "destination": "/feed-error-decoder",
+      "permanent": true
     }
   ]
 }

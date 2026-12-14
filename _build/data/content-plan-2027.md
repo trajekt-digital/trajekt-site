@@ -86,6 +86,8 @@ Method: every page in the sitemap scored for main-content words, unique text aft
 
 ### Merge (301 the weaker page into the stronger, move any unique content across)
 
+Done 15 Dec 2026 (overnight): the first three rows below are merged (MERGED in build.py, 301s in vercel.json, links rewritten site-wide). The rest wait for their Search Console check.
+
 | Remove | Into | Why |
 |---|---|---|
 | /gtin-mpn-ean-guide (not indexed) | /blog/gtin-mpn-ean-which-identifiers (145 impressions, pos 8.7) | Same topic; the blog post is the one Google ranks |

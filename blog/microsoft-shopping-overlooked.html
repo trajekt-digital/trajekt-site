@@ -224,7 +224,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <p>Two more Microsoft points belong in your feed checks. The attribute page caps images at 16MB, while Microsoft's troubleshooting page says images cannot exceed 3.9MB. Keep images under the lower figure to avoid finding out which applies. And for the shopping tab, Microsoft recommends images of at least 300 x 300 pixels and identifiers (GTIN, brand and MPN) on every offer.</p>
 
-<p>Identifier quality matters more than on most channels, because Microsoft's shopping tab filters lean on GTIN, brand and MPN. Our <a href="/gtin-mpn-ean-guide">GTIN, MPN and EAN guide</a> covers which identifiers each product type needs, and the <a href="/gtin-checker">free GTIN checker</a> validates check digits. Microsoft states that restricted prefixes (2, 02 and 04) and coupon ranges should not appear in GTINs.</p>
+<p>Identifier quality matters more than on most channels, because Microsoft's shopping tab filters lean on GTIN, brand and MPN. Our <a href="/blog/gtin-mpn-ean-which-identifiers">GTIN, MPN and EAN guide</a> covers which identifiers each product type needs, and the <a href="/gtin-checker">free GTIN checker</a> validates check digits. Microsoft states that restricted prefixes (2, 02 and 04) and coupon ranges should not appear in GTINs.</p>
 
 <h2>Rules worth writing for a Microsoft feed</h2>
 
@@ -252,7 +252,7 @@ IF price_incl_vat is empty
 THEN exclude item
 (UK prices must include VAT on both Google and Microsoft.)</code></pre>
 
-<p>Add a refresh rule too: schedule the Microsoft feed at least daily so no offer approaches the 30-day expiry. If your Google feed uses <a href="/custom-labels-guide">custom labels</a> for margin or seasonality, keep the same values on Microsoft so product groups line up. The <a href="/blog/custom-labels-advanced-guide">advanced custom labels guide</a> covers label design.</p>
+<p>Add a refresh rule too: schedule the Microsoft feed at least daily so no offer approaches the 30-day expiry. If your Google feed uses <a href="/blog/custom-labels-advanced-guide">custom labels</a> for margin or seasonality, keep the same values on Microsoft so product groups line up. The <a href="/blog/custom-labels-advanced-guide">advanced custom labels guide</a> covers label design.</p>
 
 <p>Titles need no Microsoft-specific rewrite. Microsoft's guidance mirrors Google's: key information first, then gender, size, colour and material where relevant. A title such as <code>Men's Waterproof Walking Boots, Brown Leather, UK 9</code> works on both. Our <a href="/blog/product-titles-guide">product titles guide</a> covers the formula in depth.</p>
 
