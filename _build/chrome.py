@@ -166,13 +166,14 @@ def nav_html():
                       "".join(f'<a href="{h}">{t}</a>' for (t, h, d) in links) + '</details>')
     drawer.append('<a class="nd-solo" href="/pricing">Pricing</a>')
     drawer.append(f'<a class="nd-solo" href="{APP_URL}">Sign in</a>')
-    drawer.append(f'<a href="{AUDIT_URL}" class="nav-cta">Book a free feed audit</a>')
+    drawer.append(f'<a class="nd-solo" href="{AUDIT_URL}">Book a free feed audit</a>')
+    drawer.append(f'<a href="{APP_URL}" class="nav-cta">Start for free</a>')
     return (
         '<nav class="nav" aria-label="Main"><div class="nav-inner">'
         f'<a href="/" class="nav-logo" aria-label="Trajekt home">{LOGO_MARK}trajekt</a>'
         f'<div class="nav-links">{"".join(items)}</div>'
         f'<div class="nav-right"><a class="nav-signin" href="{APP_URL}">Sign in</a>'
-        f'<a href="{AUDIT_URL}" class="nav-cta">Book a free audit</a></div>'
+        f'<a href="{APP_URL}" class="nav-cta">Start for free</a></div>'
         '<button class="nav-burger" id="nav-burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-drawer">'
         '<span></span><span></span><span></span></button>'
         '</div></nav>'
