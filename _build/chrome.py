@@ -145,9 +145,9 @@ NAV = [
         ("Help centre", "/help", "Setup and troubleshooting"),
         ("Merchant Center errors", "/merchant-center-errors", "Every Google issue, explained and fixed"),
         ("Meta catalogue errors", "/meta-catalogue-errors", "Product and vehicle catalogue issues"),
-        ("Free tools", "/tools", "Error decoder, GTIN and title checkers"),
+        ("Free tools", "/tools", "Feed checker, error decoder, GTIN and title checkers"),
         ("Glossary", "/product-feed-glossary", "Feed terms explained A to Z"),
-        ("Feed audit checklist", "/blog/feed-audit-checklist", "Check your own feed"),
+        ("Free feed health check", "/feed-audit#check", "Score your feed in seconds"),
         ("Compare Trajekt", "/vs", "Against Feedonomics, Channable and others"),
     ]),
 ]
