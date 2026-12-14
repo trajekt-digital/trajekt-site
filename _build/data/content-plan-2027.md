@@ -75,3 +75,35 @@ Rotation in `_build/data/REFRESH-ROTATION.json`, log in `_build/data/refresh-log
 6. Builds, runs the checks, deploys, and requests indexing for the changed URLs.
 
 Order: money pages in striking distance first, then the not-indexed pages, then the weak positions. After 12 runs (about 24 days) the rotation restarts with fresh Search Console data.
+
+## 5. Low-quality page review (SEO), 14 Dec 2026
+
+Method: every page in the sitemap scored for main-content words, unique text after removing site-wide and family templates (6-word shingles), and its overlap with its most similar page; joined with Search Console's "Crawled, currently not indexed" list. Raw scores: rerun the script in the session notes, or see the summary below.
+
+**Overall:** no page is a copy of another (highest text overlap 47%). The problems are topic overlap (several pages chasing one search) and template-heavy families. Google's "not indexed" verdict on 17 blog posts predates their 14 Dec rewrite (each is now 5,000+ words), so they are re-queued for indexing, not cut.
+
+### Merge (301 the weaker page into the stronger, move any unique content across)
+
+| Remove | Into | Why |
+|---|---|---|
+| /gtin-mpn-ean-guide (not indexed) | /blog/gtin-mpn-ean-which-identifiers (145 impressions, pos 8.7) | Same topic; the blog post is the one Google ranks |
+| /custom-labels-guide (not indexed) | /blog/custom-labels-advanced-guide | Same topic; keep /help/custom-labels as the how-to in the app |
+| /product-feed-errors (not indexed) | /feed-error-decoder | Generic error hub competing with the decoder tool, /merchant-center-errors and /meta-catalogue-errors |
+| /bigcommerce-google-shopping (not indexed) | /bigcommerce-product-feed | Platform has 4 pages for one intent |
+| /shopify-google-shopping (not indexed) | /shopify-product-feed | Same, 5 Shopify pages |
+| /magento-google-shopping, /prestashop-google-shopping, /woocommerce-google-shopping | their /x-product-feed page | Same pattern; merge if Search Console shows under 20 impressions in 3 months |
+
+### Improve, don't cut
+
+- **/product-feed-fields, /google-product-category** (not indexed): reference hubs that repeat Google's docs. Rewrite each around what Google's docs don't give (UK examples, the fields that cause most disapprovals, a working category finder), or noindex if that isn't done by end of January.
+- **/idealo-feed** (not indexed): too generic. Add the UK-specific setup (idealo UK categories, CSV spec, delivery costs) or merge into /kelkoo-feed as a UK price comparison page.
+- **15 dealer-system pages** (/keyloop-vehicle-feed and others): about 720 words each, but only about 40% is specific to the provider. Add each provider's confirmed export route, fields and a worked example from dms-facts.json; any provider without a confirmed export route moves into /dms-vehicle-feeds instead of having its own page.
+- **Leisure vehicles** (/advertise-caravans, /advertise-motorhomes, /advertise-campervans, /used-car-dealer-feed): 46 to 47% overlap with each other. Keep (separate searches) but rewrite the shared middle so each page covers its own vehicle's fields, portals and buyers.
+- **/feed-disapprovals vs /blog/google-shopping-disapprovals vs /merchant-center-errors**: pick one target query each (service page, guide, error library) and retitle so they stop competing.
+
+### Fine as they are
+
+- Help centre pages (380 to 560 words): product documentation, short by design. /help/vehicle-ads-setup and /help/connect-woocommerce are not indexed; that is acceptable for docs but link them from the relevant service pages.
+- /contact, /tools, /privacy, /terms: utility pages.
+
+These actions are in the refresh rotation (runs 7 to 10 in _build/data/REFRESH-ROTATION.json), so the every-other-day task carries them out, with the Search Console check before each merge.

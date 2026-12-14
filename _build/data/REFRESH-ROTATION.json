@@ -32,24 +32,34 @@
    "/used-car-dealer-feed"
   ],
   [
+   "/gtin-mpn-ean-guide",
+   "/custom-labels-guide",
+   "/product-feed-errors"
+  ],
+  [
+   "/bigcommerce-google-shopping",
+   "/shopify-google-shopping",
+   "/idealo-feed"
+  ],
+  [
    "/product-feed-fields",
    "/google-product-category",
-   "/gtin-mpn-ean-guide"
+   "/feed-disapprovals"
   ],
   [
-   "/idealo-feed",
-   "/bigcommerce-google-shopping",
-   "/shopify-google-shopping"
+   "/magento-google-shopping",
+   "/prestashop-google-shopping",
+   "/woocommerce-google-shopping"
   ],
   [
-   "/product-feed-errors",
-   "/custom-labels-guide",
-   "/magento-product-feed"
+   "/advertise-caravans",
+   "/advertise-motorhomes",
+   "/advertise-campervans"
   ],
   [
-   "/product-feed-optimisation",
-   "/shopify-product-feed",
-   "/prestashop-product-feed"
+   "/keyloop-vehicle-feed",
+   "/clickdms-vehicle-feed",
+   "/tekion-vehicle-feed"
   ],
   [
    "/tiktok-shopping-feed",
@@ -90,5 +100,23 @@
   "/blog/bid-by-margin-google-shopping-custom-labels",
   "/google-product-category"
  ],
- "note": "Blog posts in the not-indexed list were rewritten on 2026-12-14 (after Google's last crawl); give them until mid-January before merging or noindexing."
+ "note": "Blog posts in the not-indexed list were rewritten on 2026-12-14 (after Google's last crawl); give them until mid-January before merging or noindexing.",
+ "page_actions": {
+  "/gtin-mpn-ean-guide": "MERGE into /blog/gtin-mpn-ean-which-identifiers (301), move unique content",
+  "/custom-labels-guide": "MERGE into /blog/custom-labels-advanced-guide (301)",
+  "/product-feed-errors": "MERGE into /feed-error-decoder (301)",
+  "/bigcommerce-google-shopping": "MERGE into /bigcommerce-product-feed (301)",
+  "/shopify-google-shopping": "MERGE into /shopify-product-feed (301)",
+  "/magento-google-shopping": "MERGE into /magento-product-feed (301) if under 20 impressions in 3 months, else improve",
+  "/prestashop-google-shopping": "MERGE into /prestashop-product-feed (301) if under 20 impressions in 3 months, else improve",
+  "/woocommerce-google-shopping": "MERGE into /woocommerce-product-feed (301) if under 20 impressions in 3 months, else improve",
+  "/idealo-feed": "IMPROVE with UK-specific setup, or merge into /kelkoo-feed",
+  "/product-feed-fields": "IMPROVE around UK examples and most-disapproved fields; noindex if not done by 31 Jan 2027",
+  "/google-product-category": "IMPROVE (UK examples, finder); noindex if not done by 31 Jan 2027",
+  "/feed-disapprovals": "RETITLE to a distinct service query so it stops competing with /blog/google-shopping-disapprovals and /merchant-center-errors",
+  "/advertise-caravans": "DIFFERENTIATE: rewrite the shared middle (46% overlap with siblings)",
+  "/advertise-motorhomes": "DIFFERENTIATE",
+  "/advertise-campervans": "DIFFERENTIATE",
+  "dms pages": "ENRICH each provider page with its confirmed export route and fields from _build/data/dms-facts.json; providers without a confirmed route fold into /dms-vehicle-feeds (301)"
+ }
 }
