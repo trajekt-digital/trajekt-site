@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Feed Rules &amp; AI Optimisation | Trajekt</title>
+<meta name="description" content="Transform any product feed with 17+ rule types, conditional logic, performance rules and genuine Claude-powered AI, optimised titles, filled attributes and auto category mapping, no code.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.trajekt.co.uk/rules-and-ai">
+<meta property="og:title" content="Product Feed Rules &amp; AI Optimisation | Trajekt">
+<meta property="og:description" content="17+ transformation rules, conditional and performance logic, and Claude-powered AI that optimises titles, fills attributes and maps categories, across every channel, no code.">
+<meta property="og:url" content="https://www.trajekt.co.uk/rules-and-ai">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.trajekt.co.uk/images/og-default.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Product Feed Rules &amp; AI Optimisation | Trajekt">
+<meta name="twitter:description" content="17+ transformation rules, conditional and performance logic, and Claude-powered AI, across every channel, no code.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Trajekt","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://www.trajekt.co.uk","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP","description":"Free plan available"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Home","item":"https://www.trajekt.co.uk/"},
+{"@type":"ListItem","position":2,"name":"Platform","item":"https://www.trajekt.co.uk/platform"},
+{"@type":"ListItem","position":3,"name":"Rules & AI","item":"https://www.trajekt.co.uk/rules-and-ai"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Do I need to write code to use Trajekt's rules?","acceptedAnswer":{"@type":"Answer","text":"No. Every rule is built in a point-and-click editor that works like a spreadsheet. You choose a field, choose what to do with it, and preview the result on your real products before anything goes live."}},
+{"@type":"Question","name":"What is the difference between rules and AI rules?","acceptedAnswer":{"@type":"Answer","text":"Rules are deterministic transformations you define, such as find and replace, calculated fields or category lookups. AI rules use Claude to generate or improve content, such as rewriting titles to channel best practice, filling missing attributes and mapping categories, where a fixed rule cannot."}},
+{"@type":"Question","name":"Will the AI ever invent a GTIN or barcode?","acceptedAnswer":{"@type":"Answer","text":"Never. Trajekt's AI is barred from fabricating product identifiers such as GTIN or MPN. If an identifier is missing it is flagged for you to resolve, because a fabricated identifier causes disapprovals and erodes trust."}},
+{"@type":"Question","name":"Can I send different titles to Google and Meta from the same catalogue?","acceptedAnswer":{"@type":"Answer","text":"Yes. Rules can be applied per channel, so Google, Meta, ChatGPT, Awin and vehicle feeds can each receive their own optimised titles, attributes and values from a single source catalogue."}},
+{"@type":"Question","name":"Can rules act on product performance, not just product data?","acceptedAnswer":{"@type":"Answer","text":"Yes. Performance rules join your Google and Meta ad data, cost and margin to the feed, so you can label and filter products by ROAS, clicks or conversions, for example excluding products that spend with no sales."}},
+{"@type":"Question","name":"Is my existing feed at risk when I apply rules?","acceptedAnswer":{"@type":"Answer","text":"No. You preview every rule on real products first, and you can layer changes as a supplemental feed on top of your primary feed, so nothing live changes until you approve it."}}]}
+</script>
+<style>
+:root{--bg:#08080a;--surface:#101014;--surface2:#17181e;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.16);
+--ink:#f3f4f7;--ink2:#bfc2cb;--muted:#80838d;--accent:#6f63ff;--accent2:#ab9fff;--glow:rgba(111,99,255,.28);
+--ok:#57c892;--bad:#dd6a55;--steel:#8097b0;--font:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;background:var(--bg)}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;line-height:1.6;letter-spacing:-.011em;overflow-x:hidden;font-size:15px}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(100% - 44px,1180px);margin-inline:auto}
+.display{font-weight:300;letter-spacing:-.035em;line-height:1}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--accent2)}
+.grain{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.04;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.ribbon{position:fixed;bottom:14px;left:14px;z-index:99;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--muted);font-size:11px;padding:6px 12px;border-radius:40px;backdrop-filter:blur(10px)}
+.btn{display:inline-flex;align-items:center;gap:.55em;height:48px;padding:0 24px;font-size:14px;font-weight:600;border-radius:8px;transition:.2s;border:1px solid transparent;white-space:nowrap;cursor:pointer}
+.btn-primary{background:var(--accent);color:#fff}.btn-primary:hover{background:#5c4fff;box-shadow:0 14px 40px -12px var(--glow);transform:translateY(-1px)}
+.btn-ghost{color:var(--ink);border:1px solid var(--line2)}.btn-ghost:hover{background:rgba(255,255,255,.06)}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(8,8,10,.6);backdrop-filter:saturate(160%) blur(20px);border-bottom:1px solid var(--line)}
+.navin{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-size:20px;font-weight:600;letter-spacing:-.03em}.brand b{color:var(--accent2)}
+.navlinks{display:flex;gap:30px;font-size:14px;color:var(--ink2)}.navlinks a:hover,.navlinks a.on{color:#fff}
+.navr{display:flex;gap:12px;align-items:center}.signin{font-size:14px;color:var(--ink2)}.signin:hover{color:#fff}
+@media(max-width:880px){.navlinks,.signin{display:none}}
+.crumb{font-size:12px;color:var(--muted);padding:18px 0 0;display:flex;gap:8px;align-items:center}
+.crumb a:hover{color:var(--ink2)}.crumb span{color:var(--line2)}
+.hero{position:relative;overflow:hidden;isolation:isolate;padding:70px 0 84px}
+.hero .veil{position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 60% at 70% 10%,var(--glow),transparent 60%)}
+.hero .gridmask{position:absolute;inset:0;z-index:-1;opacity:.3;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:58px 58px;mask-image:radial-gradient(70% 60% at 65% 10%,#000,transparent 80%)}
+.hero h1{font-size:clamp(40px,6.6vw,82px);max-width:15ch;margin-top:22px}
+.hero p.lead{font-size:clamp(17px,2vw,20px);color:var(--ink2);max-width:52ch;margin-top:22px}
+.hero .hcta{display:flex;gap:13px;margin-top:32px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:8px;height:30px;padding:0 13px;border:1px solid var(--line2);border-radius:40px;font-size:12px;color:var(--ink2);background:rgba(255,255,255,.03)}
+.pill .d{width:6px;height:6px;border-radius:50%;background:var(--accent2)}
+.sec{padding:clamp(64px,8vw,104px) 0;border-top:1px solid var(--line)}
+.sec h2{font-size:clamp(28px,4vw,46px);font-weight:300;letter-spacing:-.03em;line-height:1.05;max-width:20ch}
+.sec .sub{font-size:17px;color:var(--ink2);margin-top:18px;max-width:60ch;line-height:1.6}
+.lead-row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:12px}
+.bridge{text-align:center}.bridge h2{margin-inline:auto;max-width:24ch}.bridge .sub{margin-inline:auto;text-align:center}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:46px}
+.rc{background:var(--surface);padding:22px 20px}
+.rc .k{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--accent2);letter-spacing:.02em}
+.rc h3{font-size:16px;font-weight:500;letter-spacing:-.01em;margin:9px 0 6px}
+.rc p{font-size:13.5px;color:var(--ink2);line-height:1.55}
+@media(max-width:820px){.rgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.rgrid{grid-template-columns:1fr}}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.split.rev .txt{order:2}
+.txt h3{font-size:clamp(22px,3vw,34px);font-weight:300;letter-spacing:-.025em;line-height:1.08}
+.txt p{font-size:16px;color:var(--ink2);margin-top:16px;max-width:46ch;line-height:1.6}
+.txt ul{list-style:none;margin:20px 0 0}
+.txt li{display:flex;gap:11px;padding:7px 0;font-size:15px;color:var(--ink2)}
+.ck{width:22px;height:22px;flex-shrink:0;border-radius:50%;background:rgba(111,99,255,.15);display:flex;align-items:center;justify-content:center;margin-top:1px}
+.vis{border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,#121217,#0c0c10);padding:24px;position:relative;overflow:hidden;min-height:260px}
+.vis::before{content:"";position:absolute;top:-40%;right:-15%;width:360px;height:360px;background:radial-gradient(circle,var(--glow),transparent 70%);opacity:.45}
+.vis>*{position:relative;z-index:1}
+.bar{height:38px;border-radius:9px;border:1px solid var(--line);display:flex;align-items:center;padding:0 14px;font-size:13px;color:var(--ink2);background:rgba(255,255,255,.02);margin-bottom:10px;gap:9px}
+.bar.on{border-color:var(--accent);color:#fff;background:rgba(111,99,255,.12)}
+.bar .mono{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--accent2)}
+.vrow{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--ink2);padding:6px 0}
+.tag{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:5px;border:1px solid;min-width:72px;text-align:center}
+.tag.hero{color:var(--ok);border-color:rgba(87,200,146,.35);background:rgba(87,200,146,.08)}
+.tag.zombie{color:var(--bad);border-color:rgba(221,106,85,.35);background:rgba(221,106,85,.08)}
+.tag.side{color:var(--steel);border-color:rgba(128,151,176,.35);background:rgba(128,151,176,.08)}
+.before{font-size:13px;color:var(--muted);text-decoration:line-through;margin-bottom:4px}
+.after{font-size:14px;color:var(--ink);background:rgba(111,99,255,.1);border:1px solid rgba(111,99,255,.2);border-radius:8px;padding:9px 12px}
+@media(max-width:800px){.split{grid-template-columns:1fr;gap:30px}.split.rev .txt{order:0}}
+.chans{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.chip{border:1px solid var(--line2);border-radius:40px;padding:7px 15px;font-size:13px;color:var(--ink2)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:46px}
+.col{padding:30px 24px 14px;border-right:1px solid var(--line)}.col:last-child{border-right:none}
+.col .n{font-size:13px;color:var(--accent2)}.col h3{font-size:18px;font-weight:300;margin:14px 0 8px;letter-spacing:-.01em}.col p{font-size:14px;color:var(--ink2);line-height:1.6}
+@media(max-width:820px){.cols{grid-template-columns:1fr}.col{border-right:none;border-bottom:1px solid var(--line)}}
+.faq{max-width:780px;margin:40px auto 0}
+.faq details{border-top:1px solid var(--line);padding:18px 0}
+.faq summary{font-size:17px;font-weight:400;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:18px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--accent2);font-weight:300}
+.faq details[open] summary::after{content:"\2013"}.faq p{color:var(--ink2);margin-top:12px;font-size:15px}
+.band{padding:clamp(80px,11vw,140px) 0;text-align:center;position:relative;overflow:hidden;border-top:1px solid var(--line)}
+.band::before{content:"";position:absolute;bottom:-40%;left:50%;transform:translateX(-50%);width:900px;height:560px;background:radial-gradient(circle,var(--glow),transparent 70%);opacity:.55}
+.band .wrap{position:relative;z-index:1}.band h2{max-width:18ch;margin-inline:auto;font-size:clamp(30px,5vw,56px)}
+.band p{font-size:18px;color:var(--ink2);margin-top:18px}.band .hcta{display:flex;gap:13px;justify-content:center;margin-top:30px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:52px 0 36px;font-size:13.5px;color:var(--muted)}
+.fcols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:28px}
+.fcols .brand{font-size:18px;margin-bottom:10px;color:var(--ink)}
+.fcols h5{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin-bottom:12px}
+.fcols a{display:block;color:var(--muted);padding:4px 0}.fcols a:hover{color:var(--ink)}
+.fbot{display:flex;justify-content:space-between;margin-top:42px;padding-top:22px;border-top:1px solid var(--line);flex-wrap:wrap;gap:10px}
+@media(max-width:760px){.fcols{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:no-preference){.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.6,.2,1),transform .7s cubic-bezier(.2,.6,.2,1)}.reveal.in{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<div class="ribbon">Staging preview, new design direction, not yet live</div>
+
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="index.html">Trajekt<b>.</b></a>
+<nav class="navlinks"><a href="platform.html" class="on">Platform</a><a href="managed.html">Managed Desk</a><a href="automotive.html">Industries</a><a href="pricing.html">Pricing</a><a href="#">Free tools</a></nav>
+<div class="navr"><a href="#" class="signin">Sign in</a><a href="#" class="btn btn-primary" style="height:40px;padding:0 18px">Start free</a></div>
+</div></header>
+
+<div class="wrap"><div class="crumb"><a href="index.html">Home</a><span>/</span><a href="platform.html">Platform</a><span>/</span>Rules &amp; AI</div></div>
+
+<section class="hero"><div class="veil"></div><div class="gridmask"></div><div class="wrap">
+<span class="pill"><span class="d"></span> Platform · Rules &amp; AI</span>
+<h1 class="display">Rules that think. AI that sells.</h1>
+<p class="lead">Reshape any product feed with 17+ transformation rules, conditional and performance logic, and genuine Claude-powered AI, optimised titles, filled attributes, mapped categories, across every channel. Point and click. No code.</p>
+<div class="hcta"><a href="#" class="btn btn-primary">Run a free feed audit</a><a href="#rules" class="btn btn-ghost">See what you can do</a></div>
+</div></section>
+
+<section class="sec bridge"><div class="wrap">
+<p class="eyebrow reveal">The difference</p>
+<h2 class="display reveal">Most feed tools stop at <span style="color:var(--accent2)">export</span>. We start there.</h2>
+<p class="sub reveal">Anyone can map your catalogue to a channel. The money is in what happens next: fixing the data that gets products disapproved, writing titles that win the click, and pushing your profitable products harder than your dead stock. That is the rules engine, and the AI behind it.</p>
+</div></section>
+
+<section class="sec" id="rules"><div class="wrap">
+<div class="lead-row"><div><p class="eyebrow reveal">Transformation rules</p><h2 class="display reveal">A spreadsheet's worth of control over every field.</h2></div></div>
+<p class="sub reveal">Seventeen rule types, combined in any order, applied to any attribute, building titles, cleaning data, calculating values and mapping categories. Each one previews on your real products before it goes live.</p>
+<div class="rgrid">
+<div class="rc reveal"><div class="k">set</div><h3>Set a value</h3><p>Write a fixed value to any field, brand, condition, a custom label, a shipping group.</p></div>
+<div class="rc reveal"><div class="k">append · prepend</div><h3>Add to text</h3><p>Build better titles by adding brand, size or colour to the start or end of a field.</p></div>
+<div class="rc reveal"><div class="k">replace</div><h3>Find &amp; replace</h3><p>Swap words or values across the whole catalogue in one pass, tidy, standardise, rebrand.</p></div>
+<div class="rc reveal"><div class="k">regex_replace</div><h3>Regex replace</h3><p>Pattern-based text surgery for the awkward cases plain find-and-replace can't reach.</p></div>
+<div class="rc reveal"><div class="k">extract</div><h3>Extract</h3><p>Pull a value out of a title or description into its own structured attribute.</p></div>
+<div class="rc reveal"><div class="k">truncate</div><h3>Truncate</h3><p>Trim titles and descriptions to each channel's character limits automatically.</p></div>
+<div class="rc reveal"><div class="k">calc</div><h3>Calculated fields</h3><p>Compute sale price, margin or a custom label by formula from any combination of fields.</p></div>
+<div class="rc reveal"><div class="k">uppercase · lowercase · propercase</div><h3>Case control</h3><p>Normalise capitalisation, Proper Case titles, lower-case handles, consistent everywhere.</p></div>
+<div class="rc reveal"><div class="k">lookup</div><h3>Lookup tables</h3><p>Map supplier categories to google_product_category, normalise brands, translate size codes.</p></div>
+<div class="rc reveal"><div class="k">bucket</div><h3>Bucketing</h3><p>Group products into tiers by price, margin or stock, then label and bid on them as segments.</p></div>
+<div class="rc reveal"><div class="k">include · exclude · filter</div><h3>Filter the feed</h3><p>Decide exactly which products reach each channel, by any condition on any field.</p></div>
+<div class="rc reveal"><div class="k">delete</div><h3>Remove a field</h3><p>Strip attributes a channel shouldn't receive, cleanly and reversibly.</p></div>
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap"><div class="split">
+<div class="txt reveal">
+<p class="eyebrow">Conditional logic</p>
+<h3>Rules that fire only when they should.</h3>
+<p>Every rule can be gated by a condition on any field, so your feed adapts to each product instead of applying one blunt change to everything.</p>
+<ul>
+<li><span class="ck">·</span> If margin is below 10%, exclude from Shopping</li>
+<li><span class="ck">·</span> If brand is "Makita", prepend it to the title</li>
+<li><span class="ck">·</span> If product type contains "caravan", apply the leisure-vehicle template</li>
+<li><span class="ck">·</span> If availability is out of stock, drop from the paid feed but keep in the organic one</li>
+</ul>
+</div>
+<div class="vis reveal">
+<div class="bar on"><span class="mono">IF</span> margin &lt; 10% &nbsp;<span class="mono">THEN</span> exclude</div>
+<div class="bar"><span class="mono">IF</span> brand = Makita &nbsp;<span class="mono">THEN</span> prepend title</div>
+<div class="bar"><span class="mono">IF</span> type ~ caravan &nbsp;<span class="mono">THEN</span> template: leisure</div>
+<div class="vrow" style="margin-top:14px;color:var(--ok)"><span class="ck" style="background:rgba(87,200,146,.15)">·</span> 412 products matched · rules applied</div>
+</div>
+</div></div></section>
+
+<section class="sec"><div class="wrap"><div class="split rev">
+<div class="txt reveal">
+<p class="eyebrow">Performance rules</p>
+<h3>Let the numbers run the feed.</h3>
+<p>Trajekt joins your Google and Meta ad performance, cost and margin back to the catalogue, so rules can act on how a product actually sells, not just what it is. Label your Heroes, hold your Sidekicks, cut your Zombies, in one pass.</p>
+<ul>
+<li><span class="ck">·</span> If spend &gt; £50 and sales = 0, exclude (your Zombies)</li>
+<li><span class="ck">·</span> If ROAS &gt; target and margin is high, label Hero and bid up</li>
+<li><span class="ck">·</span> Re-segment automatically on a schedule, pushed live in a click</li>
+</ul>
+</div>
+<div class="vis reveal">
+<div class="vrow"><span class="tag hero">Hero</span> high margin, high ROAS, bid up</div>
+<div class="vrow"><span class="tag side">Sidekick</span> steady earner, hold</div>
+<div class="vrow"><span class="tag zombie">Zombie</span> spend, no sales, cut</div>
+<div class="bar" style="margin-top:14px"><span class="mono">custom_label_0</span> = profit_tier &nbsp;·&nbsp; applied to 18,402 products</div>
+</div>
+</div></div></section>
+
+<section class="sec"><div class="wrap"><div class="lead-row"><div><p class="eyebrow reveal">AI rules · powered by Claude</p><h2 class="display reveal">Where a fixed rule ends, the AI begins.</h2></div></div>
+<p class="sub reveal">Not a bolt-on "AI" button, real Claude-powered optimisation, run on your catalogue with guardrails you can trust. It writes, fills and maps the things a deterministic rule can't, and it never invents an identifier.</p>
+<div class="cols">
+<div class="col reveal"><div class="n">AI titles</div><h3>Titles that win the click</h3><p>Rewrites titles to each channel's best practice, brand, product type and the attributes that matter, and you can A/B test the lift.</p></div>
+<div class="col reveal"><div class="n">AI descriptions</div><h3>Fill the gaps, on brand</h3><p>Generates or expands thin and missing descriptions in your voice, so every product reads like you wrote it.</p></div>
+<div class="col reveal"><div class="n">AI attributes</div><h3>Complete the data</h3><p>Fills colour, material, size, age group and gender where they're missing, the attributes that cause disapprovals, and never fabricates a GTIN or MPN.</p></div>
+</div>
+<div class="cols" style="margin-top:0;border-top:none">
+<div class="col reveal"><div class="n">AI category mapping</div><h3>One-click google_product_category</h3><p>Maps every product type to the right Google category automatically, cached per type so it's fast and consistent.</p></div>
+<div class="col reveal"><div class="n">Preview first</div><h3>See it before it's live</h3><p>Every AI change is shown on real products before you approve it, nothing reaches a channel unseen.</p></div>
+<div class="col reveal"><div class="n">Honest by design</div><h3>Transparent models &amp; credits</h3><p>You can see which model ran and exactly what each run costs. No dead-ends, no fabricated identifiers, no guesswork.</p></div>
+</div>
+<div class="split" style="margin-top:56px">
+<div class="txt reveal">
+<p class="eyebrow">The guardrail that matters</p>
+<h3>It will never invent a barcode.</h3>
+<p>Fabricated GTINs and MPNs are a fast route to Merchant Center disapprovals and lost trust. Trajekt's AI is barred from inventing identifiers, if one is genuinely missing, it's flagged for you, not faked.</p>
+</div>
+<div class="vis reveal">
+<div class="before">Impact Driver 14" brushless cordless 2x4Ah</div>
+<div class="after">Makita 14" Brushless Cordless Impact Driver, 2 × 4.0Ah Batteries &amp; Case</div>
+<div class="vrow" style="margin-top:16px"><span class="ck" style="background:rgba(87,200,146,.15)">·</span> <span style="color:var(--ok)">color, battery_capacity filled</span></div>
+<div class="vrow"><span class="ck" style="background:rgba(221,106,85,.15)">!</span> <span style="color:var(--bad)">GTIN missing, flagged, not invented</span></div>
+</div>
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap"><div class="split">
+<div class="txt reveal">
+<p class="eyebrow">One catalogue, every channel</p>
+<h3>Tune each channel without copying your catalogue.</h3>
+<p>Rules can be applied per channel, so the same source products reach Google, Meta, ChatGPT, Awin, TikTok and vehicle feeds each tuned to that channel's spec and audience, from one place, kept in sync.</p>
+<div class="chans"><span class="chip">Google Shopping</span><span class="chip">Meta</span><span class="chip">ChatGPT</span><span class="chip">Awin</span><span class="chip">TikTok Shop</span><span class="chip">Vehicle Ads</span><span class="chip">Bing</span><span class="chip">Pinterest</span></div>
+</div>
+<div class="vis reveal">
+<div class="bar"><span class="mono">Google</span> &nbsp;title: Brand + Type + Attributes</div>
+<div class="bar"><span class="mono">Meta</span> &nbsp;&nbsp;&nbsp;&nbsp;title: short, benefit-led</div>
+<div class="bar"><span class="mono">ChatGPT</span> structured attributes, Q&amp;A</div>
+<div class="bar on"><span class="mono">one source catalogue</span> to each tuned</div>
+</div>
+</div></div></section>
+
+<section class="sec bridge"><div class="wrap">
+<p class="eyebrow reveal">Recipes</p>
+<h2 class="display reveal">Start from a pack, not a blank page.</h2>
+<p class="sub reveal">Pre-built rule packs for each platform and vertical, apply a set of best-practice rules in one click, then tune. From Google Shopping titles to vehicle-feed compliance to apparel attributes, the common work is already done.</p>
+<div class="hcta reveal" style="justify-content:center;margin-top:28px"><a href="#" class="btn btn-ghost">Browse rule recipes</a></div>
+</div></section>
+
+<section class="sec"><div class="wrap"><div class="lead-row"><div><p class="eyebrow reveal">Questions</p><h2 class="display reveal">The things people ask.</h2></div></div>
+<div class="faq reveal">
+<details open><summary>Do I need to write code to use the rules?</summary><p>No. Every rule is built in a point-and-click editor that works like a spreadsheet, choose a field, choose what to do, and preview the result on your real products before anything goes live.</p></details>
+<details><summary>What's the difference between rules and AI rules?</summary><p>Rules are deterministic transformations you define, find &amp; replace, calculated fields, category lookups. AI rules use Claude to generate or improve content, rewriting titles, filling attributes, mapping categories, where a fixed rule can't.</p></details>
+<details><summary>Will the AI ever invent a GTIN or barcode?</summary><p>Never. Trajekt's AI is barred from fabricating identifiers such as GTIN or MPN. If one is genuinely missing it's flagged for you, because a fabricated identifier causes disapprovals and erodes trust.</p></details>
+<details><summary>Can I send different titles to Google and Meta from the same catalogue?</summary><p>Yes. Rules can be applied per channel, so Google, Meta, ChatGPT, Awin and vehicle feeds each receive their own optimised titles, attributes and values from a single source catalogue.</p></details>
+<details><summary>Can rules act on performance, not just product data?</summary><p>Yes. Performance rules join your Google and Meta ad data, cost and margin to the feed, so you can label and filter by ROAS, clicks or conversions, for example excluding products that spend with no sales.</p></details>
+<details><summary>Is my existing feed at risk when I apply rules?</summary><p>No. You preview every rule on real products first, and you can layer changes as a supplemental feed on top of your primary feed, so nothing live changes until you approve it.</p></details>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2 class="display reveal">See what the rules find in your feed.</h2>
+<p class="reveal">Run a free audit and we'll show you the disapprovals, the weak titles and the wasted spend, and exactly which rules fix them.</p>
+<div class="hcta reveal"><a href="#" class="btn btn-primary">Run a free feed audit</a><a href="managed.html" class="btn btn-ghost">Let our desk run it for you</a></div>
+</div></section>
+
+<footer><div class="wrap"><div class="fcols">
+<div><div class="brand">Trajekt<b>.</b></div><p style="max-width:26ch;color:var(--muted)">Product feed management and managed feed desk. Made in the UK.</p></div>
+<div><h5>Platform</h5><a href="platform.html">Feeds &amp; channels</a><a href="rules-and-ai.html">Rules &amp; AI</a><a href="platform.html">Reliability</a><a href="#">Integrations</a></div>
+<div><h5>Solutions</h5><a href="managed.html">Managed Desk</a><a href="automotive.html">Automotive</a><a href="#">Agencies</a><a href="#">Free tools</a></div>
+<div><h5>Company</h5><a href="#">About</a><a href="pricing.html">Pricing</a><a href="#">Resources</a><a href="#">Contact</a></div>
+</div><div class="fbot"><span>© 2026 Trajekt Digital Ltd</span><span>Staging preview</span></div></div></footer>
+
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(Math.min(i%3,2)*55)+'ms';io.observe(el)});
+</script>
+</body>
+</html>
