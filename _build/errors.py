@@ -94,10 +94,15 @@ def _desc(e, L):
         if len((d + " " + x).strip()) > 158:
             break
         d = (d + " " + x).strip()
-    for tail in (" Causes, step-by-step fixes and feed examples.", " Causes, fixes and feed examples.",
-                 f" Fix it in {L['short']} and stop it coming back.", " How to fix it, step by step."):
-        if len(d) < 110 and len(d + tail) <= 160:
-            d += tail
+    groups = ((" Causes, step-by-step fixes and feed examples.", " Causes, fixes and feed examples."),
+              (f" Fix it in {L['short']} and stop it coming back.", " How to stop it coming back."))
+    for group in groups:
+        if len(d) >= 110:
+            break
+        for tail in group:
+            if len(d + tail) <= 160:
+                d += tail
+                break
     if len(d) < 110:
         d = e["summary"][:157].rsplit(" ", 1)[0].rstrip(",;:") + "\u2026"
     return d
