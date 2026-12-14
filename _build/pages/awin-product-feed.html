@@ -1,0 +1,172 @@
+<!--META
+{
+ "title": "Awin Product Feed: Setup, API and Optimisation | Trajekt",
+ "description": "How Awin product data feeds work: formats, required columns, the advertiser API and Enhanced feeds, Feed Health errors and optimisation. Or let us run it.",
+ "path": "/awin-product-feed",
+ "breadcrumb": [["Home", "/"], ["Affiliate", "/awin-product-feed"], ["Awin product feed", "/awin-product-feed"]],
+ "schema": [
+  {"@type": "Service", "@id": "https://www.trajekt.co.uk/awin-product-feed#service", "name": "Awin product feed management",
+   "serviceType": "Affiliate product feed management", "provider": {"@id": "https://www.trajekt.co.uk/#organization"},
+   "areaServed": {"@type": "Country", "name": "United Kingdom"},
+   "description": "Awin advertiser product feeds built to Awin's column specification, mapped, monitored through Feed Health and kept accurate on schedule, as a managed service or on the Trajekt platform."},
+  {"@type": "FAQPage", "mainEntity": [
+   {"@type": "Question", "name": "What is an Awin product data feed?", "acceptedAnswer": {"@type": "Answer", "text": "It is a file of your products that Awin fetches on a schedule, by URL, SFTP or manual upload, and makes available to publishers such as comparison, cashback and content sites. Awin prefers CSV. Each product needs at least a product_id, product_name, price, deep_link and image_url, and in practice a description and merchant_category too."}},
+   {"@type": "Question", "name": "Is there an Awin product feed API?", "acceptedAnswer": {"@type": "Answer", "text": "There are two. Advertisers can submit Enhanced feeds through Awin's Advertiser API as JSON Lines in Google's product format, currently for the retail vertical and labelled by Awin as a pilot. Publishers use a separate download API and Create-a-Feed to pull advertisers' feeds. Most advertisers still supply a scheduled CSV through My Product Feeds."}},
+   {"@type": "Question", "name": "How often does Awin update a product feed?", "acceptedAnswer": {"@type": "Answer", "text": "Scheduled feeds can be processed daily, up to four times a day, or weekly. Awin recommends updating at least every 24 hours so prices and stock stay accurate for publishers. Manual uploads only change when you upload a new file."}},
+   {"@type": "Question", "name": "Why is my Awin feed amber or red?", "acceptedAnswer": {"@type": "Answer", "text": "Amber means the feed works but has issues, such as products with a missing or invalid price, name or URL, duplicate product IDs, unmapped descriptions or unmapped merchant categories. Red is fatal: usually incomplete column mapping, an unreachable URL or FTP path, or the wrong file type selected. A scheduled feed that goes red is unscheduled, and publishers keep seeing the last working version."}},
+   {"@type": "Question", "name": "Why do Awin column names differ between documents?", "acceptedAnswer": {"@type": "Answer", "text": "Advertisers import with columns such as product_id, deep_link, image_url and price. Publisher downloads from Create-a-Feed use Awin's own prefixed names such as aw_product_id and aw_deep_link. Both describe the same products, seen from different sides of the network."}},
+   {"@type": "Question", "name": "Can you manage our Awin feed for us?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We build the feed from your store, map every column and category with you, monitor Feed Health and keep prices, stock and deep links accurate on schedule. The same data can power your Google, Meta and AI shopping feeds."}}
+  ]}
+ ]
+}
+-->
+<section class="x-hero">
+ <div class="x-wrap">
+  {{BREADCRUMB}}
+  <span class="pill"><span class="d"></span>Awin advertiser feeds</span>
+  <h1 class="x-h1">Awin product feeds, set up right and kept right.</h1>
+  <p class="x-lead">Everything that decides whether publishers can promote you: the format Awin accepts, the columns it needs, the API question, Feed Health errors and how to optimise. Or hand it to us and we will run it.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=awin-product-feed&amp;v=awin" data-cta="audit">Book a free Awin feed audit</a><a class="btn btn-outline btn-lg" href="https://app.trajekt.co.uk">Generate it yourself</a></div>
+  <div class="x-micro"><span>{{ICON:clipboard}}Built to Awin's columns</span><span>{{ICON:refresh}}Refreshed on schedule</span><span>{{ICON:swap}}Every column mapped and checked</span></div>
+ </div>
+</section>
+
+<section class="x-sec tight">
+ <div class="x-wrap x-narrow">
+  <div class="x-callout" style="margin-top:0">{{ICON:book}}<div><strong>In short:</strong> an Awin product data feed is a file of your products that Awin fetches on a schedule, by URL, SFTP or manual upload, and shares with its publishers. Awin prefers CSV. Every product needs a <code>product_id</code>, <code>product_name</code>, <code>price</code>, <code>deep_link</code> and <code>image_url</code>, and in practice a <code>description</code> and <code>merchant_category</code> as well.</div></div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">How Awin feeds work</span>
+  <h2 class="x-h2">From your store to Awin's publishers.</h2>
+  <div class="x-steps">
+   <div class="x-step"><span class="n">01</span><h3>Add a feed</h3><p>In Awin, go to Toolbox, My Product Feeds, Add a New Feed. Choose HTTP(S), SFTP or manual upload, and the file type.</p></div>
+   <div class="x-step"><span class="n">02</span><h3>Awin samples it</h3><p>Awin downloads the file straight away and reads the headers. A file it cannot read, such as JSON in the CSV importer, fails here.</p></div>
+   <div class="x-step"><span class="n">03</span><h3>Map columns and categories</h3><p>Confirm which column is which Awin field, then map your categories to Awin's. Unmapped categories show in red.</p></div>
+   <div class="x-step"><span class="n">04</span><h3>Scheduled processing</h3><p>Daily, up to four times a day, or weekly. The product count stays at zero until the first full processing run completes.</p></div>
+  </div>
+  <p class="x-note">Limits: up to 10 feeds per programme by default and a maximum of one million products per feed. Duplicate product IDs keep only the first instance. Source: Awin help centre, December 2026.</p>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Column reference</span>
+  <h2 class="x-h2">The Awin columns that matter.</h2>
+  <p class="x-sub">Awin's standard advertiser feed. Awin's own documents differ slightly on which fields are mandatory, so we treat the first seven as required.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th>Column</th><th>Status</th><th>What to put in it</th></tr></thead>
+   <tbody>
+    <tr><td><code>product_id</code></td><td><span class="x-tag req">Required</span></td><td>Unique and stable, up to 75 characters. Never reuse an ID for a different product.</td></tr>
+    <tr><td><code>product_name</code></td><td><span class="x-tag req">Required</span></td><td>The product title. Brand, product and the attribute buyers compare on.</td></tr>
+    <tr><td><code>price</code></td><td><span class="x-tag req">Required</span></td><td>Numeric selling price, matching your site exactly.</td></tr>
+    <tr><td><code>deep_link</code></td><td><span class="x-tag req">Required</span></td><td>The product page URL. Awin adds the tracking.</td></tr>
+    <tr><td><code>image_url</code></td><td><span class="x-tag req">Required</span></td><td>A clean main product image over HTTPS. Must not be empty.</td></tr>
+    <tr><td><code>description</code></td><td><span class="x-tag req">Required</span></td><td>Plain text. Feeds without it are flagged amber.</td></tr>
+    <tr><td><code>merchant_category</code></td><td><span class="x-tag req">Required</span></td><td>Your category, later mapped to Awin's categories.</td></tr>
+    <tr><td><code>currency</code></td><td><span class="x-tag">Recommended</span></td><td>ISO 4217 code such as GBP. Blank means the programme currency, which breaks multi-market feeds.</td></tr>
+    <tr><td><code>brand_name</code></td><td><span class="x-tag">Recommended</span></td><td>The manufacturer or your own brand.</td></tr>
+    <tr><td><code>ean</code>, <code>mpn</code>, <code>product_GTIN</code></td><td><span class="x-tag">Recommended</span></td><td>Identifiers that let comparison publishers match your product.</td></tr>
+    <tr><td><code>rrp_price</code>, <code>product_price_old</code></td><td><span class="x-tag">Recommended</span></td><td>The regular or previous price, so publishers can show the saving.</td></tr>
+    <tr><td><code>in_stock</code>, <code>stock_quantity</code></td><td><span class="x-tag">Recommended</span></td><td>1 or 0, plus quantity where you have it. Stops publishers promoting what you cannot sell.</td></tr>
+    <tr><td><code>delivery_cost</code></td><td><span class="x-tag">Recommended</span></td><td>Delivery price, used by comparison and cashback sites.</td></tr>
+    <tr><td><code>parent_product_id</code></td><td><span class="x-tag">Optional</span></td><td>Groups variants such as sizes and colours under one product.</td></tr>
+    <tr><td><code>custom1</code> to <code>custom9</code></td><td><span class="x-tag">Optional</span></td><td>Anything publishers need that has no standard column.</td></tr>
+   </tbody>
+  </table></div>
+  <div class="x-callout">{{ICON:alert}}<div><strong>Check every mapping.</strong> Awin's documentation says headers that match its names map automatically. In our own setups the mapping screen has shown suggestions that still needed confirming. Check each column once; the mapping is then saved and reused on every scheduled run.</div></div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">The Awin product feed API</span>
+  <h2 class="x-h2">Which API do you actually mean?</h2>
+  <p class="x-sub">"Awin product feed API" means two different things depending on which side of the network you are on.</p>
+  <div class="x-grid2">
+   <div class="x-card">{{ICON:upload}}<h3>Advertisers: sending products to Awin</h3><p>Awin's Enhanced feeds use Google's product data format. Advertisers can submit them to the Advertiser API as JSON Lines, one product per line. It currently covers the retail vertical, allows five requests a minute, rejects the whole file if a single product has an error, and is still labelled a pilot by Awin.</p><p style="margin-top:12px">Since April 2026, new retail feeds use the Google Shopping format. Most advertisers still supply a scheduled CSV through My Product Feeds, which is the most robust route.</p></div>
+   <div class="x-card">{{ICON:arrow}}<h3>Publishers: pulling advertisers' products</h3><p>Publishers build downloads in Create-a-Feed, choosing advertisers, columns and compression, and get a CSV. A separate publisher download API serves Enhanced feeds as JSON Lines.</p><p style="margin-top:12px">Publisher downloads use Awin's prefixed column names, such as <code>aw_product_id</code> and <code>aw_deep_link</code>. That is why you see two sets of names across Awin's documents.</p></div>
+  </div>
+  <div class="x-callout">{{ICON:bulb}}<div><strong>A common trap:</strong> pointing a JSON or JSONL file at the CSV importer. Sampling fails with a message that Awin could not find any product data, and the feed is rejected. The importer wants CSV; Enhanced JSON Lines go through the API.</div></div>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Feed Health</span>
+  <h2 class="x-h2">Green, amber or red, and what to do.</h2>
+  <div class="x-grid3">
+   <div class="x-card">{{ICON:check}}<h3>Green</h3><p>No errors. Keep it that way with daily processing and a check whenever your site or catalogue changes.</p></div>
+   <div class="x-card">{{ICON:alert}}<h3>Amber: usable, with issues</h3><p>Products with a missing or invalid price, name or URL, duplicate IDs, descriptions not mapped, or merchant categories missing or unmapped. Publishers see fewer, weaker products.</p></div>
+   <div class="x-card">{{ICON:ban}}<h3>Red: fatal</h3><p>Column mapping not finished, an unreachable URL or FTP path, the wrong file type, or a broken XML file. A red scheduled feed is unscheduled, and publishers keep the last working version.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Optimisation</span>
+  <h2 class="x-h2">How to optimise an Awin product feed.</h2>
+  <p class="x-sub">Awin itself says price mismatches cost sales and recommends updating at least daily. These are the changes that make publishers want to promote you.</p>
+  <div class="x-grid3">
+   <div class="x-card">{{ICON:pound}}<h3>Prices that match the site</h3><p>Refresh at least daily and on every sale. A cashback or comparison listing showing the wrong price loses the click and the publisher's trust.</p></div>
+   <div class="x-card">{{ICON:tag}}<h3>Show the saving</h3><p>Fill <code>rrp_price</code> or <code>product_price_old</code> so publishers can display the discount, which is what deal and voucher sites promote.</p></div>
+   <div class="x-card">{{ICON:pen}}<h3>Titles publishers can use</h3><p>Brand, product type and the deciding attribute. Avoid internal codes and shouting capitals.</p></div>
+   <div class="x-card">{{ICON:layers}}<h3>Map every category</h3><p>Unmapped categories hide products from publishers who browse by category, and push Feed Health to amber.</p></div>
+   <div class="x-card">{{ICON:box}}<h3>Stock that is true</h3><p>Send <code>in_stock</code> and remove or flag unavailable products so publishers stop sending traffic you cannot convert.</p></div>
+   <div class="x-card">{{ICON:hash}}<h3>Identifiers and variants</h3><p>EAN or GTIN for comparison matching, <code>parent_product_id</code> for variants, and a <code>currency</code> column for every market.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap x-split">
+  <div class="x-txt">
+   <span class="x-eyebrow">Managed for affiliate brands</span>
+   <h2>Want your Awin feed handled end to end?</h2>
+   <p>Awin feeds fail quietly: a column maps wrong, prices drift from the site, stock goes stale and publishers stop promoting you. We set the feed up, map every column and category with you, watch Feed Health and keep the data accurate on schedule.</p>
+   <ul class="x-list">
+    <li>{{ICON:check}}<span>Feed built from Shopify, WooCommerce, Magento or your own data</span></li>
+    <li>{{ICON:check}}<span>Columns and categories mapped and verified against your site</span></li>
+    <li>{{ICON:check}}<span>Feed Health monitored and amber issues fixed</span></li>
+    <li>{{ICON:check}}<span>The same data powering Google, Meta and AI shopping</span></li>
+   </ul>
+   <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=awin-product-feed&amp;v=awin" data-cta="audit">Book a free Awin feed audit</a></div>
+  </div>
+  <div class="x-vis">
+   <div class="vh"><span>Awin feed</span><span>Example</span></div>
+   <div class="dline"><span><span class="live"></span>Feed Health</span><span class="v ok">Green</span></div>
+   <div class="dline"><span>Processing schedule</span><span class="v">Daily</span></div>
+   <div class="dline"><span>Prices checked against site</span><span class="v ok">Match</span></div>
+   <div class="dline"><span>Categories mapped</span><span class="v ok">All</span></div>
+   <div class="dline"><span>Out of stock</span><span class="v">Flagged, not promoted</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Questions</span>
+  <h2 class="x-h2">Awin feed questions, answered.</h2>
+  <div class="x-faq">
+   <details open><summary>What is an Awin product data feed?</summary><div class="a"><p>It is a file of your products that Awin fetches on a schedule, by URL, SFTP or manual upload, and makes available to publishers such as comparison, cashback and content sites. Awin prefers CSV. Each product needs at least a <code>product_id</code>, <code>product_name</code>, <code>price</code>, <code>deep_link</code> and <code>image_url</code>, and in practice a <code>description</code> and <code>merchant_category</code> too.</p></div></details>
+   <details><summary>Is there an Awin product feed API?</summary><div class="a"><p>There are two. Advertisers can submit Enhanced feeds through Awin's Advertiser API as JSON Lines in Google's product format, currently for the retail vertical and labelled by Awin as a pilot. Publishers use a separate download API and Create-a-Feed to pull advertisers' feeds. Most advertisers still supply a scheduled CSV through My Product Feeds.</p></div></details>
+   <details><summary>How often does Awin update a product feed?</summary><div class="a"><p>Scheduled feeds can be processed daily, up to four times a day, or weekly. Awin recommends updating at least every 24 hours so prices and stock stay accurate for publishers. Manual uploads only change when you upload a new file.</p></div></details>
+   <details><summary>Why is my Awin feed amber or red?</summary><div class="a"><p>Amber means the feed works but has issues, such as products with a missing or invalid price, name or URL, duplicate product IDs, unmapped descriptions or unmapped merchant categories. Red is fatal: usually incomplete column mapping, an unreachable URL or FTP path, or the wrong file type selected. A scheduled feed that goes red is unscheduled, and publishers keep seeing the last working version.</p></div></details>
+   <details><summary>Why do Awin column names differ between documents?</summary><div class="a"><p>Advertisers import with columns such as <code>product_id</code>, <code>deep_link</code>, <code>image_url</code> and <code>price</code>. Publisher downloads from Create-a-Feed use Awin's own prefixed names such as <code>aw_product_id</code> and <code>aw_deep_link</code>. Both describe the same products, seen from different sides of the network.</p></div></details>
+   <details><summary>Can you manage our Awin feed for us?</summary><div class="a"><p>Yes. We build the feed from your store, map every column and category with you, monitor Feed Health and keep prices, stock and deep links accurate on schedule. The same data can power your Google, Meta and AI shopping feeds.</p></div></details>
+  </div>
+  <p class="x-note">More detail: our <a href="/blog/awin-affiliate-feed-guide">Awin affiliate feed guide</a>, plus <a href="/idealo-feed">Idealo</a> and <a href="/kelkoo-feed">Kelkoo</a> feeds for price comparison.</p>
+ </div>
+</section>
+
+<section class="x-band">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Free Awin feed audit</span>
+  <h2>Find out why publishers are not promoting you.</h2>
+  <p>We check your Awin feed's columns, categories, prices and Feed Health and show you what to fix. No charge, no obligation.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=awin-product-feed&amp;v=awin" data-cta="audit">Book a free Awin feed audit</a><a class="btn btn-outline btn-lg" href="/managed-feed-management">How the managed service works</a></div>
+ </div>
+</section>

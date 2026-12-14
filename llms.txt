@@ -1,8 +1,24 @@
-# Trajekt — Product Feed Management for UK Ecommerce
+# Trajekt: Managed Product Feed Management for UK Businesses
 
-## What Trajekt does
+## Managed feed management (primary service)
 
-Trajekt is a SaaS product feed management platform built for UK ecommerce merchants and digital marketing agencies. It connects to Shopify, WooCommerce, Magento, and BigCommerce stores via API and generates correctly-formatted product feeds for every major advertising channel and marketplace.
+Trajekt is first a specialist feed team. For most clients we run their product and vehicle feeds for them: connecting the catalogue or dealer management system, setting up each channel, monitoring every day for disapprovals and data errors, fixing them, optimising titles and attributes, and sending a short weekly report. Clients get a named specialist. Managed work is priced on scope (catalogue size, channels, optimisation depth) and quoted after a free feed audit.
+
+- Managed feed management: https://www.trajekt.co.uk/managed-feed-management
+- Free feed audit (no charge, no obligation): https://www.trajekt.co.uk/feed-audit
+
+### Automotive dealers
+Vehicle feeds from a DMS or stock file to Meta Automotive Inventory Ads, Google Vehicle ads (open beta in the UK, allowlist required) and Microsoft automotive ads, including caravans, motorhomes and campervans. https://www.trajekt.co.uk/for-automotive
+
+### Affiliate brands on Awin
+Awin advertiser product feeds built to Awin's columns (product_id, product_name, price, deep_link, image_url, description, merchant_category), categories mapped, Feed Health monitored, refreshed on schedule. https://www.trajekt.co.uk/awin-product-feed
+
+### Retailers and ecommerce brands
+Google Shopping, Meta, Microsoft, TikTok, price comparison and AI shopping feeds from Shopify, WooCommerce, Magento, BigCommerce or custom files. https://www.trajekt.co.uk/product-feed-management
+
+## The self-serve platform
+
+Trajekt also offers the same engine as a self-serve SaaS product feed management platform built for UK ecommerce merchants and digital marketing agencies. It connects to Shopify, WooCommerce, Magento, and BigCommerce stores via API and generates correctly-formatted product feeds for every major advertising channel and marketplace.
 
 Trajekt handles the technical complexity of product feed management: different channels require different file formats (XML, CSV, JSONL), different field names, different delivery methods (scheduled fetch URL, SFTP push), and different validation rules. Trajekt manages all of this automatically, updating feeds on a daily or twice-daily schedule without manual intervention.
 
@@ -15,57 +31,57 @@ Trajekt handles the technical complexity of product feed management: different c
 
 ## Pricing
 
-- Free: up to 50 products, 1 store, 2 feeds — permanent free plan, no trial. Includes the full rules engine and AI enrichment.
-- Starter: £19/month — up to 2,000 products, 1 store, all channels, AI enrichment
-- Growth: £49/month — up to 25,000 products, 3 stores, all channels (most popular)
-- Pro: £99/month — up to 100,000 products, unlimited stores, all channels
-- Agency: £149/month — unlimited products, unlimited stores, white-label, sub-accounts
+- Free: up to 50 products, 1 store, 2 feeds: permanent free plan, no trial. Includes the full rules engine and AI enrichment.
+- Starter: £19/month: up to 2,000 products, 1 store, all channels, AI enrichment
+- Growth: £49/month: up to 25,000 products, 3 stores, all channels (most popular)
+- Pro: £99/month: up to 100,000 products, unlimited stores, all channels
+- Agency: £149/month: unlimited products, unlimited stores, white-label, sub-accounts
 
 AI enrichment is included on every plan, including Free, and is billed from pay-as-you-go credits (usage only).
 
 ## Supported channels (feed outputs)
 
 ### AI & Conversational Commerce
-- ChatGPT Shopping (OpenAI) — JSONL format via SFTP push
-- Perplexity AI Shopping — Google Shopping XML format
-- Google AI Mode / AI Overviews — Google Merchant Center feed
+- ChatGPT Shopping (OpenAI): JSONL format via SFTP push
+- Perplexity AI Shopping: Google Shopping XML format
+- Google AI Mode / AI Overviews: Google Merchant Center feed
 
 ### Google
-- Google Shopping (standard) — XML via scheduled fetch
-- Google Vehicle Ads — XML with vehicle-specific attributes
-- Google Performance Max — same Merchant Center feed
+- Google Shopping (standard): XML via scheduled fetch
+- Google Vehicle Ads: XML with vehicle-specific attributes
+- Google Performance Max: same Merchant Center feed
 
 ### Meta / Social
-- Meta (Facebook) Shopping — CSV via Commerce Manager
-- Instagram Shopping — same as Meta catalogue
-- Meta Automotive Inventory Ads — CSV with vehicle-specific fields
-- TikTok Shop — CSV with separate price and currency columns
-- Pinterest Shopping — CSV via Business Hub
-- Snapchat Dynamic Ads — CSV
+- Meta (Facebook) Shopping: CSV via Commerce Manager
+- Instagram Shopping: same as Meta catalogue
+- Meta Automotive Inventory Ads: CSV with vehicle-specific fields
+- TikTok Shop: CSV with separate price and currency columns
+- Pinterest Shopping: CSV via Business Hub
+- Snapchat Dynamic Ads: CSV
 
 ### Microsoft
-- Microsoft/Bing Shopping — XML compatible with Google Shopping format
-- Microsoft Automotive Ads — XML
+- Microsoft/Bing Shopping: XML compatible with Google Shopping format
+- Microsoft Automotive Ads: XML
 
 ### Affiliate & Comparison
-- Awin — CSV with Awin-specific field names (aw_product_id, aw_deep_link, etc.)
-- Kelkoo — XML price comparison format
-- Idealo — XML
-- Criteo Dynamic Retargeting — CSV
+- Awin: CSV with Awin-specific field names (aw_product_id, aw_deep_link, etc.)
+- Kelkoo: XML price comparison format
+- Idealo: XML
+- Criteo Dynamic Retargeting: CSV
 
 ### Marketplaces
-- Amazon UK — flat file format
-- eBay — catalogue feed
-- OnBuy — CSV with EAN catalogue matching
+- Amazon UK: flat file format
+- eBay: catalogue feed
+- OnBuy: CSV with EAN catalogue matching
 
 ## Supported source platforms (store connections)
 
-- Shopify — via Admin GraphQL API (reads products, variants, metafields, collections, inventory)
-- WooCommerce — via REST API (reads products, variations, custom attributes)
-- Magento 2 / Adobe Commerce — via REST API (reads configurable products, EAV attributes, multi-store views)
-- BigCommerce — via V3 Products API (reads products, options, custom fields)
-- PrestaShop — via REST API
-- Any XML or CSV feed URL — direct source import
+- Shopify: via Admin GraphQL API (reads products, variants, metafields, collections, inventory)
+- WooCommerce: via REST API (reads products, variations, custom attributes)
+- Magento 2 / Adobe Commerce: via REST API (reads configurable products, EAV attributes, multi-store views)
+- BigCommerce: via V3 Products API (reads products, options, custom fields)
+- PrestaShop: via REST API
+- Any XML or CSV feed URL: direct source import
 
 ## Key features
 
@@ -73,7 +89,7 @@ AI enrichment is included on every plan, including Free, and is billed from pay-
 Visual interface to transform product data without code. Rules can: concatenate fields (brand + title + colour + size), apply conditional logic (if price > 100 then custom_label_0 = "premium"), strip HTML from descriptions, map categories, filter products, apply default values.
 
 **AI Rules (powered by Claude)**
-Use AI to enrich product descriptions at scale — rewrite thin descriptions, extract missing attributes, generate channel-specific copy. Approximately £0.001 per product. Results are cached against a hash of the product data — only changed products consume credits on subsequent runs.
+Use AI to enrich product descriptions at scale: rewrite thin descriptions, extract missing attributes, generate channel-specific copy. Approximately £0.001 per product. Results are cached against a hash of the product data: only changed products consume credits on subsequent runs.
 
 **ChatGPT Shopping support**
 Trajekt is one of the only feed management tools that correctly generates OpenAI's JSONL feed format. This includes: automatic variant_dict calculation (only includes dimensions that genuinely vary per product group), HTML stripping from descriptions, SFTP push delivery, and compressed .jsonl.gz output.
@@ -122,20 +138,20 @@ A: Yes. Permanent free plan with up to 50 products, 1 store, and 2 feeds. No cre
 - Built in the UK for UK merchants
 
 ## New pages (July 2025)
-- /product-feed-management: Product feed management tool for UK merchants — Google Shopping, ChatGPT, Meta, TikTok and 10+ channels from one Shopify or WooCommerce connection
-- /google-merchant-center: Google Merchant Center setup guide for UK merchants — requirements, verification, feed submission, disapprovals
-- /shopify-google-shopping: Connect Shopify to Google Shopping — Admin GraphQL API connection, title rules, custom labels, Merchant Center setup
-- /woocommerce-google-shopping: Connect WooCommerce to Google Shopping — REST API connection, custom attribute mapping, variable product handling
-- /product-feed-management-software: Product feed management software for UK ecommerce — ChatGPT Shopping, AI enrichment, from £0/month
-- /free-product-feed-tool: Free product feed tool — permanent free plan, 50 products, 1 store, 2 channels, no credit card, no expiry
-- /vs/feedonomics: Trajekt vs Feedonomics — UK alternative with ChatGPT Shopping, GBP pricing, permanent free plan
-- /vs/feedoptimise: Trajekt vs Feedoptimise — ChatGPT Shopping, GBP flat pricing, AI enrichment
-- /vs/simprosys: Trajekt vs Simprosys — more channels than Simprosys including ChatGPT, TikTok, Awin, WooCommerce support
-- /vs/channeladvisor: Trajekt vs ChannelAdvisor/Rithum — focused feed management without enterprise pricing
-- /vs/feedseo: Trajekt vs FeedSEO — full feed management platform vs optimisation-only tool
-- /google-product-category: Google product category mapping guide — 6000+ taxonomy, numeric IDs, UK category reference, automation rules
-- /product-feed-errors: Product feed errors — 8 most common Google Shopping disapprovals, causes and fixes
-- /product-feed-automation: Automated product feed management — set-and-forget daily feeds for all channels
-- /for-fashion: Fashion product feed management — item_group_id, colour variants, UK sizing, seasonal labels
-- /supplemental-feed: Supplemental feed Google Shopping — add custom labels, images, title variants without replacing primary feed
-- /product-feed-fields: Google Shopping feed field reference — item_group_id, sale_price, custom_label, identifier_exists and all attributes
+- /product-feed-management: Product feed management tool for UK merchants: Google Shopping, ChatGPT, Meta, TikTok and 10+ channels from one Shopify or WooCommerce connection
+- /google-merchant-center: Google Merchant Center setup guide for UK merchants: requirements, verification, feed submission, disapprovals
+- /shopify-google-shopping: Connect Shopify to Google Shopping: Admin GraphQL API connection, title rules, custom labels, Merchant Center setup
+- /woocommerce-google-shopping: Connect WooCommerce to Google Shopping: REST API connection, custom attribute mapping, variable product handling
+- /product-feed-management-software: Product feed management software for UK ecommerce: ChatGPT Shopping, AI enrichment, from £0/month
+- /free-product-feed-tool: Free product feed tool: permanent free plan, 50 products, 1 store, 2 channels, no credit card, no expiry
+- /vs/feedonomics: Trajekt vs Feedonomics: UK alternative with ChatGPT Shopping, GBP pricing, permanent free plan
+- /vs/feedoptimise: Trajekt vs Feedoptimise: ChatGPT Shopping, GBP flat pricing, AI enrichment
+- /vs/simprosys: Trajekt vs Simprosys: more channels than Simprosys including ChatGPT, TikTok, Awin, WooCommerce support
+- /vs/channeladvisor: Trajekt vs ChannelAdvisor/Rithum: focused feed management without enterprise pricing
+- /vs/feedseo: Trajekt vs FeedSEO: full feed management platform vs optimisation-only tool
+- /google-product-category: Google product category mapping guide: 6000+ taxonomy, numeric IDs, UK category reference, automation rules
+- /product-feed-errors: Product feed errors: 8 most common Google Shopping disapprovals, causes and fixes
+- /product-feed-automation: Automated product feed management: set-and-forget daily feeds for all channels
+- /for-fashion: Fashion product feed management: item_group_id, colour variants, UK sizing, seasonal labels
+- /supplemental-feed: Supplemental feed Google Shopping: add custom labels, images, title variants without replacing primary feed
+- /product-feed-fields: Google Shopping feed field reference: item_group_id, sale_price, custom_label, identifier_exists and all attributes

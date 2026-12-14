@@ -1,0 +1,7 @@
+# Never served on trajekt.co.uk: internal docs, build tooling, staging prototypes
+_build
+_staging
+_template.html
+_base.css
+*.md
+.vercelignore

@@ -1,0 +1,189 @@
+<!--META
+{
+ "title": "Automotive Feed Management for UK Dealers | Trajekt",
+ "description": "Managed automotive feed management for UK dealers. We connect your DMS and keep Meta, Google and Microsoft vehicle ads accurate and approved. Free audit.",
+ "path": "/for-automotive",
+ "breadcrumb": [["Home", "/"], ["Automotive feed management", "/for-automotive"]],
+ "schema": [
+  {"@type": "Service", "@id": "https://www.trajekt.co.uk/for-automotive#service", "name": "Automotive feed management",
+   "serviceType": "Vehicle inventory feed management", "provider": {"@id": "https://www.trajekt.co.uk/#organization"},
+   "areaServed": {"@type": "Country", "name": "United Kingdom"},
+   "audience": {"@type": "BusinessAudience", "audienceType": "Car, van, motorcycle and leisure vehicle dealers"},
+   "description": "Managed vehicle feeds from a dealer DMS or stock file to Meta Automotive Inventory Ads, Google Vehicle ads and Microsoft automotive ads, monitored and kept accurate daily."},
+  {"@type": "FAQPage", "mainEntity": [
+   {"@type": "Question", "name": "What is automotive feed management?", "acceptedAnswer": {"@type": "Answer", "text": "Automotive feed management is the work of turning a dealer's stock into correctly formatted vehicle feeds for each advertising channel, then keeping those feeds accurate as vehicles arrive, sell and change price. It covers sourcing the data from a DMS or website, mapping it to each channel's vehicle specification, meeting UK pricing and landing page rules, and refreshing it so sold vehicles drop out."}},
+   {"@type": "Question", "name": "Are Google Vehicle ads available in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "Google Vehicle ads are in open beta in the UK. Dealers apply through Google and must be allowlisted before the add-on can be enabled in Merchant Center. During allowlisting the Merchant Center account must be dedicated to vehicles, with no Shopping ads, free listings or Google Ads link."}},
+   {"@type": "Question", "name": "Do I need a VIN in my vehicle feed?", "acceptedAnswer": {"@type": "Answer", "text": "For Google Vehicle ads in the UK and EEA you can use your own vehicle id as the identifier, and that id must also appear on the vehicle's landing page. For Meta, vin is optional; vehicle_id is required and can be your stock number."}},
+   {"@type": "Question", "name": "Should vehicle prices in the feed include VAT?", "acceptedAnswer": {"@type": "Answer", "text": "Google requires UK vehicle prices to include all taxes and non-optional charges, and the price must match the landing page. We set the feed price to the same consumer price your website shows."}},
+   {"@type": "Question", "name": "Which DMS systems can you work with?", "acceptedAnswer": {"@type": "Answer", "text": "We work from whatever your stock lives in: a DMS export such as Keyloop, MotorDesk, Tekion or DragonDMS, your website's stock feed, an API or a scheduled CSV. If your data includes make, model, year, price, mileage, images and a vehicle URL, we can build every channel feed from it."}},
+   {"@type": "Question", "name": "Can you manage feeds for a dealer group with several sites?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Each site keeps its own location data: store codes for Google and dealer details and coordinates for Meta, so every vehicle is attributed to the right forecourt."}}
+  ]}
+ ]
+}
+-->
+<section class="x-hero">
+ <div class="x-wrap">
+  {{BREADCRUMB}}
+  <span class="pill"><span class="d"></span>For UK car, van and leisure vehicle dealers</span>
+  <h1 class="x-h1">Automotive feed management, done for you.</h1>
+  <p class="x-lead">We turn your DMS stock into compliant vehicle feeds for Meta Automotive Inventory Ads, Google Vehicle ads and Microsoft, then keep them accurate as vehicles arrive, sell and change price. A specialist team runs it. You sell vehicles.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=for-automotive&amp;v=auto" data-cta="audit">Book a free vehicle feed audit</a><a class="btn btn-outline btn-lg" href="https://app.trajekt.co.uk">Or run it yourself</a></div>
+  <div class="x-micro"><span>{{ICON:plug}}Any DMS or stock file</span><span>{{ICON:refresh}}Refreshed on schedule, sold stock removed</span><span>{{ICON:pin}}UK pricing and mileage rules built in</span></div>
+ </div>
+</section>
+
+<section class="x-sec tight">
+ <div class="x-wrap">
+  <div class="x-grid3" style="margin-top:0">
+   <div class="x-card">{{ICON:users}}<h3>Meta Automotive Inventory Ads</h3><p>Your stock in Facebook and Instagram ads, matched to people who have shown interest in vehicles like yours. Needs a vehicles catalogue with make, model, year, mileage, price and dealership location.</p><a class="more" href="/meta-vehicle-ads-feed">Meta vehicle feed spec</a></div>
+   <div class="x-card">{{ICON:search}}<h3>Google Vehicle ads</h3><p>Vehicle listings with photo, price and mileage in Google Search. In the UK this is an open beta: dealers apply and must be allowlisted before it can be switched on.</p><a class="more" href="/google-vehicle-ads-feed">Google vehicle feed spec</a></div>
+   <div class="x-card">{{ICON:window}}<h3>Microsoft automotive ads</h3><p>Feed-based vehicle ads across Bing search results, image results and the Microsoft Audience Network, with no Merchant Center account needed.</p><a class="more" href="/microsoft-vehicle-ads">Microsoft vehicle ads</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap x-split">
+  <div class="x-txt">
+   <span class="x-eyebrow">What it involves</span>
+   <h2>What automotive feed management actually is.</h2>
+   <p>Automotive feed management is the work of turning your stock into correctly formatted vehicle feeds for each ad channel, then keeping those feeds accurate as vehicles arrive, sell and change price. Generic product feed tools were built for retail and miss most of it.</p>
+   <ul class="x-list">
+    <li>{{ICON:plug}}<span><strong>Sourcing:</strong> pulling stock from your DMS, website feed, API or a scheduled file.</span></li>
+    <li>{{ICON:swap}}<span><strong>Mapping:</strong> each channel names fields differently. Meta wants <code>make</code> and <code>exterior_color</code>; Google wants <code>brand</code> and <code>color</code>.</span></li>
+    <li>{{ICON:shield}}<span><strong>Compliance:</strong> tax-inclusive prices, mileage with units and a landing page that matches the feed exactly.</span></li>
+    <li>{{ICON:refresh}}<span><strong>Freshness:</strong> sold vehicles out, new arrivals in, price changes reflected before a buyer clicks.</span></li>
+   </ul>
+  </div>
+  <div class="x-vis" aria-label="Example stock sync">
+   <div class="vh"><span>Stock sync</span><span>Example</span></div>
+   <div class="dline"><span><span class="live"></span>Source: DMS stock export</span><span class="v ok">Connected</span></div>
+   <div class="dline"><span>Vehicles in stock</span><span class="v">142</span></div>
+   <div class="dline"><span>Sold since last run, removed</span><span class="v">6</span></div>
+   <div class="dline"><span>Price changes pushed</span><span class="v">11</span></div>
+   <div class="dline"><span>Meta catalogue</span><span class="v ok">142 live</span></div>
+   <div class="dline"><span>Google Vehicle ads</span><span class="v warn">3 need a mileage value</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Why vehicle feeds fail</span>
+  <h2 class="x-h2">Six problems we fix most often.</h2>
+  <div class="x-grid3">
+   <div class="x-card">{{ICON:pound}}<h3>Price does not match the page</h3><p>Since April 2026 Google disapproves vehicle listings when price, mileage, condition, brand or model differ from the landing page. Ex-VAT prices and admin fees are the usual cause.</p></div>
+   <div class="x-card">{{ICON:clock}}<h3>Sold vehicles still advertised</h3><p>Stock exports that refresh once a day, or not at all, keep sold cars live and waste spend on clicks you cannot convert.</p></div>
+   <div class="x-card">{{ICON:hash}}<h3>The ID is missing from the page</h3><p>In the UK, Google accepts your own vehicle id instead of a VIN, but that id must also appear on the vehicle's landing page.</p></div>
+   <div class="x-card">{{ICON:image}}<h3>Wrong first image</h3><p>Dealer exports often lead with a forecourt banner or an interior shot. The first image should be a clean exterior of the vehicle itself.</p></div>
+   <div class="x-card">{{ICON:alert}}<h3>Missing required fields</h3><p>Mileage without a unit, colour left blank, body style outside the allowed values. Each one can hold a vehicle back from every placement.</p></div>
+   <div class="x-card">{{ICON:building}}<h3>Multi-site confusion</h3><p>Dealer groups need each vehicle tied to the right forecourt: store codes for Google, address and coordinates for Meta.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Field reference</span>
+  <h2 class="x-h2">Meta and Google vehicle fields, side by side.</h2>
+  <p class="x-sub">The same vehicle, described two different ways. This is where most hand-built feeds go wrong.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th>Data</th><th>Meta Automotive Inventory Ads</th><th>Google Vehicle ads</th></tr></thead>
+   <tbody>
+    <tr><td>Identifier</td><td><code>vehicle_id</code> (required, your stock number is fine)</td><td><code>id</code>; in the UK it can stand in for VIN and must appear on the landing page</td></tr>
+    <tr><td>Make</td><td><code>make</code></td><td><code>brand</code></td></tr>
+    <tr><td>Model and year</td><td><code>model</code>, <code>year</code></td><td><code>model</code>, <code>year</code></td></tr>
+    <tr><td>Mileage</td><td><code>mileage.value</code> plus <code>mileage.unit</code> (MI or KM)</td><td><code>mileage</code> with unit, for example 24533 Miles</td></tr>
+    <tr><td>Price</td><td><code>price</code> with currency, for example 18000 GBP</td><td><code>price</code> including all taxes and non-optional charges</td></tr>
+    <tr><td>Colour</td><td><code>exterior_color</code></td><td><code>color</code></td></tr>
+    <tr><td>New or used</td><td><code>state_of_vehicle</code>: New, Used or CPO</td><td><code>condition</code>: new or used</td></tr>
+    <tr><td>Images</td><td><code>image[0].url</code>, up to 20 images</td><td><code>image_link</code> plus up to 10 <code>additional_image_link</code></td></tr>
+    <tr><td>Vehicle page</td><td><code>url</code></td><td><code>link</code>, or <code>link_template</code> with <code>store_code</code> for in-store offers</td></tr>
+    <tr><td>Location</td><td>Dealership address plus <code>latitude</code> and <code>longitude</code></td><td><code>store_code</code> linked to your Business Profile</td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-note">Checked against Meta's Automotive Inventory Ads reference and Google's vehicle ads specification, December 2026. Full lists: <a href="/meta-vehicle-ads-feed">Meta vehicle feed</a> and <a href="/google-vehicle-ads-feed">Google vehicle feed</a>.</p>
+  <div class="x-callout">{{ICON:alert}}<div><strong>Google Vehicle ads in the UK is an open beta.</strong> Dealers apply to Google and must be allowlisted before the add-on can be enabled. While allowlisting, the Merchant Center account must be dedicated to vehicles, with no Shopping ads, free listings or Google Ads link. We prepare the account and the feed with you so the application goes through cleanly.</div></div>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap x-split rev">
+  <div class="x-txt">
+   <span class="x-eyebrow">Managed for dealers</span>
+   <h2>Your vehicle feeds, run by specialists.</h2>
+   <p>Most dealers do not want another platform to learn. Our automotive desk owns the whole job, on our own feed engine, and reports back in plain English.</p>
+   <ul class="x-list">
+    <li>{{ICON:check}}<span>DMS or stock file connected and mapped for every channel</span></li>
+    <li>{{ICON:check}}<span>Meta catalogue, Google Vehicle ads and Microsoft set up or migrated</span></li>
+    <li>{{ICON:check}}<span>Disapprovals and data errors monitored and fixed</span></li>
+    <li>{{ICON:check}}<span>Titles and descriptions written for how buyers search</span></li>
+    <li>{{ICON:check}}<span>Multi-site groups handled from one account</span></li>
+    <li>{{ICON:check}}<span>A weekly report on what is live and what changed</span></li>
+   </ul>
+   <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=for-automotive&amp;v=auto" data-cta="audit">Book a free vehicle feed audit</a></div>
+  </div>
+  <div class="x-vis">
+   <div class="vh"><span>Weekly report</span><span>Example</span></div>
+   <div class="dline"><span>Vehicles live on Meta</span><span class="v ok">All in stock</span></div>
+   <div class="dline"><span>Vehicles live on Google</span><span class="v ok">All in stock</span></div>
+   <div class="dline"><span>Fixed this week</span><span class="v">Prices on 4 vehicles now match site</span></div>
+   <div class="dline"><span>Improved</span><span class="v">Titles on new arrivals</span></div>
+   <div class="dline"><span>Recommended next</span><span class="v">Add Microsoft automotive ads</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">DMS and stock sources</span>
+  <h2 class="x-h2">Whatever your stock lives in.</h2>
+  <p class="x-sub">A DMS export, your website's stock feed, an API or a scheduled CSV. If it holds make, model, year, price, mileage, images and a vehicle URL, every channel feed can be built from it.</p>
+  <div class="x-chips">
+   <a href="/keyloop-vehicle-feed">Keyloop</a><a href="/motordesk-vehicle-feed">MotorDesk</a><a href="/tekion-vehicle-feed">Tekion</a>
+   <a href="/dragondms-vehicle-feed">DragonDMS</a><a href="/autologica-vehicle-feed">Autologica</a><a href="/gemini-evolution-vehicle-feed">Gemini Evolution</a>
+   <a href="/incadea-vehicle-feed">Incadea</a><a href="/reynolds-power-vehicle-feed">Reynolds POWER</a><a href="/cardealer5-vehicle-feed">Car Dealer 5</a>
+   <a href="/clickdms-vehicle-feed">ClickDMS</a><a href="/dealerkit-vehicle-feed">DealerKit</a><a href="/vehiso-vehicle-feed">Vehiso</a>
+   <a href="/titan-dms-vehicle-feed">Titan DMS</a><a href="/navigator-feed">Navigator</a><a href="/autopromotor-vehicle-feed">Autopromotor</a>
+   <a href="/dms-vehicle-feeds">All DMS integrations</a>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Leisure vehicles</span>
+  <h2 class="x-h2">Caravans, motorhomes and campervans.</h2>
+  <p class="x-sub">Leisure vehicles carry details car-focused tools ignore: berths, layout, weights and conversion type. We run leisure vehicle feeds ourselves, so the detail is handled properly.</p>
+  <div class="x-grid3">
+   <a class="x-card" href="/advertise-caravans">{{ICON:truck}}<h3>Caravans</h3><p>Berths, layout and weight fields mapped so buyers see the details that decide a sale.</p></a>
+   <a class="x-card" href="/advertise-motorhomes">{{ICON:car}}<h3>Motorhomes</h3><p>Coachbuilt, A-class and panel van stock described the way motorhome buyers search.</p></a>
+   <a class="x-card" href="/advertise-campervans">{{ICON:car}}<h3>Campervans</h3><p>Conversions, roof types and berths presented clearly across Meta and Google.</p></a>
+  </div>
+  <p class="x-note">Selling used cars? See <a href="/used-car-dealer-feed">used car dealer feeds</a> and our <a href="/vehicle-ads-guide">Google versus Meta vehicle ads guide</a>.</p>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Questions</span>
+  <h2 class="x-h2">What dealers ask us.</h2>
+  <div class="x-faq">
+   <details open><summary>What is automotive feed management?</summary><div class="a"><p>Automotive feed management is the work of turning a dealer's stock into correctly formatted vehicle feeds for each advertising channel, then keeping those feeds accurate as vehicles arrive, sell and change price. It covers sourcing the data from a DMS or website, mapping it to each channel's vehicle specification, meeting UK pricing and landing page rules, and refreshing it so sold vehicles drop out.</p></div></details>
+   <details><summary>Are Google Vehicle ads available in the UK?</summary><div class="a"><p>Google Vehicle ads are in open beta in the UK. Dealers apply through Google and must be allowlisted before the add-on can be enabled in Merchant Center. During allowlisting the Merchant Center account must be dedicated to vehicles, with no Shopping ads, free listings or Google Ads link.</p></div></details>
+   <details><summary>Do I need a VIN in my vehicle feed?</summary><div class="a"><p>For Google Vehicle ads in the UK and EEA you can use your own vehicle id as the identifier, and that id must also appear on the vehicle's landing page. For Meta, <code>vin</code> is optional; <code>vehicle_id</code> is required and can be your stock number.</p></div></details>
+   <details><summary>Should vehicle prices in the feed include VAT?</summary><div class="a"><p>Google requires UK vehicle prices to include all taxes and non-optional charges, and the price must match the landing page. We set the feed price to the same consumer price your website shows.</p></div></details>
+   <details><summary>Which DMS systems can you work with?</summary><div class="a"><p>We work from whatever your stock lives in: a DMS export such as Keyloop, MotorDesk, Tekion or DragonDMS, your website's stock feed, an API or a scheduled CSV. If your data includes make, model, year, price, mileage, images and a vehicle URL, we can build every channel feed from it.</p></div></details>
+   <details><summary>Can you manage feeds for a dealer group with several sites?</summary><div class="a"><p>Yes. Each site keeps its own location data: store codes for Google and dealer details and coordinates for Meta, so every vehicle is attributed to the right forecourt.</p></div></details>
+  </div>
+ </div>
+</section>
+
+<section class="x-band">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Free vehicle feed audit</span>
+  <h2>Find out what your stock feed is missing.</h2>
+  <p>We review your vehicle feed against Meta, Google and Microsoft requirements and show you what is holding vehicles back. No charge, no obligation.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=for-automotive&amp;v=auto" data-cta="audit">Book a free vehicle feed audit</a><a class="btn btn-outline btn-lg" href="/managed-feed-management">How the managed service works</a></div>
+ </div>
+</section>

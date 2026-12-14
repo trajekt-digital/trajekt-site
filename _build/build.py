@@ -1,0 +1,401 @@
+#!/usr/bin/env python3
+"""Trajekt 2026 site build.
+
+Reads every page from git ref BASE (the untouched live site on `main`), applies the 2026
+design system, chrome, CTAs and house-style cleanup, and writes the result into the working
+tree. Bespoke pages live in _build/pages/ and override the base source. Re-running is safe:
+output is always regenerated from BASE + _build sources, never from previous output.
+
+  python3 _build/build.py            # build everything
+  python3 _build/build.py --check    # build, then run the QA gate
+"""
+import json, os, re, subprocess, sys, html as htmllib
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+import chrome  # noqa: E402
+import shell  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+BUILD = ROOT / "_build"
+BASE = os.environ.get("TRAJEKT_BASE", "main")
+VER = "2026c"
+CSS_PATH = f"/assets/trajekt-{VER}.css"
+JS_PATH = f"/assets/trajekt-{VER}.js"
+AUDIT_API = "https://app.trajekt.co.uk/api/audit-request"
+
+
+def git(*a):
+    return subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True, text=True, check=True).stdout
+
+
+def base_file(path):
+    return subprocess.run(["git", "-C", str(ROOT), "show", f"{BASE}:{path}"], capture_output=True, check=True).stdout.decode("utf-8")
+
+
+# ══ Colour transform (light legacy palette -> Direction A) ═══════════════════════
+TEXT = {"#1a1a18": "#f3f4f7", "#6b6b68": "#bfc2cb", "#767674": "#8a8d97", "#a8a8a5": "#7a7d87", "#4f6bcd": "#a79dff",
+        "#7c5cbf": "#c4b5fd", "#92600a": "#f0b45a", "#b91c1c": "#ef7d68", "#2d2d6b": "#c9c2ff", "#b8a9e8": "#c4b5fd",
+        "#7ec8e3": "#a79dff", "#d0d0ce": "#5d6069", "#e5e5e3": "#3a3b42", "#333": "#d6d8de", "#333333": "#d6d8de",
+        "#555": "#bfc2cb", "#666": "#a9acb5", "#999": "#8a8d97", "#5dcaa5": "#6fd3a1", "#0d2b36": "#ffffff", "#4dffa8": "#c4bcff", "#28ca41": "#6fd3a1",
+        "var(--card)": "#ffffff", "var(--card2)": "#ffffff", "var(--bg)": "#ffffff"}
+BG = {"#fff": "#101014", "#ffffff": "#101014", "#f7f7f5": "#15161b", "#f2f2f0": "#08080a", "#fafaf8": "#121217",
+      "#fafafa": "#121217", "#f5f5f3": "#121217", "#1a1a18": "#1b1b22", "#eef2ff": "rgba(111,99,255,.12)",
+      "#f3eeff": "rgba(171,159,255,.10)", "#c7d2f8": "rgba(171,159,255,.28)", "#4f6bcd": "#6f63ff", "#7c5cbf": "#7d6cff",
+      "#fff8ec": "rgba(240,180,90,.10)", "#fff0f0": "rgba(239,125,104,.10)", "#e5e5e3": "rgba(255,255,255,.08)",
+      "#d0d0ce": "rgba(255,255,255,.16)", "#7ec8e3": "#6f63ff", "#2d2d6b": "#1d1a3d", "#92600a": "#b8862f",
+      "#b91c1c": "#c2553f", "#f0fdf4": "rgba(87,200,146,.10)", "#ecfdf5": "rgba(87,200,146,.10)",
+      "var(--ink)": "var(--ink-bg)", "var(--t1)": "var(--ink-bg)", "var(--blue)": "var(--accent)",
+      "var(--purple)": "#7d6cff", "var(--green)": "#2f9e6e", "var(--amber)": "#b8862f", "var(--red)": "#c2553f"}
+BORDER = {"#e5e5e3": "rgba(255,255,255,.08)", "#d0d0ce": "rgba(255,255,255,.16)", "#c7d2f8": "rgba(171,159,255,.28)",
+          "#4f6bcd": "#6f63ff", "#1a1a18": "rgba(255,255,255,.22)", "#eef2ff": "rgba(111,99,255,.2)", "#7ec8e3": "#6f63ff",
+          "#fff": "rgba(255,255,255,.14)", "#ffffff": "rgba(255,255,255,.14)", "var(--ink)": "rgba(255,255,255,.3)",
+          "#f7f7f5": "rgba(255,255,255,.06)", "#f2f2f0": "rgba(255,255,255,.06)"}
+COLOR_TOKEN = re.compile(r"#[0-9a-fA-F]{3,8}\b|var\(--[a-z0-9-]+\)")
+
+
+def _map_value(prop, val):
+    p = prop.lower()
+    if p.startswith("background"):
+        table = BG
+    elif p.startswith("border") or p.startswith("outline") and p != "outline-color" or p in ("box-shadow", "column-rule"):
+        table = BORDER
+    else:
+        table = TEXT
+    val = COLOR_TOKEN.sub(lambda m: table.get(m.group(0).lower(), m.group(0)), val)
+    val = re.sub(r"rgba\(\s*79\s*,\s*107\s*,\s*205\s*,", "rgba(111,99,255,", val)
+    if p == "box-shadow":
+        val = re.sub(r"rgba\(\s*0\s*,\s*0\s*,\s*0\s*,\s*\.0?\d+\s*\)", "rgba(0,0,0,.35)", val)
+    return val
+
+
+DECL = re.compile(r"(?P<prop>-?[a-zA-Z][a-zA-Z-]*)\s*:\s*(?P<val>[^;{}\"]+)")
+
+
+def transform_css(css):
+    # only touch declarations inside rule blocks / attribute values
+    return DECL.sub(lambda m: f"{m.group('prop')}:{_map_value(m.group('prop'), m.group('val'))}", css)
+
+
+def transform_svg_attrs(h):
+    def f(m):
+        attr, col = m.group(1), m.group(2)
+        if col.lower() in ("#fff", "#ffffff", "none", "currentcolor"):
+            return m.group(0)
+        return f'{attr}="{TEXT.get(col.lower(), col)}"'
+    return re.sub(r'\b(fill|stroke|stop-color)="(#[0-9a-fA-F]{3,8})"', f, h)
+
+
+# ══ House-style text cleanup (no emoji, no em dashes, no decorative glyphs) ══════
+EMO_CHARS = (r"\U0001F000-\U0001FAFF☀-➿⬀-⯿←-⇿✓✔✗✘"
+             r"★☆▶►⭐⏰-⏿⌚⌛")
+EMO = re.compile(rf"(?:[\U0001F1E6-\U0001F1FF]{{2}}|[{EMO_CHARS}](?:️|‍[{EMO_CHARS}]️?)*)️?")
+TICKS = {"✓", "✔", "✅"}
+CROSSES = {"✗", "✘", "✖", "✕", "❌"}
+ARROWS = re.compile(r"[←-⇿⟶➜➔]")
+ENTITY_FIX = {"&mdash;": "—", "&rarr;": "→", "&larr;": "←", "&check;": "✓", "&bull;": "•",
+              "&#8212;": "—", "&#x2014;": "—"}
+KEEP_ENTITY = {8211, 8216, 8217, 8220, 8221, 8230, 8250, 8249, 163, 169, 174, 8482, 215, 247, 176, 8364, 160, 38, 60, 62, 34, 39}
+
+
+def decode_glyph_entities(s):
+    for k, v in ENTITY_FIX.items():
+        s = s.replace(k, v)
+
+    def dec(m):
+        n = int(m.group(1), 16) if m.group(1) else int(m.group(2))
+        if n in KEEP_ENTITY or n < 0x2010:
+            return m.group(0)
+        return chr(n)
+    return re.sub(r"&#x([0-9a-fA-F]+);|&#(\d+);", dec, s)
+
+
+def icon_for(ch):
+    if re.match(r"[\U0001F1E6-\U0001F1FF]", ch):
+        return chrome.EMOJI_ICON["FLAG"]
+    return chrome.EMOJI_ICON.get(ch.replace("️", "").replace("‍", "")[:1], None) or \
+        chrome.EMOJI_ICON.get(ch.replace("️", ""), "sparkles")
+
+
+ICON_HOSTS = r"feat-icon|req-icon|link-pill-icon|icon-box|ib-[a-z]+|fi-[a-z]+|hiw-icon|step-icon|ch-icon|card-icon|kb-icon|uk-icon|mp-icon|ci"
+
+
+def replace_icon_hosts(h):
+    pat = re.compile(rf'(<(div|span)\b[^>]*class="[^"]*\b(?:{ICON_HOSTS})\b[^"]*"[^>]*>)\s*((?:{EMO.pattern}\s*)+)(</\2>)')
+    return pat.sub(lambda m: m.group(1) + chrome.icon(icon_for(EMO.findall(m.group(3))[0])) + m.group(4), h)
+
+
+def clean_text_token(t):
+    if not t.strip():
+        return t
+    if t.strip() == "—":
+        return t.replace("—", "–")
+    # ticks / crosses become inline SVG
+    t = EMO.sub(lambda m: (f' {chrome.icon("check", "ico-tick")} ' if m.group(0).replace("️", "") in TICKS
+                           else f' {chrome.icon("x", "ico-cross")} ' if m.group(0).replace("️", "") in CROSSES
+                           else m.group(0)), t)
+    stripped = t.strip()
+    # arrows: at the edges of a token they are decoration; between words they mean "to"
+    if ARROWS.fullmatch(stripped or "x"):
+        return ""
+    t = re.sub(rf"^(\s*){ARROWS.pattern}\s*", r"\1", t)
+    t = re.sub(rf"\s*{ARROWS.pattern}(\s*)$", r"\1", t)
+    t = re.sub(rf"\s*{ARROWS.pattern}\s*", " to ", t)
+    # remaining emoji are decoration
+    t = EMO.sub("", t)
+    # bullets / triangular bullets
+    t = re.sub(r"\s+•\s+", ' <span class="dot-sep" aria-hidden="true"></span>', t)
+    t = re.sub(r"^\s*[•‣]\s*", "", t)
+    t = t.replace("‣", "").replace("•", "")
+    return t
+
+
+def fix_dashes(s, heading=False):
+    # Only touch text that actually contains an em dash: real commas elsewhere
+    # (e.g. "</a>, <a>" link lists) must survive untouched.
+    if "—" not in s:
+        return s
+    s = re.sub(r"^\s+—\s*", ": ", s)                # "</strong> — definition": a term separator
+    s = re.sub(r"(^|>)—\s*", r"\1", s)              # a dash hard against an opening tag is decoration
+    if heading:
+        s = re.sub(r"\s*—\s*", ": ", s, count=1)
+    s = re.sub(r"\s*—\s*([,.;:!?])", r"\1", s)      # dash before punctuation
+    s = re.sub(r"\s*—\s*", ", ", s)
+    s = re.sub(r",\s*([,.;:!?])", r"\1", s)
+    return s
+
+
+def house_style(h):
+    """Apply emoji/glyph/em-dash rules to everything except <script>/<style>/comments."""
+    parts = re.split(r"(<script\b.*?</script>|<style\b.*?</style>|<!--.*?-->)", h, flags=re.S | re.I)
+    out = []
+    for i, part in enumerate(parts):
+        if i % 2 == 1:
+            if part.lower().startswith("<script") and "ld+json" in part[:120]:
+                part = fix_dashes(decode_glyph_entities(part))
+                part = EMO.sub("", part)
+            out.append(part)
+            continue
+        part = decode_glyph_entities(part)
+        part = replace_icon_hosts(part)
+        # headings and titles: em dash becomes a colon
+        part = re.sub(r"<(title|h1|h2|h3)(\b[^>]*)>(.*?)</\1>",
+                      lambda m: f"<{m.group(1)}{m.group(2)}>{fix_dashes(m.group(3), True)}</{m.group(1)}>", part, flags=re.S)
+        part = re.sub(r'(<meta\s+(?:property|name)="(?:og:title|twitter:title)"\s+content=")([^"]*)"',
+                      lambda m: m.group(1) + fix_dashes(m.group(2), True) + '"', part)
+        toks = re.split(r"(<[^>]+>)", part)
+        for j, tok in enumerate(toks):
+            if tok.startswith("<"):
+                tok = EMO.sub("", fix_dashes(tok)) if ("—" in tok or EMO.search(tok)) else tok
+                tok = ARROWS.sub("", tok) if tok.startswith("<meta") or tok.startswith("<img") else tok
+            else:
+                tok = fix_dashes(clean_text_token(tok))
+                tok = re.sub(r"[ \t]{2,}", " ", tok)
+            toks[j] = tok
+        out.append("".join(toks))
+    return "".join(out)
+
+
+# ══ Page classification ═════════════════════════════════════════════════════════
+NO_PANEL = {"index.html", "privacy.html", "terms.html", "404.html", "contact.html", "about.html", "pricing.html",
+            "google-shopping-title-checker.html", "blog/index.html", "feed-audit.html", "managed-feed-management.html"}
+AUDIT_FIRST_EXTRA = {"product-feed-management.html", "product-feed-management-software.html", "for-agencies.html",
+                     "for-ecommerce.html", "for-fashion.html", "product-feed-optimisation.html", "feed-disapprovals.html"}
+
+
+def cluster(path):
+    p = path.lower()
+    if p.startswith("help/"):
+        return None
+    if re.search(r"vehicle|automotive|dms|dealer|motorhome|caravan|campervan|leisure", p):
+        return "auto"
+    if "awin" in p:
+        return "awin"
+    if path in NO_PANEL:
+        return None
+    return "managed"
+
+
+def audit_first(path):
+    return cluster(path) in ("auto", "awin") or path in AUDIT_FIRST_EXTRA
+
+
+# ══ CTA rework ══════════════════════════════════════════════════════════════════
+def btn(href, text, primary, extra=""):
+    cls = "btn btn-primary btn-lg" if primary else "btn btn-outline btn-lg"
+    return f'<a href="{href}" class="{cls}"{extra}>{text}</a>'
+
+
+def rework_ctas(h, path):
+    ref = path.replace(".html", "").replace("/index", "")
+    audit_href = f"{chrome.AUDIT_URL}?ref={ref}"
+
+    def actions(m):
+        kind, inner = m.group(1), m.group(2)
+        apps = [a for a in re.findall(r"<a [^>]*>.*?</a>", inner, re.S) if "app.trajekt.co.uk" in a]
+        if not apps:
+            return m.group(0)
+        if kind == "cta-actions" or audit_first(path):
+            new = btn(audit_href, "Book a free feed audit", True, ' data-cta="audit"') + \
+                btn(chrome.APP_URL, "Start free on the platform", False)
+        else:
+            new = btn(chrome.APP_URL, "Start free", True) + \
+                btn(audit_href, "Or book a free feed audit", False, ' data-cta="audit"')
+        return f'<div class="{kind}">{new}</div>'
+    return re.sub(r'<div class="(hero-actions|cta-actions)">(.*?)</div>', actions, h, flags=re.S)
+
+
+def insert_panel(h, path):
+    kind = cluster(path)
+    if not kind or 'data-panel="' in h:
+        return h
+    panel = chrome.panel_html(kind, path)
+    i = h.find('class="cta-banner"')
+    if i > -1:
+        s = h.rfind("<section", 0, i)
+        if s > -1:
+            return h[:s] + panel + "\n" + h[s:]
+    j = h.find("<footer")
+    return h[:j] + panel + "\n" + h[j:] if j > -1 else h
+
+
+# ══ SEO overrides ═══════════════════════════════════════════════════════════════
+SEO = json.loads((BUILD / "seo.json").read_text()) if (BUILD / "seo.json").exists() else {}
+
+
+def attr_esc(s):
+    return htmllib.escape(s, quote=True)
+
+
+def apply_seo(h, path):
+    o = SEO.get(path)
+    if not o:
+        return h
+    if "title" in o:
+        t = attr_esc(o["title"])
+        h = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", h, count=1, flags=re.S)
+        h = re.sub(r'(<meta\s+property="og:title"\s+content=")[^"]*"', rf'\g<1>{t}"', h)
+        h = re.sub(r'(<meta\s+name="twitter:title"\s+content=")[^"]*"', rf'\g<1>{t}"', h)
+    if "description" in o:
+        d = attr_esc(o["description"])
+        h = re.sub(r'(<meta\s+name="description"\s+content=")[^"]*"', rf'\g<1>{d}"', h, count=1)
+        h = re.sub(r'(<meta\s+property="og:description"\s+content=")[^"]*"', rf'\g<1>{d}"', h)
+        h = re.sub(r'(<meta\s+name="twitter:description"\s+content=")[^"]*"', rf'\g<1>{d}"', h)
+    if "h1" in o:
+        h = re.sub(r"<h1(\b[^>]*)>.*?</h1>", lambda m: f"<h1{m.group(1)}>{o['h1']}</h1>", h, count=1, flags=re.S)
+    return h
+
+
+# ══ Chrome swap ═════════════════════════════════════════════════════════════════
+LEGACY_TRACKER = re.compile(r"<script>\s*/\* CTA click tracking: fires a GA4 event.*?</script>", re.S)
+LEGACY_BURGER = re.compile(r"<script>\s*\(function\(\)\{\s*var burger = document.getElementById\('nav-burger'\);.*?</script>", re.S)
+
+
+def swap_chrome(h):
+    nav = chrome.nav_html()
+    h, n1 = re.subn(r'<nav class="nav">.*?</nav>\s*<div class="nav-drawer"[^>]*>.*?</div>', lambda m: nav, h, count=1, flags=re.S)
+    h, n2 = re.subn(r"<footer.*?</footer>", lambda m: chrome.footer_html(), h, count=1, flags=re.S)
+    # stylesheet: one render-blocking link to the versioned file (no preload duplicate)
+    h = h.replace("""<link rel="preload" href="/style.css" as="style" onload="this.onload=null;this.rel='stylesheet'">""", "")
+    h = h.replace('<link rel="stylesheet" href="/style.css">', f'<link rel="stylesheet" href="{CSS_PATH}">')
+    # the old tracker sent start_free_click to Google Ads only; site.js now covers Ads + GA4 (GTM)
+    h = LEGACY_TRACKER.sub("", h)
+    h = LEGACY_BURGER.sub("", h)
+    if JS_PATH not in h:
+        h = h.replace("</body>", f'<script src="{JS_PATH}" defer></script>\n</body>', 1)
+    if 'name="theme-color"' not in h:
+        h = h.replace("</head>", '<meta name="theme-color" content="#08080a">\n</head>', 1)
+    return h, n1, n2
+
+
+def transform_inline_styles(h):
+    h = re.sub(r'style="([^"]*)"', lambda m: f'style="{transform_css(m.group(1))}"', h)
+    h = re.sub(r"(<style\b[^>]*>)(.*?)(</style>)", lambda m: m.group(1) + transform_css(m.group(2)) + m.group(3), h, flags=re.S)
+    return transform_svg_attrs(h)
+
+
+# ══ Build ═══════════════════════════════════════════════════════════════════════
+def page_list():
+    names = git("ls-tree", "-r", "--name-only", BASE).split("\n")
+    pages = [n for n in names if n.endswith(".html") and not n.startswith("_") and "/_" not in n]
+    extra = [str(p.relative_to(BUILD / "pages")) for p in (BUILD / "pages").rglob("*.html")] if (BUILD / "pages").exists() else []
+    return sorted(set(pages) | set(extra))
+
+
+def build_page(path):
+    bespoke = BUILD / "pages" / path
+    src = shell.shell(bespoke.read_text()) if bespoke.exists() else base_file(path)
+    src = re.sub(r"\{\{ICON:([a-z]+)\}\}", lambda m: chrome.icon(m.group(1)), src)
+    h = src
+    if not bespoke.exists():
+        h = transform_inline_styles(h)
+    h, n1, n2 = swap_chrome(h)
+    h = house_style(h)
+    if not bespoke.exists():
+        h = rework_ctas(h, path)
+        h = insert_panel(h, path)
+    h = apply_seo(h, path)
+    # audit form endpoint
+    h = h.replace('data-endpoint=""', f'data-endpoint="{AUDIT_API}"')
+    return h, (n1, n2)
+
+
+# ══ Sitemap ═════════════════════════════════════════════════════════════════════
+TODAY = "2026-12-14"
+
+
+def write_sitemap(pages):
+    """Regenerate sitemap.xml from the built pages: canonical URL of every indexable page.
+    Keeps main's lastmod unless the page is bespoke, SEO-overridden or new."""
+    old = {}
+    try:
+        for m in re.finditer(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", base_file("sitemap.xml")):
+            old[m.group(1)] = m.group(2)
+    except Exception:
+        pass
+    rows = []
+    for p in pages:
+        h = (ROOT / p).read_text()
+        if re.search(r'<meta\s+name="robots"\s+content="[^"]*noindex', h):
+            continue
+        c = re.search(r'<link\s+rel="canonical"\s+href="([^"]+)"', h)
+        if not c:
+            continue
+        url = c.group(1)
+        changed = (BUILD / "pages" / p).exists() or p in SEO or url not in old
+        rows.append((url, TODAY if changed else old[url]))
+    rows.sort(key=lambda r: (r[0] != "https://www.trajekt.co.uk/", r[0]))
+    body = "".join(f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{d}</lastmod>\n  </url>\n" for u, d in rows)
+    (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "</urlset>\n")
+    return len(rows)
+
+
+def main():
+    (ROOT / "assets").mkdir(exist_ok=True)
+    legacy = base_file("style.css")
+    css = "/* Trajekt 2026 (" + VER + "). Generated by _build/build.py: legacy rules colour-mapped, then the 2026 layer. */\n"
+    css += transform_css(legacy) + "\n" + (BUILD / "layer.css").read_text()
+    for old in (ROOT / "assets").glob("trajekt-*.css"):
+        old.unlink()
+    for old in (ROOT / "assets").glob("trajekt-*.js"):
+        old.unlink()
+    (ROOT / CSS_PATH.lstrip("/")).write_text(css)
+    (ROOT / JS_PATH.lstrip("/")).write_text((BUILD / "site.js").read_text())
+    pages = page_list()
+    miss = []
+    for p in pages:
+        h, (n1, n2) = build_page(p)
+        if n1 != 1 or n2 != 1:
+            miss.append((p, n1, n2))
+        out = ROOT / p
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(h)
+    n = write_sitemap(pages)
+    print(f"built {len(pages)} pages  css={len(css)//1024}KB  chrome-miss={miss}  sitemap={n}")
+
+
+if __name__ == "__main__":
+    main()
+    if "--check" in sys.argv:
+        subprocess.run([sys.executable, str(BUILD / "qa.py")], check=False)
