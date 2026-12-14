@@ -456,6 +456,12 @@
   "photo": "1792164559462-425260f43099"
  },
  {
+  "slug": "feed-error-decoder",
+  "title": "Feed Error Decoder: Paste an Error, Get the Fix",
+  "eyebrow": "Product feed management",
+  "photo": "1604869515882-4d10fa4b0492"
+ },
+ {
   "slug": "for-agencies",
   "title": "Trajekt for PPC Agencies: Multi-Client Feed Management",
   "eyebrow": "Managed feed management",
@@ -483,7 +489,7 @@
   "slug": "free-product-feed-tool",
   "title": "Free Product Feed Tool: Permanent Free Plan, No Trial",
   "eyebrow": "Product feed management",
-  "photo": "1604869515882-4d10fa4b0492"
+  "photo": "1638376776402-9a4b75fe21bb"
  },
  {
   "slug": "gemini-evolution-vehicle-feed",
@@ -537,7 +543,7 @@
   "slug": "gtin-checker",
   "title": "Free GTIN Checker: Validate EAN and UPC Barcodes",
   "eyebrow": "Product feed management",
-  "photo": "1638376776402-9a4b75fe21bb"
+  "photo": "1503945438517-f65904a52ce6"
  },
  {
   "slug": "gtin-mpn-ean-guide",
@@ -615,13 +621,13 @@
   "slug": "help-custom-labels",
   "title": "Set Custom Labels for Smarter Bidding",
   "eyebrow": "Help centre",
-  "photo": "1503945438517-f65904a52ce6"
+  "photo": "1580863651130-346cbc74189f"
  },
  {
   "slug": "help-feed-delivery",
   "title": "Delivery: Feed URL vs SFTP",
   "eyebrow": "Help centre",
-  "photo": "1580863651130-346cbc74189f"
+  "photo": "1630487656049-6db93a53a7e9"
  },
  {
   "slug": "help-feed-errors",
@@ -639,7 +645,7 @@
   "slug": "help-feed-schedules",
   "title": "Feed Refresh Schedules",
   "eyebrow": "Help centre",
-  "photo": "1630487656049-6db93a53a7e9"
+  "photo": "1603201667230-bd139210db18"
  },
  {
   "slug": "help-filtering-products",
@@ -675,13 +681,13 @@
   "slug": "help",
   "title": "Help Centre: Guides & Support",
   "eyebrow": "Help centre",
-  "photo": "1603201667230-bd139210db18"
+  "photo": "1763568258143-904ea924ac53"
  },
  {
   "slug": "help-invite-team",
   "title": "Invite Your Team",
   "eyebrow": "Help centre",
-  "photo": "1763568258143-904ea924ac53"
+  "photo": "1613909207039-6b173b755cc1"
  },
  {
   "slug": "help-manual-reruns",
@@ -699,7 +705,7 @@
   "slug": "help-merchant-center-disapprovals",
   "title": "Fixing Merchant Center Disapprovals",
   "eyebrow": "Help centre",
-  "photo": "1613909207039-6b173b755cc1"
+  "photo": "1633218388467-539651dcf81f"
  },
  {
   "slug": "help-meta-catalogue-setup",
@@ -771,7 +777,7 @@
   "slug": "help-quick-start",
   "title": "Quick Start: Your First Feed in 15 Minutes",
   "eyebrow": "Help centre",
-  "photo": "1633218388467-539651dcf81f"
+  "photo": "1603793510575-a8cf24361baa"
  },
  {
   "slug": "help-rule-order",
@@ -963,7 +969,7 @@
   "slug": "merchant-center-errors-invalid-product-category",
   "title": "Invalid product category: How to Fix It",
   "eyebrow": "Merchant Center errors",
-  "photo": "1603793510575-a8cf24361baa"
+  "photo": "1749836851384-24dbcfa77f08"
  },
  {
   "slug": "merchant-center-errors-mismatched-availability",
@@ -981,7 +987,7 @@
   "slug": "merchant-center-errors-misrepresentation",
   "title": "Misrepresentation in Merchant Center: How to Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1749836851384-24dbcfa77f08"
+  "photo": "1591960058276-b524ab3d402d"
  },
  {
   "slug": "merchant-center-errors-missing-apparel-attributes",
@@ -999,13 +1005,13 @@
   "slug": "merchant-center-errors-missing-gtin",
   "title": "Missing or incorrect GTIN: How to Fix It",
   "eyebrow": "Merchant Center errors",
-  "photo": "1591960058276-b524ab3d402d"
+  "photo": "1760344594784-60ff14035eb0"
  },
  {
   "slug": "merchant-center-errors-missing-image",
   "title": "Missing product image in Merchant Center: How to Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1760344594784-60ff14035eb0"
+  "photo": "1621111848501-8d3634f82336"
  },
  {
   "slug": "merchant-center-errors-missing-shipping",
@@ -1053,7 +1059,7 @@
   "slug": "merchant-center-errors-unable-to-show-image",
   "title": "Unable to show image in Merchant Center: How to Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1621111848501-8d3634f82336"
+  "photo": "1636190742981-8a2e4885da65"
  },
  {
   "slug": "merchant-center-errors-unsupported-gtin",
@@ -1155,7 +1161,7 @@
   "slug": "product-feed-automation",
   "title": "Automated Product Feed Management: Set It Once, Every Channel",
   "eyebrow": "Product feed management",
-  "photo": "1636190742981-8a2e4885da65"
+  "photo": "1758873268695-1b55590e507a"
  },
  {
   "slug": "product-feed-errors",
@@ -1179,7 +1185,7 @@
   "slug": "product-feed-management",
   "title": "Product Feed Management Service and Software",
   "eyebrow": "Product feed management",
-  "photo": "1758873268695-1b55590e507a"
+  "photo": "1588620353536-ded12e518f45"
  },
  {
   "slug": "product-feed-optimisation",
@@ -1191,7 +1197,7 @@
   "slug": "product-title-optimisation",
   "title": "Product Title Optimisation: Google Shopping Title Guide UK",
   "eyebrow": "Product feed management",
-  "photo": "1588620353536-ded12e518f45"
+  "photo": "1763568258143-904ea924ac53"
  },
  {
   "slug": "reynolds-power-vehicle-feed",
@@ -1269,13 +1275,13 @@
   "slug": "vs-channable",
   "title": "Channable Alternative: Trajekt vs Channable Compared",
   "eyebrow": "Compare",
-  "photo": "1763568258143-904ea924ac53"
+  "photo": "1766066014237-00645c74e9c6"
  },
  {
   "slug": "vs-channeladvisor",
   "title": "ChannelAdvisor Alternative: Trajekt vs Rithum",
   "eyebrow": "Compare",
-  "photo": "1766066014237-00645c74e9c6"
+  "photo": "1621111848501-8d3634f82336"
  },
  {
   "slug": "vs-datafeedwatch",

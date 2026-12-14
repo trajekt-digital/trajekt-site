@@ -1,0 +1,107 @@
+<!--META
+{
+ "title": "Feed Error Decoder: Paste an Error, Get the Fix | Trajekt",
+ "description": "Paste a Google Merchant Center or Meta catalogue error and get a plain-English explanation and step-by-step fix. Free, instant and runs in your browser.",
+ "path": "/feed-error-decoder",
+ "breadcrumb": [["Home", "/"], ["Feed error decoder", "/feed-error-decoder"]],
+ "schema": [
+  {"@type": "WebApplication", "@id": "https://www.trajekt.co.uk/feed-error-decoder#app", "name": "Trajekt feed error decoder",
+   "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript",
+   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"},
+   "description": "Paste a product feed error from Google Merchant Center or Meta Commerce Manager and get the matching explanation and fix from Trajekt's error library.",
+   "provider": {"@id": "https://www.trajekt.co.uk/#organization"}}
+ ]
+}
+-->
+<section class="x-hero">
+ <div class="x-wrap">
+  {{BREADCRUMB}}
+  <span class="pill"><span class="d"></span>Free tool</span>
+  <h1 class="x-h1">Feed error decoder: paste the error, get the fix.</h1>
+  <p class="x-lead">Copy the issue text from Google Merchant Center or Meta Commerce Manager and paste it below. You get what it means, why it happens and how to fix it, from our error library. Nothing you paste leaves your browser.</p>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <div class="x-form x-tool">
+   <label for="ed-in">Error or issue text</label>
+   <textarea id="ed-in" rows="3" spellcheck="false" placeholder="For example: Mismatched value (page crawl) [price]"></textarea>
+   <div class="x-tool-bar">
+    <button type="button" class="btn btn-primary" id="ed-run">Decode error</button>
+    <span class="x-tool-note">Try: <a href="#" data-try="Missing value [gtin]">Missing value [gtin]</a>, <a href="#" data-try="Image too small">Image too small</a>, <a href="#" data-try="Limited performance due to missing identifiers">missing identifiers</a></span>
+   </div>
+  </div>
+  <div id="ed-out" class="x-grid2 x-tool-out" style="margin-top:28px" hidden></div>
+  <p id="ed-none" class="x-sub" style="margin-top:24px" hidden>No close match in the library yet. <a href="/feed-audit?ref=feed-error-decoder" data-cta="audit">Send it to us with a free feed audit</a> and a specialist will tell you what it means.</p>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Browse the libraries</span>
+  <h2 class="x-h2">Every error, explained and fixed.</h2>
+  <div class="x-grid2" style="margin-top:28px" id="ed-libs">{{ERROR_LIBS}}</div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap x-narrow">
+  <span class="x-eyebrow">How to use it</span>
+  <h2 class="x-h2">Where to copy the error from.</h2>
+  <ul class="x-list" style="margin-top:22px">
+   <li><span><strong>Google Merchant Center:</strong> open Products, filter to Needs attention and copy the issue name. It often ends with the attribute in square brackets, such as [gtin] or [price].</span></li>
+   <li><span><strong>Meta Commerce Manager:</strong> open your catalogue, go to Issues and copy the issue title shown against the affected items.</span></li>
+   <li><span><strong>Older or translated wording</strong> usually still matches: the library lists the alternative names Google and Meta have used.</span></li>
+  </ul>
+ </div>
+</section>
+
+<section class="x-band">
+ <div class="x-wrap">
+  <h2 class="x-h2">Too many errors to fix one by one?</h2>
+  <p class="x-lead">A specialist reviews your feed and channel diagnostics and tells you exactly what to fix, in order of impact. Free, with no obligation.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=feed-error-decoder" data-cta="audit">Get a free feed audit</a><a class="btn btn-outline btn-lg" href="/managed-feed-management">The managed service</a></div>
+ </div>
+</section>
+
+<script>
+(function () {
+  var INDEX = {{ERROR_INDEX}}
+  var STOP = { the: 1, and: 1, for: 1, with: 1, value: 1, your: 1, this: 1, that: 1, are: 1, not: 1, item: 1, items: 1, product: 1, products: 1, due: 1, from: 1 }
+  var input = document.getElementById('ed-in'), out = document.getElementById('ed-out'), none = document.getElementById('ed-none')
+  function norm(s) { return String(s || '').toLowerCase().replace(/[_]/g, ' ').replace(/[^a-z0-9\[\] ]+/g, ' ').replace(/\s+/g, ' ').trim() }
+  function toks(s) { return norm(s).replace(/[\[\]]/g, ' ').split(' ').filter(function (t) { return t.length > 2 && !STOP[t] }) }
+  INDEX.forEach(function (e) {
+    e._names = [e.error].concat(e.aka || []).map(norm)
+    e._toks = {}; toks([e.error].concat(e.aka || [], [e.attribute || '']).join(' ')).forEach(function (t) { e._toks[t] = 1 })
+  })
+  function score(q, e) {
+    var nq = norm(q), s = 0
+    e._names.forEach(function (n) { if (n && (nq === n)) s = Math.max(s, 200); else if (n && nq.indexOf(n) > -1) s = Math.max(s, 120); else if (n && n.indexOf(nq) > -1 && nq.length > 6) s = Math.max(s, 90) })
+    var qt = toks(q), hit = 0
+    qt.forEach(function (t) { if (e._toks[t]) hit++ })
+    if (qt.length) s += Math.round(60 * hit / qt.length) + hit * 4
+    var br = nq.match(/\[([a-z0-9 ]+)\]/)
+    if (br && e.attribute && norm(e.attribute).indexOf(br[1].trim()) > -1) s += 25
+    return s
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c] }) }
+  function run() {
+    var q = input.value.trim()
+    if (!q) return
+    var ranked = INDEX.map(function (e) { return { e: e, s: score(q, e) } }).filter(function (x) { return x.s >= 40 })
+      .sort(function (a, b) { return b.s - a.s }).slice(0, 4)
+    none.hidden = ranked.length > 0
+    out.hidden = !ranked.length
+    out.innerHTML = ranked.map(function (x, i) {
+      var e = x.e
+      return '<a class="x-card" href="' + e.url + '"><span class="x-tag">' + esc(e.lib) + (i === 0 ? ' &middot; best match' : '') + '</span><h3>' + esc(e.error) + '</h3><p>' + esc(e.summary) + '</p><span class="x-more">See causes and the fix</span></a>'
+    }).join('')
+    try { (window.dataLayer = window.dataLayer || []).push({ event: 'tool_use', tool: 'error_decoder', matched: ranked.length ? ranked[0].e.slug : 'none' }) } catch (e) {}
+  }
+  document.getElementById('ed-run').addEventListener('click', run)
+  input.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' && !ev.shiftKey) { ev.preventDefault(); run() } })
+  document.querySelectorAll('[data-try]').forEach(function (a) { a.addEventListener('click', function (ev) { ev.preventDefault(); input.value = a.getAttribute('data-try'); run() }) })
+})()
+</script>

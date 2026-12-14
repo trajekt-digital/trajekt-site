@@ -64,10 +64,14 @@ def paths():
 
 
 def _clip(s, n):
+    """Shorten to whole sentences within n characters; never end mid-sentence."""
     if len(s) <= n:
         return s
+    end = max(s.rfind(". ", 0, n), s.rfind("? ", 0, n))
+    if end >= 40:
+        return s[:end + 1]
     cut = s[:n].rsplit(" ", 1)[0].rstrip(",;:")
-    return cut + "."
+    return cut + "\u2026"
 
 
 def _title(e, L):
@@ -231,6 +235,7 @@ def hub(errs, BASE):
 <section class="x-sec">
  <div class="x-wrap">
   <div class="x-callout" style="margin-top:0">{{{{ICON:book}}}}<div><strong>Where to find your issues:</strong> {L["hub_where"]}</div></div>
+  <p class="x-sub" style="margin-top:18px">Not sure which one you have? <a href="/feed-error-decoder">Paste the text into the error decoder</a> and it finds the match for you.</p>
   {"".join(groups)}
  </div>
 </section>
@@ -252,3 +257,24 @@ def fragment(path):
         return hub(errs, base)
     by_slug = {e["slug"]: e for e in errs}
     return page(by_slug[rest[:-5]], by_slug, base)
+
+
+def decoder_index():
+    """Compact JSON of every library entry, for the /feed-error-decoder tool (embedded at build time)."""
+    out = []
+    for base, L in LIBS.items():
+        for e in load(base):
+            out.append({"slug": e["slug"], "lib": L["crumb"][:-1] if L["crumb"].endswith("s") else L["crumb"],
+                        "url": f"/{base}/{e['slug']}", "error": e["error"], "aka": e.get("aka", []),
+                        "attribute": e.get("attribute") or "", "summary": _clip(e["summary"], 170)})
+    return json.dumps(out, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
+
+def libs_cards():
+    cards = []
+    for base, L in LIBS.items():
+        n = len(load(base))
+        if n:
+            cards.append(f'<a class="x-card" href="/{base}"><span class="x-tag">{n} errors</span><h3>{E(L["crumb"])}</h3>'
+                         f'<p>{E(L["hub_desc"])}</p><span class="x-more">Browse the library</span></a>')
+    return "".join(cards)

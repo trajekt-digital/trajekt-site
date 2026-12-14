@@ -573,6 +573,8 @@ def build_page(path):
         src = shell.shell(bespoke.read_text()) if bespoke.exists() else base_file(path)
     src = re.sub(r"\{\{ICON:([a-z]+)\}\}", lambda m: chrome.icon(m.group(1)), src)
     src = expand_photo_tokens(src)
+    if '{{ERROR_' in src:
+        src = src.replace('{{ERROR_INDEX}}', errors.decoder_index()).replace('{{ERROR_LIBS}}', errors.libs_cards())
     h = src
     if not bespoke.exists() and not generated:
         h = transform_inline_styles(h)
