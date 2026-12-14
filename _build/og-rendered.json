@@ -875,6 +875,180 @@
 "eyebrow": "Managed feed management",
 "photo": "1603202662747-00e33e7d1468"
 },
+"merchant-center-errors-automatic-updates-mismatched-price": {
+"slug": "merchant-center-errors-automatic-updates-mismatched-price",
+"title": "Automatic Item Updates Mismatched Price: Fix",
+"eyebrow": "Merchant Center errors",
+"photo": "1658660854207-8886b1d69bb8"
+},
+"merchant-center-errors-broken-image-link": {
+"slug": "merchant-center-errors-broken-image-link",
+"title": "Broken image link in Merchant Center: How to Fix",
+"eyebrow": "Merchant Center errors",
+"photo": "1558494949-ef010cbdcc31"
+},
+"merchant-center-errors-duplicate-variant": {
+"slug": "merchant-center-errors-duplicate-variant",
+"title": "Duplicate variant in Merchant Center: How to Fix",
+"eyebrow": "Merchant Center errors",
+"photo": "1506747111041-18b1844bf60f"
+},
+"merchant-center-errors-excessive-capitalization": {
+"slug": "merchant-center-errors-excessive-capitalization",
+"title": "Excessive capitalization: How to Fix It",
+"eyebrow": "Merchant Center errors",
+"photo": "1772862991841-f0e3e1502d7b"
+},
+"merchant-center-errors-generic-placeholder-image": {
+"slug": "merchant-center-errors-generic-placeholder-image",
+"title": "Generic placeholder image: How to Fix It",
+"eyebrow": "Merchant Center errors",
+"photo": "1516259762381-22954d7d3ad2"
+},
+"merchant-center-errors-gtin-not-related-to-brand": {
+"slug": "merchant-center-errors-gtin-not-related-to-brand",
+"title": "GTIN not related to brand: How to Fix It",
+"eyebrow": "Merchant Center errors",
+"photo": "1555066931-4365d14bab8c"
+},
+"merchant-center-errors-image-too-small": {
+"slug": "merchant-center-errors-image-too-small",
+"title": "Image too small in Merchant Center: How to Fix",
+"eyebrow": "Merchant Center errors",
+"photo": "1604869515882-4d10fa4b0492"
+},
+"merchant-center-errors-inconsistent-language": {
+"slug": "merchant-center-errors-inconsistent-language",
+"title": "Inconsistent Language Error in Merchant Center",
+"eyebrow": "Merchant Center errors",
+"photo": "1506399558188-acca6f8cbf41"
+},
+"merchant-center-errors-incorrect-gtin": {
+"slug": "merchant-center-errors-incorrect-gtin",
+"title": "Incorrect GTIN in Merchant Center: How to Fix",
+"eyebrow": "Merchant Center errors",
+"photo": "1772214832215-5597cc76876e"
+},
+"merchant-center-errors": {
+"slug": "merchant-center-errors",
+"title": "Google Merchant Center Errors: Fix Guide Library",
+"eyebrow": "Merchant Center errors",
+"photo": "1576975220179-dd57b19f7537"
+},
+"merchant-center-errors-invalid-gtin": {
+"slug": "merchant-center-errors-invalid-gtin",
+"title": "Invalid value [gtin] in Merchant Center: How to Fix",
+"eyebrow": "Merchant Center errors",
+"photo": "1654198340681-a2e0fc449f1b"
+},
+"merchant-center-errors-invalid-price": {
+"slug": "merchant-center-errors-invalid-price",
+"title": "Invalid product price in Merchant Center: How to Fix",
+"eyebrow": "Merchant Center errors",
+"photo": "1544259342-306eccfec481"
+},
+"merchant-center-errors-invalid-product-category": {
+"slug": "merchant-center-errors-invalid-product-category",
+"title": "Invalid product category: How to Fix It",
+"eyebrow": "Merchant Center errors",
+"photo": "1603793510575-a8cf24361baa"
+},
+"merchant-center-errors-mismatched-availability": {
+"slug": "merchant-center-errors-mismatched-availability",
+"title": "Mismatched product availability: How to Fix It",
+"eyebrow": "Merchant Center errors",
+"photo": "1618386230353-3631c1365be2"
+},
+"merchant-center-errors-mismatched-price": {
+"slug": "merchant-center-errors-mismatched-price",
+"title": "Mismatched product price: How to Fix It",
+"eyebrow": "Merchant Center errors",
+"photo": "1620662892011-f5c2d523fae2"
+},
+"merchant-center-errors-misrepresentation": {
+"slug": "merchant-center-errors-misrepresentation",
+"title": "Misrepresentation in Merchant Center: How to Fix",
+"eyebrow": "Merchant Center errors",
+"photo": "1749836851384-24dbcfa77f08"
+},
+"merchant-center-errors-missing-apparel-attributes": {
+"slug": "merchant-center-errors-missing-apparel-attributes",
+"title": "Missing Size, Color, Gender, Age Group: Fix It",
+"eyebrow": "Merchant Center errors",
+"photo": "1624280433509-b01afeaf68e5"
+},
+"merchant-center-errors-missing-brand": {
+"slug": "merchant-center-errors-missing-brand",
+"title": "Missing brand in Merchant Center: How to Fix",
+"eyebrow": "Merchant Center errors",
+"photo": "1688494963827-9f9dc1c51bd0"
+},
+"merchant-center-errors-missing-gtin": {
+"slug": "merchant-center-errors-missing-gtin",
+"title": "Missing or incorrect GTIN: How to Fix It",
+"eyebrow": "Merchant Center errors",
+"photo": "1591960058276-b524ab3d402d"
+},
+"merchant-center-errors-missing-image": {
+"slug": "merchant-center-errors-missing-image",
+"title": "Missing product image in Merchant Center: How to Fix",
+"eyebrow": "Merchant Center errors",
+"photo": "1760344594784-60ff14035eb0"
+},
+"merchant-center-errors-missing-shipping": {
+"slug": "merchant-center-errors-missing-shipping",
+"title": "Missing shipping costs: How to Fix It",
+"eyebrow": "Merchant Center errors",
+"photo": "1606814540563-5c02d62fd409"
+},
+"merchant-center-errors-missing-variant-attribute": {
+"slug": "merchant-center-errors-missing-variant-attribute",
+"title": "Missing Variant Attribute Value: How to Fix It",
+"eyebrow": "Merchant Center errors",
+"photo": "1461749280684-dccba630e2f6"
+},
+"merchant-center-errors-product-limit": {
+"slug": "merchant-center-errors-product-limit",
+"title": "Not submitted due to product limit: How to Fix It",
+"eyebrow": "Merchant Center errors",
+"photo": "1768471125958-78556538fadc"
+},
+"merchant-center-errors-product-page-unavailable": {
+"slug": "merchant-center-errors-product-page-unavailable",
+"title": "Product page unavailable: How to Fix It",
+"eyebrow": "Merchant Center errors",
+"photo": "1758873269013-d914addd5d3b"
+},
+"merchant-center-errors-text-on-image": {
+"slug": "merchant-center-errors-text-on-image",
+"title": "Text on image in Merchant Center: How to Fix",
+"eyebrow": "Merchant Center errors",
+"photo": "1630487656049-6db93a53a7e9"
+},
+"merchant-center-errors-text-too-long": {
+"slug": "merchant-center-errors-text-too-long",
+"title": "Text too long in Merchant Center: How to Fix",
+"eyebrow": "Merchant Center errors",
+"photo": "1522071820081-009f0129c71c"
+},
+"merchant-center-errors-unable-to-check-product-pages": {
+"slug": "merchant-center-errors-unable-to-check-product-pages",
+"title": "Unable to check product pages: How to Fix It",
+"eyebrow": "Merchant Center errors",
+"photo": "1613909207039-6b173b755cc1"
+},
+"merchant-center-errors-unable-to-show-image": {
+"slug": "merchant-center-errors-unable-to-show-image",
+"title": "Unable to show image in Merchant Center: How to Fix",
+"eyebrow": "Merchant Center errors",
+"photo": "1621111848501-8d3634f82336"
+},
+"merchant-center-errors-unsupported-gtin": {
+"slug": "merchant-center-errors-unsupported-gtin",
+"title": "Unsupported GTIN in Merchant Center: How to Fix",
+"eyebrow": "Merchant Center errors",
+"photo": "1516321318423-f06f85e504b3"
+},
 "meta-shopping-feed": {
 "slug": "meta-shopping-feed",
 "title": "Meta Shopping Feed: Facebook & Instagram Product Catalogue UK",
@@ -891,7 +1065,7 @@
 "slug": "microsoft-shopping-feed",
 "title": "Microsoft Shopping Feed: Bing Shopping Product Feed UK",
 "eyebrow": "Product feed management",
-"photo": "1576975220179-dd57b19f7537"
+"photo": "1612817159576-986a0b7a4165"
 },
 "microsoft-vehicle-ads": {
 "slug": "microsoft-vehicle-ads",
@@ -921,19 +1095,19 @@
 "slug": "onbuy-product-feed",
 "title": "OnBuy Product Feed: UK Marketplace Feed Management",
 "eyebrow": "Product feed management",
-"photo": "1612817159576-986a0b7a4165"
+"photo": "1758351507026-71ad3645cb43"
 },
 "openai-ads": {
 "slug": "openai-ads",
 "title": "OpenAI Ads: ChatGPT Advertising for UK Merchants",
 "eyebrow": "Product feed management",
-"photo": "1461749280684-dccba630e2f6"
+"photo": "1627398242454-45a1465c2479"
 },
 "perplexity-product-feed": {
 "slug": "perplexity-product-feed",
 "title": "Perplexity Product Feed and Shopping Feed Setup",
 "eyebrow": "Product feed management",
-"photo": "1544259342-306eccfec481"
+"photo": "1695668548342-c0c1ad479aee"
 },
 "pinterest-product-feed": {
 "slug": "pinterest-product-feed",
@@ -945,19 +1119,19 @@
 "slug": "prestashop-google-shopping",
 "title": "PrestaShop Google Shopping: Connect Your Store the Right Way",
 "eyebrow": "Product feed management",
-"photo": "1758351507026-71ad3645cb43"
+"photo": "1441986300917-64674bd600d8"
 },
 "prestashop-product-feed": {
 "slug": "prestashop-product-feed",
 "title": "PrestaShop Product Feed: Feed Management for PrestaShop UK",
 "eyebrow": "Product feed management",
-"photo": "1658660854207-8886b1d69bb8"
+"photo": "1794941437452-4abd10d9d58a"
 },
 "pricing": {
 "slug": "pricing",
 "title": "Trajekt Pricing: Product Feed Management Plans",
 "eyebrow": "Product feed management",
-"photo": "1758873269013-d914addd5d3b"
+"photo": "1503945438517-f65904a52ce6"
 },
 "privacy": {
 "slug": "privacy",
@@ -969,43 +1143,43 @@
 "slug": "product-feed-automation",
 "title": "Automated Product Feed Management: Set It Once, Every Channel",
 "eyebrow": "Product feed management",
-"photo": "1555066931-4365d14bab8c"
+"photo": "1758640920659-0bb864175983"
 },
 "product-feed-errors": {
 "slug": "product-feed-errors",
 "title": "Product Feed Errors: Diagnosis and Fixes for Google Shopping",
 "eyebrow": "Product feed management",
-"photo": "1506747111041-18b1844bf60f"
+"photo": "1580863651130-346cbc74189f"
 },
 "product-feed-fields": {
 "slug": "product-feed-fields",
 "title": "Google Shopping Feed Fields: Complete Attribute Reference",
 "eyebrow": "Product feed management",
-"photo": "1749836851384-24dbcfa77f08"
+"photo": "1504384308090-c894fdcc538d"
 },
 "product-feed-management-software": {
 "slug": "product-feed-management-software",
 "title": "Product Feed Management Software UK: From \u00a30/month",
 "eyebrow": "Product feed management",
-"photo": "1772214832215-5597cc76876e"
+"photo": "1675100328680-c953220a0143"
 },
 "product-feed-management": {
 "slug": "product-feed-management",
 "title": "Product Feed Management Service and Software",
 "eyebrow": "Product feed management",
-"photo": "1620662892011-f5c2d523fae2"
+"photo": "1521737604893-d14cc237f11d"
 },
 "product-feed-optimisation": {
 "slug": "product-feed-optimisation",
 "title": "Product Feed Optimisation: The Complete UK Guide",
 "eyebrow": "Product feed management",
-"photo": "1760344594784-60ff14035eb0"
+"photo": "1636190742981-8a2e4885da65"
 },
 "product-title-optimisation": {
 "slug": "product-title-optimisation",
 "title": "Product Title Optimisation: Google Shopping Title Guide UK",
 "eyebrow": "Product feed management",
-"photo": "1604869515882-4d10fa4b0492"
+"photo": "1758873268695-1b55590e507a"
 },
 "reynolds-power-vehicle-feed": {
 "slug": "reynolds-power-vehicle-feed",
@@ -1017,25 +1191,25 @@
 "slug": "shopify-google-shopping",
 "title": "Shopify Google Shopping: Connect Your Store the Right Way",
 "eyebrow": "Product feed management",
-"photo": "1688494963827-9f9dc1c51bd0"
+"photo": "1758351507026-71ad3645cb43"
 },
 "shopify-product-feed": {
 "slug": "shopify-product-feed",
 "title": "Shopify Product Feed: Feed Management for Shopify Stores UK",
 "eyebrow": "Product feed management",
-"photo": "1606814540563-5c02d62fd409"
+"photo": "1612817159576-986a0b7a4165"
 },
 "snapchat-product-feed": {
 "slug": "snapchat-product-feed",
 "title": "Snapchat Product Feed: Dynamic Ads Catalogue UK",
 "eyebrow": "Product feed management",
-"photo": "1516259762381-22954d7d3ad2"
+"photo": "1789098175597-e633516c3df8"
 },
 "supplemental-feed": {
 "slug": "supplemental-feed",
 "title": "Supplemental Feed Google Shopping: Complete Guide",
 "eyebrow": "Product feed management",
-"photo": "1654198340681-a2e0fc449f1b"
+"photo": "1603201667230-bd139210db18"
 },
 "tekion-vehicle-feed": {
 "slug": "tekion-vehicle-feed",
@@ -1047,13 +1221,13 @@
 "slug": "terms",
 "title": "Terms of Service | Trajekt Product Feed Management",
 "eyebrow": "Product feed management",
-"photo": "1506399558188-acca6f8cbf41"
+"photo": "1654198340681-a2e0fc449f1b"
 },
 "tiktok-shopping-feed": {
 "slug": "tiktok-shopping-feed",
 "title": "TikTok Shop Product Feed: UK Seller CSV Feed Setup",
 "eyebrow": "Product feed management",
-"photo": "1558494949-ef010cbdcc31"
+"photo": "1764795850238-7a024db5e3ee"
 },
 "titan-dms-vehicle-feed": {
 "slug": "titan-dms-vehicle-feed",
@@ -1083,31 +1257,31 @@
 "slug": "vs-channable",
 "title": "Channable Alternative: Trajekt vs Channable Compared",
 "eyebrow": "Compare",
-"photo": "1503945438517-f65904a52ce6"
+"photo": "1588620353536-ded12e518f45"
 },
 "vs-channeladvisor": {
 "slug": "vs-channeladvisor",
 "title": "ChannelAdvisor Alternative: Trajekt vs Rithum",
 "eyebrow": "Compare",
-"photo": "1621111848501-8d3634f82336"
+"photo": "1766066014237-00645c74e9c6"
 },
 "vs-datafeedwatch": {
 "slug": "vs-datafeedwatch",
 "title": "DataFeedWatch Alternative: Trajekt vs DataFeedWatch",
 "eyebrow": "Compare",
-"photo": "1766066014237-00645c74e9c6"
+"photo": "1763568258143-904ea924ac53"
 },
 "vs-feedonomics": {
 "slug": "vs-feedonomics",
 "title": "Feedonomics Alternative: Trajekt vs Feedonomics",
 "eyebrow": "Compare",
-"photo": "1522071820081-009f0129c71c"
+"photo": "1603201667141-5a2d4c673378"
 },
 "vs-feedoptimise": {
 "slug": "vs-feedoptimise",
 "title": "Feedoptimise Alternative: Trajekt vs Feedoptimise",
 "eyebrow": "Compare",
-"photo": "1521737604893-d14cc237f11d"
+"photo": "1522071820081-009f0129c71c"
 },
 "vs-feedseo": {
 "slug": "vs-feedseo",
@@ -1131,12 +1305,12 @@
 "slug": "woocommerce-google-shopping",
 "title": "WooCommerce Google Shopping: Connect Your Store the Right Way",
 "eyebrow": "Product feed management",
-"photo": "1618386230353-3631c1365be2"
+"photo": "1774273177345-ff6a25515a3c"
 },
 "woocommerce-product-feed": {
 "slug": "woocommerce-product-feed",
 "title": "WooCommerce Product Feed: Feed Management for WooCommerce UK",
 "eyebrow": "Product feed management",
-"photo": "1772862991841-f0e3e1502d7b"
+"photo": "1644079446600-219068676743"
 }
 }

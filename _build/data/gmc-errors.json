@@ -1,0 +1,1241 @@
+{
+  "updated": "2026-12-14",
+  "errors": [
+    {
+      "slug": "missing-gtin",
+      "error": "Missing or incorrect GTIN",
+      "aka": [
+        "Limited performance due to missing identifiers: GTIN [gtin], MPN [mpn], brand [brand]",
+        "Missing value [gtin]",
+        "Limited performance due to missing value [gtin]",
+        "Missing IDs (GTIN or MPN and brand)"
+      ],
+      "attribute": "gtin",
+      "severity": "limited performance",
+      "summary": "Google could not find a usable unique product identifier for the item: there is no GTIN, no MPN and brand pair, or the value is not recognised. Products that have a manufacturer GTIN but are submitted without one may get limited visibility, and Google says they can be disapproved.",
+      "causes": [
+        "The barcode field in the shop platform (for example the Shopify variant Barcode field or a WooCommerce GTIN field) is empty, so the feed sends a blank gtin.",
+        "The barcode is stored in a custom field or metafield that the feed is not mapped to.",
+        "Branded stock was imported from a supplier file without the manufacturer's EAN.",
+        "Barcodes were entered at parent product level only, so individual variants (each colour and size) have no GTIN of their own.",
+        "Own-label products have no GTIN and are also sent without a brand and MPN.",
+        "Vintage or one-of-a-kind items are sent without identifier_exists set to no."
+      ],
+      "fix_steps": [
+        "In Merchant Center go to Products, open the Needs attention tab and use the filter icon to list products with this issue. Download the list as a CSV if there are more than a handful.",
+        "For each branded product, find the manufacturer's GTIN (the barcode on the packaging, a 13-digit EAN for most UK retail goods) and add it to gtin for that exact variant.",
+        "If a product genuinely has no manufacturer GTIN, leave gtin blank and send both brand and the manufacturer's mpn instead.",
+        "For one-of-a-kind or vintage items with no identifiers, set identifier_exists to no. Do not set it on products that do have a GTIN.",
+        "Do not invent a GTIN or borrow one from a similar product. Google's guidance is that if you are unsure of a GTIN, you should not submit one.",
+        "Re-upload the data source or wait for the next scheduled fetch, then check Needs attention again. The change can take some time to show."
+      ],
+      "feed_example": {
+        "bad": "<g:id>WAL-1042-BRN</g:id>\n<g:brand>Example Brand</g:brand>\n<g:gtin></g:gtin>",
+        "good": "<g:id>WAL-1042-BRN</g:id>\n<g:brand>Example Brand</g:brand>\n<g:gtin>5012345678900</g:gtin>"
+      },
+      "prevent": [
+        "Run a pre-upload check that flags branded products with an empty gtin before every feed run.",
+        "Make the barcode a required field at variant level in your product import or listing process.",
+        "Keep a maintained list of own-label, handmade and vintage products so identifier_exists is only set where it is true."
+      ],
+      "uk_notes": "Most UK retail barcodes are 13-digit EANs (GTIN-13). Imported goods keep the manufacturer's original GTIN, so do not re-barcode branded stock with your own numbers.",
+      "related": [
+        "invalid-gtin",
+        "incorrect-gtin",
+        "unsupported-gtin",
+        "missing-brand"
+      ],
+      "trajekt_help": "We map each platform's barcode field to gtin at variant level and flag branded products that reach the feed without an identifier, so the gap is fixed at source rather than hidden with identifier_exists.",
+      "sources": [
+        "https://support.google.com/merchants/answer/6098295",
+        "https://support.google.com/merchants/answer/6324461",
+        "https://support.google.com/merchants/answer/7052112",
+        "https://support.google.com/merchants/answer/13693497"
+      ]
+    },
+    {
+      "slug": "invalid-gtin",
+      "error": "Invalid value [gtin]",
+      "aka": [
+        "Invalid value (GTIN)",
+        "GTIN not correct length",
+        "GTIN (Barcode) errors"
+      ],
+      "attribute": "gtin",
+      "severity": "disapproved",
+      "summary": "The value in gtin is not a valid GTIN. Google accepts numbers only, 8, 12, 13 or 14 digits long, with a correct GS1 check digit.",
+      "causes": [
+        "Leading zeros were stripped when the file passed through a spreadsheet, so a valid code lost a digit.",
+        "A spreadsheet converted the barcode to scientific notation, for example 5.01235E+12.",
+        "An SKU, MPN or internal stock code was typed into the barcode field.",
+        "A typo or transposed digit means the check digit no longer validates.",
+        "ISBN-10 or 8-digit UPC-E codes were sent without converting them to ISBN-13 or 12-digit UPC."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab, filter for this issue and download the affected products as a CSV.",
+        "Check each value is numeric and 8, 12, 13 or 14 digits long. Spaces and dashes are accepted but ignored.",
+        "Validate the check digit with the GS1 check digit calculator. If it fails, take the correct barcode from the packaging or the supplier.",
+        "Restore any lost leading zeros and store the gtin column as text, not as a number, in every spreadsheet or CSV it passes through.",
+        "Convert ISBN-10 to ISBN-13 and 8-digit UPC-E to 12-digit UPC. If a book has both, submit only the 13-digit ISBN.",
+        "If you cannot confirm a correct GTIN, remove the value and send brand and mpn instead, then re-upload and recheck Needs attention after 24 to 72 hours."
+      ],
+      "feed_example": {
+        "bad": "<g:gtin>5.01235E+12</g:gtin>",
+        "good": "<g:gtin>5012345678900</g:gtin>"
+      },
+      "prevent": [
+        "Validate length and check digit in the feed before upload, and hold back failing items rather than sending them.",
+        "Treat GTIN as a text field end to end so exports never drop leading zeros or reformat the number.",
+        "Correct barcodes in the shop platform, not only in the feed, so the next sync does not bring the bad value back."
+      ],
+      "uk_notes": "Supplier price lists shared as Excel files are a frequent source of scientific-notation barcodes. Format the barcode column as text before importing.",
+      "related": [
+        "missing-gtin",
+        "unsupported-gtin",
+        "incorrect-gtin"
+      ],
+      "trajekt_help": "We check GTIN length and check digit on every run and report failures by product, so bad barcodes are corrected in the source data instead of being resent.",
+      "sources": [
+        "https://support.google.com/merchants/answer/12468409",
+        "https://support.google.com/merchants/answer/6324461",
+        "https://support.google.com/merchants/answer/7052112",
+        "https://support.google.com/merchants/answer/13693497"
+      ]
+    },
+    {
+      "slug": "unsupported-gtin",
+      "error": "Unsupported GTIN",
+      "aka": [],
+      "attribute": "gtin",
+      "severity": "disapproved",
+      "summary": "The GTIN is in a GS1 range that does not identify a product globally, such as coupon numbers or codes reserved for use inside a single business. Google wants a valid manufacturer GTIN, or a blank field if the product has none.",
+      "causes": [
+        "Codes generated by an EPOS, warehouse or label system for internal use were exported as GTINs. Google's specification says not to submit restricted ranges starting 02, 04 or 2.",
+        "Barcodes printed in-store for weighed or variable-measure goods were used in the feed.",
+        "A coupon or voucher number was entered in the barcode field. Google's fix page lists coupon prefixes 981, 982, 983, 984, 99 and 05."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab, filter for Unsupported GTIN and download the affected list.",
+        "Check the leading digits of each value against the restricted (02, 04, 2) and coupon ranges Google lists.",
+        "Replace each one with the manufacturer's GTIN from the product packaging.",
+        "If the product has no manufacturer GTIN, clear the gtin value and send brand plus mpn instead.",
+        "If you make the product and want a barcode, license numbers through GS1 UK rather than reusing internal codes.",
+        "Re-upload and confirm the issue has cleared from Needs attention. Changes can take 24 to 72 hours to show."
+      ],
+      "feed_example": {
+        "bad": "<g:gtin>2001234567893</g:gtin>",
+        "good": "<g:gtin></g:gtin>\n<g:brand>Example Brand</g:brand>\n<g:mpn>EB-200-BLK</g:mpn>"
+      },
+      "prevent": [
+        "Add a feed rule that blanks or flags any gtin starting with a restricted or coupon prefix.",
+        "Keep internal stock codes in a separate field from manufacturer barcodes in your shop platform.",
+        "Remove placeholder barcodes from the platform so they cannot reach any channel."
+      ],
+      "uk_notes": "Codes starting with 2 are often printed by tills and scales for loose or weighed items. They only mean something inside your own business and are never valid in a Google feed.",
+      "related": [
+        "invalid-gtin",
+        "missing-gtin",
+        "incorrect-gtin"
+      ],
+      "trajekt_help": "We screen GTIN prefixes on every run and strip restricted or coupon-range values before upload, then send brand and MPN where the product has no real barcode.",
+      "sources": [
+        "https://support.google.com/merchants/answer/12469037",
+        "https://support.google.com/merchants/answer/6324461"
+      ]
+    },
+    {
+      "slug": "incorrect-gtin",
+      "error": "Incorrect GTIN",
+      "aka": [
+        "Incorrect identifier (GTIN)",
+        "Incorrect product identifier (GTIN)"
+      ],
+      "attribute": "gtin",
+      "severity": "disapproved",
+      "summary": "The GTIN is correctly formatted but belongs to a different product. Google says this usually happens when another product's GTIN is reused by mistake.",
+      "causes": [
+        "A listing was created by duplicating a similar product and the barcode field was not cleared.",
+        "Every variant was given the parent product's GTIN, although each colour and size has its own.",
+        "Rows in a supplier data file were misaligned, shifting barcodes onto the wrong products.",
+        "A different edition, pack size or model of the product carries a different GTIN from the one submitted."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab and filter for Incorrect GTIN.",
+        "Check each GTIN against the barcode on the manufacturer's packaging for that exact variant. Do not make up or create new GTINs.",
+        "Make sure the title, image and description also describe the same product as the GTIN.",
+        "Correct the value in the product (Edit product) or in bulk via your data source, then re-upload.",
+        "If the product was disapproved, request a review once fixed. Google says crawls usually finish within 24 to 48 hours."
+      ],
+      "feed_example": {
+        "bad": "id: TEE-RED-M   gtin: 5012345678900\nid: TEE-BLU-M   gtin: 5012345678900",
+        "good": "id: TEE-RED-M   gtin: 5012345678900\nid: TEE-BLU-M   gtin: 5034567890120"
+      },
+      "prevent": [
+        "Run a duplicate check that flags the same GTIN on different item IDs before upload.",
+        "Clear the barcode field whenever a product is created by duplicating another.",
+        "Take GTINs from manufacturer or distributor data at variant level, not from typed entry."
+      ],
+      "uk_notes": "",
+      "related": [
+        "gtin-not-related-to-brand",
+        "invalid-gtin",
+        "duplicate-variant",
+        "missing-gtin"
+      ],
+      "trajekt_help": "We flag GTINs that appear on more than one item ID in the same feed, which catches most copy-and-paste barcode errors before Google does.",
+      "sources": [
+        "https://support.google.com/merchants/answer/12468182",
+        "https://support.google.com/merchants/answer/6324461",
+        "https://support.google.com/merchants/answer/13693497"
+      ]
+    },
+    {
+      "slug": "gtin-not-related-to-brand",
+      "error": "GTIN not related to brand",
+      "aka": [
+        "Conflicting values (GTIN, brand)"
+      ],
+      "attribute": "brand",
+      "severity": "disapproved",
+      "summary": "The brand you submitted does not match the brand associated with the GTIN. Either the brand value or the GTIN is wrong for the product.",
+      "causes": [
+        "The brand field holds your shop name, a supplier or a distributor instead of the manufacturer's brand.",
+        "The Shopify Vendor field, often mapped to brand, contains a supplier name.",
+        "The GTIN belongs to a different product, usually through a copying error.",
+        "A compatible or replica product is sent with the original manufacturer's brand. Google says to use the brand of the company that actually made it."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab and filter for GTIN not related to brand.",
+        "Confirm brand is the real manufacturer's brand for that product.",
+        "Confirm gtin is the number printed on that manufacturer's packaging.",
+        "Correct whichever value is wrong, one product at a time with Edit product, or in bulk by downloading the CSV and fixing your data source.",
+        "Re-upload and check Needs attention after 24 to 72 hours."
+      ],
+      "feed_example": {
+        "bad": "<g:brand>Example Distribution Ltd</g:brand>\n<g:gtin>5012345678900</g:gtin>",
+        "good": "<g:brand>Example Brand</g:brand>\n<g:gtin>5012345678900</g:gtin>"
+      },
+      "prevent": [
+        "Map brand from a dedicated manufacturer field rather than from vendor or supplier fields.",
+        "Use a brand lookup table so variant spellings and abbreviations resolve to one correct brand name.",
+        "Spot-check new suppliers' brand and barcode data before the first import."
+      ],
+      "uk_notes": "If you buy through a UK distributor or wholesaler, their company name often ends up in the brand field. Brand must be the manufacturer's brand, not who you bought from.",
+      "related": [
+        "incorrect-gtin",
+        "missing-brand",
+        "missing-gtin"
+      ],
+      "trajekt_help": "We normalise brand values with a lookup table and keep supplier names out of the brand field, so GTIN and brand agree.",
+      "sources": [
+        "https://support.google.com/merchants/answer/12471879",
+        "https://support.google.com/merchants/answer/6324351",
+        "https://support.google.com/merchants/answer/13693497"
+      ]
+    },
+    {
+      "slug": "missing-brand",
+      "error": "Missing brand",
+      "aka": [
+        "Limited performance due to missing value: brand [brand]"
+      ],
+      "attribute": "brand",
+      "severity": "limited performance",
+      "summary": "The product needs a brand value and none was submitted. Google's specification requires brand for new products with a clearly associated brand or manufacturer, except films, books and music recordings.",
+      "causes": [
+        "The brand or Vendor field is empty in the shop platform, or the feed is not mapped to it.",
+        "The brand only appears in the title or in a tag, not in its own field.",
+        "Products you make yourself are sent without your shop name as the brand.",
+        "Placeholder text was removed from the brand field during a clean-up, leaving it blank."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab and filter for Missing brand.",
+        "For branded goods, add the manufacturer's brand (1 to 70 characters).",
+        "For products you manufacture yourself, use your shop name as the brand.",
+        "Do not submit placeholder values such as N/A, Generic or No brand.",
+        "Where the product also needs an identifier, send a GTIN, or an MPN with the brand.",
+        "Re-upload the corrected data and confirm the issue has gone from Needs attention."
+      ],
+      "feed_example": {
+        "bad": "<g:title>Example Brand Leather Wallet, Brown</g:title>\n<g:brand></g:brand>",
+        "good": "<g:title>Example Brand Leather Wallet, Brown</g:title>\n<g:brand>Example Brand</g:brand>"
+      },
+      "prevent": [
+        "Use a feed rule that fills brand from the manufacturer field, with your shop name only for products you make.",
+        "Flag new products with an empty brand before they are published."
+      ],
+      "uk_notes": "",
+      "related": [
+        "missing-gtin",
+        "gtin-not-related-to-brand",
+        "missing-apparel-attributes"
+      ],
+      "trajekt_help": "We populate brand from the right source field per platform and report any new products still missing one after each run.",
+      "sources": [
+        "https://support.google.com/merchants/answer/7001146",
+        "https://support.google.com/merchants/answer/6324351",
+        "https://support.google.com/merchants/answer/7052112",
+        "https://support.google.com/merchants/answer/13693497"
+      ]
+    },
+    {
+      "slug": "mismatched-price",
+      "error": "Mismatched product price",
+      "aka": [
+        "Mismatched value (page crawl) [price]",
+        "Inaccurate price status due to inconsistency between feed and landing page"
+      ],
+      "attribute": "price",
+      "severity": "disapproved",
+      "summary": "Googlebot crawled the landing page and found a price, or a structured data price, that differs from the price in your product data. The product is disapproved until they match, and Google warns that price mismatches can lead to account suspension.",
+      "causes": [
+        "A sale started or ended on the site but the feed was not refreshed until later.",
+        "sale_price_effective_date is wrong or uses the wrong time zone. With no time zone, Google defaults to UTC.",
+        "Structured data (schema.org price or priceCurrency) shows a different figure from the visible price, for example a default variant price.",
+        "The item link opens the page with a different variant selected, so the page price is not the price of the item submitted.",
+        "The price is inserted by JavaScript after the page loads. Google says Googlebot reads the HTML returned by your server.",
+        "The feed sends an ex-VAT price while the site shows VAT-inclusive prices."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab and filter for Mismatched product price. Check the Status column on All products too, as Google notes some notifications are already out of date.",
+        "For each affected item compare three things: the feed price, the visible page price and the structured data price. Test the URL with the Rich Results Test.",
+        "Fix the source of the difference: the feed price, the sale dates and time zone, or the markup. Google says the disapproval persists while structured data disagrees, even if the visible price is right.",
+        "Make each variant's link open the page with that variant selected so the displayed price matches.",
+        "Re-upload the data, or let the scheduled fetch run.",
+        "Request a website check from the issue to speed up re-approval. Google can take up to 12 hours and you cannot send another request in that time. If you think the flag is wrong, choose I disagree with the issue, then Request review."
+      ],
+      "feed_example": {
+        "bad": "<g:price>24.99 GBP</g:price>\n(landing page shows £29.99)",
+        "good": "<g:price>29.99 GBP</g:price>"
+      },
+      "prevent": [
+        "Schedule feed updates to run straight after price changes on the site, or use the Merchant API for frequent changes.",
+        "Load planned sales with sale_price and sale_price_effective_date, including the correct time zone, rather than editing prices by hand on the day.",
+        "Keep schema.org Offer markup generated from the same price data as the visible page.",
+        "Leave automatic item updates for price switched on as a backstop."
+      ],
+      "uk_notes": "UK prices must include VAT in the feed, on the landing page and at checkout. Watch the clocks: midnight UK time is +0100 during British Summer Time and +0000 in winter, so set sale dates with the right offset.",
+      "related": [
+        "automatic-updates-mismatched-price",
+        "mismatched-availability",
+        "invalid-price",
+        "product-page-unavailable"
+      ],
+      "trajekt_help": "We run feeds on a schedule that matches how often prices change and compare feed prices against the landing page, so mismatches are caught before Googlebot finds them.",
+      "sources": [
+        "https://support.google.com/merchants/answer/12159029",
+        "https://support.google.com/merchants/answer/6098334",
+        "https://support.google.com/merchants/answer/6324371",
+        "https://support.google.com/merchants/answer/6324460",
+        "https://support.google.com/merchants/answer/12153802"
+      ]
+    },
+    {
+      "slug": "mismatched-availability",
+      "error": "Mismatched product availability",
+      "aka": [
+        "Mismatched value (page crawl) [availability]"
+      ],
+      "attribute": "availability",
+      "severity": "disapproved",
+      "summary": "The availability in your product data (in_stock, out_of_stock, preorder or backorder) differs from what the landing page shows. Affected products stop showing, and Google warns that too many products with incorrect availability can lead to account suspension.",
+      "causes": [
+        "Stock sold out on the site between feed updates.",
+        "The feed refreshes once a day while stock levels change throughout the day.",
+        "Platform settings let customers buy when stock is zero, so the page is purchasable while the feed says out_of_stock, or the reverse.",
+        "The page shows the default variant's stock status rather than the variant the item links to.",
+        "Pre-order or backorder items are shown one way on the site and another in the feed.",
+        "out_of_stock was used in the feed to pause products that are still for sale on the site."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab and filter for Mismatched product availability.",
+        "Compare the feed value with the landing page and its structured data for each affected item.",
+        "Correct the feed so it matches the page. For items not yet released use preorder with an availability_date.",
+        "Do not use out_of_stock to pause products. Google recommends the pause attribute for up to 14 days, or excluded_destination for longer.",
+        "Re-upload the data, then request a website check to speed up re-approval. Google can take up to 12 hours to review.",
+        "If availability changes often, turn on automatic availability updates under Products, Automations."
+      ],
+      "feed_example": {
+        "bad": "<g:availability>in_stock</g:availability>\n(landing page shows Sold out)",
+        "good": "<g:availability>out_of_stock</g:availability>"
+      },
+      "prevent": [
+        "Schedule product data updates to coincide with website stock updates.",
+        "Keep schema.org availability in the page markup driven by live stock.",
+        "Use automatic item updates as a safety net, not as the main update method."
+      ],
+      "uk_notes": "",
+      "related": [
+        "mismatched-price",
+        "automatic-updates-mismatched-price",
+        "product-page-unavailable"
+      ],
+      "trajekt_help": "We refresh stock on a schedule set by how fast it sells and keep pause and exclusion separate from out_of_stock, so feed and site report the same thing.",
+      "sources": [
+        "https://support.google.com/merchants/answer/12470049",
+        "https://support.google.com/merchants/answer/12157888",
+        "https://support.google.com/merchants/answer/7052112",
+        "https://support.google.com/merchants/answer/12153802"
+      ]
+    },
+    {
+      "slug": "automatic-updates-mismatched-price",
+      "error": "Automatic updates: Mismatched price",
+      "aka": [],
+      "attribute": "price",
+      "severity": "warning",
+      "summary": "Your feed price differed from the landing page, and because automatic item updates are on, Google changed the price it shows to match the page. The product keeps serving, but Google treats price mismatches as critical errors that can lead to account suspension.",
+      "causes": [
+        "The feed updates after the website changes, so prices are briefly out of step.",
+        "sale_price, sale_price_effective_date or its time zone is wrong.",
+        "Prices in a local product inventory feed are wrong.",
+        "Products sold in a minimum quantity are not priced for the full minimum quantity.",
+        "Landing page prices are not in the target country's currency or the feed currency."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab and filter for Automatic updates: Mismatched price to see which items Google corrected.",
+        "Fix the price at source so the feed matches the site. Google says automations are not a replacement for regular product data updates.",
+        "Check sale_price, sale_price_effective_date and the time zone.",
+        "If you also sell in store, check the local product inventory feed prices.",
+        "For minimum-quantity products, submit the total price for that quantity.",
+        "Review the settings under Products, Automations. Google advises not to use price automation where a page shows several strikethrough prices.",
+        "Re-upload and confirm the issue clears from Needs attention."
+      ],
+      "feed_example": null,
+      "prevent": [
+        "Schedule uploads or Merchant API updates to run right after site price changes.",
+        "Keep automatic item updates switched on, but treat each correction as a bug to fix at source.",
+        "Watch the volume of these warnings. Google may stop automatic updates if the number of mismatches becomes too large."
+      ],
+      "uk_notes": "Google's guidance on language issues asks merchants to disable automatic currency or language switching based on IP address. If your site converts GBP for overseas visitors, Google's crawler may see a different currency from your feed.",
+      "related": [
+        "mismatched-price",
+        "mismatched-availability",
+        "inconsistent-language"
+      ],
+      "trajekt_help": "We treat every automatic update as a signal that the feed is lagging the site and tighten the run schedule or price mapping for those products.",
+      "sources": [
+        "https://support.google.com/merchants/answer/14916353",
+        "https://support.google.com/merchants/answer/12157888",
+        "https://support.google.com/merchants/answer/10248086"
+      ]
+    },
+    {
+      "slug": "invalid-price",
+      "error": "Invalid product price",
+      "aka": [],
+      "attribute": "price",
+      "severity": "disapproved",
+      "summary": "The product's price is 0 or below. Google needs a price greater than zero, written as a number plus an ISO 4217 currency code, such as 15.00 GBP.",
+      "causes": [
+        "Products with price on request or quote-only pricing are exported with a price of 0.",
+        "Free samples or gift-with-purchase items are included in the feed at 0.",
+        "The feed reads price from an empty or wrong field and falls back to 0.",
+        "A currency conversion or feed rule returned 0 for some items."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab, filter for Invalid product price and download the list.",
+        "Set a price greater than 0 for each item, matching the landing page.",
+        "Use the format value plus currency code, with a full stop as the decimal point and no more than two decimal places, for example 15.00 GBP.",
+        "Remove items from the feed that cannot be bought at a fixed price.",
+        "Google's exceptions are mobile phones and tablets sold on contract or instalment plans (which need the correct Google product category) and physical goods sold with a subscription.",
+        "Re-upload and check Needs attention after 24 to 72 hours."
+      ],
+      "feed_example": {
+        "bad": "<g:price>0.00 GBP</g:price>",
+        "good": "<g:price>15.00 GBP</g:price>"
+      },
+      "prevent": [
+        "Add a feed rule that excludes any item with a price of 0 or below.",
+        "Validate the price format and currency code on every run."
+      ],
+      "uk_notes": "For UK targeting use GBP and include VAT. Do not add delivery costs to the price: send them through delivery settings or the shipping attribute.",
+      "related": [
+        "mismatched-price",
+        "missing-shipping",
+        "automatic-updates-mismatched-price"
+      ],
+      "trajekt_help": "We exclude zero-priced items by rule and validate price format before upload, so a missing price never reaches Google as 0.",
+      "sources": [
+        "https://support.google.com/merchants/answer/12158688",
+        "https://support.google.com/merchants/answer/6324371",
+        "https://support.google.com/merchants/answer/7052112",
+        "https://support.google.com/merchants/answer/6324436"
+      ]
+    },
+    {
+      "slug": "missing-image",
+      "error": "Missing product image",
+      "aka": [
+        "Missing image: image link [image_link]"
+      ],
+      "attribute": "image_link",
+      "severity": "disapproved",
+      "summary": "The product has no valid image URL in image_link. Google says products without valid image URLs will not be approved.",
+      "causes": [
+        "image_link is blank in the primary data source.",
+        "The image URL returns a 404 or Google cannot access it.",
+        "A platform app has not synced recent image changes to Google.",
+        "Variants without their own image are sent with no fallback to the main product image.",
+        "Image URLs point to a staging or password-protected domain."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab and filter for Missing product image.",
+        "Add a working image URL to image_link for each affected product.",
+        "Point the URL directly at an image file in an accepted format: JPEG, WebP, PNG, non-animated GIF, BMP or TIFF.",
+        "For variants with no image of their own, fall back to the main product image.",
+        "Re-upload the data and check Needs attention after 24 to 72 hours."
+      ],
+      "feed_example": {
+        "bad": "<g:image_link></g:image_link>",
+        "good": "<g:image_link>https://www.example.co.uk/images/wallet-brown-1042.jpg</g:image_link>"
+      },
+      "prevent": [
+        "Add a rule that uses the parent image when a variant image is empty.",
+        "Exclude products with no image at all until one is added.",
+        "Check image URLs for errors as part of each feed run."
+      ],
+      "uk_notes": "",
+      "related": [
+        "broken-image-link",
+        "unable-to-show-image",
+        "generic-placeholder-image",
+        "image-too-small"
+      ],
+      "trajekt_help": "We fall back to the parent image for variants and hold back products with no image, so they never reach Google blank.",
+      "sources": [
+        "https://support.google.com/merchants/answer/6098278",
+        "https://support.google.com/merchants/answer/7052112"
+      ]
+    },
+    {
+      "slug": "broken-image-link",
+      "error": "Broken image link",
+      "aka": [
+        "Unsupported image type",
+        "Invalid image [image link]"
+      ],
+      "attribute": "image_link",
+      "severity": "disapproved",
+      "summary": "The image URL does not lead to a valid image in an accepted format. New products stay disapproved until Google can process the image; existing products revert to the previous image.",
+      "causes": [
+        "The file is not a supported format, or its extension does not match the real format.",
+        "The URL points to a script, or goes through an ASP, PHP or ColdFusion script, rather than to an image file.",
+        "The URL redirects to another address.",
+        "The URL contains spaces.",
+        "The image file does not meet Google's size requirements."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab and filter for the issue.",
+        "Give each affected product an image URL that links directly to the file, with no redirects or scripts.",
+        "Use an accepted format: JPEG, WebP, PNG, GIF, BMP or TIFF.",
+        "Replace spaces in URLs with %20.",
+        "When you replace an image, change the filename and URL together. Google says keeping the same URL can delay detection of the new image by up to six weeks.",
+        "Re-upload and check Needs attention after 24 to 72 hours."
+      ],
+      "feed_example": {
+        "bad": "<g:image_link>https://www.example.co.uk/img/brown wallet.jpg</g:image_link>",
+        "good": "<g:image_link>https://www.example.co.uk/img/brown-wallet-1042.jpg</g:image_link>"
+      },
+      "prevent": [
+        "Check that image URLs return an image content type with no redirect before each upload.",
+        "Use stable, CDN-served image URLs rather than script-generated links.",
+        "URL-encode image links in the feed."
+      ],
+      "uk_notes": "",
+      "related": [
+        "missing-image",
+        "unable-to-show-image",
+        "image-too-small"
+      ],
+      "trajekt_help": "We encode image URLs and use the direct file URL from the platform's CDN, which avoids the redirect and script cases Google rejects.",
+      "sources": [
+        "https://support.google.com/merchants/answer/12159031",
+        "https://support.google.com/merchants/answer/7052112"
+      ]
+    },
+    {
+      "slug": "unable-to-show-image",
+      "error": "Unable to show image",
+      "aka": [],
+      "attribute": "image_link",
+      "severity": "disapproved",
+      "summary": "Google has not yet been able to retrieve the image. New products stay disapproved while the image is pending; for a changed image, approved products keep showing the previous one for up to 30 days.",
+      "causes": [
+        "Slow crawl: Google says retrieving an image can take up to 30 days, and newly submitted products have a natural delay.",
+        "A new image was uploaded at the same URL, which can take up to six weeks to be picked up.",
+        "Dynamically generated images are served without content-type and content-length headers.",
+        "robots.txt stops Googlebot or Googlebot-Image from crawling the image files.",
+        "The image server returns 500 errors under load."
+      ],
+      "fix_steps": [
+        "Confirm the image URLs in your data are live and crawlable.",
+        "Make sure your servers are not returning 500 errors, and consider adjusting the crawl rate in Google Search Console.",
+        "Use a new image URL whenever you change an image.",
+        "For dynamically generated images, send content-type and content-length headers and do not set cache-control.",
+        "Allow Googlebot and Googlebot-Image in robots.txt, for example with an empty Disallow rule for each.",
+        "Roll out large image changes in batches. Google gives the example of 10% a day.",
+        "Check Needs attention again. The issue can take up to 30 days to clear."
+      ],
+      "feed_example": {
+        "bad": "User-agent: Googlebot-Image\nDisallow: /images/",
+        "good": "User-agent: Googlebot-Image\nDisallow:"
+      },
+      "prevent": [
+        "Version image filenames so every change gets a new URL.",
+        "Review robots.txt and CDN bot rules whenever they change.",
+        "Stagger bulk image replacements rather than switching a whole catalogue at once."
+      ],
+      "uk_notes": "",
+      "related": [
+        "broken-image-link",
+        "missing-image",
+        "unable-to-check-product-pages"
+      ],
+      "trajekt_help": "We send versioned image URLs when images change and stagger large image swaps, which keeps Google's image crawl from falling behind.",
+      "sources": [
+        "https://support.google.com/merchants/answer/12159032"
+      ]
+    },
+    {
+      "slug": "image-too-small",
+      "error": "Image too small",
+      "aka": [
+        "Image too small [image link]",
+        "Image too small for upcoming enforcement",
+        "Image resolution optimisations applied"
+      ],
+      "attribute": "image_link",
+      "severity": "disapproved",
+      "summary": "The image is below Google's minimum size. Current minimums are 100 x 100 pixels, or 250 x 250 for clothing; Google is raising the minimum to 500 x 500 pixels for all products from 31 January 2027.",
+      "causes": [
+        "The feed uses a thumbnail URL, such as a WordPress -150x150 image size or a Shopify image URL with a small size parameter.",
+        "Old supplier images are low resolution.",
+        "Images were cropped tightly for the site and saved at a small size.",
+        "Images meet the current minimum but are under 500 x 500, which now triggers warnings ahead of the 2027 enforcement."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab and filter for Image too small.",
+        "To see images affected by the 2027 change, select View history and look for the Image too small for upcoming enforcement warning.",
+        "Replace each image with a larger original. Aim for at least 500 x 500 pixels now, and no more than 64 megapixels or 16 MB.",
+        "Do not upscale small images or use thumbnails. Google recommends the product fills about 75% to 90% of the frame.",
+        "Update image_link in your data source, re-upload, and check Needs attention after 24 to 72 hours."
+      ],
+      "feed_example": {
+        "bad": "<g:image_link>https://www.example.co.uk/wp-content/uploads/wallet-150x150.jpg</g:image_link>",
+        "good": "<g:image_link>https://www.example.co.uk/wp-content/uploads/wallet.jpg</g:image_link>"
+      },
+      "prevent": [
+        "Map image_link to the full-size original, not a theme thumbnail size.",
+        "Check pixel dimensions when new products are added and reject anything under 500 x 500.",
+        "Ask suppliers for high-resolution masters before listing."
+      ],
+      "uk_notes": "",
+      "related": [
+        "generic-placeholder-image",
+        "text-on-image",
+        "broken-image-link",
+        "missing-image"
+      ],
+      "trajekt_help": "We map image_link to the original upload rather than a resized copy and report images under 500 x 500 so they can be replaced before the 2027 deadline.",
+      "sources": [
+        "https://support.google.com/merchants/answer/12159030",
+        "https://support.google.com/merchants/answer/16989427",
+        "https://support.google.com/merchants/answer/7052112",
+        "https://support.google.com/merchants/answer/13693497"
+      ]
+    },
+    {
+      "slug": "generic-placeholder-image",
+      "error": "Generic placeholder image",
+      "aka": [
+        "Generic image",
+        "Image too generic"
+      ],
+      "attribute": "image_link",
+      "severity": "disapproved",
+      "summary": "The main image is a placeholder or logo rather than a picture of the product. Google requires the main image to clearly show the product being sold.",
+      "causes": [
+        "The theme's No image available placeholder is used when a product has no photo.",
+        "The shop logo is set as the default image.",
+        "Variants without an image fall back to a placeholder rather than the main product photo.",
+        "A brand or category banner was uploaded as the product image."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab and filter for Generic placeholder image.",
+        "Give each affected product a main image that shows the product itself.",
+        "Change the image URL rather than replacing the file at the same address. Google says a new URL makes it fetch the image again faster.",
+        "Re-upload and check Needs attention after 24 to 72 hours."
+      ],
+      "feed_example": {
+        "bad": "<g:image_link>https://www.example.co.uk/assets/no-image-available.png</g:image_link>",
+        "good": "<g:image_link>https://www.example.co.uk/images/wallet-brown-1042.jpg</g:image_link>"
+      },
+      "prevent": [
+        "Add a rule that excludes items whose image URL matches your placeholder filename.",
+        "Do not publish products to the feed until they have real photography."
+      ],
+      "uk_notes": "",
+      "related": [
+        "missing-image",
+        "text-on-image",
+        "image-too-small"
+      ],
+      "trajekt_help": "We detect placeholder image filenames and hold those products back until a real photo exists.",
+      "sources": [
+        "https://support.google.com/merchants/answer/6098288",
+        "https://support.google.com/merchants/answer/13693497"
+      ]
+    },
+    {
+      "slug": "text-on-image",
+      "error": "Text on image",
+      "aka": [
+        "Promotional overlay on image"
+      ],
+      "attribute": "image_link",
+      "severity": "disapproved",
+      "summary": "The main image contains promotional or added elements such as sale badges, prices, calls to action, watermarks or logos that are not physically on the product. It stays disapproved until the image is replaced.",
+      "causes": [
+        "Sale or discount badges were added to the image file rather than by the website.",
+        "Delivery or warranty banners are baked into product photos.",
+        "Supplier or stock images carry watermarks or copyright marks.",
+        "Images include barcodes, QR codes or labels such as New.",
+        "A retailer or brand logo is overlaid on the photo rather than printed on the product."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab and filter for Text on image.",
+        "Replace the main image with a clean view of the product, with no added text, logos or watermarks.",
+        "Alternatively, turn on automatic image improvements so Merchant Center can apply image changes. Google notes these changes are made automatically.",
+        "Update image_link in your data source and re-upload.",
+        "Check Needs attention after 24 to 72 hours. If the disapproval remains, you may be able to request a review."
+      ],
+      "feed_example": {
+        "bad": "<g:image_link>https://www.example.co.uk/images/wallet-sale-badge.jpg</g:image_link>",
+        "good": "<g:image_link>https://www.example.co.uk/images/wallet-clean.jpg</g:image_link>"
+      },
+      "prevent": [
+        "Keep clean master images and add badges on the website with code, not into the file.",
+        "Check supplier images for watermarks before they are listed."
+      ],
+      "uk_notes": "",
+      "related": [
+        "generic-placeholder-image",
+        "image-too-small",
+        "excessive-capitalization"
+      ],
+      "trajekt_help": "We can point image_link at a clean image while the site keeps its badged version, so promotions on the site do not cost Shopping visibility.",
+      "sources": [
+        "https://support.google.com/merchants/answer/6101131",
+        "https://support.google.com/merchants/answer/13693497"
+      ]
+    },
+    {
+      "slug": "missing-shipping",
+      "error": "Missing shipping costs",
+      "aka": [
+        "Missing delivery costs",
+        "Missing value: shipping [shipping]"
+      ],
+      "attribute": "shipping",
+      "severity": "disapproved",
+      "summary": "Google has no delivery cost for the product in a country you target. Delivery costs are required for Shopping ads and free listings in the UK and many other countries, so affected products are not shown.",
+      "causes": [
+        "No delivery policy has been set up in Merchant Center for the target country.",
+        "A delivery policy exists but does not cover these products.",
+        "Rates are carrier-calculated or weight-based but shipping_weight is missing.",
+        "A new target country was added without a delivery policy for it.",
+        "A product-level shipping attribute is incomplete, for example missing the country sub-attribute."
+      ],
+      "fix_steps": [
+        "Set up account-level delivery first. In the UK interface go to Products and shop, then Delivery and returns, then the Delivery policies tab and Add delivery policy. In the US English interface these are Products & store, Shipping and returns, Shipping policies.",
+        "Choose the countries, the products the policy covers, delivery times and costs, then Save.",
+        "If you use weight-based or carrier rates, add shipping_weight (and length, width and height if needed) to your products.",
+        "Use the shipping attribute only for exceptions, such as bulky items. A product-level price overrides the account delivery settings for that product.",
+        "Check Products, Needs attention after 24 to 72 hours."
+      ],
+      "feed_example": {
+        "bad": "<g:id>SOFA-3S-GRY</g:id>\n<g:price>649.00 GBP</g:price>",
+        "good": "<g:id>SOFA-3S-GRY</g:id>\n<g:price>649.00 GBP</g:price>\n<g:shipping>\n  <g:country>GB</g:country>\n  <g:service>Two-person delivery</g:service>\n  <g:price>49.00 GBP</g:price>\n</g:shipping>"
+      },
+      "prevent": [
+        "Create the delivery policy before adding a new target country.",
+        "Keep shipping_weight populated on every product if any rate depends on weight.",
+        "Review delivery policies whenever your carrier rates change."
+      ],
+      "uk_notes": "The country code for the UK is GB, not UK. Postcode-based rates use the outward code only, for example N1C rather than N1C 4AG. Do not include import duties in delivery costs.",
+      "related": [
+        "invalid-price",
+        "mismatched-price"
+      ],
+      "trajekt_help": "We check that every target country has delivery covered and send product-level shipping only where a rule needs to override the account policy.",
+      "sources": [
+        "https://support.google.com/merchants/answer/6239383",
+        "https://support.google.com/merchants/answer/6324484",
+        "https://support.google.com/merchants/answer/7052112"
+      ]
+    },
+    {
+      "slug": "invalid-product-category",
+      "error": "Invalid product category",
+      "aka": [
+        "Invalid value (Google product category)"
+      ],
+      "attribute": "google_product_category",
+      "severity": "limited performance",
+      "summary": "The value in google_product_category does not match any category in Google's product taxonomy, so Google rejects it. The attribute is optional: if you leave it out, Google assigns a category itself.",
+      "causes": [
+        "Only the last segment of the path was sent, for example Tuxedos. Google rejects this.",
+        "Your own shop categories (product_type) were copied into google_product_category.",
+        "The path has typos, different separators or comes from an outdated taxonomy version.",
+        "Both the ID and the path were submitted in one value."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab and filter for Invalid product category.",
+        "Replace the value with the numeric category ID (for example 2271 for dresses) or the full path exactly as in Google's taxonomy. Send one, not both.",
+        "Choose the single most specific category that matches the product's main function.",
+        "If you do not need to override Google's automatic category, you can leave the attribute empty.",
+        "Re-upload and check Needs attention after 24 to 72 hours."
+      ],
+      "feed_example": {
+        "bad": "<g:google_product_category>Dresses</g:google_product_category>",
+        "good": "<g:google_product_category>2271</g:google_product_category>"
+      },
+      "prevent": [
+        "Map product_type values to Google category IDs with a lookup table.",
+        "Validate IDs against the current taxonomy file when it is updated.",
+        "Use google_product_category mainly where Google's own assignment is wrong, such as clothing, phones on contract or alcohol."
+      ],
+      "uk_notes": "Numeric IDs are the safest choice because they avoid differences in path spelling between taxonomy language versions.",
+      "related": [
+        "missing-apparel-attributes",
+        "text-too-long"
+      ],
+      "trajekt_help": "We map categories by numeric ID from a maintained lookup, which removes path spelling errors entirely.",
+      "sources": [
+        "https://support.google.com/merchants/answer/6239371",
+        "https://support.google.com/merchants/answer/6324436",
+        "https://support.google.com/merchants/answer/6324406",
+        "https://support.google.com/merchants/answer/13693497"
+      ]
+    },
+    {
+      "slug": "text-too-long",
+      "error": "Text too long",
+      "aka": [
+        "Value truncated (too long)"
+      ],
+      "attribute": "title",
+      "severity": "warning",
+      "summary": "The title is over 150 characters or the description is over 5,000 characters. Google truncates the text and shows a warning.",
+      "causes": [
+        "Titles are built by joining many attributes (brand, model, colour, size, material, SKU) with no length limit.",
+        "Full product page content, including specification tables, is pasted into the description.",
+        "Delivery and returns boilerplate is appended to every description.",
+        "HTML from the shop platform is passed through into the description."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab and filter for Text too long.",
+        "Shorten titles to 150 characters or fewer, with the most important details first. Google says shoppers often see only the first 70 or so.",
+        "Shorten descriptions to 5,000 characters or fewer, with key details in the first 160 to 500.",
+        "Remove promotional, delivery and company information from descriptions. Google's specification says these do not belong there.",
+        "Re-upload and confirm the warning has cleared."
+      ],
+      "feed_example": {
+        "bad": "<g:title>Example Brand Men's Genuine Full Grain Leather Bifold Wallet with RFID Blocking, 8 Card Slots, Coin Pocket, Gift Box, Brown, Free UK Delivery, Best Price Guaranteed, SKU WAL-1042-BRN</g:title>",
+        "good": "<g:title>Example Brand Men's Leather Bifold Wallet, RFID Blocking, Brown</g:title>"
+      },
+      "prevent": [
+        "Use title templates with a character limit that cut at a word boundary.",
+        "Strip HTML and repeated boilerplate from descriptions in the feed."
+      ],
+      "uk_notes": "",
+      "related": [
+        "excessive-capitalization",
+        "invalid-product-category"
+      ],
+      "trajekt_help": "We build titles from templates with a length limit and strip boilerplate and HTML from descriptions before upload.",
+      "sources": [
+        "https://support.google.com/merchants/answer/14989281",
+        "https://support.google.com/merchants/answer/6324415",
+        "https://support.google.com/merchants/answer/6324468",
+        "https://support.google.com/merchants/answer/6098378"
+      ]
+    },
+    {
+      "slug": "excessive-capitalization",
+      "error": "Excessive capitalization",
+      "aka": [],
+      "attribute": "title",
+      "severity": "disapproved",
+      "summary": "Product titles use capital letters for emphasis. Google's editorial standards do not allow this, as shoppers associate it with spam. Acronyms, initials, phone numbers and country or currency codes are fine.",
+      "causes": [
+        "Supplier data is supplied in all capitals.",
+        "Words such as NEW, SALE or FREE are capitalised for emphasis.",
+        "Brand names are typed in capitals even where the brand does not style them that way."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab and filter for Excessive capitalization.",
+        "Rewrite titles in normal sentence or title case, keeping genuine acronyms such as UK, USB or LED in capitals.",
+        "Remove promotional words from titles altogether.",
+        "Re-upload the corrected data. Google notes its automated systems sometimes flag products incorrectly, so check flagged titles before changing them."
+      ],
+      "feed_example": {
+        "bad": "<g:title>MENS LEATHER WALLET BROWN NEW!!</g:title>",
+        "good": "<g:title>Men's Leather Wallet, Brown</g:title>"
+      },
+      "prevent": [
+        "Apply a case-normalising feed rule with an exception list for acronyms and brand styling.",
+        "Strip repeated punctuation and promotional words from titles."
+      ],
+      "uk_notes": "",
+      "related": [
+        "text-too-long",
+        "text-on-image"
+      ],
+      "trajekt_help": "We normalise title case by rule with an acronym allow-list, so supplier data in capitals is cleaned before it reaches Google.",
+      "sources": [
+        "https://support.google.com/merchants/answer/6098382",
+        "https://support.google.com/merchants/answer/6324415",
+        "https://support.google.com/merchants/answer/13693497"
+      ]
+    },
+    {
+      "slug": "product-page-unavailable",
+      "error": "Product page unavailable",
+      "aka": [
+        "Unavailable desktop landing page",
+        "Unavailable mobile landing page",
+        "Unable to view store on desktop"
+      ],
+      "attribute": "link",
+      "severity": "disapproved",
+      "summary": "Google could not load the landing page in link, link_template or mobile_link. The product stops showing in ads and free listings until Google can access the page.",
+      "causes": [
+        "The page returns a 404 because the product was deleted or its URL changed.",
+        "The page redirects too many times. Google asks for two redirects or fewer.",
+        "The server returns 5xx errors or times out.",
+        "Google cannot reach robots.txt, or the hostname does not resolve (a DNS problem).",
+        "The URL is malformed, not on your verified domain, or has characters that are not URL-encoded.",
+        "A firewall, geo-restriction or bot protection blocks Google's crawlers."
+      ],
+      "fix_steps": [
+        "Test an affected URL with the URL Inspection tool, choosing desktop or smartphone as the fetch type.",
+        "If the site is down or slow, fix hosting first. If the URLs are wrong, update link for the affected products.",
+        "In Merchant Center go to Products, Needs attention, filter for the issue, then use Edit product, or download the CSV and fix your data source in bulk.",
+        "Make sure URLs start with http:// or https://, use your verified domain, and encode symbols (a comma becomes %2C).",
+        "Request a website check from the product's issue to speed up re-approval. Turn off Prioritised fixes and select Show all fixes if you cannot see it. Google can take up to 12 hours."
+      ],
+      "feed_example": {
+        "bad": "<g:link>https://example.co.uk/products/old-wallet</g:link>\n(returns 404)",
+        "good": "<g:link>https://www.example.co.uk/products/leather-wallet-brown</g:link>"
+      },
+      "prevent": [
+        "Remove deleted or discontinued products from the feed on the same schedule as the site.",
+        "Keep redirects to a single hop when URLs change.",
+        "Make sure bot protection and geo-blocking allow Googlebot."
+      ],
+      "uk_notes": "If your firewall or bot protection blocks traffic from outside the UK, Google's crawlers can be blocked too. Google asks hosts to allow Googlebot, including US-based crawling.",
+      "related": [
+        "unable-to-check-product-pages",
+        "mismatched-price",
+        "mismatched-availability"
+      ],
+      "trajekt_help": "We take product URLs straight from the platform on every run, so changed or deleted pages drop out of the feed instead of leaving dead links.",
+      "sources": [
+        "https://support.google.com/merchants/answer/12158123",
+        "https://support.google.com/merchants/answer/14990960",
+        "https://support.google.com/merchants/answer/6098155"
+      ]
+    },
+    {
+      "slug": "unable-to-check-product-pages",
+      "error": "Unable to check product pages",
+      "aka": [
+        "Mobile page not crawlable due to robots.txt",
+        "Server's robots.txt disallows access"
+      ],
+      "attribute": "link",
+      "severity": "disapproved",
+      "summary": "Google cannot crawl the landing pages because robots.txt blocks its crawler or the page returns an HTTP error. Products stay disapproved until Google can crawl them.",
+      "causes": [
+        "robots.txt disallows Googlebot from product URLs or from the query parameters used in variant links.",
+        "Googlebot-Image is blocked from the image folder.",
+        "The store is password-protected or the page requires login.",
+        "The page returns an HTTP error when Google crawls it."
+      ],
+      "fix_steps": [
+        "Check robots.txt for rules that block product URLs or variant parameters.",
+        "Allow Googlebot and Googlebot-image to crawl the whole site. Google's suggested lines are User-agent: Googlebot with an empty Disallow:, and the same for Googlebot-image.",
+        "Remove password protection or login requirements from product pages.",
+        "Test with the URL Inspection tool.",
+        "Re-upload or wait for the next fetch, then check Needs attention after 24 to 72 hours."
+      ],
+      "feed_example": {
+        "bad": "User-agent: *\nDisallow: /*?variant=",
+        "good": "User-agent: Googlebot\nDisallow:\n\nUser-agent: Googlebot-image\nDisallow:\n\nUser-agent: *\nDisallow: /*?variant="
+      },
+      "prevent": [
+        "Review robots.txt changes made by SEO plugins or theme updates before they go live.",
+        "Retest product URLs after any change to robots.txt."
+      ],
+      "uk_notes": "",
+      "related": [
+        "product-page-unavailable",
+        "unable-to-show-image"
+      ],
+      "trajekt_help": "We check that the URLs we send are crawlable and flag robots.txt rules that would block them.",
+      "sources": [
+        "https://support.google.com/merchants/answer/12469142",
+        "https://support.google.com/merchants/answer/14990960"
+      ]
+    },
+    {
+      "slug": "missing-apparel-attributes",
+      "error": "Missing value: size [size], color [color], gender [gender], age group [age_group]",
+      "aka": [
+        "Missing value: size [size], colour [color], gender [gender], age group [age_group]",
+        "Missing value: gender [gender]",
+        "Missing value: age group [age group]",
+        "Missing value: color [color]",
+        "Missing value: size [size]"
+      ],
+      "attribute": "age_group",
+      "severity": "disapproved",
+      "summary": "Clothing and accessories products are missing attributes Google requires. For Shopping ads targeting the UK, age_group, gender and color are required for all Clothing & Accessories products, and size is also required for clothing and shoes.",
+      "causes": [
+        "Colour and size exist as variant options in the shop platform but are not mapped to color and size.",
+        "Gender and age group are not stored anywhere in the product data.",
+        "Values such as N/A, multi or see image are sent and are not valid.",
+        "Multiple colours are separated with commas, so only one is read.",
+        "Google assigned an apparel category automatically to a product that is not apparel."
+      ],
+      "fix_steps": [
+        "Go to Products and shop, Products, Needs attention, and filter for the missing value issue.",
+        "Add age_group (newborn, infant, toddler, kids or adult) and gender (male, female or unisex).",
+        "Add color using real colour names, with up to three separated by slashes, for example black/white.",
+        "For clothing and shoes, add size using the standard sizes shown on your page. Submit one size value per product.",
+        "If the product is not apparel, set the correct google_product_category so the apparel requirements no longer apply.",
+        "Re-upload the corrected data and recheck Needs attention."
+      ],
+      "feed_example": {
+        "bad": "<g:google_product_category>2271</g:google_product_category>\n<g:color>N/A</g:color>",
+        "good": "<g:google_product_category>2271</g:google_product_category>\n<g:age_group>adult</g:age_group>\n<g:gender>female</g:gender>\n<g:color>black</g:color>\n<g:size>12</g:size>\n<g:size_system>UK</g:size_system>"
+      },
+      "prevent": [
+        "Map variant options (Colour, Size) to color and size for every variant.",
+        "Set gender and age_group by collection or product type rules, only where the rule is true for every product in it.",
+        "Validate values against Google's allowed lists before upload."
+      ],
+      "uk_notes": "The UK is one of the countries where these attributes are required for Shopping ads. The UK interface says colour, but the attribute name stays color. Use UK sizes as shown on the product page, and size_system UK where relevant.",
+      "related": [
+        "duplicate-variant",
+        "missing-variant-attribute",
+        "invalid-product-category",
+        "missing-brand"
+      ],
+      "trajekt_help": "We map variant options to color and size and apply gender and age group by rule per collection, then check values against Google's allowed lists.",
+      "sources": [
+        "https://support.google.com/merchants/answer/14916941",
+        "https://support.google.com/merchants/answer/6324463",
+        "https://support.google.com/merchants/answer/6324492",
+        "https://support.google.com/merchants/answer/6324487",
+        "https://support.google.com/merchants/answer/7052112",
+        "https://support.google.com/merchants/answer/13693497"
+      ]
+    },
+    {
+      "slug": "duplicate-variant",
+      "error": "Duplicate variant",
+      "aka": [],
+      "attribute": "item_group_id",
+      "severity": "warning",
+      "summary": "Two or more products share an item_group_id but have the same values for variant attributes such as size and colour, so Google cannot tell them apart. Google says this can result in duplicates of the same offer being shown.",
+      "causes": [
+        "The option that really separates the variants (for example material, pattern or pack size) is not sent in the feed.",
+        "The same item_group_id was reused for different products.",
+        "The same variant is submitted twice under different item IDs, for example from two data sources."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab and filter for Duplicate variant.",
+        "Give each variant in the group a unique value for a variant attribute, such as color, size, material or pattern.",
+        "If the products are not really variants of one product, remove item_group_id or give each product its own.",
+        "Re-upload and recheck Needs attention."
+      ],
+      "feed_example": {
+        "bad": "id: SOFA-GRY-1   item_group_id: SOFA-3S   color: grey\nid: SOFA-GRY-2   item_group_id: SOFA-3S   color: grey",
+        "good": "id: SOFA-GRY-1   item_group_id: SOFA-3S   color: grey   material: velvet\nid: SOFA-GRY-2   item_group_id: SOFA-3S   color: grey   material: linen"
+      },
+      "prevent": [
+        "Check that each combination of variant attributes is unique within an item group before upload.",
+        "Use the platform's parent product ID as item_group_id and never change it once assigned.",
+        "Send each product from one primary data source only."
+      ],
+      "uk_notes": "",
+      "related": [
+        "missing-variant-attribute",
+        "missing-apparel-attributes",
+        "incorrect-gtin"
+      ],
+      "trajekt_help": "We use the platform's parent ID as item_group_id and pass through every variant option, so variants in a group are always distinguishable.",
+      "sources": [
+        "https://support.google.com/merchants/answer/9450803",
+        "https://support.google.com/merchants/answer/6324507"
+      ]
+    },
+    {
+      "slug": "missing-variant-attribute",
+      "error": "Missing attribute value for grouped variants",
+      "aka": [],
+      "attribute": "item_group_id",
+      "severity": "warning",
+      "summary": "Products share an item_group_id but do not all carry the same set of variant attributes, such as size, colour, condition or gender, so Google cannot reliably tell them apart.",
+      "causes": [
+        "Some variants send size or colour and others in the same group leave it blank.",
+        "The feed only outputs an option when it has a value, so the attribute set differs between variants.",
+        "Unrelated products were grouped under one item_group_id.",
+        "item_group_id was added to products that are not variants. Google says not to do this."
+      ],
+      "fix_steps": [
+        "Go to Products, open the Needs attention tab and filter for Missing attribute value for grouped variants.",
+        "Make sure every product in the group submits the same variant attributes, each with a unique combination of values.",
+        "If the products are not variants of each other, remove item_group_id.",
+        "Re-upload and recheck Needs attention."
+      ],
+      "feed_example": {
+        "bad": "id: TEE-RED-M   item_group_id: TEE-01   color: red   size: M\nid: TEE-RED-L   item_group_id: TEE-01   color: red",
+        "good": "id: TEE-RED-M   item_group_id: TEE-01   color: red   size: M\nid: TEE-RED-L   item_group_id: TEE-01   color: red   size: L"
+      },
+      "prevent": [
+        "Validate that all products in a group carry the same variant attributes before upload.",
+        "Only set item_group_id on genuine variants, not on single products or sets."
+      ],
+      "uk_notes": "item_group_id is required for variants targeting the UK in Shopping ads, so removing it is only right for products that are not true variants.",
+      "related": [
+        "duplicate-variant",
+        "missing-apparel-attributes"
+      ],
+      "trajekt_help": "We output the same variant attribute set for every product in a group and only group products the platform itself treats as variants.",
+      "sources": [
+        "https://support.google.com/merchants/answer/9455220",
+        "https://support.google.com/merchants/answer/6324507",
+        "https://support.google.com/merchants/answer/7052112"
+      ]
+    },
+    {
+      "slug": "inconsistent-language",
+      "error": "Inconsistent language between the feed and the website",
+      "aka": [],
+      "attribute": "",
+      "severity": "account suspension",
+      "summary": "The language of your product data does not match the language of your landing pages and checkout. Google says the account has been given a warning or suspended for this, and affected products may not show.",
+      "causes": [
+        "Product data is in a different language from the website.",
+        "The site switches language or currency automatically based on the visitor's IP address.",
+        "Titles, descriptions or payment information mix languages.",
+        "Checkout, terms, refund policy or disclaimer pages are in a different language from the product data.",
+        "US IP addresses are blocked, which can stop Google's crawler reaching the site."
+      ],
+      "fix_steps": [
+        "Read the warning email to see which products are affected and look for a common cause.",
+        "Use one supported language consistently across product data, landing pages, checkout and policy pages.",
+        "Turn off automatic language or currency switching based on IP address, and make sure US IP addresses are not blocked.",
+        "Resubmit corrected product data. You may need a new data source in the right language, removing the old one.",
+        "Request a review once the fixes are live, or appeal if you disagree."
+      ],
+      "feed_example": null,
+      "prevent": [
+        "Set the data source language to match the site for each country you target.",
+        "Test landing pages from outside the UK to confirm they do not redirect or translate."
+      ],
+      "uk_notes": "For UK targeting, product data, site and checkout should all be in English. Geo-IP redirects that send non-UK visitors to another storefront can show Google's crawler a different language or currency.",
+      "related": [
+        "misrepresentation",
+        "automatic-updates-mismatched-price",
+        "product-page-unavailable"
+      ],
+      "trajekt_help": "We set language and country per data source to match the storefront and check landing pages for redirects that would show Google a different language.",
+      "sources": [
+        "https://support.google.com/merchants/answer/10248086"
+      ]
+    },
+    {
+      "slug": "misrepresentation",
+      "error": "Misrepresentation",
+      "aka": [],
+      "attribute": "",
+      "severity": "account suspension",
+      "summary": "An account-level policy issue, not a product error: Google has judged that your business or offers are not presented honestly or completely. For egregious cases the account is suspended on detection without warning; for some other cases Google issues a warning at least seven days before suspension.",
+      "causes": [
+        "Business identity, address or contact details are missing, false or inconsistent.",
+        "Total costs, fees or delivery charges are not disclosed before purchase.",
+        "Products or promotions are advertised that are not actually available.",
+        "Product claims are inaccurate or unrealistic.",
+        "Refund, returns or fulfilment terms are hidden or misleading."
+      ],
+      "fix_steps": [
+        "Read the suspension or warning emails, then in Merchant Center open Needs attention and select View setup and policy issues.",
+        "Audit the whole website against the Misrepresentation policy, not just the products named.",
+        "Fix the site: business details, contact information, delivery costs, returns policy and product claims.",
+        "Remove violating products from the data source and update product data.",
+        "Complete identity verification in Merchant Center with documents that match your account data.",
+        "Request a review from the Fix button on the banner or the Needs attention card. Unsuccessful reviews can trigger a cool-down that may lengthen each time, so only request one when everything is fixed."
+      ],
+      "feed_example": null,
+      "prevent": [
+        "Keep business name, address and contact details identical on the site and in Merchant Center.",
+        "Show delivery costs and returns terms clearly before checkout.",
+        "Remove promotions from the site and feed as soon as they end."
+      ],
+      "uk_notes": "Show a UK business name, address and contact details that match your Merchant Center business information, and state delivery costs and returns terms before checkout.",
+      "related": [
+        "inconsistent-language",
+        "mismatched-price",
+        "mismatched-availability"
+      ],
+      "trajekt_help": "We review the site and account against the policy before any review request, because failed reviews extend the cool-down.",
+      "sources": [
+        "https://support.google.com/merchants/answer/6150127",
+        "https://support.google.com/merchants/answer/13447091",
+        "https://support.google.com/merchants/answer/13693195",
+        "https://support.google.com/merchants/answer/12153802"
+      ]
+    },
+    {
+      "slug": "product-limit",
+      "error": "Not submitted due to product limit",
+      "aka": [],
+      "attribute": "",
+      "severity": "disapproved",
+      "summary": "The account has reached its maximum number of products, so products over the limit are not uploaded or shown on Google.",
+      "causes": [
+        "The catalogue is larger than the account's product quota.",
+        "Discontinued products are still in the data source.",
+        "The same catalogue is submitted through more than one data source.",
+        "Products deleted in the Merchant Center interface come back on the next scheduled upload."
+      ],
+      "fix_steps": [
+        "Remove products you do not need from the data source file and re-upload it. Deleting them only in Merchant Center is undone by the next upload.",
+        "If you use the API, delete products with the delete method. Stopping updates does not free quota.",
+        "For automatically found products, you can use Stop managing in the data source settings.",
+        "Or request a higher limit through Google's quota increase form. Google lists conditions: at least 80% of the current limit in use, no active suspensions, and fewer than 20% of products disapproved or pending.",
+        "Check Needs attention to confirm the issue has cleared."
+      ],
+      "feed_example": null,
+      "prevent": [
+        "Exclude discontinued products from the feed by rule.",
+        "Submit each product from one primary data source only.",
+        "Keep disapproved and pending products below 20% of the catalogue, one of Google's conditions for a higher limit."
+      ],
+      "uk_notes": "",
+      "related": [
+        "duplicate-variant"
+      ],
+      "trajekt_help": "We exclude discontinued and unsellable items by rule and send each catalogue through one data source, which keeps accounts inside their quota.",
+      "sources": [
+        "https://support.google.com/merchants/answer/14968709",
+        "https://support.google.com/merchants/answer/13760862"
+      ]
+    }
+  ]
+}

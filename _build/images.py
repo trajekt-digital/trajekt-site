@@ -33,7 +33,7 @@ RULES = [  # first match wins: (pattern on path, pools in order of preference)
     (r"^vs/|agenc|about|contact|managed|how-it-works|feed-audit|pricing", ["people", "tech"]),
     (r"shopify|woocommerce|magento|bigcommerce|prestashop|onbuy|ebay|amazon|idealo|kelkoo|criteo|"
      r"pinterest|instagram|tiktok|snapchat|meta-shopping|ecommerce|awin|affiliate|marketplace|images", ["retail", "tech"]),
-    (r"^help/", ["tech", "people"]),
+    (r"^help/|merchant-center-errors|error|disapproval", ["tech", "people"]),
     (r"privacy|terms|404", ["tech"]),
     (r".", ["tech", "retail", "people"]),
 ]

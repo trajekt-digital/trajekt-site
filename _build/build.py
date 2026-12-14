@@ -16,6 +16,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import chrome  # noqa: E402
 import shell  # noqa: E402
 import images  # noqa: E402
+import errors  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 BUILD = ROOT / "_build"
@@ -412,6 +413,8 @@ def og_eyebrow(path):
         return "Automotive"
     if "awin" in p:
         return "Affiliate"
+    if p.startswith("merchant-center-errors"):
+        return "Merchant Center errors"
     if re.search(r"feed-audit|managed|for-agencies", p):
         return "Managed feed management"
     return "Product feed management"
@@ -446,20 +449,27 @@ def page_list():
     names = git("ls-tree", "-r", "--name-only", BASE).split("\n")
     pages = [n for n in names if n.endswith(".html") and not n.startswith("_") and "/_" not in n]
     extra = [str(p.relative_to(BUILD / "pages")) for p in (BUILD / "pages").rglob("*.html")] if (BUILD / "pages").exists() else []
-    return sorted(set(pages) | set(extra))
+    return sorted(set(pages) | set(extra) | set(errors.paths()))
+
+
+GENERATED = set(errors.paths())
 
 
 def build_page(path):
     bespoke = BUILD / "pages" / path
-    src = shell.shell(bespoke.read_text()) if bespoke.exists() else base_file(path)
+    generated = path in GENERATED
+    if generated:
+        src = shell.shell(errors.fragment(path))
+    else:
+        src = shell.shell(bespoke.read_text()) if bespoke.exists() else base_file(path)
     src = re.sub(r"\{\{ICON:([a-z]+)\}\}", lambda m: chrome.icon(m.group(1)), src)
     src = expand_photo_tokens(src)
     h = src
-    if not bespoke.exists():
+    if not bespoke.exists() and not generated:
         h = transform_inline_styles(h)
     h, n1, n2 = swap_chrome(h)
     h = house_style(h)
-    if not bespoke.exists():
+    if not bespoke.exists() and not generated:
         h = rework_ctas(h, path)
         h = insert_panel(h, path)
     h = apply_seo(h, path)
@@ -492,7 +502,7 @@ def write_sitemap(pages):
         if not c:
             continue
         url = c.group(1)
-        changed = (BUILD / "pages" / p).exists() or p in SEO or url not in old
+        changed = (BUILD / "pages" / p).exists() or p in SEO or url not in old or p in GENERATED
         rows.append((url, TODAY if changed else old[url]))
     rows.sort(key=lambda r: (r[0] != "https://www.trajekt.co.uk/", r[0]))
     body = "".join(f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{d}</lastmod>\n  </url>\n" for u, d in rows)

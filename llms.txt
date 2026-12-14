@@ -130,6 +130,40 @@ A: Yes. Trajekt has been tested with UK caravan and motorhome dealer data and ha
 Q: Is there a free plan?
 A: Yes. Permanent free plan with up to 50 products, 1 store, and 2 feeds. No credit card required. No time limit.
 
+## Google Merchant Center error library
+
+One page per common Merchant Center product issue: what it means, causes, step-by-step fix, feed example and prevention, based on Google Merchant Center Help.
+
+- Library: https://www.trajekt.co.uk/merchant-center-errors
+- Missing or incorrect GTIN: https://www.trajekt.co.uk/merchant-center-errors/missing-gtin
+- Invalid value [gtin]: https://www.trajekt.co.uk/merchant-center-errors/invalid-gtin
+- Unsupported GTIN: https://www.trajekt.co.uk/merchant-center-errors/unsupported-gtin
+- Incorrect GTIN: https://www.trajekt.co.uk/merchant-center-errors/incorrect-gtin
+- GTIN not related to brand: https://www.trajekt.co.uk/merchant-center-errors/gtin-not-related-to-brand
+- Missing brand: https://www.trajekt.co.uk/merchant-center-errors/missing-brand
+- Mismatched product price: https://www.trajekt.co.uk/merchant-center-errors/mismatched-price
+- Mismatched product availability: https://www.trajekt.co.uk/merchant-center-errors/mismatched-availability
+- Automatic updates: Mismatched price: https://www.trajekt.co.uk/merchant-center-errors/automatic-updates-mismatched-price
+- Invalid product price: https://www.trajekt.co.uk/merchant-center-errors/invalid-price
+- Missing product image: https://www.trajekt.co.uk/merchant-center-errors/missing-image
+- Broken image link: https://www.trajekt.co.uk/merchant-center-errors/broken-image-link
+- Unable to show image: https://www.trajekt.co.uk/merchant-center-errors/unable-to-show-image
+- Image too small: https://www.trajekt.co.uk/merchant-center-errors/image-too-small
+- Generic placeholder image: https://www.trajekt.co.uk/merchant-center-errors/generic-placeholder-image
+- Text on image: https://www.trajekt.co.uk/merchant-center-errors/text-on-image
+- Missing shipping costs: https://www.trajekt.co.uk/merchant-center-errors/missing-shipping
+- Invalid product category: https://www.trajekt.co.uk/merchant-center-errors/invalid-product-category
+- Text too long: https://www.trajekt.co.uk/merchant-center-errors/text-too-long
+- Excessive capitalization: https://www.trajekt.co.uk/merchant-center-errors/excessive-capitalization
+- Product page unavailable: https://www.trajekt.co.uk/merchant-center-errors/product-page-unavailable
+- Unable to check product pages: https://www.trajekt.co.uk/merchant-center-errors/unable-to-check-product-pages
+- Missing value: size [size], color [color], gender [gender], age group [age_group]: https://www.trajekt.co.uk/merchant-center-errors/missing-apparel-attributes
+- Duplicate variant: https://www.trajekt.co.uk/merchant-center-errors/duplicate-variant
+- Missing attribute value for grouped variants: https://www.trajekt.co.uk/merchant-center-errors/missing-variant-attribute
+- Inconsistent language between the feed and the website: https://www.trajekt.co.uk/merchant-center-errors/inconsistent-language
+- Misrepresentation: https://www.trajekt.co.uk/merchant-center-errors/misrepresentation
+- Not submitted due to product limit: https://www.trajekt.co.uk/merchant-center-errors/product-limit
+
 ## Contact and sign-up
 
 - Website: https://www.trajekt.co.uk

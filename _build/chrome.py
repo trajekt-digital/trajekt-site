@@ -141,6 +141,7 @@ NAV = [
     ("Resources", [
         ("Blog", "/blog", "Guides and analysis"),
         ("Help centre", "/help", "Setup and troubleshooting"),
+        ("Merchant Center errors", "/merchant-center-errors", "Every Google issue, explained and fixed"),
         ("Feed audit checklist", "/blog/feed-audit-checklist", "Check your own feed"),
         ("Title checker", "/google-shopping-title-checker", "Free Google Shopping title tool"),
         ("Compare Trajekt", "/vs/feedonomics", "Against Feedonomics, Channable and others"),
