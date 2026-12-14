@@ -1,34 +1,66 @@
-"""Google Merchant Center error library: one page per product issue, plus a hub.
+"""Error libraries: one page per platform issue, plus a hub per library.
 
-Data: _build/data/gmc-errors.json (researched from Google Merchant Center Help; sources listed per entry).
-Pages: /merchant-center-errors (hub) and /merchant-center-errors/<slug>. Fragments use the bespoke
-<!--META--> format, so shell.py wraps them exactly like hand-built pages.
+Google Merchant Center: _build/data/gmc-errors.json -> /merchant-center-errors(/<slug>)
+Meta catalogue:         _build/data/meta-errors.json -> /meta-catalogue-errors(/<slug>)
+Each entry lists the official help pages it was researched from. Fragments use the bespoke <!--META-->
+format, so shell.py wraps them exactly like hand-built pages.
 """
 import html
 import json
 from pathlib import Path
 
-DATA = Path(__file__).parent / "data" / "gmc-errors.json"
 SITE = "https://www.trajekt.co.uk"
+LIBS = {
+    "merchant-center-errors": dict(
+        data="gmc-errors.json", platform="Google Merchant Center", short="Merchant Center", issue="product issue",
+        crumb="Merchant Center errors", pill="Merchant Center error library", help="Google Merchant Center Help",
+        where="Products, Needs attention", affects="Shopping ads and free listings",
+        hub_title="Google Merchant Center Errors: Fix Guide Library | Trajekt",
+        hub_desc="Every common Google Merchant Center product issue explained: what each error means, why it happens and step-by-step fixes, with feed examples. UK focused.",
+        hub_h1="Google Merchant Center errors, explained and fixed.",
+        hub_lead="Look up the exact issue Merchant Center is showing you. Each page explains what it means, why it happens, how to fix it step by step and how to stop it coming back, based on Google's own help documentation.",
+        hub_where="in Merchant Center, open <strong>Products</strong> and filter to <strong>Needs attention</strong>. Each issue names the attribute involved in square brackets, for example <code>[gtin]</code> or <code>[price]</code>. Match that text to the list below.",
+        guide=("/product-feed-errors", "Product feed errors guide"),
+        titles={
+            "inconsistent-language": "Inconsistent Language Error in Merchant Center | Trajekt",
+            "missing-apparel-attributes": "Missing Size, Color, Gender, Age Group: Fix It | Trajekt",
+            "missing-variant-attribute": "Missing Variant Attribute Value: How to Fix It | Trajekt",
+            "automatic-updates-mismatched-price": "Automatic Item Updates Mismatched Price: Fix | Trajekt",
+        }),
+    "meta-catalogue-errors": dict(
+        data="meta-errors.json", platform="Meta Commerce Manager", short="Meta catalogue",
+        crumb="Meta catalogue errors", pill="Meta catalogue error library", help="the Meta Business Help Centre and Meta developer documentation",
+        where="Commerce Manager, Issues", affects="Advantage+ catalogue ads and vehicle ads",
+        hub_title="Meta Catalogue Errors: Commerce Manager Fix Guide | Trajekt",
+        hub_desc="Every common Meta Commerce Manager catalogue issue explained, for product and vehicle catalogues: what it means, why it happens and how to fix it, with feed examples.",
+        hub_h1="Meta catalogue errors, explained and fixed.",
+        hub_lead="Look up the exact issue Commerce Manager is showing you, for product catalogues and vehicle catalogues used by Automotive Inventory Ads. Each page explains what it means, why it happens, how to fix it and how to stop it coming back, based on Meta's own documentation.",
+        hub_where="in Meta Commerce Manager, open your catalogue and go to <strong>Issues</strong> (sometimes shown as <strong>Diagnostics</strong>). Each issue shows how many items it affects and the field involved. Match that text to the list below.",
+        guide=("/meta-vehicle-ads-feed", "Meta vehicle ads feed guide"),
+        titles={}),
+}
+# Defaults used by build.py for the Merchant Center link panel.
 BASE = "merchant-center-errors"
-HUB_PATH = f"{BASE}/index.html"
 SEV_LABEL = {"disapproved": "Disapproved", "limited performance": "Limited performance",
              "warning": "Warning", "account suspension": "Account suspension"}
 SEV_ORDER = ["account suspension", "disapproved", "limited performance", "warning"]
 E = lambda s: html.escape(s or "", quote=True)
 
 
-def load():
-    if not DATA.exists():
+def load(base=BASE):
+    f = Path(__file__).parent / "data" / LIBS[base]["data"]
+    if not f.exists():
         return []
-    return json.loads(DATA.read_text())["errors"]
+    return json.loads(f.read_text())["errors"]
 
 
 def paths():
-    errs = load()
-    if not errs:
-        return []
-    return [HUB_PATH] + [f"{BASE}/{e['slug']}.html" for e in errs]
+    out = []
+    for base in LIBS:
+        errs = load(base)
+        if errs:
+            out += [f"{base}/index.html"] + [f"{base}/{e['slug']}.html" for e in errs]
+    return out
 
 
 def _clip(s, n):
@@ -38,33 +70,25 @@ def _clip(s, n):
     return cut + "."
 
 
-TITLE_OVERRIDE = {
-    "inconsistent-language": "Inconsistent Language Error in Merchant Center | Trajekt",
-    "missing-apparel-attributes": "Missing Size, Color, Gender, Age Group: Fix It | Trajekt",
-    "missing-variant-attribute": "Missing Variant Attribute Value: How to Fix It | Trajekt",
-    "automatic-updates-mismatched-price": "Automatic Item Updates Mismatched Price: Fix | Trajekt",
-}
-
-
-def _title(e):
-    err = e["error"]
-    if e["slug"] in TITLE_OVERRIDE:
-        return TITLE_OVERRIDE[e["slug"]]
-    for t in (f"{err} in Merchant Center: How to Fix | Trajekt", f"{err}: How to Fix It | Trajekt",
-              f"Fix {err} in Merchant Center | Trajekt", f"{err}: Fix | Trajekt"):
+def _title(e, L):
+    err, short = e["error"], L["short"]
+    if e["slug"] in L["titles"]:
+        return L["titles"][e["slug"]]
+    for t in (f"{err} in {short}: How to Fix | Trajekt", f"{err}: How to Fix It | Trajekt",
+              f"Fix {err} in {short} | Trajekt", f"{err}: Fix | Trajekt"):
         if 30 <= len(t) <= 62:
             return t
     return _clip(err, 50) + " | Trajekt"
 
 
-def _desc(e):
+def _desc(e, L):
     tail = " Causes, step-by-step fixes and feed examples."
     s = e["summary"].strip()
     d = s + tail
     if len(d) > 160:
         d = s if len(s) <= 160 else _clip(s, 158)
     if len(d) < 110:
-        d = (d + " Fix it in Merchant Center and stop it coming back.")[:165]
+        d = (d + f" Fix it in {L['short']} and stop it coming back.")[:165]
     return d
 
 
@@ -76,30 +100,31 @@ def _li(items):
     return "".join(f"<li>{E(x)}</li>" for x in items)
 
 
-def page(e, by_slug):
+def page(e, by_slug, BASE):
+    L = LIBS[BASE]
     slug, err = e["slug"], e["error"]
     path = f"/{BASE}/{slug}"
     sev = SEV_LABEL.get(e.get("severity", ""), e.get("severity", "").capitalize())
     attr = e.get("attribute") or ""
     faq = [
-        {"@type": "Question", "name": f"What does {err} mean in Google Merchant Center?",
+        {"@type": "Question", "name": f"What does {err} mean in {L['platform']}?",
          "acceptedAnswer": {"@type": "Answer", "text": e["summary"]}},
         {"@type": "Question", "name": f"How do I fix {err}?",
          "acceptedAnswer": {"@type": "Answer", "text": " ".join(f"{i + 1}. {s}" for i, s in enumerate(e["fix_steps"]))}},
     ]
     meta = {
-        "title": _title(e), "description": _desc(e), "path": path,
-        "breadcrumb": [["Home", "/"], ["Merchant Center errors", f"/{BASE}"], [err, path]],
+        "title": _title(e, L), "description": _desc(e, L), "path": path,
+        "breadcrumb": [["Home", "/"], [L["crumb"], f"/{BASE}"], [err, path]],
         "schema": [
             {"@type": "TechArticle", "@id": f"{SITE}{path}#article", "headline": f"{err}: what it means and how to fix it",
-             "about": "Google Merchant Center product issue", "dateModified": "2026-12-14", "inLanguage": "en-GB",
+             "about": f"{L['platform']} {L.get('issue', 'catalogue issue')}", "dateModified": "2026-12-14", "inLanguage": "en-GB",
              "author": {"@id": f"{SITE}/#organization"}, "publisher": {"@id": f"{SITE}/#organization"},
              "isBasedOn": e.get("sources", [])},
             {"@type": "FAQPage", "mainEntity": faq},
         ],
     }
     facts = [("Status", sev or "Issue"), ("Attribute", attr or "Account or page level"),
-             ("Where it shows", "Products, Needs attention"), ("Affects", "Shopping ads and free listings")]
+             ("Where it shows", L["where"]), ("Affects", L["affects"])]
     ex = e.get("feed_example") or None
     ex_html = ""
     if ex and (ex.get("bad") or ex.get("good")):
@@ -127,7 +152,7 @@ def page(e, by_slug):
     body = f"""<section class="x-hero">
  <div class="x-wrap">
   {{{{BREADCRUMB}}}}
-  <span class="pill"><span class="d"></span>Merchant Center error library</span>
+  <span class="pill"><span class="d"></span>{L["pill"]}</span>
   <h1 class="x-h1 x-h1-err"><span class="x-errname">{E(err)}</span><span>What it means and how to fix it.</span></h1>
   <p class="x-lead">{E(e["summary"])}</p>
   <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref={BASE}/{slug}" data-cta="audit">Get a free feed audit</a><a class="btn btn-outline btn-lg" href="https://app.trajekt.co.uk">Start for free</a></div>
@@ -150,28 +175,29 @@ def page(e, by_slug):
   <ul class="x-list" style="margin-top:22px">{_li(e["prevent"])}</ul>
   {uk}
   <div class="x-callout">{{{{ICON:shield}}}}<div><strong>How we handle it:</strong> {E(e.get("trajekt_help", ""))} <a href="/managed-feed-management">See the managed service</a>.</div></div>
-  <p class="x-micro" style="margin-top:26px">Based on Google Merchant Center Help: {src}</p>
+  <p class="x-micro" style="margin-top:26px">Based on {L["help"]}: {src}</p>
  </div>
 </section>
 {f'''<section class="x-sec alt">
  <div class="x-wrap">
   <p class="x-eyebrow">Related</p><h2 class="x-h2">Errors that often come with this one.</h2>
   <div class="x-grid3" style="margin-top:28px">{rel_html}</div>
-  <p style="margin-top:28px"><a class="x-more" href="/{BASE}">All Merchant Center errors</a></p>
+  <p style="margin-top:28px"><a class="x-more" href="/{BASE}">All {L["crumb"]}</a></p>
  </div>
 </section>''' if rel_html else ''}
 <section class="x-band">
  <div class="x-wrap">
   <h2 class="x-h2">Tired of chasing feed errors?</h2>
-  <p class="x-lead">A specialist reviews your Merchant Center diagnostics and feed, line by line, and tells you exactly what to fix. Free, with no obligation.</p>
-  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref={BASE}/{slug}" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="/product-feed-errors">Product feed errors guide</a></div>
+  <p class="x-lead">A specialist reviews your {L["short"]} diagnostics and feed, line by line, and tells you exactly what to fix. Free, with no obligation.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref={BASE}/{slug}" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="{L["guide"][0]}">{L["guide"][1]}</a></div>
  </div>
 </section>
 """
     return _meta(meta) + body
 
 
-def hub(errs):
+def hub(errs, BASE):
+    L = LIBS[BASE]
     groups = []
     for sev in SEV_ORDER + sorted({e.get("severity", "") for e in errs} - set(SEV_ORDER)):
         items = [e for e in errs if e.get("severity", "") == sev]
@@ -185,11 +211,11 @@ def hub(errs):
     items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/{BASE}/{e['slug']}", "name": e["error"]}
              for i, e in enumerate(errs)]
     meta = {
-        "title": "Google Merchant Center Errors: Fix Guide Library | Trajekt",
-        "description": "Every common Google Merchant Center product issue explained: what each error means, why it happens and step-by-step fixes, with feed examples. UK focused.",
+        "title": L["hub_title"],
+        "description": L["hub_desc"],
         "path": f"/{BASE}",
-        "breadcrumb": [["Home", "/"], ["Merchant Center errors", f"/{BASE}"]],
-        "schema": [{"@type": "CollectionPage", "@id": f"{SITE}/{BASE}#page", "name": "Google Merchant Center error library",
+        "breadcrumb": [["Home", "/"], [L["crumb"], f"/{BASE}"]],
+        "schema": [{"@type": "CollectionPage", "@id": f"{SITE}/{BASE}#page", "name": f"{L['platform']} error library",
                     "inLanguage": "en-GB", "dateModified": "2026-12-14",
                     "mainEntity": {"@type": "ItemList", "itemListElement": items}}],
     }
@@ -197,21 +223,21 @@ def hub(errs):
  <div class="x-wrap">
   {{{{BREADCRUMB}}}}
   <span class="pill"><span class="d"></span>{len(errs)} errors explained</span>
-  <h1 class="x-h1">Google Merchant Center errors, explained and fixed.</h1>
-  <p class="x-lead">Look up the exact issue Merchant Center is showing you. Each page explains what it means, why it happens, how to fix it step by step and how to stop it coming back, based on Google's own help documentation.</p>
-  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref={BASE}" data-cta="audit">Get a free feed audit</a><a class="btn btn-outline btn-lg" href="/product-feed-errors">Product feed errors guide</a></div>
+  <h1 class="x-h1">{L["hub_h1"]}</h1>
+  <p class="x-lead">{L["hub_lead"]}</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref={BASE}" data-cta="audit">Get a free feed audit</a><a class="btn btn-outline btn-lg" href="{L["guide"][0]}">{L["guide"][1]}</a></div>
  </div>
 </section>
 <section class="x-sec">
  <div class="x-wrap">
-  <div class="x-callout" style="margin-top:0">{{{{ICON:book}}}}<div><strong>Where to find your issues:</strong> in Merchant Center, open <strong>Products</strong> and filter to <strong>Needs attention</strong>. Each issue names the attribute involved in square brackets, for example <code>[gtin]</code> or <code>[price]</code>. Match that text to the list below.</div></div>
+  <div class="x-callout" style="margin-top:0">{{{{ICON:book}}}}<div><strong>Where to find your issues:</strong> {L["hub_where"]}</div></div>
   {"".join(groups)}
  </div>
 </section>
 <section class="x-band">
  <div class="x-wrap">
   <h2 class="x-h2">Would you rather not fix these yourself?</h2>
-  <p class="x-lead">We run product feeds for UK brands and keep Merchant Center clean, every day. Start with a free audit of your feed and diagnostics.</p>
+  <p class="x-lead">We run product and vehicle feeds for UK businesses and keep {L["short"]} clean, every day. Start with a free audit of your feed and diagnostics.</p>
   <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref={BASE}" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="/managed-feed-management">The managed service</a></div>
  </div>
 </section>
@@ -220,9 +246,9 @@ def hub(errs):
 
 
 def fragment(path):
-    errs = load()
-    if path == HUB_PATH:
-        return hub(errs)
-    slug = path[len(BASE) + 1:-5]
+    base, rest = path.split("/", 1)
+    errs = load(base)
+    if rest == "index.html":
+        return hub(errs, base)
     by_slug = {e["slug"]: e for e in errs}
-    return page(by_slug[slug], by_slug)
+    return page(by_slug[rest[:-5]], by_slug, base)
