@@ -81,6 +81,50 @@ Concrete issues found (all fixable without disturbing ranking URLs):
 
 ---
 
+## H. PERFORMANCE REVIEW — real Search Console + GA4 data (pulled 2026-12-14, last 3 months)
+
+This is the evidence base that should drive the build. Done before building further, per Gav.
+
+### H1. Search Console (trajekt.co.uk) — the numbers
+- **66 clicks / 15,200 impressions / 0.4% CTR / avg position 22.8** (3 months). 651 ranking queries, 165 ranking pages.
+- **Almost every click is brand.** "trajekt" = 4 clicks @ pos 8.6 (4.7% CTR). Nearly every non-brand query has **0 clicks** despite ranking. **The problem is CTR + ranking depth, not demand.**
+
+### H2. Impressions are concentrated in a few page-1 automotive/Awin pages bleeding clicks
+| Page | Impr | Pos | CTR |
+|---|---|---|---|
+| `/meta-vehicle-ads-feed` | **2,286** | 9.2 | 0.6% |
+| `/awin-product-feed` | **1,653** | 10.6 | 0.2% |
+| `/product-feed-management` | **1,588** | 44.3 | 0.1% |
+| `/for-automotive` | 768 | 20.9 | 0.3% |
+| `/vehicle-ads-guide` | 632 | 21.6 | 0.5% |
+| `/google-vehicle-ads-feed` | 392 | 34.4 | 1.3% |
+| `/blog/vehicle-ads-google-vs-meta` | 558 | 13.1 | 0.4% |
+
+**Single highest-ROI action on the whole site:** rewrite title/meta (CTR) on `/meta-vehicle-ads-feed` (2,286 impr, already page 1, 0.6% CTR) and `/awin-product-feed` (1,653 impr, page 1, 0.2% CTR). Lifting these two from <1% to ~3% CTR is ~90 extra clicks/quarter from two pages, no new content needed.
+
+### H3. Query themes (by impressions) — automotive dominates, confirming the beachhead
+- **Automotive/vehicle (strongest: high impr + best positions):** automotive feed management 348 @ **10.9**; automotive product feed 236 @ 27.6; vehicle ads 164 @ 18.3; meta automotive inventory ads 144 @ **14.0**; leisure vehicle dealership pricing display 135 @ **14.3**; automotive inventory ads meta 112 @ 14.8; google vehicle ads uk 134 @ 38.8; auto's feed management 77 @ **13.2**. → **Automotive is unambiguously the beachhead.**
+- **Awin (good positions, uncontested):** awin product data feeds 128 @ 17.5; awin product feed api 118 @ 16.5; awin product feed 25 @ **9.5**; awin product feeds 22 @ **8.2**. → Secondary beachhead; push to top 3.
+- **AI commerce (first-mover working):** perplexity shopping feed management 73 @ 13.8; perplexity product feed 69 @ 14.3; product feeds for perplexity 47 @ **11.9**; chatgpt shopping feed 46 @ 43.7. → Good positions on Perplexity; ChatGPT needs ranking work.
+- **Generic head terms (big impr, terrible positions — long game):** product feed management 352 @ 50.2; feed management 161 @ 63.7; product feed optimisation 111 @ 66.8. → Page 5-6; not quick wins.
+- **Comparison intent (bottom-funnel):** shoptimised 104 @ 27.7; feedonomics alternative 38 @ 19.9; channable competitors 23 @ 27.0.
+- **Bing/Microsoft:** a large cluster of 20-78 impr terms @ pos 22-44 → connector + content opportunity.
+
+### H4. GA4 (property 546621418) — the measurement blind spot is REAL
+- **Key events: "No data available."** No conversion/key events configured. GA4 itself prompts "Complete your implementation by collecting Lead Gen Key Event." → **F-02 confirmed: we are flying blind on conversions.** This is the #1 measurement fix.
+- **Search Console is NOT linked to GA4** (GA4 shows the "Link your Search Console property" recommendation). → **F-04 confirmed.** 1-min setup, but it changes Gav's GA4 config → held for consent.
+- **Traffic is tiny and bot-inflated.** Last 7 days: 48 active users, 51 sessions, 176 events. Top locations: **Singapore 16-17, Ashburn (AWS), Shanghai, Luoyang** — datacentre bots. **Real UK users ≈ 9/week.** Channels: Direct 42 (mostly bots), Organic 9. → **F-05 confirmed: bots inflate everything; filter them.**
+
+### H5. What the data CHANGES about priorities (evidence-based)
+1. **Organic is not yet a channel** (~9 real UK users/week; 66 organic clicks/quarter). So the managed-desk GTM must be **outbound-led now** (OB workstream) — SEO is a compounding medium-term play, not next week's clients. Build accordingly: outbound + the zero-risk audit wedge first.
+2. **SEO quick wins are CTR + ranking on the existing page-1 automotive/Awin assets** — NOT new pages. Rewrite titles/metas on `meta-vehicle-ads-feed`, `awin-product-feed`, `for-automotive`, and push `product-feed-management` (pos 44) + `google-vehicle-ads-feed` (pos 34) up.
+3. **Automotive-first is confirmed by data**, not just strategy. Lead the site, the outbound and the content with automotive; Awin + Perplexity/AI are the strong seconds.
+4. **Measurement must be fixed before we can judge anything** (F-02/04/05). This needs GTM/GA4 access and a deploy → **held for Gav** (see below). Until then every "did it work?" is unanswerable.
+
+**Plan status updated:** S-01, S-02, S-03 (SC triage + query→page map) = DONE from this review. F-02/F-04/F-05 = confirmed (diagnosed, fixes pending access).
+
+---
+
 ## G. Held for Gav / reviewed step (NOT auto-applied)
 
 - Agency pricing change · dark-vs-light rebuild · US-only DMS redirects · all page merges/301s · live feed-pipeline code fixes (PTW 403, Road-to-Dirt bulk) · anything needing credentials (GA4/GTM, Stripe, Supabase, Search Console) or external applications (Shopify submit, Awin, Google VFSP/CSS).
