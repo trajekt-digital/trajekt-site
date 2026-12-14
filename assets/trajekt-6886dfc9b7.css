@@ -583,6 +583,7 @@ article.post header .crumbs{margin-bottom:14px}
 }
 @media (max-width:560px){
  .fc-head{grid-template-columns:1fr;justify-items:start}
- .fc-issue{grid-template-columns:1fr}
+ .fc-issue{grid-template-columns:1fr;gap:8px}
+ .fc-issue .fc-sev{justify-self:start}
  .fc-issue .n{text-align:left}
 }
