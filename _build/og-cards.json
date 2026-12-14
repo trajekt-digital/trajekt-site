@@ -36,28 +36,10 @@
   "photo": "1794941437452-4abd10d9d58a"
  },
  {
-  "slug": "autologica-vehicle-feed",
-  "title": "Autologica Sky Vehicle Feed for Google and Meta Ads",
-  "eyebrow": "Automotive",
-  "photo": "1495506539593-87a23e41b6fe"
- },
- {
-  "slug": "automanager-vehicle-feed",
-  "title": "AutoManager Vehicle Feed for Google and Meta Ads",
-  "eyebrow": "Automotive",
-  "photo": "1564890379653-0eb3a6b4eaad"
- },
- {
   "slug": "autopromotor-vehicle-feed",
   "title": "Autopromotor Vehicle Feed for Google and Meta Ads",
   "eyebrow": "Automotive",
   "photo": "1626621394541-b9a48e35a95d"
- },
- {
-  "slug": "autox-vehicle-feed",
-  "title": "autoX Vehicle Feed for Google and Meta Ads",
-  "eyebrow": "Automotive",
-  "photo": "1781246804736-d9713ba6f803"
  },
  {
   "slug": "awin-product-feed",
@@ -321,7 +303,7 @@
   "slug": "blog-trajekt-for-automotive-what-it-does",
   "title": "What We Do for Car, Caravan and Motorhome Dealers",
   "eyebrow": "Trajekt blog",
-  "photo": "1710083521061-c1b1701c5d95"
+  "photo": "1495506539593-87a23e41b6fe"
  },
  {
   "slug": "blog-vehicle-ads-google-vs-meta",
@@ -412,12 +394,6 @@
   "title": "Custom Product Feeds for Any Platform",
   "eyebrow": "Product feed management",
   "photo": "1544259342-306eccfec481"
- },
- {
-  "slug": "dealercenter-vehicle-feed",
-  "title": "DealerCenter Vehicle Feed for Google and Meta Ads",
-  "eyebrow": "Automotive",
-  "photo": "1773072318828-1bb64ad83758"
  },
  {
   "slug": "dealerkit-vehicle-feed",
@@ -532,12 +508,6 @@
   "title": "Google Vehicle Ads UK: Feed Setup for Dealers",
   "eyebrow": "Automotive",
   "photo": "1565043666747-69f6646db940"
- },
- {
-  "slug": "goxee-vehicle-feed",
-  "title": "Goxee Dealer Vehicle Feed for Google and Meta Ads",
-  "eyebrow": "Automotive",
-  "photo": "1758411897888-3ca658535fdf"
  },
  {
   "slug": "gtin-checker",
@@ -843,7 +813,7 @@
   "slug": "incadea-vehicle-feed",
   "title": "Incadea Vehicle Feed for Google and Meta Ads",
   "eyebrow": "Automotive",
-  "photo": "1611099711902-1228419f7113"
+  "photo": "1781246804736-d9713ba6f803"
  },
  {
   "slug": "home",
@@ -1191,7 +1161,7 @@
   "slug": "meta-catalogue-errors-vehicle-invalid-body-style",
   "title": "Meta Vehicle Feed Invalid body_style: Fix",
   "eyebrow": "Automotive",
-  "photo": "1666919643134-d97687c1826c"
+  "photo": "1710083521061-c1b1701c5d95"
  },
  {
   "slug": "meta-catalogue-errors-vehicle-invalid-state-of-vehicle",
@@ -1209,7 +1179,7 @@
   "slug": "meta-catalogue-errors-vehicle-missing-mileage",
   "title": "Meta Vehicle Feed Missing Mileage: How to Fix",
   "eyebrow": "Automotive",
-  "photo": "1574023278969-abb7ab49945c"
+  "photo": "1758411897888-3ca658535fdf"
  },
  {
   "slug": "meta-catalogue-errors-vehicle-missing-required-fields",
@@ -1221,7 +1191,7 @@
   "slug": "meta-catalogue-errors-vehicle-price-format",
   "title": "Meta Vehicle Feed Price Errors: How to Fix",
   "eyebrow": "Automotive",
-  "photo": "1532268116505-8c59cc37d2e6"
+  "photo": "1611099711902-1228419f7113"
  },
  {
   "slug": "meta-shopping-feed",
@@ -1233,7 +1203,7 @@
   "slug": "meta-vehicle-ads-feed",
   "title": "Meta Automotive Inventory Ads: UK Feed Setup",
   "eyebrow": "Automotive",
-  "photo": "1485291571150-772bcfc10da5"
+  "photo": "1574023278969-abb7ab49945c"
  },
  {
   "slug": "microsoft-shopping-feed",
@@ -1257,13 +1227,13 @@
   "slug": "mydealershipview-vehicle-feed",
   "title": "MyDealershipView Feed for Google and Meta Vehicle Ads",
   "eyebrow": "Automotive",
-  "photo": "1574023240744-64c47c8c0676"
+  "photo": "1564890379653-0eb3a6b4eaad"
  },
  {
   "slug": "navigator-feed",
   "title": "Navigator DMS Vehicle Feeds for Google and Meta",
   "eyebrow": "Automotive",
-  "photo": "1613713568305-8da2fc04f168"
+  "photo": "1773072318828-1bb64ad83758"
  },
  {
   "slug": "onbuy-product-feed",
@@ -1395,7 +1365,7 @@
   "slug": "tekion-vehicle-feed",
   "title": "Tekion ARC Vehicle Feed for Google and Meta Ads",
   "eyebrow": "Automotive",
-  "photo": "1594467426116-d6736feaff3b"
+  "photo": "1485291571150-772bcfc10da5"
  },
  {
   "slug": "terms",

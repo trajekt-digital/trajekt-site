@@ -13,9 +13,10 @@
   "h2": [
    "What Trajekt does",
    "Who uses Trajekt",
-   "Get in touch"
+   "Get in touch",
+   "Gav Lowther, founder"
   ],
-  "words": 400,
+  "words": 482,
   "kw": "about trajekt",
   "kw_title_front": true,
   "kw_h1": false,
@@ -24,7 +25,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.5,
+  "density": 0.41,
   "schema_types": {
    "WebPage": 1,
    "BreadcrumbList": 1,
@@ -264,92 +265,6 @@
   "title_has_number": false
  },
  {
-  "path": "autologica-vehicle-feed.html",
-  "url": "/autologica-vehicle-feed",
-  "title": "Autologica Sky Vehicle Feed for Google and Meta Ads | Trajekt",
-  "tlen": 61,
-  "desc": "Get your Autologica Sky stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.",
-  "dlen": 162,
-  "h1": [
-   "Autologica Sky to Google & Meta Vehicle Ads"
-  ],
-  "n_h1": 1,
-  "h2": [
-   "Autologica Sky: what it is and what it already sends",
-   "From Autologica Sky to live vehicle ads",
-   "Autologica Sky & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your Autologica Sky stock live on Google & Meta"
-  ],
-  "words": 645,
-  "kw": "autologica sky vehicle feed for google and meta ads",
-  "kw_title_front": true,
-  "kw_h1": false,
-  "kw_desc": true,
-  "kw_first100": true,
-  "kw_h2": false,
-  "kw_url": false,
-  "kw_count": 0,
-  "density": 0.0,
-  "schema_types": {
-   "WebPage": 1,
-   "BreadcrumbList": 1,
-   "FAQPage": 1
-  },
-  "schema_bad": [],
-  "schema_missing": [],
-  "faq_visible": 5,
-  "faq_schema": 5,
-  "faq_only_schema": [],
-  "faq_only_visible": [],
-  "desc_has_cta": true,
-  "desc_has_number": false,
-  "title_has_number": false
- },
- {
-  "path": "automanager-vehicle-feed.html",
-  "url": "/automanager-vehicle-feed",
-  "title": "AutoManager Vehicle Feed for Google and Meta Ads | Trajekt",
-  "tlen": 58,
-  "desc": "Get your AutoManager stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.",
-  "dlen": 159,
-  "h1": [
-   "AutoManager to Google & Meta Vehicle Ads"
-  ],
-  "n_h1": 1,
-  "h2": [
-   "AutoManager: what it is and what it already sends",
-   "From AutoManager to live vehicle ads",
-   "AutoManager & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your AutoManager stock live on Google & Meta"
-  ],
-  "words": 647,
-  "kw": "automanager vehicle feed for google and meta ads",
-  "kw_title_front": true,
-  "kw_h1": false,
-  "kw_desc": true,
-  "kw_first100": true,
-  "kw_h2": false,
-  "kw_url": false,
-  "kw_count": 0,
-  "density": 0.0,
-  "schema_types": {
-   "WebPage": 1,
-   "BreadcrumbList": 1,
-   "FAQPage": 1
-  },
-  "schema_bad": [],
-  "schema_missing": [],
-  "faq_visible": 5,
-  "faq_schema": 5,
-  "faq_only_schema": [],
-  "faq_only_visible": [],
-  "desc_has_cta": true,
-  "desc_has_number": false,
-  "title_has_number": false
- },
- {
   "path": "autopromotor-vehicle-feed.html",
   "url": "/autopromotor-vehicle-feed",
   "title": "Autopromotor Vehicle Feed for Google and Meta Ads | Trajekt",
@@ -367,7 +282,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Autopromotor stock live on Google & Meta"
   ],
-  "words": 648,
+  "words": 664,
   "kw": "autopromotor vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -386,49 +301,6 @@
   "schema_missing": [],
   "faq_visible": 4,
   "faq_schema": 4,
-  "faq_only_schema": [],
-  "faq_only_visible": [],
-  "desc_has_cta": true,
-  "desc_has_number": false,
-  "title_has_number": false
- },
- {
-  "path": "autox-vehicle-feed.html",
-  "url": "/autox-vehicle-feed",
-  "title": "autoX Vehicle Feed for Google and Meta Ads | Trajekt",
-  "tlen": 52,
-  "desc": "Get your autoX stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.",
-  "dlen": 153,
-  "h1": [
-   "autoX to Google & Meta Vehicle Ads"
-  ],
-  "n_h1": 1,
-  "h2": [
-   "autoX: what it is and what it already sends",
-   "From autoX to live vehicle ads",
-   "autoX & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your autoX stock live on Google & Meta"
-  ],
-  "words": 644,
-  "kw": "autox vehicle feed for google and meta ads",
-  "kw_title_front": true,
-  "kw_h1": false,
-  "kw_desc": true,
-  "kw_first100": true,
-  "kw_h2": false,
-  "kw_url": false,
-  "kw_count": 0,
-  "density": 0.0,
-  "schema_types": {
-   "WebPage": 1,
-   "BreadcrumbList": 1,
-   "FAQPage": 1
-  },
-  "schema_bad": [],
-  "schema_missing": [],
-  "faq_visible": 5,
-  "faq_schema": 5,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -595,7 +467,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Frequently asked questions"
   ],
-  "words": 1414,
+  "words": 1416,
   "kw": "advertise caravans, motorhomes & campervans",
   "kw_title_front": true,
   "kw_h1": true,
@@ -642,7 +514,7 @@
    "Prefer a specialist to run your feeds?",
    "Frequently asked questions"
   ],
-  "words": 1271,
+  "words": 1275,
   "kw": "what is the agentic commerce protocol (acp)?",
   "kw_title_front": true,
   "kw_h1": true,
@@ -690,7 +562,7 @@
    "Prefer a specialist to run your feeds?",
    "Frequently asked questions"
   ],
-  "words": 1273,
+  "words": 1272,
   "kw": "optimising your feed for ai shopping channels",
   "kw_title_front": true,
   "kw_h1": false,
@@ -735,7 +607,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1262,
+  "words": 1256,
   "kw": "conversational commerce and your product feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -781,7 +653,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1232,
+  "words": 1226,
   "kw": "how to enrich 10,000 product descriptions with ai",
   "kw_title_front": true,
   "kw_h1": true,
@@ -829,7 +701,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1325,
+  "words": 1319,
   "kw": "ai rules vs manual rules",
   "kw_title_front": true,
   "kw_h1": true,
@@ -875,7 +747,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1277,
+  "words": 1271,
   "kw": "product descriptions for ai shopping assistants",
   "kw_title_front": true,
   "kw_h1": true,
@@ -921,7 +793,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1276,
+  "words": 1270,
   "kw": "awin affiliate feed setup",
   "kw_title_front": true,
   "kw_h1": true,
@@ -968,7 +840,7 @@
    "Prefer a specialist to run your feeds?",
    "Frequently asked questions"
   ],
-  "words": 1294,
+  "words": 1293,
   "kw": "bid by margin in google shopping using custom labels",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1017,7 +889,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1141,
+  "words": 1134,
   "kw": "bigcommerce feed management",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1064,7 +936,7 @@
    "Prefer a specialist to run your feeds?",
    "Frequently asked questions"
   ],
-  "words": 1387,
+  "words": 1391,
   "kw": "openai's chatgpt checkout pivot",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1111,7 +983,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1119,
+  "words": 1113,
   "kw": "chatgpt processes 50m shopping queries a day",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1158,7 +1030,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1151,
+  "words": 1145,
   "kw": "google custom labels",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1204,7 +1076,7 @@
    "Prefer a specialist to run your feeds?",
    "Frequently asked questions"
   ],
-  "words": 1062,
+  "words": 1061,
   "kw": "demand gen product feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1234,7 +1106,7 @@
   "url": "/blog/dms-google-meta-vehicle-ads",
   "title": "UK Dealer Management Systems for Vehicle Ads (2026) | Trajekt",
   "tlen": 61,
-  "desc": "The 20 DMS platforms most used by UK dealers, from Keyloop to Reynolds POWER, and how to get stock from each onto Google Vehicle ads and Meta.",
+  "desc": "The 15 DMS platforms most used by UK dealers, from Keyloop to Reynolds POWER, and how to get stock from each onto Google Vehicle ads and Meta.",
   "dlen": 142,
   "h1": [
    "UK dealer management systems for Google & Meta Vehicle Ads (2026)"
@@ -1250,7 +1122,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1823,
+  "words": 1607,
   "kw": "uk dealer management systems for vehicle ads (2026)",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1300,7 +1172,7 @@
    "Prefer a specialist to run your feeds?",
    "Frequently asked questions"
   ],
-  "words": 1191,
+  "words": 1185,
   "kw": "the uk ecommerce feed audit checklist",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1348,7 +1220,7 @@
    "Prefer a specialist to run your feeds?",
    "Frequently asked questions"
   ],
-  "words": 1158,
+  "words": 1157,
   "kw": "segment google shopping campaigns with your feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1394,7 +1266,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1124,
+  "words": 1118,
   "kw": "feed scheduling",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1442,7 +1314,7 @@
    "Prefer a specialist to run your feeds?",
    "Frequently asked questions"
   ],
-  "words": 1446,
+  "words": 1445,
   "kw": "ghost campaigns",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1492,7 +1364,7 @@
    "Prefer a specialist to run your feeds?",
    "Look up the exact error you are seeing."
   ],
-  "words": 1468,
+  "words": 1462,
   "kw": "google shopping disapprovals",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1540,7 +1412,7 @@
    "Prefer a specialist to run your feeds?",
    "Frequently asked questions"
   ],
-  "words": 1282,
+  "words": 1281,
   "kw": "google shopping title formula for uk merchants",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1590,7 +1462,7 @@
    "Run Google and Meta together",
    "The shortcut: feed it straight from your DMS"
   ],
-  "words": 2513,
+  "words": 2507,
   "kw": "google vehicle ads uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1638,7 +1510,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1401,
+  "words": 1395,
   "kw": "gtin, mpn or ean",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1735,7 +1607,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1106,
+  "words": 1100,
   "kw": "kelkoo vs google shopping for uk retailers",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1782,7 +1654,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1181,
+  "words": 1175,
   "kw": "magento product feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1828,7 +1700,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1181,
+  "words": 1175,
   "kw": "microsoft shopping",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1837,7 +1709,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 15,
-  "density": 2.54,
+  "density": 2.55,
   "schema_types": {
    "BlogPosting": 1,
    "BreadcrumbList": 1,
@@ -1874,7 +1746,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 811,
+  "words": 805,
   "kw": "onbuy product feed setup",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1883,7 +1755,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.49,
+  "density": 0.5,
   "schema_types": {
    "BlogPosting": 1,
    "BreadcrumbList": 1,
@@ -1922,7 +1794,7 @@
    "Related reading",
    "Prefer a specialist to run your feeds?"
   ],
-  "words": 1290,
+  "words": 1301,
   "kw": "openai ads explained",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1968,7 +1840,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1314,
+  "words": 1308,
   "kw": "performance max vs standard shopping feeds",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2014,7 +1886,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1235,
+  "words": 1229,
   "kw": "pinterest shopping feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2060,7 +1932,7 @@
    "Prefer a specialist to run your feeds?",
    "Frequently asked questions"
   ],
-  "words": 1101,
+  "words": 1100,
   "kw": "find google shopping keyword gaps in your feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2110,7 +1982,7 @@
    "Related reading",
    "Prefer a specialist to run your feeds?"
   ],
-  "words": 1410,
+  "words": 1409,
   "kw": "8 product feed rules that improve shopping roas",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2160,7 +2032,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1258,
+  "words": 1252,
   "kw": "product feed image requirements by channel",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2209,7 +2081,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1370,
+  "words": 1364,
   "kw": "product feed titles",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2256,7 +2128,7 @@
    "Prefer a specialist to run your feeds?",
    "Frequently asked questions"
   ],
-  "words": 1188,
+  "words": 1187,
   "kw": "seasonal google shopping bidding with your feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2305,7 +2177,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1355,
+  "words": 1332,
   "kw": "shopify product feed management",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2355,7 +2227,7 @@
    "Prefer a specialist to run your feeds?",
    "Frequently asked questions"
   ],
-  "words": 1353,
+  "words": 1372,
   "kw": "shopify to chatgpt shopping",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2364,7 +2236,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 2,
-  "density": 0.59,
+  "density": 0.58,
   "schema_types": {
    "BlogPosting": 1,
    "BreadcrumbList": 1,
@@ -2403,7 +2275,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1278,
+  "words": 1299,
   "kw": "how to get your shopify store into chatgpt shopping",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2412,7 +2284,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.7,
+  "density": 0.69,
   "schema_types": {
    "BlogPosting": 1,
    "BreadcrumbList": 1,
@@ -2451,7 +2323,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1248,
+  "words": 1242,
   "kw": "tiktok shop feed requirements for uk merchants",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2501,7 +2373,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1114,
+  "words": 1108,
   "kw": "what we do for car, caravan and motorhome dealers",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2551,7 +2423,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1507,
+  "words": 1497,
   "kw": "meta vs google vehicle ads",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2599,7 +2471,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1268,
+  "words": 1262,
   "kw": "your vehicle feed shouldn’t go through your website",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2647,7 +2519,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1639,
+  "words": 1633,
   "kw": "meta vehicle ads not matching? fix the vehicle id",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2697,7 +2569,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1453,
+  "words": 1447,
   "kw": "what is a product feed? the definitive guide",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2744,7 +2616,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1242,
+  "words": 1247,
   "kw": "why your chatgpt product feed matters most",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2791,7 +2663,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1344,
+  "words": 1338,
   "kw": "why incorrect product data costs you sales",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2840,7 +2712,7 @@
    "Frequently asked questions",
    "Ready to automate your product feeds?"
   ],
-  "words": 1383,
+  "words": 1377,
   "kw": "woocommerce to google shopping",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2887,7 +2759,7 @@
    "Prefer a specialist to run your feeds?",
    "Frequently asked questions"
   ],
-  "words": 1249,
+  "words": 1248,
   "kw": "zero-impression products",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2930,7 +2802,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Car Dealer 5 stock live on Google & Meta"
   ],
-  "words": 672,
+  "words": 665,
   "kw": "car dealer 5 vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3021,7 +2893,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your ClickDMS stock live on Google & Meta"
   ],
-  "words": 663,
+  "words": 656,
   "kw": "clickdms vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3216,49 +3088,6 @@
   "title_has_number": false
  },
  {
-  "path": "dealercenter-vehicle-feed.html",
-  "url": "/dealercenter-vehicle-feed",
-  "title": "DealerCenter Vehicle Feed for Google and Meta Ads | Trajekt",
-  "tlen": 59,
-  "desc": "Get your DealerCenter stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.",
-  "dlen": 160,
-  "h1": [
-   "DealerCenter to Google & Meta Vehicle Ads"
-  ],
-  "n_h1": 1,
-  "h2": [
-   "DealerCenter: what it is and what it already sends",
-   "From DealerCenter to live vehicle ads",
-   "DealerCenter & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your DealerCenter stock live on Google & Meta"
-  ],
-  "words": 637,
-  "kw": "dealercenter vehicle feed for google and meta ads",
-  "kw_title_front": true,
-  "kw_h1": false,
-  "kw_desc": true,
-  "kw_first100": true,
-  "kw_h2": false,
-  "kw_url": false,
-  "kw_count": 0,
-  "density": 0.0,
-  "schema_types": {
-   "WebPage": 1,
-   "BreadcrumbList": 1,
-   "FAQPage": 1
-  },
-  "schema_bad": [],
-  "schema_missing": [],
-  "faq_visible": 5,
-  "faq_schema": 5,
-  "faq_only_schema": [],
-  "faq_only_visible": [],
-  "desc_has_cta": true,
-  "desc_has_number": false,
-  "title_has_number": false
- },
- {
   "path": "dealerkit-vehicle-feed.html",
   "url": "/dealerkit-vehicle-feed",
   "title": "DealerKit Vehicle Feed for Google and Meta Ads | Trajekt",
@@ -3319,7 +3148,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your DMS stock on Google & Meta"
   ],
-  "words": 616,
+  "words": 609,
   "kw": "dms vehicle feeds for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3362,7 +3191,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your DragonDMS stock live on Google & Meta"
   ],
-  "words": 659,
+  "words": 666,
   "kw": "dragondms vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3623,7 +3452,7 @@
    "Related reading",
    "Find out what your stock feed is missing."
   ],
-  "words": 1401,
+  "words": 1400,
   "kw": "automotive feed management for uk dealers",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3800,7 +3629,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Gemini Evolution stock live on Google & Meta"
   ],
-  "words": 646,
+  "words": 639,
   "kw": "gemini evolution feed for google and meta vehicle ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -4094,49 +3923,6 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
-  "desc_has_number": false,
-  "title_has_number": false
- },
- {
-  "path": "goxee-vehicle-feed.html",
-  "url": "/goxee-vehicle-feed",
-  "title": "Goxee Dealer Vehicle Feed for Google and Meta Ads | Trajekt",
-  "tlen": 59,
-  "desc": "Get your Goxee Dealer stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.",
-  "dlen": 160,
-  "h1": [
-   "Goxee Dealer to Google & Meta Vehicle Ads"
-  ],
-  "n_h1": 1,
-  "h2": [
-   "Goxee Dealer: what it is and what it already sends",
-   "From Goxee Dealer to live vehicle ads",
-   "Goxee Dealer & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your Goxee Dealer stock live on Google & Meta"
-  ],
-  "words": 652,
-  "kw": "goxee dealer vehicle feed for google and meta ads",
-  "kw_title_front": true,
-  "kw_h1": false,
-  "kw_desc": true,
-  "kw_first100": true,
-  "kw_h2": false,
-  "kw_url": false,
-  "kw_count": 0,
-  "density": 0.0,
-  "schema_types": {
-   "WebPage": 1,
-   "BreadcrumbList": 1,
-   "FAQPage": 1
-  },
-  "schema_bad": [],
-  "schema_missing": [],
-  "faq_visible": 5,
-  "faq_schema": 5,
-  "faq_only_schema": [],
-  "faq_only_visible": [],
-  "desc_has_cta": true,
   "desc_has_number": false,
   "title_has_number": false
  },
@@ -4456,7 +4242,7 @@
    "Failed payments",
    "Common questions"
   ],
-  "words": 320,
+  "words": 332,
   "kw": "managing billing and ai credits",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4465,7 +4251,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.56,
+  "density": 1.51,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4614,20 +4400,20 @@
   "url": "/help/connect-shopify",
   "title": "Connect Your Shopify Store | Trajekt Help",
   "tlen": 41,
-  "desc": "How to connect a Shopify store to Trajekt using an Admin API access token, step by step, no app install required.",
-  "dlen": 113,
+  "desc": "How to connect a Shopify store to Trajekt in one click: approve read-only access in Shopify and your catalogue imports.",
+  "dlen": 119,
   "h1": [
    "Connect your Shopify store"
   ],
   "n_h1": 1,
   "h2": [
-   "What you'll need",
-   "Create the access token in Shopify",
-   "Add it to Trajekt",
+   "What you will need",
+   "Connect with Shopify",
+   "Manual API access, if you need it",
    "Do it later if you prefer",
    "Common questions"
   ],
-  "words": 361,
+  "words": 372,
   "kw": "connect your shopify store",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4636,7 +4422,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.11,
+  "density": 1.08,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5654,7 +5440,7 @@
    "Changing plan",
    "Common questions"
   ],
-  "words": 293,
+  "words": 301,
   "kw": "plans and limits",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5663,7 +5449,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 1.02,
+  "density": 1.0,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -6297,7 +6083,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Incadea stock live on Google & Meta"
   ],
-  "words": 680,
+  "words": 677,
   "kw": "incadea vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6516,7 +6302,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Keyloop stock live on Google & Meta"
   ],
-  "words": 639,
+  "words": 649,
   "kw": "keyloop vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9483,7 +9269,7 @@
    "Prefer a specialist to run your feeds?",
    "Advertise straight from Navigator"
   ],
-  "words": 1379,
+  "words": 1376,
   "kw": "navigator dms vehicle feeds for google and meta",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10200,7 +9986,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Reynolds POWER stock live on Google & Meta"
   ],
-  "words": 670,
+  "words": 667,
   "kw": "reynolds power vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10421,7 +10207,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Tekion ARC stock live on Google & Meta"
   ],
-  "words": 648,
+  "words": 657,
   "kw": "tekion arc vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10682,7 +10468,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Vehiso stock live on Google & Meta"
   ],
-  "words": 665,
+  "words": 666,
   "kw": "vehiso vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,

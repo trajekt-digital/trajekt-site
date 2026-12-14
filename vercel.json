@@ -46,5 +46,32 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/automanager-vehicle-feed",
+      "destination": "/dms-vehicle-feeds",
+      "permanent": true
+    },
+    {
+      "source": "/dealercenter-vehicle-feed",
+      "destination": "/dms-vehicle-feeds",
+      "permanent": true
+    },
+    {
+      "source": "/goxee-vehicle-feed",
+      "destination": "/dms-vehicle-feeds",
+      "permanent": true
+    },
+    {
+      "source": "/autologica-vehicle-feed",
+      "destination": "/dms-vehicle-feeds",
+      "permanent": true
+    },
+    {
+      "source": "/autox-vehicle-feed",
+      "destination": "/dms-vehicle-feeds",
+      "permanent": true
+    }
   ]
 }

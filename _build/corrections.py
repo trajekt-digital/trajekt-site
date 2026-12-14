@@ -4,6 +4,27 @@ Each entry is (old, new) on the built HTML of that page. build.py warns if an `o
 longer found, so a fix never silently stops applying after the source page changes.
 """
 FIX = {
+    # Dec 2026 review, second pass (Gav: "fix the rest").
+    "blog/why-chatgpt-product-feed-matters.html": [
+        ("ChatGPT Shopping launched initially for US merchants. UK expansion is confirmed throughout 2026. This creates a specific opportunity: merchants who build and validate their ChatGPT feed now will be positioned to activate the moment UK access opens, rather than scrambling to build it when everyone else is.",
+         "ChatGPT Shopping launched first for US merchants and OpenAI has been widening access in stages, so check its merchant pages for where UK access stands today. Either way the opportunity is the same: merchants who build and validate their ChatGPT feed now are ready the moment access opens, rather than scrambling to build it when everyone else is."),
+    ],
+    "blog/openai-ads-explained.html": [
+        ("Sponsored items are labelled but appear within the natural flow of the AI&#8217;s response, not in a separate ads block.",
+         "OpenAI has said ads are clearly labelled and kept separate from the answer itself, and that they do not change what ChatGPT recommends."),
+        ("OpenAI Ads appear as part of the AI&#8217;s answer. The LLM evaluates sponsored products against the user&#8217;s specific question before including them. An irrelevant sponsored product simply doesn&#8217;t appear, regardless of bid.",
+         "OpenAI Ads sit alongside the answer rather than inside it, and they are only shown when they are relevant to the conversation. An irrelevant sponsored product simply does not appear, regardless of bid."),
+        ("As of mid-2026, ChatGPT Shopping and OpenAI Ads are rolling out in the UK. The merchant programme is open for registration. Organic Shopping placements are active for registered merchants. Paid placements are in beta with expansion expected.",
+         "OpenAI has been rolling out shopping and ads market by market, so check its merchant and advertiser pages for what is open in the UK today. Whatever the timing, the feed is the part you can get right in advance."),
+    ],
+    "help/billing-and-credits.html": [
+        ("upgrades apply immediately and are prorated, and downgrades take effect from your next cycle.",
+         "changes apply straight away: an upgrade is prorated, and a downgrade is credited against your next invoice. During your free period nothing is charged either way."),
+    ],
+    "help/plans-and-limits.html": [
+        ("Upgrade or downgrade at any time from your billing area; changes take effect immediately and are prorated.",
+         "Upgrade or downgrade at any time from your billing area. Changes take effect immediately: upgrades are prorated and downgrades are credited against your next invoice."),
+    ],
     "blog/woocommerce-google-shopping-guide.html": [
         ("WooCommerce's built-in Google Listings &amp; Ads plugin gets products into Merchant Center, but with real limitations: it doesn't pull custom attributes (where most stores put GTIN/EAN data), has no rules engine,",
          "The Google for WooCommerce plugin (formerly Google Listings &amp; Ads) gets products into Merchant Center, but with real limitations: it has no rules engine,"),
@@ -25,6 +46,8 @@ FIX = {
         ('# (and flag for manual GTIN lookup)', '# (branded products: find the real GTIN, never set "no")'),
     ],
     "blog/vehicle-ads-google-vs-meta.html": [
+        (" Trajekt has been specifically tested with UK caravan and motorhome dealer data from Bailey, Coachman, Swift, and other major brands.",
+         " The same feed carries leisure-vehicle detail such as berths, layout and length alongside make and model."),
         ("availability, make, model, year, condition, and store_code.", "availability, brand (the make), model, year, condition, and store_code."),
     ],
     "blog/demand-gen-product-feed-guide.html": [

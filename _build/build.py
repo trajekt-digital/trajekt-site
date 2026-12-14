@@ -502,7 +502,7 @@ def page_list():
     names = git("ls-tree", "-r", "--name-only", BASE).split("\n")
     pages = [n for n in names if n.endswith(".html") and not n.startswith("_") and "/_" not in n]
     extra = [str(p.relative_to(BUILD / "pages")) for p in (BUILD / "pages").rglob("*.html")] if (BUILD / "pages").exists() else []
-    return sorted(set(pages) | set(extra) | set(errors.paths()) | set(glossary.paths()))
+    return sorted((set(pages) | set(extra) | set(errors.paths()) | set(glossary.paths())) - {r + ".html" for r in REMOVED})
 
 
 # ── Offer: "Every plan free for 90 days. No card needed. Then from £19 a month, or stay on the free plan."
@@ -646,6 +646,154 @@ def apply_managed_pricing(h, path):
     return h
 
 
+# ══ Author: Gav on every article; a short factual profile on /about ═══════════════
+BYLINE = '<span>By <a href="/about#gav" rel="author">Gav Lowther</a></span>'
+ABOUT_GAV = (
+    '<section class="section" id="gav"><div class="container" style="max-width:760px">'
+    '<span class="eyebrow">Who writes our guides</span>'
+    '<h2 style="margin:14px 0 16px">Gav Lowther, founder</h2>'
+    '<p style="font-size:17px;color:var(--t2);line-height:1.7">Gav founded Trajekt and leads the managed feed service. '
+    'His work is product feeds and paid search for UK retailers, vehicle dealers and affiliate brands: getting catalogues '
+    'and dealer stock into Google, Meta, Microsoft, Awin and AI shopping channels accurately, and keeping them there.</p>'
+    '<p style="font-size:17px;color:var(--t2);line-height:1.7">He writes the guides on this blog and the help centre. '
+    'Questions about anything here, or about your own feeds, go to him through the '
+    '<a href="/feed-audit">free feed audit</a> or <a href="/contact">contact</a>.</p>'
+    '</div></section>\n')
+
+
+AUTHOR_BIO = ("Gav founded Trajekt and leads its managed feed service. He works on product feeds and paid search for UK "
+              "retailers, vehicle dealers and affiliate brands.")
+
+
+def apply_author(h, path):
+    h = h.replace("<span>By Trajekt</span>", BYLINE)
+    # Some headers carry two dates ("3 Feb 2026" then "February 4, 2026 · 6 min read"): keep the second,
+    # in one span with the byline so it wraps cleanly.
+    h = re.sub(re.escape(BYLINE) + r'<span>&#183;</span><span>[^<]*\d{4}</span><span>&#183;</span><span>([^<]*\d{4}[^<]*read)</span>',
+               lambda m: '<span>By <a href="/about#gav" rel="author">Gav Lowther</a> &nbsp;&#183;&nbsp; ' + m.group(1) + "</span>", h)
+    if path.startswith("blog/") and path != "blog/index.html" and 'rel="author"' not in h:
+        # Posts whose header shows only the date: put the byline in front of it.
+        def meta(m):
+            inner = m.group(2)
+            if inner.lstrip().startswith("<span>"):
+                # One span, so the byline and date wrap together on narrow screens.
+                return m.group(1) + inner.replace("<span>", '<span>By <a href="/about#gav" rel="author">Gav Lowther</a> &nbsp;&#183;&nbsp; ', 1)
+            return m.group(1) + 'By <a href="/about#gav" rel="author">Gav Lowther</a> &nbsp;&#183;&nbsp; ' + inner
+        h = re.sub(r'(</h1>\s*<div style="[^"]*color:var\(--t3\)[^"]*">)(.*?</div>)', meta, h, count=1, flags=re.S)
+    # Author box at the foot of each post.
+    h = re.sub(r'(<div style="width:52px;height:52px;border-radius:50%;[^"]*">)(</div>\s*<div>\s*<div style="font-size:14px;font-weight:700;color:var\(--t1\);margin-bottom:4px">)Trajekt Editorial(</div>\s*<div style="font-size:13px;color:var\(--t3\);margin-bottom:8px">)Product Feed &amp; Ecommerce Specialists(</div>\s*<p style="font-size:14px[^"]*">).*?(</p>)',
+               lambda m: m.group(1) + '<span style="font-size:16px;font-weight:600;color:#fff">GL</span>' + m.group(2)
+               + '<a href="/about#gav" rel="author" style="color:inherit;text-decoration:none">Gav Lowther</a>' + m.group(3)
+               + "Founder, Trajekt" + m.group(4) + AUTHOR_BIO + m.group(5), h, flags=re.S)
+    # One post's source has the box split from its avatar: swap the text on its own.
+    h = re.sub(r'(<div style="font-size:14px;font-weight:700;color:var\(--t1\);margin-bottom:4px">)Trajekt Editorial(</div>\s*<div style="font-size:13px;color:var\(--t3\);margin-bottom:8px">)Product Feed &amp; Ecommerce Specialists(</div>\s*<p style="font-size:14px[^"]*">).*?(</p>)',
+               lambda m: m.group(1) + '<a href="/about#gav" rel="author" style="color:inherit;text-decoration:none">Gav Lowther</a>'
+               + m.group(2) + "Founder, Trajekt" + m.group(3) + AUTHOR_BIO + m.group(4), h, flags=re.S)
+    if path == "about.html" and 'id="gav"' not in h:
+        i = h.find('class="cta-banner"')
+        s = h.rfind("<section", 0, i) if i > -1 else -1
+        if s == -1:
+            s = h.find("<footer")
+        h = h[:s] + ABOUT_GAV + h[s:]
+    return h
+
+
+# ══ Removed pages (Gav, 2026-12-14: no UK presence). 301 to /dms-vehicle-feeds in vercel.json. ═══
+REMOVED = {"automanager-vehicle-feed", "dealercenter-vehicle-feed", "goxee-vehicle-feed",
+           "autologica-vehicle-feed", "autox-vehicle-feed"}
+REMOVED_H3 = ["Autologica Sky", "autoX (IntelliSoft)", "DealerCenter", "AutoManager", "Goxee Dealer"]
+
+
+def strip_removed(h, path):
+    # Links: drop chips and list links whole; inside a paragraph keep the words, lose the link.
+    pat = re.compile(r'<a\b[^>]*href="/(?:' + "|".join(REMOVED) + r')"[^>]*>(.*?)</a>', re.S)
+    def link(m):
+        before = h[:m.start()]
+        in_p = before.rfind("<p") > before.rfind("</p>")
+        return m.group(1) if in_p else ""
+    h = pat.sub(link, h)
+    # The DMS listicle: drop each removed system's section.
+    if path == "blog/dms-google-meta-vehicle-ads.html":
+        for name in REMOVED_H3:
+            h = re.sub(r"<h3>" + re.escape(name) + r"</h3>.*?(?=<h[23][ >])", "", h, count=1, flags=re.S)
+    # The counts follow the list.
+    h = h.replace("The 20 dealer management systems", "The 15 dealer management systems")
+    h = h.replace("The 20 DMS platforms", "The 15 DMS platforms").replace("The 20 DMS most used", "The 15 DMS most used")
+    h = h.replace("Below are the 20 dealer management systems", "Below are the 15 dealer management systems")
+    return h
+
+
+# ══ Shopify: one-click "Connect with Shopify" (OAuth app), not the old custom-app token ══════
+SHOPIFY_STEPS_HTML = (
+    '<ol class="kb-steps">'
+    '<li><strong>Create a feed with Shopify as the source</strong><br>In Trajekt, add a feed and choose Shopify.</li>'
+    '<li><strong>Enter your .myshopify.com domain</strong><br>For example yourshop.myshopify.com, even if your shop uses a custom domain.</li>'
+    '<li><strong>Click Connect with Shopify</strong><br>Shopify opens and asks you to approve read-only access to products, inventory and discounts.</li>'
+    '<li><strong>Approve and you are back in Trajekt</strong><br>The connection is saved and your first catalogue import starts.</li></ol>')
+SHOPIFY_HELP_BODY = (
+    '<p class="kb-lede">Connecting Shopify takes one click: you approve Trajekt in your Shopify admin and it reads your catalogue '
+    'through Shopify\'s Admin API, including barcodes, metafields, every variant and live stock levels.</p>\n'
+    '<h2>What you will need</h2>\n<p>Your shop\'s permanent <strong>.myshopify.com domain</strong> and a Shopify login that can approve apps. '
+    'There is no app to create and no keys to copy.</p>\n'
+    '<h2>Connect with Shopify</h2>\n<p>Open your feed\'s source settings in Trajekt, enter the .myshopify.com domain and click '
+    '<strong>Connect with Shopify</strong>. Shopify shows what Trajekt is asking for: read-only access to products, inventory and '
+    'discounts (discounts are used for Google promotions feeds). Approve it and Shopify sends you straight back to Trajekt, which '
+    'confirms the connection and starts the first import.</p>\n'
+    '<h2>Manual API access, if you need it</h2>\n<p>If your organisation does not allow app approvals, the feed settings also have a '
+    'manual option: create an app in Shopify with read_products and read_inventory access and paste its Client ID and Client secret '
+    'into Trajekt. The one-click route is simpler and is what we recommend.</p>\n'
+    '<h2>Do it later if you prefer</h2>\n<p>You can create a feed and explore Trajekt first and connect Shopify from the feed\'s settings '
+    'whenever you are ready. The feed runs once the connection is in place.</p>\n' + SHOPIFY_STEPS_HTML)
+SHOPIFY_DESC = "How to connect a Shopify store to Trajekt in one click: approve read-only access in Shopify and your catalogue imports."
+SHOPIFY_BLOG = (
+    "Connecting Shopify takes one click. In Trajekt, create a feed with Shopify as the source, enter your .myshopify.com domain "
+    "and click <strong>Connect with Shopify</strong>. Shopify asks you to approve read-only access to products, inventory and "
+    "discounts, then sends you back to Trajekt and the first catalogue import starts. There is no app to create and no token to copy. "
+    'Step by step: <a href="/help/connect-shopify">connect your Shopify store</a>.')
+
+
+def apply_shopify_connect(h, path):
+    if path == "help/connect-shopify.html":
+        i = h.find('<p class="kb-lede">'); j = h.find("</ol>", i)
+        if i > -1 and j > -1 and 'class="kb-steps"' in h[i:j + 5]:
+            h = h[:i] + SHOPIFY_HELP_BODY + h[j + 5:]
+        else:
+            CORR_MISS.append((path, "shopify help body"))
+        h = h.replace("How to connect a Shopify store to Trajekt using an Admin API access token, step by step, no app install required.", SHOPIFY_DESC)
+        def ld(m):
+            d = json.loads(m.group(1))
+            items = d.get("@graph", [d])
+            for it in items:
+                if it.get("@type") == "HowTo":
+                    it["step"] = [
+                        {"@type": "HowToStep", "position": 1, "name": "Create a feed with Shopify as the source", "text": "In Trajekt, add a feed and choose Shopify."},
+                        {"@type": "HowToStep", "position": 2, "name": "Enter your .myshopify.com domain", "text": "For example yourshop.myshopify.com, even if your shop uses a custom domain."},
+                        {"@type": "HowToStep", "position": 3, "name": "Click Connect with Shopify", "text": "Shopify asks you to approve read-only access to products, inventory and discounts."},
+                        {"@type": "HowToStep", "position": 4, "name": "Approve and return to Trajekt", "text": "The connection is saved and the first catalogue import starts."}]
+                if it.get("@type") == "FAQPage":
+                    for q in it.get("mainEntity", []):
+                        if q.get("name") == "Does connecting via API affect my storefront?":
+                            q["name"] = "Does connecting Shopify affect my storefront?"
+                            q["acceptedAnswer"]["text"] = "No. Trajekt asks for read-only access, so it can read your catalogue but makes no changes to your store, themes or orders."
+            return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + "</script>"
+        h = re.sub(r'<script type="application/ld\+json">(.*?)</script>', ld, h, flags=re.S)
+        h = re.sub(r"Does connecting via API affect my storefront\?(</[a-z]+>\s*<[^>]+>)No\. A read-only custom app only lets Trajekt read your catalogue\. It makes no changes to your store, themes or orders\.",
+                   r"Does connecting Shopify affect my storefront?\1No. Trajekt asks for read-only access, so it can read your catalogue but makes no changes to your store, themes or orders.", h)
+    elif path == "blog/shopify-feed-management.html":
+        h, n = re.subn(r'<h2>Setting up Trajekt with Shopify: the quick guide</h2>\s*<ol>.*?</ol>\s*<p>No Shopify app listing.*?</p>',
+                       '<h2>Setting up Trajekt with Shopify: the quick guide</h2>\n<p>' + SHOPIFY_BLOG + "</p>", h, count=1, flags=re.S)
+        if not n: CORR_MISS.append((path, "shopify setup"))
+    elif path == "blog/shopify-to-chatgpt.html":
+        h, n = re.subn(r"<p>Trajekt connects to your Shopify store via the Admin GraphQL API\. In your Shopify admin:.*?</p>",
+                       "<p>" + SHOPIFY_BLOG + "</p>", h, count=1, flags=re.S)
+        if not n: CORR_MISS.append((path, "shopify setup"))
+    elif path == "blog/shopify-to-chatgpt-end-to-end.html":
+        h, n = re.subn(r"(<h2>Phase 2: Connecting your Shopify store[^<]*</h2>\s*)<p>In your Shopify admin:.*?</p>",
+                       lambda m: m.group(1) + "<p>" + SHOPIFY_BLOG + " The first import usually takes a few minutes, longer for very large catalogues.</p>", h, count=1, flags=re.S)
+        if not n: CORR_MISS.append((path, "shopify setup"))
+    return h
+
+
 GENERATED = set(errors.paths()) | set(glossary.paths())
 
 
@@ -675,6 +823,9 @@ def build_page(path):
     h = corrections.apply(h, path, CORR_MISS)
     h = apply_offer(h, path)
     h = apply_managed_pricing(h, path)
+    h = apply_author(h, path)
+    h = strip_removed(h, path)
+    h = apply_shopify_connect(h, path)
     h = add_photos(h, path)
     h = set_og_image(h, path)
     h = structured.sync_faq(h)
@@ -735,6 +886,8 @@ def main():
     (ROOT / CSS_PATH.lstrip("/")).write_text(css)
     (ROOT / JS_PATH.lstrip("/")).write_text(js)
     pages = page_list()
+    for r in REMOVED:
+        (ROOT / (r + ".html")).unlink(missing_ok=True)
     miss = []
     for p in pages:
         h, (n1, n2) = build_page(p)

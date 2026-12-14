@@ -256,6 +256,10 @@ ORG_FULL = {"@type": "Organization", "@id": ORG_ID, "name": "Trajekt", "url": f"
 PRICE_RANGE = {"@type": "AggregateOffer", "priceCurrency": "GBP", "lowPrice": "0", "highPrice": "149", "offerCount": 5,
                "url": f"{SITE}/pricing"}
 ARTICLE = {"Article", "BlogPosting", "TechArticle", "NewsArticle"}
+# Every article is authored by Gav (Gav, 2026-12-14: "make the author all me"). Facts only: no invented
+# credentials and no sameAs profiles.
+PERSON = {"@type": "Person", "@id": f"{SITE}/about#gav", "name": "Gav Lowther", "url": f"{SITE}/about#gav",
+          "jobTitle": "Founder", "worksFor": {"@id": ORG_ID}}
 
 
 def enrich_schema(h, path, today):
@@ -282,12 +286,13 @@ def enrich_schema(h, path, today):
                     it["datePublished"] = it.get("dateModified") or first or today; touched = True
                 if not it.get("dateModified"):
                     it["dateModified"] = last or it["datePublished"]; touched = True
-                for k in ("author", "publisher"):
-                    v = it.get(k)
-                    is_org = isinstance(v, dict) and v.get("@type", "Organization") == "Organization" and \
-                        (v.get("@id") == ORG_ID or v.get("name") == "Trajekt")
-                    if (not v or is_org) and v != ORG_FULL:
-                        it[k] = ORG_FULL; touched = True
+                if it.get("author") != PERSON:
+                    it["author"] = PERSON; touched = True
+                v = it.get("publisher")
+                is_org = isinstance(v, dict) and v.get("@type", "Organization") == "Organization" and \
+                    (v.get("@id") == ORG_ID or v.get("name") == "Trajekt")
+                if (not v or is_org) and v != ORG_FULL:
+                    it["publisher"] = ORG_FULL; touched = True
                 if not it.get("mainEntityOfPage") and canon:
                     it["mainEntityOfPage"] = canon; touched = True
                 if not it.get("inLanguage"):
