@@ -445,6 +445,8 @@ def og_eyebrow(path):
         return "Affiliate"
     if p.startswith("merchant-center-errors"):
         return "Merchant Center errors"
+    if p.startswith("meta-catalogue-errors"):
+        return "Meta catalogue errors"
     if re.search(r"feed-audit|managed|for-agencies", p):
         return "Managed feed management"
     return "Product feed management"
