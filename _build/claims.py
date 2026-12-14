@@ -1303,3 +1303,10 @@ CLAIMS2 = {
 
 for _page, _pairs in CLAIMS2.items():
     CLAIMS.setdefault(_page, []).extend(_pairs)
+
+# Measurement fix (Dec 2026): the title checker sent its event only with gtag, which routes to
+# Google Ads, so GA4 (loaded through GTM) never saw it. Route it through trajektTrack, which pushes
+# to the GTM dataLayer (GA4 event tag) and still calls gtag (Ads).
+CLAIMS.setdefault("google-shopping-title-checker.html", []).append(
+    ("if(typeof gtag==='function'){gtag('event','title_checker_run',{titles:graded.length,avg_score:avg,page_path:location.pathname});}",
+     "if(typeof window.trajektTrack==='function'){window.trajektTrack('title_checker_run',{titles:graded.length,avg_score:avg});}else if(typeof gtag==='function'){gtag('event','title_checker_run',{titles:graded.length,avg_score:avg,page_path:location.pathname});}"))

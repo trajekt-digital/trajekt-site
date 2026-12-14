@@ -200,7 +200,7 @@ document.querySelectorAll('.faq-q').forEach(b=>{b.addEventListener('click',()=>{
       html+='</div>';
     });
     res.innerHTML=html; res.style.display='block';
-    if(typeof gtag==='function'){gtag('event','title_checker_run',{titles:graded.length,avg_score:avg,page_path:location.pathname});}
+    if(typeof window.trajektTrack==='function'){window.trajektTrack('title_checker_run',{titles:graded.length,avg_score:avg});}else if(typeof gtag==='function'){gtag('event','title_checker_run',{titles:graded.length,avg_score:avg,page_path:location.pathname});}
   }
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   function lines(){return document.getElementById('tc-input').value.split(/\n/).map(function(x){return x.trim();}).filter(Boolean).slice(0,50);}
