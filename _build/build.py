@@ -378,6 +378,36 @@ def add_photos(h, path):
     return h
 
 
+ERRLIB_PAGES = {"product-feed-errors.html", "feed-disapprovals.html", "google-merchant-center.html", "gtin-mpn-ean-guide.html",
+                "blog/google-shopping-disapprovals.html", "blog/gtin-mpn-ean-which-identifiers.html", "blog/product-images-feed-guide.html",
+                "help/feed-errors.html", "help/google-merchant-center-setup.html", "help/merchant-center-disapprovals.html", "google-shopping-feed.html", "supplemental-feed.html"}
+ERRLIB_PICK = ["missing-gtin", "mismatched-price", "mismatched-availability", "image-too-small", "missing-shipping",
+               "product-page-unavailable", "invalid-product-category", "text-on-image", "misrepresentation"]
+
+
+def insert_error_library(h, path):
+    if path not in ERRLIB_PAGES or 'data-panel="errlib"' in h:
+        return h
+    by = {e["slug"]: e for e in errors.load()}
+    items = [by[s] for s in ERRLIB_PICK if s in by]
+    if not items:
+        return h
+    links = "".join(f'<a class="x-card" href="/{errors.BASE}/{e["slug"]}"><span class="x-tag">{errors.E(e.get("attribute") or "page / account")}</span>'
+                    f'<h3>{errors.E(e["error"])}</h3></a>' for e in items)
+    panel = (f'<section class="x-sec" data-panel="errlib"><div class="x-wrap"><p class="x-eyebrow">Merchant Center error library</p>'
+             f'<h2 class="x-h2">Look up the exact error you are seeing.</h2>'
+             f'<p class="x-lead" style="max-width:680px">Each one explained with causes, a step-by-step fix and a feed example, based on Google\'s own help pages.</p>'
+             f'<div class="x-grid3" style="margin-top:28px">{links}</div>'
+             f'<p style="margin-top:26px"><a class="x-more" href="/{errors.BASE}">See all {len(by)} Merchant Center errors</a></p></div></section>\n')
+    i = h.find('class="cta-banner"')
+    if i > -1:
+        s0 = h.rfind("<section", 0, i)
+        if s0 > -1:
+            return h[:s0] + panel + h[s0:]
+    j = h.find("<footer")
+    return h[:j] + panel + h[j:] if j > -1 else h
+
+
 def expand_photo_tokens(s):
     def card(m):
         pid, alt = m.group(1), m.group(2)
@@ -473,6 +503,7 @@ def build_page(path):
         h = rework_ctas(h, path)
         h = insert_panel(h, path)
     h = apply_seo(h, path)
+    h = insert_error_library(h, path)
     h = add_photos(h, path)
     h = set_og_image(h, path)
     # audit form endpoint
