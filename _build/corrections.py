@@ -4,6 +4,25 @@ Each entry is (old, new) on the built HTML of that page. build.py warns if an `o
 longer found, so a fix never silently stops applying after the source page changes.
 """
 FIX = {
+    # GS1 UK fees changed on 1 April 2025 (entry band now £50 a year plus VAT, 10 GTINs).
+    "gtin-mpn-ean-guide.html": [
+        ("GS1 UK membership starts from £119/year for small businesses and includes a company prefix for up to 10 products. Each additional product range increases the membership level.",
+         "GS1 UK membership is an annual fee set by turnover, plus VAT. The smallest band is £50 a year for turnover under £100,000 and includes 10 GTINs; larger allocations cost more."),
+    ],
+    # One-click Connect with Shopify replaced the manual custom-app setup.
+    "shopify-product-feed.html": [
+        ("Trajekt connects to your Shopify store via the Admin GraphQL API using Client ID and Client Secret credentials. You create a Custom App in your Shopify admin, grant read permissions for products and inventory, and paste the credentials into Trajekt. No app installation or Shopify app store review is required.",
+         "Click Connect with Shopify in Trajekt, enter your store address and approve the read-only access Shopify shows you. Trajekt then reads your catalogue through the Shopify Admin GraphQL API. If you would rather not use the one-click connection, you can still create a custom app in your Shopify admin and paste its Client ID and Client Secret into Trajekt."),
+        ("No. Trajekt uses Shopify's Admin API directly, no app installation, no Shopify app store listing, no partner account needed. You simply create a Custom App in your Shopify admin panel and paste the Client ID and Secret into Trajekt.",
+         "Connecting is one click: Connect with Shopify adds Trajekt to your store with read-only access to products, inventory and collections, and you can remove it from your Shopify admin at any time. You do not need a Shopify Partner account or any code."),
+    ],
+    # Never a real client in examples (standing rule): generic store instead.
+    "chatgpt-product-feed.html": [
+        ("https://stuartslondon.com/products/barbour-thornproofing-wax-tin", "https://www.mystore.co.uk/products/barbour-thornproofing-wax-tin"),
+        ("Stuarts London · In stock · Free returns", "My Store · In stock · Free returns"),
+        ("<td>Stuarts London</td>", "<td>My Store</td>"),
+        ("<td>https://stuartslondon.com</td>", "<td>https://www.mystore.co.uk</td>"),
+    ],
     # Dec 2026 review, second pass (Gav: "fix the rest").
     "blog/why-chatgpt-product-feed-matters.html": [
         ("ChatGPT Shopping launched initially for US merchants. UK expansion is confirmed throughout 2026. This creates a specific opportunity: merchants who build and validate their ChatGPT feed now will be positioned to activate the moment UK access opens, rather than scrambling to build it when everyone else is.",

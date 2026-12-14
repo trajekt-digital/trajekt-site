@@ -17,17 +17,17 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
 <meta name="google-site-verification" content="mYo0kZVYjmc0syCSaVZJQ_J5CDAWYcdjkKAEsZ6JhR0"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shopify Product Feed Management: The Full Guide | Trajekt</title>
-<meta name="description" content="A complete guide to managing product feeds from Shopify, connecting to Google Shopping, Meta, ChatGPT and TikTok, and keeping every channel current.">
+<title>Shopify Product Feed Management: UK Guide | Trajekt</title>
+<meta name="description" content="Shopify&#x27;s Google and Meta apps versus a feed tool, how variants, barcodes, metafields and Markets map to feed attributes, and fixes for common UK errors.">
 <meta name="keywords" content="Shopify product feed management, Shopify Google Shopping feed, Shopify ChatGPT feed, Shopify feed management UK 2026">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.trajekt.co.uk/blog/shopify-feed-management">
-<meta property="og:title" content="Shopify product feed management: everything you need to know"><meta property="og:description" content="A complete guide to managing product feeds from Shopify, connecting to Google Shopping, Meta, ChatGPT, TikTok, and more. Including the Admin GraphQL API vs REST API debate, metafield handling, and variant grouping."><meta property="og:url" content="https://www.trajekt.co.uk/blog/shopify-feed-management"><meta property="og:type" content="article">
+<meta property="og:title" content="Shopify Product Feeds in the UK: Native Apps, Data Model, Markets and Fixes"><meta property="og:description" content="Shopify&#x27;s Google and Meta apps versus a feed tool, how variants, barcodes, metafields and Markets map to feed attributes, and fixes for common UK errors."><meta property="og:url" content="https://www.trajekt.co.uk/blog/shopify-feed-management"><meta property="og:type" content="article">
 <meta property="og:image" content="https://www.trajekt.co.uk/images/og/blog-shopify-feed-management.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:image" content="https://www.trajekt.co.uk/images/og/blog-shopify-feed-management.jpg"><meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Shopify product feed management: everything you need to know","description":"A complete guide to managing product feeds from Shopify, connecting to Google Shopping, Meta, ChatGPT, TikTok, and more. Including the Admin GraphQL API vs REST API debate, metafield handling, and variant grouping.","datePublished":"2026-05-28T14:00:00+01:00","dateModified":"2026-05-28T14:00:00+01:00","author":{"@type":"Person","@id":"https://www.trajekt.co.uk/about#gav","name":"Gav Lowther","url":"https://www.trajekt.co.uk/about#gav","jobTitle":"Founder","worksFor":{"@id":"https://www.trajekt.co.uk/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.trajekt.co.uk/#organization","name":"Trajekt","url":"https://www.trajekt.co.uk/","logo":{"@type":"ImageObject","url":"https://www.trajekt.co.uk/images/trajekt-logo-512.png","width":512,"height":512}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.trajekt.co.uk/blog/shopify-feed-management"},"image":["https://www.trajekt.co.uk/images/og/blog-shopify-feed-management.jpg"],"inLanguage":"en-GB"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Shopify Product Feeds in the UK: Native Apps, Data Model, Markets and Fixes","description":"Shopify's Google and Meta apps versus a feed tool, how variants, barcodes, metafields and Markets map to feed attributes, and fixes for common UK errors.","datePublished":"2026-09-15T09:00:00+01:00","dateModified":"2026-12-14T09:00:00+00:00","author":{"@type":"Person","@id":"https://www.trajekt.co.uk/about#gav","name":"Gav Lowther","url":"https://www.trajekt.co.uk/about#gav","jobTitle":"Founder","worksFor":{"@id":"https://www.trajekt.co.uk/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.trajekt.co.uk/#organization","name":"Trajekt","url":"https://www.trajekt.co.uk/","logo":{"@type":"ImageObject","url":"https://www.trajekt.co.uk/images/trajekt-logo-512.png","width":512,"height":512}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.trajekt.co.uk/blog/shopify-feed-management"},"wordCount":4717,"image":["https://www.trajekt.co.uk/images/og/blog-shopify-feed-management.jpg"],"inLanguage":"en-GB"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -38,12 +38,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-WCT2PCQT');</script>
 <!-- End Google Tag Manager -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.trajekt.co.uk"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.trajekt.co.uk/blog"},{"@type":"ListItem","position":3,"name":"Shopify product feed management: everything you need to know","item":"https://www.trajekt.co.uk/blog/shopify-feed-management"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.trajekt.co.uk"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.trajekt.co.uk/blog"},{"@type":"ListItem","position":3,"name":"Shopify Product Feeds in the UK","item":"https://www.trajekt.co.uk/blog/shopify-feed-management"}]}</script>
 
-<link rel="stylesheet" href="/assets/trajekt-33ce2449dd.css">
+<link rel="stylesheet" href="/assets/trajekt-6d662b7d71.css">
 <meta name="theme-color" content="#08080a">
 <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Shopify's native Google channel enough for product feed management?","acceptedAnswer":{"@type":"Answer","text":"For simple, single-store setups with small catalogues it works adequately. Its limits show quickly, though: there is no rules engine for title optimisation or custom labels, metafield access is limited, and there is no ChatGPT Shopping support, SFTP delivery or AI enrichment. Each channel also needs its own app, so merchants with larger catalogues or several channels usually need more control."}},{"@type":"Question","name":"How should Shopify variants be structured in a product feed?","acceptedAnswer":{"@type":"Answer","text":"All variants of the same product should share an item_group_id, or group_id for ChatGPT, matching the parent product ID, while each variant has its own row-level ID plus colour, size and price fields. Google then groups them as one listing with variant selectors. Listing variants as unrelated products confuses shoppers and creates artificial competition within your own catalogue."}},{"@type":"Question","name":"Can Shopify metafields be used in a Google Shopping feed?","acceptedAnswer":{"@type":"Answer","text":"Not through Shopify's native Google integration, which does not pass metafield data through. A feed tool with Admin GraphQL API access can pull metafields such as material composition, care instructions, country of origin, sustainability certifications and technical specifications, then map them to feed attributes with rules. This adds detail that improves Google Shopping match quality and ChatGPT shopping relevance."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the Shopify Google & YouTube app free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Google & YouTube sales channel costs nothing to install, and Google manages it. You pay only for any Google Ads you run. Free listings use the same synced product data."}},{"@type":"Question","name":"Why are my Shopify products not showing in Google Merchant Center?","acceptedAnswer":{"@type":"Answer","text":"The Google & YouTube app syncs only products available to the online store sales channel, so check each product's sales channels first. Also check whether sync was limited to selected products, and whether the store meets requirements such as visible refund policy and terms. New products can take 3 to 5 business days to be reviewed after the first sync."}},{"@type":"Question","name":"Does Shopify send variants to Google as separate products?","acceptedAnswer":{"@type":"Answer","text":"Yes. Each variant is a separate item with its own id, and variants of one product share an item_group_id. Google requires item_group_id for variants in Shopping ads targeting the UK. Its current guidance also asks for item_group_title and variant_option."}},{"@type":"Question","name":"Can I use the Shopify Google app and a feed tool at the same time?","acceptedAnswer":{"@type":"Answer","text":"You can keep the app for tagging and conversion tracking while sending products from a feed tool. Google's help describes a manual sync option where you supply product data to Merchant Center yourself. Avoid both systems submitting the same products, which creates duplicate offers."}},{"@type":"Question","name":"How do I add a GTIN to a Shopify product?","acceptedAnswer":{"@type":"Answer","text":"Enter it in the Barcodes field of the product or variant's Inventory section in the Shopify admin. Shopify accepts GTINs of 8, 12, 13 or 14 digits and allows up to 20 barcodes per variant. If no GTIN exists, Google expects a brand and MPN instead."}},{"@type":"Question","name":"Does Shopify Markets work with Google Shopping?","acceptedAnswer":{"@type":"Answer","text":"Yes, through the Google & YouTube app, which can sync your Markets countries automatically or by hand. A country that sits in more than one market becomes a standalone country with its own data source. Each country's feed price must match what shoppers in that country see on your site."}},{"@type":"Question","name":"Should Shopify feed prices include VAT for UK ads?","acceptedAnswer":{"@type":"Answer","text":"Yes. Google's price attribute rules say to include VAT for UK targets, in a format such as 15.00 GBP, matching the landing page and checkout. The CAP Code also expects consumer prices to include non-optional taxes."}},{"@type":"Question","name":"Will switching from the Shopify Google app to a feed tool reset my performance data?","acceptedAnswer":{"@type":"Answer","text":"It can, because Google Ads ties performance to the item id. To keep history, export your current ids from Merchant Center and configure the feed tool to output exactly the same values. Do not uninstall and reinstall the app, which Search Engine Roundtable linked to id changes in 2026."}}]}</script>
 </head>
 <body>
 <a id="skip-to-content" href="#main-content">Skip to main content</a>
@@ -52,117 +52,302 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <nav class="nav" aria-label="Main"><div class="nav-inner"><a href="/" class="nav-logo" aria-label="Trajekt home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="4.5" cy="19.5" r="1.7" fill="#ab9fff" fill-opacity=".45"/><circle cx="9.6" cy="11.4" r="2.3" fill="#ab9fff" fill-opacity=".7"/><circle cx="18" cy="5.8" r="3.3" fill="#6f63ff"/></svg></span>trajekt</a><div class="nav-links"><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Services<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/managed-feed-management"><span class="nm-t">Managed feed management</span><span class="nm-d">We build, run and optimise your feeds</span></a><a href="/feed-audit"><span class="nm-t">Free feed audit</span><span class="nm-d">A specialist review of your live feed</span></a><a href="/for-agencies"><span class="nm-t">For agencies</span><span class="nm-d">White-label feed management for clients</span></a><a href="/custom-product-feed"><span class="nm-t">Custom feeds</span><span class="nm-d">A feed for any platform, built for you</span></a><a href="/how-it-works"><span class="nm-t">Self-serve platform</span><span class="nm-d">Run your own feeds on Trajekt</span></a><a href="/ai-product-feed-rules"><span class="nm-t">Rules and AI</span><span class="nm-d">What the feed engine can do</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Automotive<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/for-automotive"><span class="nm-t">Automotive feed management</span><span class="nm-d">Managed vehicle feeds for UK dealers</span></a><a href="/meta-vehicle-ads-feed"><span class="nm-t">Meta automotive inventory ads</span><span class="nm-d">Facebook and Instagram vehicle ads</span></a><a href="/google-vehicle-ads-feed"><span class="nm-t">Google vehicle ads</span><span class="nm-d">Vehicle listings in Google Search</span></a><a href="/microsoft-vehicle-ads"><span class="nm-t">Microsoft vehicle ads</span><span class="nm-d">Automotive ads on Bing</span></a><a href="/dms-vehicle-feeds"><span class="nm-t">DMS integrations</span><span class="nm-d">Keyloop, MotorDesk, Tekion and more</span></a><a href="/advertise-motorhomes"><span class="nm-t">Motorhomes and caravans</span><span class="nm-d">Leisure vehicle dealers</span></a><a href="/vehicle-ads-guide"><span class="nm-t">Vehicle ads guide</span><span class="nm-d">Google vs Meta for UK dealers</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Affiliate<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/awin-product-feed"><span class="nm-t">Awin product feeds</span><span class="nm-d">Feed setup, mapping and optimisation</span></a><a href="/blog/awin-affiliate-feed-guide"><span class="nm-t">Awin feed guide</span><span class="nm-d">How Awin feeds work, field by field</span></a><a href="/idealo-feed"><span class="nm-t">Idealo</span><span class="nm-d">UK price comparison feed</span></a><a href="/kelkoo-feed"><span class="nm-t">Kelkoo</span><span class="nm-d">Kelkoo offers and feed spec</span></a><a href="/criteo-product-feed"><span class="nm-t">Criteo</span><span class="nm-d">Retargeting product feed</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Channels<span class="chev" aria-hidden="true"></span></button><div class="nav-menu wide"><a href="/google-shopping-feed"><span class="nm-t">Google Shopping</span></a><a href="/google-merchant-center"><span class="nm-t">Google Merchant Center</span></a><a href="/meta-shopping-feed"><span class="nm-t">Meta catalogue</span></a><a href="/microsoft-shopping-feed"><span class="nm-t">Microsoft Shopping</span></a><a href="/tiktok-shopping-feed"><span class="nm-t">TikTok Shop</span></a><a href="/pinterest-product-feed"><span class="nm-t">Pinterest</span></a><a href="/amazon-product-feed"><span class="nm-t">Amazon</span></a><a href="/chatgpt-product-feed"><span class="nm-t">ChatGPT shopping</span></a><a href="/perplexity-product-feed"><span class="nm-t">Perplexity</span></a><a href="/google-ai-mode-feed"><span class="nm-t">Google AI Mode</span></a><a href="/custom-product-feed"><span class="nm-t">Custom feed for any platform</span></a><a href="/integrations"><span class="nm-t">All integrations</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Resources<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/blog"><span class="nm-t">Blog</span><span class="nm-d">Guides and analysis</span></a><a href="/help"><span class="nm-t">Help centre</span><span class="nm-d">Setup and troubleshooting</span></a><a href="/merchant-center-errors"><span class="nm-t">Merchant Center errors</span><span class="nm-d">Every Google issue, explained and fixed</span></a><a href="/meta-catalogue-errors"><span class="nm-t">Meta catalogue errors</span><span class="nm-d">Product and vehicle catalogue issues</span></a><a href="/tools"><span class="nm-t">Free tools</span><span class="nm-d">Error decoder, GTIN and title checkers</span></a><a href="/product-feed-glossary"><span class="nm-t">Glossary</span><span class="nm-d">Feed terms explained A to Z</span></a><a href="/blog/feed-audit-checklist"><span class="nm-t">Feed audit checklist</span><span class="nm-d">Check your own feed</span></a><a href="/vs"><span class="nm-t">Compare Trajekt</span><span class="nm-d">Against Feedonomics, Channable and others</span></a></div></div><a class="nav-top" href="/pricing">Pricing</a></div><div class="nav-right"><a class="nav-signin" href="https://app.trajekt.co.uk">Sign in</a><a href="https://app.trajekt.co.uk" class="nav-cta">Start for free</a></div><button class="nav-burger" id="nav-burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-drawer"><span></span><span></span><span></span></button></div></nav><div class="nav-drawer" id="nav-drawer" role="dialog" aria-label="Mobile navigation"><details><summary>Services</summary><a href="/managed-feed-management">Managed feed management</a><a href="/feed-audit">Free feed audit</a><a href="/for-agencies">For agencies</a><a href="/custom-product-feed">Custom feeds</a><a href="/how-it-works">Self-serve platform</a><a href="/ai-product-feed-rules">Rules and AI</a></details><details><summary>Automotive</summary><a href="/for-automotive">Automotive feed management</a><a href="/meta-vehicle-ads-feed">Meta automotive inventory ads</a><a href="/google-vehicle-ads-feed">Google vehicle ads</a><a href="/microsoft-vehicle-ads">Microsoft vehicle ads</a><a href="/dms-vehicle-feeds">DMS integrations</a><a href="/advertise-motorhomes">Motorhomes and caravans</a><a href="/vehicle-ads-guide">Vehicle ads guide</a></details><details><summary>Affiliate</summary><a href="/awin-product-feed">Awin product feeds</a><a href="/blog/awin-affiliate-feed-guide">Awin feed guide</a><a href="/idealo-feed">Idealo</a><a href="/kelkoo-feed">Kelkoo</a><a href="/criteo-product-feed">Criteo</a></details><details><summary>Channels</summary><a href="/google-shopping-feed">Google Shopping</a><a href="/google-merchant-center">Google Merchant Center</a><a href="/meta-shopping-feed">Meta catalogue</a><a href="/microsoft-shopping-feed">Microsoft Shopping</a><a href="/tiktok-shopping-feed">TikTok Shop</a><a href="/pinterest-product-feed">Pinterest</a><a href="/amazon-product-feed">Amazon</a><a href="/chatgpt-product-feed">ChatGPT shopping</a><a href="/perplexity-product-feed">Perplexity</a><a href="/google-ai-mode-feed">Google AI Mode</a><a href="/custom-product-feed">Custom feed for any platform</a><a href="/integrations">All integrations</a></details><details><summary>Resources</summary><a href="/blog">Blog</a><a href="/help">Help centre</a><a href="/merchant-center-errors">Merchant Center errors</a><a href="/meta-catalogue-errors">Meta catalogue errors</a><a href="/tools">Free tools</a><a href="/product-feed-glossary">Glossary</a><a href="/blog/feed-audit-checklist">Feed audit checklist</a><a href="/vs">Compare Trajekt</a></details><a class="nd-solo" href="/pricing">Pricing</a><a class="nd-solo" href="https://app.trajekt.co.uk">Sign in</a><a class="nd-solo" href="/feed-audit">Book a free feed audit</a><a href="https://app.trajekt.co.uk" class="nav-cta">Start for free</a></div>
-<article>
-<header style="background:var(--card);border-bottom:1px solid var(--border);padding:56px 24px 48px" class="has-ph"><div class="x-ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1789098175597-e633516c3df8?auto=format&fit=crop&w=1600&q=62" srcset="https://images.unsplash.com/photo-1789098175597-e633516c3df8?auto=format&fit=crop&w=768&q=62 768w, https://images.unsplash.com/photo-1789098175597-e633516c3df8?auto=format&fit=crop&w=1280&q=62 1280w, https://images.unsplash.com/photo-1789098175597-e633516c3df8?auto=format&fit=crop&w=1600&q=62 1600w, https://images.unsplash.com/photo-1789098175597-e633516c3df8?auto=format&fit=crop&w=2200&q=62 2200w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high" decoding="async"><span class="x-ph-veil"></span></div>
- <div style="max-width:760px;margin:0 auto">
- <nav class="crumbs crumbs-flow" aria-label="Breadcrumb"><a href="/">Home</a><span class="sl" aria-hidden="true">/</span><a href="/blog">Blog</a><span class="sl" aria-hidden="true">/</span><span aria-current="page">Shopify product feed management: everything you need to know</span></nav>
- <span style="display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;margin-bottom:16px;background:var(--blue-lt);color:var(--blue)">Platforms</span>
- <h1 style="margin-bottom:16px">Shopify product feed management: everything you need to know</h1>
- <p style="font-size:17px;color:var(--t2);line-height:1.6;margin-bottom:20px">A complete guide to managing product feeds from Shopify, connecting to Google Shopping, Meta, ChatGPT, TikTok, and more. Including the Admin GraphQL API vs REST API debate, metafield handling, and variant grouping.</p>
- <div style="display:flex;align-items:center;gap:16px;font-size:12px;color:var(--t3)">
- <span>By <a href="/about#gav" rel="author">Gav Lowther</a></span>
- <span>·</span>
- <span>20 May 2026</span>
- <span>·</span>
- <span>May 28, 2026 &nbsp;&middot;&nbsp; 9 min read</span>
- </div>
- </div>
-</header>
+<article class="post">
+<header style="background:var(--card);border-bottom:1px solid var(--border);padding:56px 24px 48px" class="has-ph has-ph"><div class="x-ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1789098175597-e633516c3df8?auto=format&fit=crop&w=1600&q=62" srcset="https://images.unsplash.com/photo-1789098175597-e633516c3df8?auto=format&fit=crop&w=768&q=62 768w, https://images.unsplash.com/photo-1789098175597-e633516c3df8?auto=format&fit=crop&w=1280&q=62 1280w, https://images.unsplash.com/photo-1789098175597-e633516c3df8?auto=format&fit=crop&w=1600&q=62 1600w, https://images.unsplash.com/photo-1789098175597-e633516c3df8?auto=format&fit=crop&w=2200&q=62 2200w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high" decoding="async"><span class="x-ph-veil"></span></div><div style="max-width:760px;margin:0 auto"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sl" aria-hidden="true">/</span><a href="/blog">Blog</a><span class="sl" aria-hidden="true">/</span><span aria-current="page">Shopify Product Feeds in the UK</span></nav><div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><span style="display:inline-flex;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:var(--blue-lt);color:var(--blue)">Platforms</span></div><h1>Shopify Product Feeds in the UK: Native Apps, Data Model, Markets and Fixes</h1><p class="post-lede">When Shopify&#x27;s free Google and Meta apps are enough, when a feed tool earns its place, and how Shopify&#x27;s variants, barcodes, metafields and Markets turn into channel attributes, with fixes for the errors UK stores hit most.</p><div class="post-meta"><span>By <a href="/about#gav" rel="author">Gav Lowther</a> &nbsp;&#183;&nbsp; Published 15 September 2026 &nbsp;&#183;&nbsp; Updated 14 December 2026 &nbsp;&#183;&nbsp; 21 min read</span></div></div></header>
+<div class="post-wrap"><div class="article-body post-body"><p>Shopify's free Google &amp; YouTube and Facebook &amp; Instagram apps are a sound start for a UK store that sells in one country, on one or two channels, with tidy product data. Once you need control over item IDs, titles, custom labels, several countries or more than two channels, a separate feed layer between Shopify and each channel becomes the better design. The reason is structural: the native apps decide how your Shopify data is shaped, and in 2026 that included a change to the item IDs some stores were sending to Google. This guide explains what each app does, how Shopify's product data maps to Google and Meta attributes, how Shopify Markets affects multi-country feeds, and how to fix the problems that come up most.</p>
+<p class="post-updated"><em>Updated 14 December 2026. Checked against the Shopify Help Center, Shopify developer documentation, Google Merchant Center Help and Meta for Developers documentation current at that date.</em></p>
+<div class="post-keyfacts">
+<div><b>2,048</b><span>maximum variants per Shopify product, across up to 3 options</span></div>
+<div><b>20</b><span>barcodes Shopify now allows on a single product or variant</span></div>
+<div><b>18 Aug 2026</b><span>Content API to Merchant API migration deadline for Google &amp; YouTube app users</span></div>
+<div><b>500 x 500</b><span>pixel minimum for Google product images from 31 January 2027</span></div>
+</div>
+<aside class="post-callout"><strong>How this guide was put together.</strong> Every requirement and limit below comes from primary documentation: the Shopify Help Center and Shopify's developer docs, Google Merchant Center Help, Meta for Developers, the CAP Code and Competition and Markets Authority guidance on gov.uk. Where the only evidence is merchant reports or trade press coverage, the text says so and names the source. Nothing here is based on claimed test results.</aside>
 
-<div style="max-width:1140px;margin:0 auto;padding:60px 24px;display:grid;grid-template-columns:1fr 280px;gap:60px;align-items:start">
- <div class="article-body"><p>Shopify is the platform that powers more UK ecommerce stores than any other. But Shopify's native feed management capabilities, the built-in Google & YouTube sales channel, the Facebook & Instagram integration, have real limitations. This guide covers everything Shopify merchants need to know about managing product feeds at scale.</p>
-<h2>Why Shopify's native channel apps aren't enough</h2>
-<p>Shopify's native Google integration pulls your products to Google Merchant Center. For simple, single-store setups with small catalogues, it works adequately. But the limitations become apparent quickly:</p>
+<h2>The short answer: when the native apps are enough</h2>
+<p>The native apps are enough when four things are true. You sell mainly in the UK in pounds. Your Shopify titles already read well as ad titles. Your barcodes, brands and categories are filled in. And you only need Google and Meta.</p>
+<p>The picture changes when any of these apply:</p>
 <ul>
-<li>No rules engine for title optimisation or custom label management</li>
-<li>Limited metafield access, custom product data in metafields often doesn't flow through</li>
-<li>No ChatGPT Shopping support</li>
-<li>No SFTP delivery option</li>
-<li>No AI enrichment</li>
-<li>One integration per channel, managing five channels means five separate apps</li>
+<li>You want titles, descriptions or categories in the feed that differ from what shoppers see on the product page.</li>
+<li>You bid by margin, stock depth or seasonality and need <code>custom_label_0</code> to <code>custom_label_4</code> set by rules, not by hand.</li>
+<li>You sell into several countries through Shopify Markets and need each country's feed to carry the right currency, price and language.</li>
+<li>You send the same catalogue to Microsoft, TikTok, Pinterest, Awin, price comparison sites or ChatGPT, each with its own spec.</li>
+<li>You want to own the item <code>id</code> values that your Google Ads performance history hangs on.</li>
 </ul>
-<p>For merchants with more than a few hundred products or more than two advertising channels, a dedicated feed management tool provides significantly more control and performance.</p>
-<figure class="x-photo x-photo-article"><img src="https://images.unsplash.com/photo-1644079446600-219068676743?auto=format&fit=crop&w=1400&q=62" srcset="https://images.unsplash.com/photo-1644079446600-219068676743?auto=format&fit=crop&w=640&q=62 640w, https://images.unsplash.com/photo-1644079446600-219068676743?auto=format&fit=crop&w=1024&q=62 1024w, https://images.unsplash.com/photo-1644079446600-219068676743?auto=format&fit=crop&w=1400&q=62 1400w, https://images.unsplash.com/photo-1644079446600-219068676743?auto=format&fit=crop&w=2000&q=62 2000w" sizes="(max-width: 1200px) 100vw, 1200px" alt="A warehouse full of shelving" width="1400" height="600" loading="lazy" decoding="async"></figure><h2>The Admin GraphQL API advantage</h2>
-<p>Shopify has two APIs: the REST Admin API (older) and the Admin GraphQL API (current). The difference matters for feed management:</p>
-<p>The REST API provides product data, but it's paginated, slower, and doesn't efficiently return metafields. The GraphQL API allows you to request exactly the fields you need in a single efficient query, including variants, metafields, collections, SEO data, tags, inventory quantities, and published status.</p>
-<p>Trajekt uses the Admin GraphQL API, pulling per product: title, description, variants (with options, prices, barcodes, inventory), images (including alt text), tags, collections (up to 5), metafields (up to 10), SEO title and description, vendor (brand), product type, and publication dates.</p>
-<p>This is the difference between a feed that contains what Shopify exports by default and a feed that contains everything Shopify knows about your products.</p>
-<h2>Metafields: the untapped product data goldmine</h2>
-<p>Shopify metafields are custom data fields attached to products, and they're often where the most valuable product data lives. Common metafield uses:</p>
+<p>The rest of this guide explains each of those points with the documentation behind it. If you only want the Google setup steps, the <a href="/shopify-google-shopping">Shopify to Google Shopping setup guide</a> covers them. For ChatGPT, see <a href="/blog/shopify-to-chatgpt">how to get a Shopify store into ChatGPT Shopping</a>.</p>
+
+<figure class="x-photo x-photo-article"><img src="https://images.unsplash.com/photo-1644079446600-219068676743?auto=format&fit=crop&w=1400&q=62" srcset="https://images.unsplash.com/photo-1644079446600-219068676743?auto=format&fit=crop&w=640&q=62 640w, https://images.unsplash.com/photo-1644079446600-219068676743?auto=format&fit=crop&w=1024&q=62 1024w, https://images.unsplash.com/photo-1644079446600-219068676743?auto=format&fit=crop&w=1400&q=62 1400w, https://images.unsplash.com/photo-1644079446600-219068676743?auto=format&fit=crop&w=2000&q=62 2000w" sizes="(max-width: 1200px) 100vw, 1200px" alt="A warehouse full of shelving" width="1400" height="600" loading="lazy" decoding="async"></figure><h2>What the Google &amp; YouTube app actually does</h2>
+<p>Google manages the Google &amp; YouTube sales channel, not Shopify. Shopify's help pages describe it as syncing products available to your online store, plus your domain, shipping and tax settings, into Google Merchant Center. That data then feeds free listings and Performance Max campaigns.</p>
+<h3>Requirements that catch UK stores out</h3>
+<p>Shopify's requirements page lists conditions that go beyond the product data itself:</p>
 <ul>
-<li>Material composition ("100% Merino Wool")</li>
-<li>Care instructions</li>
-<li>Country of origin</li>
-<li>Sustainability certifications</li>
-<li>Fit guide ("Runs small, we recommend sizing up")</li>
-<li>Technical specifications for electronics or equipment</li>
+<li>The store can't be in private mode, and refund policy and terms of service must sit in the footer menu.</li>
+<li>You must sell in a currency that matches the country you target. For the UK, that means pounds.</li>
+<li>Only the General shipping profile syncs. Shopify warns that custom shipping profiles cause incorrect rates and errors.</li>
+<li>Multi-client Merchant Center accounts (the kind agencies use) can't be connected directly, and each Merchant Center account links to one Shopify store at a time.</li>
+<li>Product options and variants must be in English.</li>
 </ul>
-<p>None of this data flows through Shopify's native Google integration. A feed management tool with proper GraphQL API access can pull all metafields and make them available for rules-based mapping to feed attributes.</p>
-<p>For example: if you store fabric composition in a metafield called <code>product.fabric_content</code>, you can use a Trajekt rule to append this to your product description, adding valuable attribute data that improves both Google Shopping match quality and ChatGPT shopping relevance.</p>
-<h2>Handling Shopify variants in feeds</h2>
-<p>Shopify products with multiple options (colour, size, material combinations) create multiple variants. How these variants appear in your feed matters significantly:</p>
-<p><strong>Wrong:</strong> Each variant appears as a completely separate product with no relationship to other variants. This means a t-shirt in 3 colours × 4 sizes appears as 12 separate products in Google Shopping, confusing to shoppers and creating artificial competition within your own catalogue.</p>
-<p><strong>Right:</strong> All variants of the same product share an <code>item_group_id</code> (Google Shopping) or <code>group_id</code> (ChatGPT) matching the parent product ID. Each variant has its own colour, size, and price fields. Google groups them as a single listing with variant selectors.</p>
-<p>Trajekt uses the Shopify product ID as the <code>item_group_id</code> and each variant's ID as the row-level <code>id</code>. This is the correct structure and ensures Google, Meta, and ChatGPT group your variants correctly.</p>
-<h2>Collections as feed segments</h2>
-<p>Shopify collections are a powerful but underused feed data source. If you pull collection membership, you can use it for:</p>
+<p>The shipping rule bites UK retailers with separate profiles for bulky items or Highlands and Islands surcharges, and leads to <a href="/merchant-center-errors/missing-shipping">missing shipping costs</a> in Merchant Center.</p>
+<h3>How sync works</h3>
+<p>On first setup, every product available to the online store syncs automatically. You can restrict this to chosen products, one at a time or in bulk. Initial syncing can take up to 24 hours, and Shopify says new products are reviewed within 3 to 5 business days of the first sync.</p>
+<p>Google treats product data as expiring after 30 days, so the app re-sends products inside that window to stop them dropping out. Errors appear in each product's Sales channels section, and include missing GTIN or MPN, promotional overlay on image and excessive capitalisation.</p>
+<p>One warning is worth reading twice: if you connect a Merchant Center account that already has a product feed, Shopify says that feed is overwritten.</p>
+<h3>Where Google-specific fields live</h3>
+<p>Google fields that Shopify has no native home for are stored as "Google Shopping" metafields. Shopify's CSV guide lists columns such as <code>Google Shopping / Custom Label 0</code> to <code>Custom Label 4</code>, Gender, Age Group, MPN and Condition. The app can also map store data to a Google field, such as a title held in a metafield. That is one mapping per field. You can't write a condition such as "use the short title only for products over £100", and the custom labels have to be filled in per product or by CSV.</p>
+<h3>The 2026 product ID episode</h3>
+<p>Google is moving Merchant Center integrations from the Content API for Shopping to the Merchant API, and the Google &amp; YouTube app had to move with it. Google's Merchant Center Help says the migration needs no action from app users and does not change product IDs. Search Engine Roundtable gave the app deadline as 18 August 2026.</p>
+<p>Search Engine Roundtable reported in July 2026 that merchants who reinstalled the app saw IDs change from a country-coded form such as <code>Shopify_US_12345_67890</code> to <code>Shopify_ZZ_12345_67890</code>, cutting products off from their Google Ads history.</p>
+<p>A follow-up report quoted Google's Ads Liaison, Ginny Marvin, saying you "do not need to uninstall and reinstall" the app. She described the ID change as a separate bug affecting a small number of merchants, with a fix being deployed. The same report names US, AU and GB as the country prefixes in the older format. A Shopify Community thread from October 2025 already shows the newer <code>shopify_zz_</code> form followed by two long numbers, with merchants asking to use SKUs instead and no built-in setting offered.</p>
+<p>The lesson is not that the app is unreliable. It is that the ID your bidding history depends on is generated by software you don't control. With a feed tool, <code>id</code> is a field you set.</p>
+
+<h2>What the Facebook &amp; Instagram channel does</h2>
+<p>Facebook &amp; Instagram by Meta is free on every Shopify plan, subject to store eligibility. It syncs products into one Meta catalogue that serves shops, ads and the sales channel together, so you can't hold a product back from ads while keeping it in the shop.</p>
+<p>Points from Shopify's documentation that matter for UK merchants:</p>
 <ul>
-<li><strong>Custom labels:</strong> Products in "Summer Sale" collection get custom_label_1 = "summer-sale"</li>
-<li><strong>Product type:</strong> Build a hierarchical product_type from collection structure</li>
-<li><strong>Feed filtering:</strong> Only include products from specific collections in specific feeds</li>
-<li><strong>AI targeting:</strong> Apply AI enrichment only to products in the "New Arrivals" collection</li>
+<li>Since 26 August 2025, shoppers are sent to your Shopify online store to complete the purchase. They choose "Checkout on seller's website" in the app.</li>
+<li>Each product needs a Google Product Category. Products can't be free, and must require shipping.</li>
+<li>Collections sync to Facebook only for stores in the United States. UK stores build collections in Commerce Manager.</li>
+<li>Channel mapping lets you send different data, such as a shorter title held in a metafield.</li>
 </ul>
-<p>Trajekt pulls up to 5 collections per product via GraphQL and makes them available in the rules engine as variables.</p>
-<h2>Multi-store management</h2>
-<p>If you operate multiple Shopify stores, separate stores for different brands, markets, or product lines, you can connect each store separately to Trajekt. Each store has its own feed configurations, rules, and schedules. Rules can be cloned from one store to another for consistent data transformation across your portfolio.</p>
-<div class="cta-inline">
- <h3>Connect your Shopify store to every channel</h3>
- <p>Trajekt pulls your complete Shopify data via GraphQL, including metafields, collections, and variants, and generates feeds for Google, ChatGPT, Meta, TikTok, and more.</p>
- <a href="https://app.trajekt.co.uk" class="btn btn-blue">Start free</a>
-</div>
-<h2>Setting up Trajekt with Shopify: the quick guide</h2>
-<p>Connecting Shopify takes one click. In Trajekt, create a feed with Shopify as the source, enter your .myshopify.com domain and click <strong>Connect with Shopify</strong>. Shopify asks you to approve read-only access to products, inventory and discounts, then sends you back to Trajekt and the first catalogue import starts. There is no app to create and no token to copy. Step by step: <a href="/help/connect-shopify">connect your Shopify store</a>.</p></div>
- <aside style="position:sticky;top:80px">
- <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--r-lg);padding:20px;margin-bottom:20px">
- <div style="font-size:11px;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px">Related articles</div>
- <a href="/blog/why-chatgpt-product-feed-matters" style="display:block;padding:14px 0;border-bottom:1px solid var(--border);font-size:14px;font-weight:500;color:var(--t1);text-decoration:none">Why your ChatGPT feed is the most important feed</a><a href="/blog/shopify-to-chatgpt" style="display:block;padding:14px 0;border-bottom:1px solid var(--border);font-size:14px;font-weight:500;color:var(--t1);text-decoration:none">How to get your Shopify store into ChatGPT Shopping</a><a href="/blog/product-titles-guide" style="display:block;padding:14px 0;border-bottom:1px solid var(--border);font-size:14px;font-weight:500;color:var(--t1);text-decoration:none">Product feed titles: the complete UK guide</a><a href="/blog/ai-feed-rules-guide" style="display:block;padding:14px 0;border-bottom:1px solid var(--border);font-size:14px;font-weight:500;color:var(--t1);text-decoration:none">AI rules vs manual rules</a>
- </div>
- <div style="background:var(--card2);border:1px solid var(--blue-mid);border-radius:var(--r-lg);padding:20px">
- <div style="font-size:14px;font-weight:600;margin-bottom:8px;color:var(--ink)">Start managing your feeds</div>
- <p style="font-size:13px;margin-bottom:14px">Connect your store and generate feeds for every channel, free to start.</p>
- <a href="https://app.trajekt.co.uk" class="btn btn-blue" style="font-size:13px;padding:8px 16px;width:100%;justify-content:center">Start free</a>
- </div>
- <div style="margin-top:16px">
- <div style="font-size:11px;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px">Related pages</div>
- <div style="display:flex;flex-wrap:wrap;gap:6px"><a href="/shopify-product-feed">Shopify Feeds</a><a href="/chatgpt-product-feed">ChatGPT Feed</a><a href="/google-shopping-feed">Google Shopping</a><a href="/ai-product-feed-rules">AI Rules</a></div>
- </div>
- </aside>
-</div>
+<p>Meta's spec differs from Google's in limits and formats, so one Shopify field can pass on one channel and fail on the other. The <a href="/meta-shopping-feed">Meta catalogue feed guide</a> covers the Meta side in depth.</p>
+
+<h2>Native apps or a feed tool: side by side</h2>
+<p>"Feed tool" here means any service that reads Shopify through the Admin API and writes its own channel files.</p>
+<table>
+<thead><tr><th>Question</th><th>Native Shopify apps</th><th>Feed tool between Shopify and channels</th></tr></thead>
+<tbody>
+<tr><th>Cost</th><td>Free on every Shopify plan</td><td>Monthly fee, or a free tier with product caps</td></tr>
+<tr><th>Who controls item IDs</th><td>The app generates them</td><td>You set them, and can copy an existing format</td></tr>
+<tr><th>Speed of updates</th><td>Meta: usually minutes. Google: re-sent within the 30-day expiry window</td><td>On the tool's schedule, for example daily or twice daily</td></tr>
+<tr><th>Field mapping</th><td>One mapping per field, such as a metafield title</td><td>Conditional rules per channel</td></tr>
+<tr><th>Custom labels</th><td>Per product, or bulk CSV into metafields</td><td>Set by rules from price, stock, tags or performance</td></tr>
+<tr><th>Multiple countries</th><td>Google app syncs Shopify Markets countries; Meta takes one currency per feed</td><td>A feed per country, with its own price, currency and language</td></tr>
+<tr><th>Channels beyond Google and Meta</th><td>A separate app for each</td><td>One connection, many output formats</td></tr>
+<tr><th>Agency multi-client accounts</th><td>Not supported for Google sync</td><td>Usually supported, since the tool posts to a feed URL or SFTP</td></tr>
+<tr><th>Second system to maintain</th><td>No</td><td>Yes</td></tr>
+</tbody>
+</table>
+
+<h2>Shopify's product data model, field by field</h2>
+<p>Most Shopify feed problems trace back to a mismatch between how Shopify stores a product and how a channel wants it.</p>
+<table>
+<thead><tr><th>Shopify field</th><th>Google attribute</th><th>Meta field</th><th>What goes wrong</th></tr></thead>
+<tbody>
+<tr><th>Product title</th><td><code>title</code> (max 150 characters)</td><td><code>title</code> (max 200 characters)</td><td>Written for the product page, missing brand, colour or size</td></tr>
+<tr><th>Description (HTML)</th><td><code>description</code> (max 5,000, plain text)</td><td><code>description</code> (max 9,999, plain text, no links)</td><td>HTML tags, all-caps text or links left in</td></tr>
+<tr><th>Variant ID</th><td><code>id</code> (max 50 characters)</td><td><code>id</code> (max 100 characters)</td><td>Changing format resets performance history</td></tr>
+<tr><th>Product ID</th><td><code>item_group_id</code> (max 50)</td><td><code>item_group_id</code> (max 100, case sensitive)</td><td>Missing, so variants show as unrelated items</td></tr>
+<tr><th>Vendor</th><td><code>brand</code></td><td><code>brand</code></td><td>Holds a supplier name, not the brand</td></tr>
+<tr><th>Barcodes</th><td><code>gtin</code></td><td><code>gtin</code></td><td>Empty, internal codes, or several codes per variant</td></tr>
+<tr><th>Product category</th><td><code>google_product_category</code></td><td><code>google_product_category</code> or <code>fb_product_category</code></td><td>Left uncategorised</td></tr>
+<tr><th>Product type</th><td><code>product_type</code> (max 750)</td><td><code>product_type</code></td><td>Free text used inconsistently</td></tr>
+<tr><th>Price and compare-at price</th><td><code>price</code> and <code>sale_price</code></td><td><code>price</code> and <code>sale_price</code></td><td>Compare-at sent as the price, or currency wrong for the market</td></tr>
+<tr><th>Inventory quantity</th><td><code>availability</code></td><td><code>availability</code></td><td>Overselling settings make out-of-stock items look available</td></tr>
+<tr><th>Options (colour, size)</th><td><code>color</code>, <code>size</code>, <code>variant_option</code></td><td><code>color</code>, <code>size</code></td><td>Option names in another language or a placeholder value</td></tr>
+</tbody>
+</table>
+<p>Character limits come from Google's product data specification and Meta's catalogue field reference.</p>
+<h3>Products, variants and options</h3>
+<p>A Shopify product can have up to 2,048 variants across up to 3 options, such as Colour, Size and Material. Products that need more options use a third-party app or line item properties. Shopify Plus stores can use the Combined Listings app, which adds up to 3 further options on top of those in each included product.</p>
+<p>Line item properties never exist as variants, so no channel can see them. A combined listing joins several products into one page, so your feed's grouping has to match that page.</p>
+<p>Products with no real options still carry a placeholder. Shopify's CSV guide uses Default Title for products that have only one option. If a feed copies option values into <code>size</code> or <code>color</code> without a check, that placeholder can end up in the feed.</p>
+<h3>Barcodes</h3>
+<p>Shopify now lets you add up to 20 barcodes to a product or variant, each with a type. Shopify sets the type to GTIN automatically when you enter a GS1-registered number, and accepts GTINs of 8, 12, 13 or 14 digits. In the GraphQL Admin API (version 2026-10), the old single <code>barcode</code> field on a variant is marked deprecated in favour of a <code>barcodes</code> connection.</p>
+<p>A variant might now carry the manufacturer's EAN, a retailer code and a marketplace code. Google takes one <code>gtin</code>, so your feed has to pick the GS1 one. Read <a href="/blog/gtin-mpn-ean-which-identifiers">GTIN, MPN or EAN: which does your feed need</a> for the identifier rules, and check doubtful numbers with the <a href="/gtin-checker">free GTIN checker</a>.</p>
+<h3>Vendor, product type and category</h3>
+<p>Shopify has three classification fields:</p>
+<ul>
+<li><strong>Vendor</strong> is free text. It usually maps to <code>brand</code>, which breaks if it holds a supplier name.</li>
+<li><strong>Product type</strong> is free text you define. It maps to Google's <code>product_type</code>.</li>
+<li><strong>Product category</strong> comes from Shopify's Standard Product Taxonomy. Shopify says sales channels such as Google and Facebook use this standardised data.</li>
+</ul>
+<p>Shopify maps an existing Google Product Category to its own taxonomy only when the English value matches exactly or you supply the ID. The <a href="/google-product-category">Google product category mapping guide</a> explains how to choose the deepest correct node.</p>
+<h3>Metafields and category metafields</h3>
+<p>Metafields add custom data to products and variants, such as care instructions or fabric content. Category metafields are a newer, structured kind tied to a taxonomy category. For a shirt, Shopify lists size, neckline, sleeve length type, fabric, target gender and colour, with values drawn from metaobject entries.</p>
+<p>These are the closest thing Shopify has to channel-ready attributes: target gender maps to Google's <code>gender</code> and fabric to <code>material</code>.</p>
+<p>Custom metafields are where specialist data lives: compatibility, dimensions, pack size, power rating. A feed tool can read them into rules, which is how you build a title such as <code>Brand + Model + Pack size</code> without retyping every product.</p>
+<h3>Price, compare-at price and VAT</h3>
+<p>Shopify stores a variant price and an optional compare-at price, both in the shop's default currency. Google wants the regular price in <code>price</code> and the reduced price in <code>sale_price</code>. A feed that sends the compare-at price as <code>price</code> without a <code>sale_price</code>, or ignores it, will either overstate the price or hide the discount.</p>
+<p>For UK targets, Google's price attribute page says to include VAT, in the format <code>15.00 GBP</code>, matching the landing page and checkout. CAP Code rule 3.18 likewise expects consumer prices to include non-optional taxes.</p>
+<p>Compare-at prices also carry legal weight. CAP Code rule 3.39 says price comparisons must not falsely claim a price advantage. The Competition and Markets Authority's price transparency guidance (CMA209), published November 2025, adds rules on drip and partitioned pricing. A compare-at price that was never genuinely charged is a risk on your site and in every ad that repeats it.</p>
+<h3>Inventory and availability</h3>
+<p>Each variant has an inventory quantity and an <code>availableForSale</code> flag. The second one matters: a variant set to keep selling when out of stock stays available even at zero. Decide deliberately how those go out. Google accepts four values: <code>in_stock</code>, <code>out_of_stock</code>, <code>preorder</code> and <code>backorder</code>. Meta accepts <code>in stock</code>, <code>out of stock</code> and, for eligible integrations, <code>preorder</code>.</p>
+
+<h2>Variants done properly</h2>
+<p>Google's <code>item_group_id</code> page is the reference for variants. The attribute is required for variants on free listings, and for Shopping ads targeting Brazil, France, Germany, Japan, the United Kingdom and the United States. Each variant is its own item with a unique <code>id</code>, and all variants of one product share the group value.</p>
+<p>Google's current guidance adds two attributes many Shopify feeds don't yet send. <code>item_group_title</code> should be identical across every variant in a group. <code>variant_option</code> lists every property that tells the variants apart, up to 30 name and value pairs and 5,000 characters in total. You still send the standard <code>color</code>, <code>size</code>, <code>material</code>, <code>pattern</code>, <code>gender</code> and <code>age_group</code> attributes alongside it.</p>
+<p>Apparel sold in the UK also needs <code>age_group</code>, <code>gender</code>, <code>color</code> and <code>size</code> for Shopping ads.</p>
+<p>Here is one variant of a three-colour, four-size jacket, mapped from Shopify. The product ID becomes the group and the variant ID becomes the item:</p>
+<pre><code>&lt;item&gt;
+  &lt;g:id&gt;shopify_GB_8123456789_44123456789&lt;/g:id&gt;
+  &lt;g:item_group_id&gt;8123456789&lt;/g:item_group_id&gt;
+  &lt;g:item_group_title&gt;Men's Waterproof Hiking Jacket&lt;/g:item_group_title&gt;
+  &lt;title&gt;Northfell Men's Waterproof Hiking Jacket, Navy, Size M&lt;/title&gt;
+  &lt;g:brand&gt;Northfell&lt;/g:brand&gt;
+  &lt;g:gtin&gt;5012345678900&lt;/g:gtin&gt;
+  &lt;g:color&gt;Navy&lt;/g:color&gt;
+  &lt;g:size&gt;M&lt;/g:size&gt;
+  &lt;g:size_system&gt;UK&lt;/g:size_system&gt;
+  &lt;g:gender&gt;male&lt;/g:gender&gt;
+  &lt;g:age_group&gt;adult&lt;/g:age_group&gt;
+  &lt;g:price&gt;120.00 GBP&lt;/g:price&gt;
+  &lt;g:sale_price&gt;89.00 GBP&lt;/g:sale_price&gt;
+  &lt;g:availability&gt;in_stock&lt;/g:availability&gt;
+&lt;/item&gt;</code></pre>
+<p>The brand and barcode are illustrative. The <code>id</code> follows the older country-coded format reported for UK stores; your own account may show <code>shopify_ZZ_</code> instead, so check a Merchant Center export. Copying whichever format you have is how you keep history if you move from the app to a feed tool, a point covered below. When grouping goes wrong, Merchant Center reports issues such as <a href="/merchant-center-errors/missing-variant-attribute">missing variant attribute values</a>.</p>
+
+<h2>Shopify Markets and multi-country feeds</h2>
+<p>Shopify Markets lets one store sell into several countries, each with its own currency, pricing, domain or subfolder and language. Shopify's UK pricing page lists it on every plan, but local currencies need Shopify Payments.</p>
+<h3>What the Google app does with Markets</h3>
+<p>Google's help page on Shopify syncing says markets must be enabled, with general shipping rates set, for country data to sync. You can choose "Automatically Sync future countries" or pick countries by hand. If a country appears in more than one Shopify market, it becomes a standalone country with its own data source, labelled by country code (for example <code>US</code>).</p>
+<p>Three consequences follow from that page:</p>
+<ul>
+<li>Campaigns that filtered on an old market label stop picking up the moved products and need the new country-code label.</li>
+<li>Attribute rules you set in Merchant Center do not carry over to the new standalone data sources. You copy them by hand.</li>
+<li>Splitting markets can raise your offer count enough to need a quota increase.</li>
+</ul>
+<h3>Price must match what the shopper sees</h3>
+<p>Google's price rules say the feed price must match the landing page and checkout. They also say you must not change prices by IP-based location. Shopify Markets can show converted, rounded, percentage-adjusted or fixed per-country prices.</p>
+<p>A feed for Ireland therefore needs the euro price that a shopper on your Irish market actually sees, not your sterling price converted by someone else. Mismatches surface as <a href="/merchant-center-errors/mismatched-price">mismatched product price</a> issues.</p>
+<p>In the Admin API, per-market prices come from a variant's <code>contextualPricing</code> field. Shopify's reference notes that since API version 2025-04, only active markets are considered in price resolution.</p>
+<h3>VAT across countries</h3>
+<p>Shopify's dynamic tax-inclusive pricing strips your home tax rate and applies the destination rate. Shopify's example: a $100 price including 10% home tax is $90.91 net, which shows as $109.09 to a UK shopper at 20% VAT. If you use it, each country's feed must carry that country's displayed price, not your home price.</p>
+<p>For EEA markets, the Price Indication Directive requires the lowest price of the previous 30 days when you announce a reduction. Shopify hides compare-at prices by default for EEA buyers when your primary market is outside the EEA. Your feed's <code>sale_price</code> logic should follow the same switch, or the ad will claim a discount the page doesn't show.</p>
+<h3>One feed per country is cleaner</h3>
+<p>Meta takes one currency per data feed, and Google wants price, language and currency to match the target country. On paper, the simplest design is one output feed per country. Each shares the same <code>id</code> values so reporting lines up.</p>
+
+<h2>How the data gets out of Shopify</h2>
+<p><strong>REST is legacy.</strong> Shopify says the REST Admin API became legacy on 1 October 2024. From 1 April 2025, all new public apps must be built only on the GraphQL Admin API. New fields, such as the multi-barcode connection, arrive in GraphQL.</p>
+<p><strong>Large catalogues use bulk operations.</strong> Bulk queries run asynchronously and return a JSONL file, with nested items linked by a <code>__parentId</code> field. From API version 2026-01, an app can run up to five bulk queries per shop at once. A bulk query must finish within 10 days, and running one doesn't count against rate limits.</p>
+<p><strong>Scopes show what an app can touch.</strong> <code>read_products</code> covers products, variants and collections. <code>read_inventory</code> covers inventory items and levels. <code>read_discounts</code> covers automatic and code discounts. A feed tool should need nothing with "write" in the name.</p>
+<h3>Connecting Shopify to Trajekt</h3>
+<p>Trajekt connects with a one-click approval in the Shopify admin. You enter your permanent <code>.myshopify.com</code> domain in the feed settings and click Connect with Shopify. Shopify then asks you to approve read-only access to products, inventory and discounts, the last used for Google promotions feeds. There are no keys to copy.</p>
+<p>Once approved, Trajekt reads the catalogue through the Admin API, including barcodes, metafields, every variant and live stock levels, and starts the first import. If your organisation doesn't allow app approvals, a manual option takes a Client ID and Client secret from an app you create with <code>read_products</code> and <code>read_inventory</code>. The <a href="/help/connect-shopify">Shopify connection help page</a> has the steps.</p>
+
+<h2>Common Shopify feed problems and how to fix them</h2>
+<h3>Products missing from the feed entirely</h3>
+<p>The Google app syncs only products available to the online store sales channel. A product published only to POS or wholesale won't appear. Check the product's sales channel list first, then whether sync was limited to selected products.</p>
+<h3>Missing GTIN or MPN</h3>
+<p>Shopify reads the GTIN from the barcode in the product's Inventory section. With no barcode, Google expects a brand and MPN, which Shopify says you add in the channel. Don't invent barcodes or send internal SKUs as GTINs. The <a href="/merchant-center-errors/missing-gtin">missing or incorrect GTIN guide</a> covers the decision.</p>
+<h3>Wrong or missing shipping</h3>
+<p>Only the General shipping profile syncs, and imported rates apply only to the target country. If you sell heavy or oversized goods through a custom profile, either set shipping in Merchant Center by hand or send a <code>shipping</code> attribute from a feed.</p>
+<h3>Price and availability mismatches</h3>
+<p>Google's automatic item updates use structured data on your pages to correct price, availability and condition. They are on by default, and Google says they are not a replacement for regular updates. Google also warns that price automation may pick up strikethrough prices, so pages showing more than one should keep it off.</p>
+<p>On Shopify, the usual causes are a feed refreshing less often than prices change, or Markets showing a different price from the feed. The <a href="/help/price-stock-mismatches">price and availability mismatch help page</a> works through each.</p>
+<h3>Image too small</h3>
+<p>From 31 January 2027, Google won't approve products whose main image is smaller than 500 x 500 pixels. Meta already requires at least 500 x 500 pixels and under 8 MB. See <a href="/blog/product-images-feed-guide">image requirements by channel</a>.</p>
+
+<h2>Worked rules for a Shopify feed</h2>
+<p>These IF/THEN rules can be rebuilt in any rules engine. Run them per channel, since Google and Meta want different things. Rule 1 follows the word order in the <a href="/blog/product-titles-guide">product feed titles guide</a>.</p>
+<pre><code>Rule 1: title
+IF vendor is not empty AND title does not start with vendor
+   AND the product has Colour and Size options
+THEN title = vendor + " " + title + ", " + option.Colour + ", Size " + option.Size
+
+Rule 2: placeholder options
+IF option value = "Default Title"
+THEN leave color and size empty
+
+Rule 3: sale price
+IF compare_at_price &gt; price
+THEN sale_price = variant price, then price = compare_at_price
+ELSE sale_price = empty
+
+Rule 4: stock depth label
+IF inventory_quantity &lt;= 2 AND inventory_quantity &gt; 0
+THEN custom_label_0 = "low_stock"
+
+Rule 5: clearance label
+IF tags contain "clearance"
+THEN custom_label_1 = "clearance"
+
+Rule 6: brand fix
+IF vendor = "Your Supplier Ltd"
+THEN brand = metafield.custom.brand</code></pre>
+<p>Rule 3 only works if every compare-at price is one you genuinely charged, given the CAP Code and CMA points above. Google allows 1,000 unique values per custom label across the account, so labels should be short categories, not product names. The <a href="/blog/custom-labels-advanced-guide">advanced custom labels guide</a> goes further.</p>
+
+<h2>Moving from the native app without losing history</h2>
+<p>The biggest risk in switching is the item ID. Google Ads ties performance to the <code>id</code> value, so a new format means a fresh start for every product. Here is a careful order of work:</p>
+<ol>
+<li>Export your current product list from Merchant Center and record the exact <code>id</code> format, for example <code>shopify_GB_productID_variantID</code>.</li>
+<li>Export performance by item ID from Google Ads, so you have a baseline.</li>
+<li>Configure the feed tool to output the same <code>id</code> values. Check a sample of 20 rows against the export, character for character.</li>
+<li>In the Google &amp; YouTube app, switch product sync to manual. Google describes manual sync as sending product data yourself, so the app's tagging and conversion features stay.</li>
+<li>Add the feed tool's output as a Merchant Center data source, and confirm no duplicate offers appear.</li>
+<li>Check Diagnostics daily for the first week and compare item-level clicks against the baseline.</li>
+</ol>
+<p>Don't uninstall and reinstall the app as part of this. That is the step Search Engine Roundtable's reporting linked to the 2026 ID changes. If you'd rather not run the switch yourself, Trajekt's <a href="/managed-feed-management">managed feed service</a> handles migrations like this: a specialist connects the store, rebuilds the channels and checks diagnostics daily.</p>
+
+<h2>A Shopify feed checklist</h2>
+<p>Run through this before you blame the channel. It pairs with the full <a href="/blog/feed-audit-checklist">feed audit checklist</a>.</p>
+<ul>
+<li>Every product you advertise is published to the online store sales channel.</li>
+<li>Every product has a Standard Product Taxonomy category, and category metafields are filled in.</li>
+<li>Vendor holds the brand, not the supplier.</li>
+<li>Variants carry the manufacturer's GS1 barcode, and only one barcode is typed as GTIN.</li>
+<li>Option names and values are in English, with no placeholder values reaching <code>color</code> or <code>size</code>.</li>
+<li>Compare-at prices reflect prices you actually charged.</li>
+<li>Main images are at least 500 x 500 pixels.</li>
+<li>Each Shopify market you advertise in has its own feed or data source with the displayed price and currency.</li>
+<li>Item IDs are recorded, and nobody reinstalls an app without checking them first.</li>
+</ul>
+
+<div class="post-verdict"><h3>The Trajekt verdict</h3><p><strong>Use the native apps while your Shopify data is already ad-ready and you sell in one country, then put a feed layer in front of the channels as soon as IDs, titles, labels or markets need rules.</strong> The documentation shows the apps are free, quick and maintained by the platforms, and for a small single-market catalogue that is hard to beat. The case against them is control: one mapping per field, one store per Merchant Center account, no multi-client accounts, and item IDs the app generates rather than you. The strongest counter-argument is that a feed tool adds cost, a refresh delay and one more system to keep right. That is real, which is why the switch is worth it only when the feed is doing work your campaigns depend on.</p></div>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="/blog/shopify-to-chatgpt-end-to-end">Shopify to ChatGPT Shopping: the full feed journey</a></li>
+<li><a href="/blog/google-shopping-disapprovals">Google Shopping disapprovals: 8 common causes</a></li>
+<li><a href="/blog/gtin-mpn-ean-which-identifiers">GTIN, MPN or EAN: which does your feed need</a></li>
+<li><a href="/blog/custom-labels-advanced-guide">Google custom labels: advanced guide for UK stores</a></li>
+</ul>
+
+<h2>Where to next</h2>
+<ul>
+<li><a href="/shopify-product-feed">Shopify product feeds for Google, Meta and ChatGPT</a></li>
+<li><a href="/feed-audit">Get a free feed audit of your Shopify feed</a></li>
+<li><a href="/managed-feed-management">Have a specialist run your feeds</a></li>
+</ul>
+
+<h2>Sources</h2>
+<ol class="post-sources">
+<li>Shopify Help Center, "Google &amp; YouTube", https://help.shopify.com/en/manual/online-sales-channels/google, accessed 14 December 2026</li>
+<li>Shopify Help Center, "Google &amp; YouTube channel requirements", https://help.shopify.com/en/manual/online-sales-channels/marketplaces/google/requirements, accessed 14 December 2026</li>
+<li>Shopify Help Center, "Set up the Google &amp; YouTube channel", https://help.shopify.com/en/manual/online-sales-channels/marketplaces/google/getting-setup/connect, accessed 14 December 2026</li>
+<li>Shopify Help Center, "Syncing your products", https://help.shopify.com/en/manual/online-sales-channels/marketplaces/google/getting-setup/syncing-products, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "Syncing your products", https://support.google.com/merchants/answer/13693394, accessed 14 December 2026</li>
+<li>Search Engine Roundtable, "Google &amp; YouTube Shopify App Sync May Cause Mess After August 18th", https://seroundtable.com/google-youtube-shopify-app-sync-merchant-concerns-41627.html, accessed 14 December 2026</li>
+<li>Search Engine Roundtable, "Google Warns Not To Uninstall/Reinstall Google &amp; YouTube Shopify App", https://seroundtable.com/google-google-youtube-shopify-app-update-41713.html, accessed 14 December 2026</li>
+<li>Shopify Community, "Google &amp; YouTube App Product ID Sync Issue: SKU vs. 'shopify_zz' Format", https://community.shopify.com/t/google-youtube-app-product-id-sync-issue-sku-vs-shopify-zz-format/568811, accessed 14 December 2026</li>
+<li>Shopify Help Center, "Facebook and Instagram by Meta", https://help.shopify.com/en/manual/online-sales-channels/facebook-instagram-by-meta, accessed 14 December 2026</li>
+<li>Shopify Help Center, "Requirements and considerations for using Facebook and Instagram by Meta", https://help.shopify.com/en/manual/online-sales-channels/social-commerce/facebook-instagram-by-meta/requirements-and-considerations, accessed 14 December 2026</li>
+<li>Shopify Help Center, "Publishing products on Facebook and Instagram by Meta", https://help.shopify.com/en/manual/online-sales-channels/social-commerce/facebook-instagram-by-meta/publishing-products, accessed 14 December 2026</li>
+<li>Meta for Developers, "Catalog fields", https://developers.facebook.com/docs/commerce-platform/catalog/fields, accessed 14 December 2026</li>
+<li>Shopify Help Center, "Adding variants", https://help.shopify.com/en/manual/products/variants/add-variants, accessed 14 December 2026</li>
+<li>Shopify Help Center, "Barcodes", https://help.shopify.com/en/manual/products/details/barcodes, accessed 14 December 2026</li>
+<li>Shopify Help Center, "Product category", https://help.shopify.com/en/manual/products/details/product-category, accessed 14 December 2026</li>
+<li>Shopify Help Center, "Metafields", https://help.shopify.com/en/manual/custom-data/metafields, accessed 14 December 2026</li>
+<li>Shopify Help Center, "Using CSV files to import and export products", https://help.shopify.com/en/manual/products/import-export/using-csv, accessed 14 December 2026</li>
+<li>Shopify Help Center, "Shopify Markets", https://help.shopify.com/en/manual/international/markets, accessed 14 December 2026</li>
+<li>Shopify Help Center, "International pricing", https://help.shopify.com/en/manual/international/pricing, accessed 14 December 2026</li>
+<li>Shopify Help Center, "Dynamic tax-inclusive pricing", https://help.shopify.com/en/manual/international/pricing/dynamic-tax-inclusive-pricing, accessed 14 December 2026</li>
+<li>Shopify, "Pricing (UK)", https://www.shopify.com/uk/pricing, accessed 14 December 2026</li>
+<li>Shopify.dev, "ProductVariant: GraphQL Admin API", https://shopify.dev/docs/api/admin-graphql/latest/objects/ProductVariant, accessed 14 December 2026</li>
+<li>Shopify.dev, "REST Admin API reference", https://shopify.dev/docs/api/admin-rest, accessed 14 December 2026</li>
+<li>Shopify.dev, "Perform bulk operations with the GraphQL Admin API", https://shopify.dev/docs/api/usage/bulk-operations/queries, accessed 14 December 2026</li>
+<li>Shopify.dev, "Shopify API access scopes", https://shopify.dev/docs/api/usage/access-scopes, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "Product data specification", https://support.google.com/merchants/answer/7052112, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "Item group ID [item_group_id]", https://support.google.com/merchants/answer/6324507, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "Price [price]", https://support.google.com/merchants/answer/6324371, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "Allow Merchant Center to update product information automatically", https://support.google.com/merchants/answer/3246284, accessed 14 December 2026</li>
+<li>Committee of Advertising Practice, "CAP Code Section 03: Misleading advertising", https://www.asa.org.uk/type/non_broadcast/code_section/03.html, accessed 14 December 2026</li>
+<li>Competition and Markets Authority, "Price transparency (CMA209)", https://www.gov.uk/government/publications/price-transparency-cma209, accessed 14 December 2026</li>
+</ol></div></div>
+<div class="post-author"><div class="av">GL</div><div><b><a href="/about#gav" rel="author" style="color:inherit;text-decoration:none">Gav Lowther</a></b><span>Founder, Trajekt</span><p>Gav founded Trajekt and leads its managed feed service. He works on product feeds and paid search for UK retailers, vehicle dealers and affiliate brands.</p></div></div>
 </article>
-
-<div style="margin-top:48px;padding-top:32px;border-top:1px solid var(--border);display:flex;gap:20px;align-items:flex-start">
- <div style="width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#7d6cff);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0"><span style="font-size:16px;font-weight:600;color:#fff">GL</span></div>
- <div>
- <div style="font-size:14px;font-weight:700;color:var(--t1);margin-bottom:4px"><a href="/about#gav" rel="author" style="color:inherit;text-decoration:none">Gav Lowther</a></div>
- <div style="font-size:13px;color:var(--t3);margin-bottom:8px">Founder, Trajekt</div>
- <p style="font-size:14px;color:var(--t2)">Gav founded Trajekt and leads its managed feed service. He works on product feeds and paid search for UK retailers, vehicle dealers and affiliate brands.</p>
- </div><div style="display:flex;gap:12px;margin-top:32px;padding-top:24px;border-top:1px solid var(--border)">
- <span style="font-size:13px;font-weight:600;color:var(--t3);align-self:center">Share:</span>
- <a id="tw-share" href="#" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:var(--ink-bg);color:#fff;border-radius:var(--r);font-size:13px;font-weight:600;text-decoration:none">&#88; / Twitter</a>
- <a id="li-share" href="#" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:#0A66C2;color:#fff;border-radius:var(--r);font-size:13px;font-weight:600;text-decoration:none">LinkedIn</a>
-</div>
-<script>
-(function(){
-  var url = encodeURIComponent(window.location.href);
-  var title = encodeURIComponent(document.title.replace(' | Trajekt',''));
-  document.getElementById('tw-share').href = 'https://twitter.com/intent/tweet?url=' + url + '&text=' + title + '&via=trajektco';
-  document.getElementById('li-share').href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + url;
-})();
-</script>
-</div>
-<section class="section section-alt x-related"><div class="container"><div class="related-box"><h2>Related reading</h2><div class="related-links"><a href="/blog/bigcommerce-feed-management">BigCommerce Feed Management</a><a href="/blog/product-images-feed-guide">Product Feed Image Requirements by Channel</a><a href="/blog/feed-scheduling-guide">Feed Scheduling</a><a href="/meta-shopping-feed">Facebook Product Feed</a><a href="/product-feed-glossary">Product Feed Glossary</a><a href="/blog">All articles</a></div></div></div></section>
+<section class="section section-alt x-related"><div class="container"><div class="related-box"><h2>Related reading</h2><div class="related-links"><a href="/blog/bigcommerce-feed-management">BigCommerce Feed Management Guide for UK Stores</a><a href="/blog/woocommerce-google-shopping-guide">WooCommerce Google Shopping Guide (2026)</a><a href="/blog/trajekt-for-automotive-what-it-does">Managed Vehicle Feeds for UK Dealers Explained</a><a href="/product-feed-glossary">Product Feed Glossary</a><a href="/blog">All articles</a></div></div></div></section>
 <section class="managed-panel" data-panel="managed"><div class="container"><div class="mp-head"><span class="eyebrow">Done for you</span><h2>Prefer a specialist to run your feeds?</h2><p>Trajekt is a feed platform and a managed service. If you would rather not run feeds yourself, our team builds, monitors and optimises them for you on the same engine, with a named specialist you can talk to.</p></div><div class="mp-grid"><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9z"/><path d="M9 12h6M9 16h4"/></svg><div><h3>Audit first</h3><p>We review your current feed and show you what is costing you.</p></div></div><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><div><h3>Built and connected</h3><p>Your catalogue connected, rules written, every channel set up.</p></div></div><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><div><h3>Watched daily</h3><p>Disapprovals and data drift caught and fixed, not just reported.</p></div></div><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><div><h3>Optimised weekly</h3><p>Titles, attributes and labels improved where it moves results.</p></div></div></div><div class="mp-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=blog/shopify-feed-management" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="/managed-feed-management">How the managed service works</a></div></div></section>
-<section class="x-sec" data-block="faq"><div class="x-wrap x-narrow"><span class="x-eyebrow">Questions</span><h2 class="x-h2">Frequently asked questions</h2><div class="x-faq"><details><summary>Is Shopify&#x27;s native Google channel enough for product feed management?</summary><div class="a"><p>For simple, single-store setups with small catalogues it works adequately. Its limits show quickly, though: there is no rules engine for title optimisation or custom labels, metafield access is limited, and there is no ChatGPT Shopping support, SFTP delivery or AI enrichment. Each channel also needs its own app, so merchants with larger catalogues or several channels usually need more control.</p></div></details><details><summary>How should Shopify variants be structured in a product feed?</summary><div class="a"><p>All variants of the same product should share an item_group_id, or group_id for ChatGPT, matching the parent product ID, while each variant has its own row-level ID plus colour, size and price fields. Google then groups them as one listing with variant selectors. Listing variants as unrelated products confuses shoppers and creates artificial competition within your own catalogue.</p></div></details><details><summary>Can Shopify metafields be used in a Google Shopping feed?</summary><div class="a"><p>Not through Shopify&#x27;s native Google integration, which does not pass metafield data through. A feed tool with Admin GraphQL API access can pull metafields such as material composition, care instructions, country of origin, sustainability certifications and technical specifications, then map them to feed attributes with rules. This adds detail that improves Google Shopping match quality and ChatGPT shopping relevance.</p></div></details></div></div></section>
+<section class="x-sec" data-block="faq"><div class="x-wrap x-narrow"><span class="x-eyebrow">Questions</span><h2 class="x-h2">Frequently asked questions</h2><div class="x-faq"><details><summary>Is the Shopify Google &amp; YouTube app free?</summary><div class="a"><p>Yes. The Google &amp; YouTube sales channel costs nothing to install, and Google manages it. You pay only for any Google Ads you run. Free listings use the same synced product data.</p></div></details><details><summary>Why are my Shopify products not showing in Google Merchant Center?</summary><div class="a"><p>The Google &amp; YouTube app syncs only products available to the online store sales channel, so check each product&#x27;s sales channels first. Also check whether sync was limited to selected products, and whether the store meets requirements such as visible refund policy and terms. New products can take 3 to 5 business days to be reviewed after the first sync.</p></div></details><details><summary>Does Shopify send variants to Google as separate products?</summary><div class="a"><p>Yes. Each variant is a separate item with its own id, and variants of one product share an item_group_id. Google requires item_group_id for variants in Shopping ads targeting the UK. Its current guidance also asks for item_group_title and variant_option.</p></div></details><details><summary>Can I use the Shopify Google app and a feed tool at the same time?</summary><div class="a"><p>You can keep the app for tagging and conversion tracking while sending products from a feed tool. Google&#x27;s help describes a manual sync option where you supply product data to Merchant Center yourself. Avoid both systems submitting the same products, which creates duplicate offers.</p></div></details><details><summary>How do I add a GTIN to a Shopify product?</summary><div class="a"><p>Enter it in the Barcodes field of the product or variant&#x27;s Inventory section in the Shopify admin. Shopify accepts GTINs of 8, 12, 13 or 14 digits and allows up to 20 barcodes per variant. If no GTIN exists, Google expects a brand and MPN instead.</p></div></details><details><summary>Does Shopify Markets work with Google Shopping?</summary><div class="a"><p>Yes, through the Google &amp; YouTube app, which can sync your Markets countries automatically or by hand. A country that sits in more than one market becomes a standalone country with its own data source. Each country&#x27;s feed price must match what shoppers in that country see on your site.</p></div></details><details><summary>Should Shopify feed prices include VAT for UK ads?</summary><div class="a"><p>Yes. Google&#x27;s price attribute rules say to include VAT for UK targets, in a format such as 15.00 GBP, matching the landing page and checkout. The CAP Code also expects consumer prices to include non-optional taxes.</p></div></details><details><summary>Will switching from the Shopify Google app to a feed tool reset my performance data?</summary><div class="a"><p>It can, because Google Ads ties performance to the item id. To keep history, export your current ids from Merchant Center and configure the feed tool to output exactly the same values. Do not uninstall and reinstall the app, which Search Engine Roundtable linked to id changes in 2026.</p></div></details></div></div></section>
 <section id="main-content" style="padding:0 24px 80px"><div style="max-width:760px;margin:0 auto">
  <div class="cta-banner">
  <h2>Ready to automate your product feeds?</h2>

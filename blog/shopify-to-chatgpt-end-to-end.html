@@ -17,17 +17,17 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
 <meta name="google-site-verification" content="mYo0kZVYjmc0syCSaVZJQ_J5CDAWYcdjkKAEsZ6JhR0"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shopify to ChatGPT Shopping: The Full Feed Journey | Trajekt</title>
-<meta name="description" content="The full walkthrough from Shopify store to live ChatGPT Shopping, merchant registration, API connection, JSONL generation and SFTP delivery, step by step.">
+<title>Shopify to ChatGPT Feed: The Field-by-Field Build | Trajekt</title>
+<meta name="description" content="Map Shopify products and variants to OpenAI&#x27;s product feed schema: every field, variant grouping, validation, delivery and the UK position in December 2026.">
 <meta name="keywords" content="Shopify ChatGPT Shopping 2026, Shopify to ChatGPT feed, ChatGPT merchant UK Shopify end to end">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.trajekt.co.uk/blog/shopify-to-chatgpt-end-to-end">
-<meta property="og:title" content="Shopify to ChatGPT Shopping: The Full Feed Journey | Trajekt"><meta property="og:description" content="The complete walkthrough from Shopify store to live ChatGPT Shopping presence, merchant registration, API connection, JSONL generation, SFTP delivery, and what to expect after your feed goes live."><meta property="og:url" content="https://www.trajekt.co.uk/blog/shopify-to-chatgpt-end-to-end"><meta property="og:type" content="article">
+<meta property="og:title" content="Shopify to ChatGPT: Building the Product Feed Field by Field"><meta property="og:description" content="Map Shopify products and variants to OpenAI&#x27;s product feed schema: every field, variant grouping, validation, delivery and the UK position in December 2026."><meta property="og:url" content="https://www.trajekt.co.uk/blog/shopify-to-chatgpt-end-to-end"><meta property="og:type" content="article">
 <meta property="og:image" content="https://www.trajekt.co.uk/images/og/blog-shopify-to-chatgpt-end-to-end.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:image" content="https://www.trajekt.co.uk/images/og/blog-shopify-to-chatgpt-end-to-end.jpg"><meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"From Shopify to ChatGPT Shopping: the end-to-end feed journey in 2026","description":"The complete walkthrough from Shopify store to live ChatGPT Shopping presence, merchant registration, API connection, JSONL generation, SFTP delivery, and what to expect after your feed goes live.","datePublished":"2026-02-25T10:00:00+00:00","dateModified":"2026-02-25T10:00:00+00:00","author":{"@type":"Person","@id":"https://www.trajekt.co.uk/about#gav","name":"Gav Lowther","url":"https://www.trajekt.co.uk/about#gav","jobTitle":"Founder","worksFor":{"@id":"https://www.trajekt.co.uk/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.trajekt.co.uk/#organization","name":"Trajekt","url":"https://www.trajekt.co.uk/","logo":{"@type":"ImageObject","url":"https://www.trajekt.co.uk/images/trajekt-logo-512.png","width":512,"height":512}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.trajekt.co.uk/blog/shopify-to-chatgpt-end-to-end"},"image":["https://www.trajekt.co.uk/images/og/blog-shopify-to-chatgpt-end-to-end.jpg"],"inLanguage":"en-GB"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Shopify to ChatGPT: Building the Product Feed Field by Field","description":"Map Shopify products and variants to OpenAI's product feed schema: every field, variant grouping, validation, delivery and the UK position in December 2026.","datePublished":"2026-08-11T09:00:00+01:00","dateModified":"2026-12-14T09:00:00+00:00","author":{"@type":"Person","@id":"https://www.trajekt.co.uk/about#gav","name":"Gav Lowther","url":"https://www.trajekt.co.uk/about#gav","jobTitle":"Founder","worksFor":{"@id":"https://www.trajekt.co.uk/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.trajekt.co.uk/#organization","name":"Trajekt","url":"https://www.trajekt.co.uk/","logo":{"@type":"ImageObject","url":"https://www.trajekt.co.uk/images/trajekt-logo-512.png","width":512,"height":512}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.trajekt.co.uk/blog/shopify-to-chatgpt-end-to-end"},"wordCount":4673,"image":["https://www.trajekt.co.uk/images/og/blog-shopify-to-chatgpt-end-to-end.jpg"],"inLanguage":"en-GB"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -38,12 +38,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-WCT2PCQT');</script>
 <!-- End Google Tag Manager -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.trajekt.co.uk"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.trajekt.co.uk/blog"},{"@type":"ListItem","position":3,"name":"From Shopify to ChatGPT Shopping","item":"https://www.trajekt.co.uk/blog/shopify-to-chatgpt-end-to-end"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.trajekt.co.uk"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.trajekt.co.uk/blog"},{"@type":"ListItem","position":3,"name":"Shopify to ChatGPT: Building the Product Feed Field by Field","item":"https://www.trajekt.co.uk/blog/shopify-to-chatgpt-end-to-end"}]}</script>
 
-<link rel="stylesheet" href="/assets/trajekt-33ce2449dd.css">
+<link rel="stylesheet" href="/assets/trajekt-6d662b7d71.css">
 <meta name="theme-color" content="#08080a">
 <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How long does it take to get a Shopify store into ChatGPT Shopping?","acceptedAnswer":{"@type":"Answer","text":"Allow around ten days. Merchant registration and verification at chatgpt.com/merchants take up to the first week, connecting the store and mapping fields follow around days seven and eight, and the first SFTP delivery happens on day eight. OpenAI then ingests, validates and indexes the feed, with indexing taking 24 to 48 hours for initial submissions."}},{"@type":"Question","name":"What should I monitor after my ChatGPT Shopping feed goes live?","acceptedAnswer":{"@type":"Answer","text":"Watch three things. Keep the validation error rate below 5%, checking for common causes such as URLs returning non-200 responses, HTML in descriptions and price mismatches. Compare the indexed count with the submitted count, since a significant shortfall points to validation failures. Finally, check for product count inflation: an indexed count higher than submitted usually means variant_dict is wrong."}},{"@type":"Question","name":"What details do I need to register as a ChatGPT merchant?","acceptedAnswer":{"@type":"Answer","text":"Registration at chatgpt.com/merchants asks for your business name, registered address, company number, website URL, trading categories and average order value. Shopify merchants have a faster path through verification because of the partnership between OpenAI and Shopify. Once approved, you receive SFTP credentials, including the hostname, port, username and password used to deliver your feed."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do Shopify stores need a product feed to appear in ChatGPT?","acceptedAnswer":{"@type":"Answer","text":"Not always. Shopify's Help Center says eligible products reach ChatGPT automatically through Shopify Catalog, with no feed to build, provided the store sells to customers in the US. A direct feed through OpenAI's Business Hub is optional and gives you control over the data ChatGPT receives."}},{"@type":"Question","name":"Can UK Shopify stores sell through ChatGPT Shopping?","acceptedAnswer":{"@type":"Answer","text":"Only partly confirmed. OpenAI's merchant page says shopping is live in the US, and its feed schema says standard uploads target the US. A UK-based Shopify store that sells to US customers meets Shopify's requirement for the ChatGPT channel; a store selling only in the UK has no documented live route yet."}},{"@type":"Question","name":"What are the required fields in OpenAI's product feed?","acceptedAnswer":{"@type":"Answer","text":"Nine product fields: item_id, title, description, url, brand, seller_name, image_url, availability and price. Two market fields are also required: target_countries and store_country. Variant rows additionally need group_id, listing_has_variations and variant_dict."}},{"@type":"Question","name":"What file format does a ChatGPT product feed use?","acceptedAnswer":{"@type":"Answer","text":"OpenAI's schema accepts JSONL, with one complete JSON record per line, and delimited files such as CSV, all in UTF-8. You deliver full snapshots by manual upload, a hosted HTTPS URL or SFTP. A Google Merchant Center XML feed is not the same schema and needs converting."}},{"@type":"Question","name":"How should Shopify variants be grouped in a ChatGPT feed?","acceptedAnswer":{"@type":"Answer","text":"Send one row per variant with its own item_id, the same group_id on every row, listing_has_variations set to true and a variant_dict of the selected options. The group_id must differ from every item_id, or the rows will not form a group. Use the same option names across the group."}},{"@type":"Question","name":"How do Shopify sale prices map to OpenAI's price fields?","acceptedAnswer":{"@type":"Answer","text":"Shopify stores the price paid in price and the higher reference price in compareAtPrice. OpenAI wants the regular price in price and the current sale price in sale_price. So when compareAtPrice is higher, send it as price and send Shopify's price as sale_price."}},{"@type":"Question","name":"Why are rows rejected from a ChatGPT product feed?","acceptedAnswer":{"@type":"Answer","text":"The schema says a missing, empty or unrecognised availability value rejects the row, and every required field must have a value. Placeholder text such as n/a, malformed prices and invalid GTINs are other common faults. A successful upload only confirms receipt, so check the Issues tab in Business Hub."}},{"@type":"Question","name":"How often should a ChatGPT feed be updated?","acceptedAnswer":{"@type":"Answer","text":"OpenAI's current documentation does not publish a minimum refresh interval. It does say that sale and availability dates in the feed do not schedule changes, so update the feed whenever prices or stock change. For most Shopify stores that means at least daily, plus runs around sale start and end times."}}]}</script>
 </head>
 <body>
 <a id="skip-to-content" href="#main-content">Skip to main content</a>
@@ -52,87 +52,325 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <nav class="nav" aria-label="Main"><div class="nav-inner"><a href="/" class="nav-logo" aria-label="Trajekt home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="4.5" cy="19.5" r="1.7" fill="#ab9fff" fill-opacity=".45"/><circle cx="9.6" cy="11.4" r="2.3" fill="#ab9fff" fill-opacity=".7"/><circle cx="18" cy="5.8" r="3.3" fill="#6f63ff"/></svg></span>trajekt</a><div class="nav-links"><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Services<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/managed-feed-management"><span class="nm-t">Managed feed management</span><span class="nm-d">We build, run and optimise your feeds</span></a><a href="/feed-audit"><span class="nm-t">Free feed audit</span><span class="nm-d">A specialist review of your live feed</span></a><a href="/for-agencies"><span class="nm-t">For agencies</span><span class="nm-d">White-label feed management for clients</span></a><a href="/custom-product-feed"><span class="nm-t">Custom feeds</span><span class="nm-d">A feed for any platform, built for you</span></a><a href="/how-it-works"><span class="nm-t">Self-serve platform</span><span class="nm-d">Run your own feeds on Trajekt</span></a><a href="/ai-product-feed-rules"><span class="nm-t">Rules and AI</span><span class="nm-d">What the feed engine can do</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Automotive<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/for-automotive"><span class="nm-t">Automotive feed management</span><span class="nm-d">Managed vehicle feeds for UK dealers</span></a><a href="/meta-vehicle-ads-feed"><span class="nm-t">Meta automotive inventory ads</span><span class="nm-d">Facebook and Instagram vehicle ads</span></a><a href="/google-vehicle-ads-feed"><span class="nm-t">Google vehicle ads</span><span class="nm-d">Vehicle listings in Google Search</span></a><a href="/microsoft-vehicle-ads"><span class="nm-t">Microsoft vehicle ads</span><span class="nm-d">Automotive ads on Bing</span></a><a href="/dms-vehicle-feeds"><span class="nm-t">DMS integrations</span><span class="nm-d">Keyloop, MotorDesk, Tekion and more</span></a><a href="/advertise-motorhomes"><span class="nm-t">Motorhomes and caravans</span><span class="nm-d">Leisure vehicle dealers</span></a><a href="/vehicle-ads-guide"><span class="nm-t">Vehicle ads guide</span><span class="nm-d">Google vs Meta for UK dealers</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Affiliate<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/awin-product-feed"><span class="nm-t">Awin product feeds</span><span class="nm-d">Feed setup, mapping and optimisation</span></a><a href="/blog/awin-affiliate-feed-guide"><span class="nm-t">Awin feed guide</span><span class="nm-d">How Awin feeds work, field by field</span></a><a href="/idealo-feed"><span class="nm-t">Idealo</span><span class="nm-d">UK price comparison feed</span></a><a href="/kelkoo-feed"><span class="nm-t">Kelkoo</span><span class="nm-d">Kelkoo offers and feed spec</span></a><a href="/criteo-product-feed"><span class="nm-t">Criteo</span><span class="nm-d">Retargeting product feed</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Channels<span class="chev" aria-hidden="true"></span></button><div class="nav-menu wide"><a href="/google-shopping-feed"><span class="nm-t">Google Shopping</span></a><a href="/google-merchant-center"><span class="nm-t">Google Merchant Center</span></a><a href="/meta-shopping-feed"><span class="nm-t">Meta catalogue</span></a><a href="/microsoft-shopping-feed"><span class="nm-t">Microsoft Shopping</span></a><a href="/tiktok-shopping-feed"><span class="nm-t">TikTok Shop</span></a><a href="/pinterest-product-feed"><span class="nm-t">Pinterest</span></a><a href="/amazon-product-feed"><span class="nm-t">Amazon</span></a><a href="/chatgpt-product-feed"><span class="nm-t">ChatGPT shopping</span></a><a href="/perplexity-product-feed"><span class="nm-t">Perplexity</span></a><a href="/google-ai-mode-feed"><span class="nm-t">Google AI Mode</span></a><a href="/custom-product-feed"><span class="nm-t">Custom feed for any platform</span></a><a href="/integrations"><span class="nm-t">All integrations</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Resources<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/blog"><span class="nm-t">Blog</span><span class="nm-d">Guides and analysis</span></a><a href="/help"><span class="nm-t">Help centre</span><span class="nm-d">Setup and troubleshooting</span></a><a href="/merchant-center-errors"><span class="nm-t">Merchant Center errors</span><span class="nm-d">Every Google issue, explained and fixed</span></a><a href="/meta-catalogue-errors"><span class="nm-t">Meta catalogue errors</span><span class="nm-d">Product and vehicle catalogue issues</span></a><a href="/tools"><span class="nm-t">Free tools</span><span class="nm-d">Error decoder, GTIN and title checkers</span></a><a href="/product-feed-glossary"><span class="nm-t">Glossary</span><span class="nm-d">Feed terms explained A to Z</span></a><a href="/blog/feed-audit-checklist"><span class="nm-t">Feed audit checklist</span><span class="nm-d">Check your own feed</span></a><a href="/vs"><span class="nm-t">Compare Trajekt</span><span class="nm-d">Against Feedonomics, Channable and others</span></a></div></div><a class="nav-top" href="/pricing">Pricing</a></div><div class="nav-right"><a class="nav-signin" href="https://app.trajekt.co.uk">Sign in</a><a href="https://app.trajekt.co.uk" class="nav-cta">Start for free</a></div><button class="nav-burger" id="nav-burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-drawer"><span></span><span></span><span></span></button></div></nav><div class="nav-drawer" id="nav-drawer" role="dialog" aria-label="Mobile navigation"><details><summary>Services</summary><a href="/managed-feed-management">Managed feed management</a><a href="/feed-audit">Free feed audit</a><a href="/for-agencies">For agencies</a><a href="/custom-product-feed">Custom feeds</a><a href="/how-it-works">Self-serve platform</a><a href="/ai-product-feed-rules">Rules and AI</a></details><details><summary>Automotive</summary><a href="/for-automotive">Automotive feed management</a><a href="/meta-vehicle-ads-feed">Meta automotive inventory ads</a><a href="/google-vehicle-ads-feed">Google vehicle ads</a><a href="/microsoft-vehicle-ads">Microsoft vehicle ads</a><a href="/dms-vehicle-feeds">DMS integrations</a><a href="/advertise-motorhomes">Motorhomes and caravans</a><a href="/vehicle-ads-guide">Vehicle ads guide</a></details><details><summary>Affiliate</summary><a href="/awin-product-feed">Awin product feeds</a><a href="/blog/awin-affiliate-feed-guide">Awin feed guide</a><a href="/idealo-feed">Idealo</a><a href="/kelkoo-feed">Kelkoo</a><a href="/criteo-product-feed">Criteo</a></details><details><summary>Channels</summary><a href="/google-shopping-feed">Google Shopping</a><a href="/google-merchant-center">Google Merchant Center</a><a href="/meta-shopping-feed">Meta catalogue</a><a href="/microsoft-shopping-feed">Microsoft Shopping</a><a href="/tiktok-shopping-feed">TikTok Shop</a><a href="/pinterest-product-feed">Pinterest</a><a href="/amazon-product-feed">Amazon</a><a href="/chatgpt-product-feed">ChatGPT shopping</a><a href="/perplexity-product-feed">Perplexity</a><a href="/google-ai-mode-feed">Google AI Mode</a><a href="/custom-product-feed">Custom feed for any platform</a><a href="/integrations">All integrations</a></details><details><summary>Resources</summary><a href="/blog">Blog</a><a href="/help">Help centre</a><a href="/merchant-center-errors">Merchant Center errors</a><a href="/meta-catalogue-errors">Meta catalogue errors</a><a href="/tools">Free tools</a><a href="/product-feed-glossary">Glossary</a><a href="/blog/feed-audit-checklist">Feed audit checklist</a><a href="/vs">Compare Trajekt</a></details><a class="nd-solo" href="/pricing">Pricing</a><a class="nd-solo" href="https://app.trajekt.co.uk">Sign in</a><a class="nd-solo" href="/feed-audit">Book a free feed audit</a><a href="https://app.trajekt.co.uk" class="nav-cta">Start for free</a></div>
-<article>
-<header style="background:var(--card);border-bottom:1px solid var(--border);padding:56px 24px 48px" class="has-ph"><div class="x-ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1783115259399-3a5a3e0e4592?auto=format&fit=crop&w=1600&q=62" srcset="https://images.unsplash.com/photo-1783115259399-3a5a3e0e4592?auto=format&fit=crop&w=768&q=62 768w, https://images.unsplash.com/photo-1783115259399-3a5a3e0e4592?auto=format&fit=crop&w=1280&q=62 1280w, https://images.unsplash.com/photo-1783115259399-3a5a3e0e4592?auto=format&fit=crop&w=1600&q=62 1600w, https://images.unsplash.com/photo-1783115259399-3a5a3e0e4592?auto=format&fit=crop&w=2200&q=62 2200w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high" decoding="async"><span class="x-ph-veil"></span></div>
- <div style="max-width:760px;margin:0 auto">
- <nav class="crumbs crumbs-flow" aria-label="Breadcrumb"><a href="/">Home</a><span class="sl" aria-hidden="true">/</span><a href="/blog">Blog</a><span class="sl" aria-hidden="true">/</span><span aria-current="page">From Shopify to ChatGPT Shopping</span></nav>
- <span style="display:inline-flex;align-items:center;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;margin-bottom:16px;background:var(--purple-lt);color:var(--purple)">AI Commerce</span>
- <h1 style="margin-bottom:16px">From Shopify to ChatGPT Shopping: the end-to-end feed journey in 2026</h1>
- <p style="font-size:17px;color:var(--t2);line-height:1.6;margin-bottom:20px">The complete walkthrough from Shopify store to live ChatGPT Shopping presence, merchant registration, API connection, JSONL generation, SFTP delivery, and what to expect after your feed goes live.</p>
- <div style="display:flex;align-items:center;gap:16px;font-size:12px;color:var(--t3)"><span>By <a href="/about#gav" rel="author">Gav Lowther</a> &nbsp;&#183;&nbsp; February 25, 2026 &nbsp;&middot;&nbsp; 10 min read</span></div>
- </div>
-</header>
-<div style="max-width:1140px;margin:0 auto;padding:60px 24px;display:grid;grid-template-columns:1fr 280px;gap:60px;align-items:start">
- <div class="article-body"><p>From the moment you decide to get your Shopify store into ChatGPT Shopping to the moment your products start appearing in ChatGPT's recommendations, here's everything that happens, in order, with the specific details most guides leave out.</p>
-<h2>Phase 1: Merchant registration (Days 1&#8211;7)</h2>
-<p>Visit chatgpt.com/merchants. You'll need: business name, registered address, company number, website URL, trading categories, and average order value. Shopify merchants have a faster path through verification due to the OpenAI&#8211;Shopify partnership. After approval: you receive your SFTP credentials, hostname, port, username, and password.</p>
-<figure class="x-photo x-photo-article"><img src="https://images.unsplash.com/photo-1564457461758-8ff96e439e83?auto=format&fit=crop&w=1400&q=62" srcset="https://images.unsplash.com/photo-1564457461758-8ff96e439e83?auto=format&fit=crop&w=640&q=62 640w, https://images.unsplash.com/photo-1564457461758-8ff96e439e83?auto=format&fit=crop&w=1024&q=62 1024w, https://images.unsplash.com/photo-1564457461758-8ff96e439e83?auto=format&fit=crop&w=1400&q=62 1400w, https://images.unsplash.com/photo-1564457461758-8ff96e439e83?auto=format&fit=crop&w=2000&q=62 2000w" sizes="(max-width: 1200px) 100vw, 1200px" alt="A data centre" width="1400" height="600" loading="lazy" decoding="async"></figure><h2>Phase 2: Connecting your Shopify store (Day 7&#8211;8)</h2>
-<p>Connecting Shopify takes one click. In Trajekt, create a feed with Shopify as the source, enter your .myshopify.com domain and click <strong>Connect with Shopify</strong>. Shopify asks you to approve read-only access to products, inventory and discounts, then sends you back to Trajekt and the first catalogue import starts. There is no app to create and no token to copy. Step by step: <a href="/help/connect-shopify">connect your Shopify store</a>. The first import usually takes a few minutes, longer for very large catalogues.</p>
-<h2>Phase 3: Field mapping (Day 8)</h2>
-<p>Most fields map automatically: Shopify variant ID <code>item_id</code>, product title <code>title</code>, description HTML <code>description</code> (stripped), product URL <code>url</code>, variant price <code>price</code> (formatted "12.50 GBP"), availability <code>in_stock</code>. You configure in Trajekt settings: <code>seller_name</code>, <code>seller_url</code>, <code>return_policy</code> URL, <code>target_countries</code>.</p>
-<p>Trajekt calculates <code>variant_dict</code> automatically, analysing which option dimensions genuinely vary per product group before including them.</p>
-<h2>Phase 4: SFTP delivery (Day 8)</h2>
-<p>Trajekt compresses your JSONL to .jsonl.gz and pushes to your OpenAI SFTP endpoint. Key rules: filename stays consistent across updates (e.g. catalogue.jsonl.gz, no date suffix), file overwrites previous version cleanly, full catalogue snapshots required, no incrementals.</p>
-<h2>Phase 5: OpenAI processing (Days 8&#8211;10)</h2>
-<p>OpenAI processes through three stages: ingestion (file received and parsed, minutes), validation (fields checked, URLs verified, products failing validation are rejected individually), indexing (24&#8211;48 hours for initial submissions). Check your merchant dashboard at chatgpt.com/merchants for status.</p>
-<div class="cta-inline"><h3>The fastest path from Shopify to ChatGPT Shopping</h3><p>Trajekt handles every technical step, GraphQL API connection, HTML stripping, variant_dict calculation, SFTP delivery. Your products, live in ChatGPT.</p><a href="https://app.trajekt.co.uk" class="btn btn-blue">Start free</a></div>
-<h2>What to monitor after go-live</h2>
+<article class="post">
+<header style="background:var(--card);border-bottom:1px solid var(--border);padding:56px 24px 48px" class="has-ph has-ph"><div class="x-ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1783115259399-3a5a3e0e4592?auto=format&fit=crop&w=1600&q=62" srcset="https://images.unsplash.com/photo-1783115259399-3a5a3e0e4592?auto=format&fit=crop&w=768&q=62 768w, https://images.unsplash.com/photo-1783115259399-3a5a3e0e4592?auto=format&fit=crop&w=1280&q=62 1280w, https://images.unsplash.com/photo-1783115259399-3a5a3e0e4592?auto=format&fit=crop&w=1600&q=62 1600w, https://images.unsplash.com/photo-1783115259399-3a5a3e0e4592?auto=format&fit=crop&w=2200&q=62 2200w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high" decoding="async"><span class="x-ph-veil"></span></div><div style="max-width:760px;margin:0 auto"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sl" aria-hidden="true">/</span><a href="/blog">Blog</a><span class="sl" aria-hidden="true">/</span><span aria-current="page">Shopify to ChatGPT: Building the Product Feed Field by Field</span></nav><div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"></div><h1>Shopify to ChatGPT: Building the Product Feed Field by Field</h1><p class="post-lede">A technical build guide for turning a Shopify catalogue into an OpenAI product feed: which Shopify field supplies each ChatGPT attribute, how variants group, what gets rows rejected, and how to deliver and monitor it.</p><div class="post-meta"><span>By <a href="/about#gav" rel="author">Gav Lowther</a> &nbsp;&#183;&nbsp; Published 11 August 2026 &nbsp;&#183;&nbsp; Updated 14 December 2026 &nbsp;&#183;&nbsp; 20 min read</span></div></div></header>
+<div class="post-wrap"><div class="article-body post-body"><p>Building a ChatGPT product feed from Shopify means turning each Shopify variant into one row of OpenAI's product feed schema: nine required product fields, two market fields, and a variant group that ties sizes and colours back to one listing. You then deliver full snapshots to OpenAI's Business Hub by manual upload, a hosted HTTPS URL or SFTP. Before you build anything, know two facts. Shopify already sends eligible products to ChatGPT through Shopify Catalog, without a feed, if your store sells to US customers. And OpenAI's documentation says its standard upload currently targets the US, so a UK-only market needs OpenAI's confirmation first.</p>
+<p class="post-updated"><em>Updated 14 December 2026. Checked against OpenAI's commerce and Ads developer documentation, the OpenAI Help Center, the Shopify Help Center and Shopify's GraphQL Admin API reference (version 2026-10) current at that date.</em></p>
+<div class="post-keyfacts">
+<div><b>9 + 2</b><span>required fields in OpenAI's schema: nine product fields plus two market fields</span></div>
+<div><b>US</b><span>the market OpenAI's standard feed upload targets today</span></div>
+<div><b>2,048</b><span>variants Shopify's Admin API returns for one product queried at the root</span></div>
+<div><b>5,000</b><span>characters: OpenAI's description guidance (150 for titles)</span></div>
+</div>
+<aside class="post-callout"><strong>How this guide was put together.</strong> Every field rule below comes from OpenAI's current product feed schema, its Submit product feeds guide and Ads product feed guide, the OpenAI Help Center, the Shopify Help Center pages on agentic storefronts and Shopify Catalog, and Shopify's GraphQL Admin API reference. Where the documentation is silent or contradicts older guides, this post says so rather than guessing. It is a build guide written from documentation, not a report of anyone's results.</aside>
+
+<h2>First decide which route you are building for</h2>
+<p>There are now two ways for Shopify products to reach ChatGPT, and they read the same data. The first is Shopify Catalog. Shopify's Help Center says eligible products are discovered by ChatGPT automatically, and that merchants do not need to build or maintain a separate feed. The second is a direct feed that you submit to OpenAI yourself through Business Hub.</p>
+<p>OpenAI's Help Center lists the same options: a CSV upload to the feed spec, a hosted feed URL, or, for Shopify merchants, the existing Shopify catalogue. <a href="/blog/shopify-to-chatgpt">Our guide to getting a Shopify store into ChatGPT Shopping</a> gives the overview. This post is the build sheet for the second route.</p>
+<table>
+<thead><tr><th>Question</th><th>Shopify Catalog (agentic storefronts)</th><th>Direct OpenAI feed (Business Hub)</th></tr></thead>
+<tbody>
+<tr><th>Who builds the data</th><td>Shopify, from your product records, with optional channel mapping</td><td>You or your feed tool, row by row to OpenAI's schema</td></tr>
+<tr><th>Market eligibility</th><td>Store must sell to customers in the US; the store can be based outside the US</td><td>Standard upload targets the US; other markets only once OpenAI confirms them for your integration</td></tr>
+<tr><th>Setup</th><td>Active by default for eligible stores; managed under Sales channels &gt; Agentic</td><td>Claim the business, verify identity, choose countries and currencies, upload</td></tr>
+<tr><th>Delivery</th><td>Shopify updates continuously</td><td>Full snapshots by manual upload, hosted HTTPS URL or SFTP</td></tr>
+<tr><th>Control over titles and descriptions</th><td>Limited to Shopify's mapping options (metafields, compare-at choice, grouping)</td><td>Complete: every field is yours</td></tr>
+<tr><th>Removing products</th><td>Turn off Catalog access per channel (up to 7 days to stop sharing) or set products to Unlisted</td><td>Leave rows out of the snapshot or set <code>is_eligible_search</code> to <code>false</code></td></tr>
+<tr><th>Fees</th><td>Shopify says no fees beyond standard payment processing</td><td>OpenAI's merchant page says no fees on purchases completed on your site</td></tr>
+</tbody>
+</table>
+<p>A direct feed earns its keep in three situations. You want the copy and identifiers ChatGPT sees to differ from your storefront. Your catalogue lives partly outside Shopify. Or you plan to run OpenAI product ads, which use the same schema plus Ads fields, covered in <a href="/blog/openai-ads-explained">OpenAI Ads explained</a>. Neither OpenAI nor Shopify documents how a direct feed and Shopify Catalog data are reconciled for the same store, so pick one source of truth per market and check what Business Hub shows.</p>
+
+<figure class="x-photo x-photo-article"><img src="https://images.unsplash.com/photo-1564457461758-8ff96e439e83?auto=format&fit=crop&w=1400&q=62" srcset="https://images.unsplash.com/photo-1564457461758-8ff96e439e83?auto=format&fit=crop&w=640&q=62 640w, https://images.unsplash.com/photo-1564457461758-8ff96e439e83?auto=format&fit=crop&w=1024&q=62 1024w, https://images.unsplash.com/photo-1564457461758-8ff96e439e83?auto=format&fit=crop&w=1400&q=62 1400w, https://images.unsplash.com/photo-1564457461758-8ff96e439e83?auto=format&fit=crop&w=2000&q=62 2000w" sizes="(max-width: 1200px) 100vw, 1200px" alt="A data centre" width="1400" height="600" loading="lazy" decoding="async"></figure><h2>The UK position in December 2026</h2>
+<p>Be precise here, because older guides are not. OpenAI's merchant page says shopping is live in the United States and that more regions will follow. Its feed schema says the standard upload targets the US, that <code>target_countries</code> currently represents <code>US</code>, <code>CA</code> and <code>MX</code> in the shared format, and that standard uploads use <code>["US"]</code> whatever the column says. Row-level market columns do not change that default.</p>
+<p>Business Hub does ask you to choose the countries and currencies you sell in. The schema adds that extra markets apply only after OpenAI confirms the integration and its allowed countries and currencies. A GBP price, a .co.uk URL or UK sizing does not select the UK as a market. On the Shopify side, the ChatGPT channel needs a store that sells to US customers, though the store itself can be based anywhere.</p>
+<p>So a UK Shopify merchant has three realistic positions:</p>
 <ul>
-<li><strong>Validation error rate:</strong> Target below 5%. Common errors: URL returning non-200, HTML in description, price mismatch.</li>
-<li><strong>Indexed count vs submitted count:</strong> Significant shortfall means validation failures. Review the error report.</li>
-<li><strong>Product count inflation:</strong> If indexed count is higher than submitted (e.g. 15,000 from 10,000 submitted), your variant_dict has an issue. Trajekt resolves this automatically.</li>
-</ul></div>
- <aside style="position:sticky;top:80px">
- <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--r-lg);padding:20px;margin-bottom:20px">
- <div style="font-size:11px;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px">Related articles</div>
-<a href="/blog/why-chatgpt-product-feed-matters" style="display:block;padding:14px 0;border-bottom:1px solid var(--border);font-size:14px;font-weight:500;color:var(--t1);text-decoration:none">Why your ChatGPT feed is the most important</a><a href="/blog/shopify-to-chatgpt" style="display:block;padding:14px 0;border-bottom:1px solid var(--border);font-size:14px;font-weight:500;color:var(--t1);text-decoration:none">How to get your Shopify store into ChatGPT Shopping results</a><a href="/blog/shopify-feed-management" style="display:block;padding:14px 0;border-bottom:1px solid var(--border);font-size:14px;font-weight:500;color:var(--t1);text-decoration:none">Shopify product feed management: everything to know</a><a href="/blog/ai-enrich-10000-descriptions" style="display:block;padding:14px 0;border-bottom:1px solid var(--border);font-size:14px;font-weight:500;color:var(--t1);text-decoration:none">How to AI-enrich 10,000 product descriptions overnight</a>
- </div>
- <div style="background:var(--card2);border:1px solid var(--blue-mid);border-radius:var(--r-lg);padding:20px">
- <div style="font-size:14px;font-weight:600;margin-bottom:8px;color:var(--ink)">Automate your feeds</div>
- <p style="font-size:13px;margin-bottom:14px">Connect your store and generate feeds for every channel. Free to start.</p>
- <a href="https://app.trajekt.co.uk" class="btn btn-blue" style="font-size:13px;padding:8px 16px;width:100%;justify-content:center">Start free</a>
- </div>
- <div style="margin-top:16px"><div style="font-size:11px;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px">Related pages</div>
- <div style="display:flex;flex-wrap:wrap;gap:6px"><a href="/chatgpt-product-feed" style="font-size:12px;color:var(--blue);background:var(--card);border:1px solid var(--blue-mid);border-radius:20px;padding:4px 12px;text-decoration:none">ChatGPT Feed</a><a href="/shopify-product-feed" style="font-size:12px;color:var(--blue);background:var(--card);border:1px solid var(--blue-mid);border-radius:20px;padding:4px 12px;text-decoration:none">Shopify Feeds</a><a href="/ai-product-feed-rules" style="font-size:12px;color:var(--blue);background:var(--card);border:1px solid var(--blue-mid);border-radius:20px;padding:4px 12px;text-decoration:none">AI Rules</a><a href="/product-feed-optimisation" style="font-size:12px;color:var(--blue);background:var(--card);border:1px solid var(--blue-mid);border-radius:20px;padding:4px 12px;text-decoration:none">Feed Optimisation</a></div></div>
- </aside>
-</div>
+<li><strong>You ship to the US.</strong> You qualify for the Shopify route today and can build a direct feed in USD. Pull US prices from Shopify's <code>contextualPricing</code> field with a US context instead of converting GBP yourself, so the feed matches what a US visitor sees.</li>
+<li><strong>You sell only in the UK.</strong> No documented route lists GB as a live market yet. Build and validate the feed now if you want to be ready, but treat UK eligibility as unconfirmed until Business Hub or OpenAI says otherwise.</li>
+</ul>
+<p>For why the feed still matters while checkout has moved back to merchants' own sites, see <a href="/blog/chatgpt-checkout-pivot-what-it-means">what OpenAI's checkout pivot means</a> and <a href="/blog/why-chatgpt-product-feed-matters">why your ChatGPT feed matters</a>.</p>
+
+<h2>Step 1: pull the right data out of Shopify</h2>
+<p>Shopify's GraphQL Admin API (version 2026-10 at the time of writing) exposes everything a ChatGPT feed needs through the <code>Product</code> and <code>ProductVariant</code> objects. Both need the <code>read_products</code> scope. A few details decide whether your feed is accurate or quietly wrong.</p>
+<ul>
+<li><strong>Variants.</strong> Shopify's reference says a single product queried at the root returns up to 2,048 variants. Paginate the <code>variants</code> connection rather than assuming the first page is complete.</li>
+<li><strong>Barcodes.</strong> The old <code>barcode</code> string on <code>ProductVariant</code> is deprecated. Its replacement, <code>barcodes</code>, holds up to 20 values per variant, each with an optional type. Pick the GTIN deliberately.</li>
+<li><strong>Images.</strong> <code>image</code> on the variant and <code>images</code> on the product are deprecated in favour of <code>media</code> and <code>featuredMedia</code>.</li>
+<li><strong>Stock.</strong> <code>availableForSale</code>, <code>inventoryPolicy</code> and <code>sellableOnlineQuantity</code> together describe what a shopper can actually buy online.</li>
+<li><strong>Publishing.</strong> <code>onlineStoreUrl</code> is null when a product is not published to the online store. A row without a public URL cannot meet OpenAI's <code>url</code> rule, so exclude it.</li>
+<li><strong>Category.</strong> <code>category</code> returns a node from Shopify's Standard Product Taxonomy, and its <code>fullName</code> is already a path separated by <code>&gt;</code>, which is the format OpenAI asks for.</li>
+</ul>
+<p>Trajekt's Shopify connection is one click: you enter your .myshopify.com domain, click Connect with Shopify, and approve read-only access to products, inventory and discounts in your Shopify admin. There are no keys to copy, and it reads barcodes, metafields, every variant and live stock levels. The steps are in <a href="/help/connect-shopify">connect your Shopify store</a>, and what the connection pulls is on the <a href="/shopify-product-feed">Shopify product feed page</a>.</p>
+
+<h2>Step 2: map every field</h2>
+<p>OpenAI's schema asks for one row per purchasable item or variant. The table below maps each field to its Shopify source and the transformation it needs. "Required" means the row needs a value; "conditional" means required for a specific case such as variants or checkout.</p>
+<table>
+<thead><tr><th>OpenAI field</th><th>Status</th><th>Shopify source</th><th>Transformation</th></tr></thead>
+<tbody>
+<tr><th><code>item_id</code></th><td>Required</td><td>Variant <code>legacyResourceId</code> (or SKU if stable and unique)</td><td>String, never reused for another item</td></tr>
+<tr><th><code>title</code></th><td>Required</td><td>Product <code>title</code> plus <code>selectedOptions</code></td><td>Add the selected variant; aim for 150 characters or fewer</td></tr>
+<tr><th><code>description</code></th><td>Required</td><td><code>descriptionHtml</code></td><td>Convert to plain text, keep sentence breaks, aim for 5,000 characters or fewer</td></tr>
+<tr><th><code>url</code></th><td>Required</td><td><code>onlineStoreUrl</code> + <code>?variant=</code> ID</td><td>Absolute, public, stable; variant preselected</td></tr>
+<tr><th><code>brand</code></th><td>Required</td><td><code>vendor</code>, or a brand metafield</td><td>Must match the brand shown on the product page</td></tr>
+<tr><th><code>seller_name</code></th><td>Required</td><td>Static value</td><td>Your trading name on every row</td></tr>
+<tr><th><code>image_url</code></th><td>Required</td><td>Variant <code>media</code>, else <code>featuredMedia</code></td><td>Direct JPEG or PNG URL showing this variant</td></tr>
+<tr><th><code>availability</code></th><td>Required</td><td><code>availableForSale</code>, <code>inventoryPolicy</code>, quantity</td><td>One of five enum values; never blank</td></tr>
+<tr><th><code>price</code></th><td>Required</td><td><code>compareAtPrice</code> or <code>price</code></td><td><code>amount CURRENCY</code>, regular price</td></tr>
+<tr><th><code>target_countries</code></th><td>Required</td><td>Static value</td><td>Array of ISO codes, <code>["US"]</code> for standard uploads</td></tr>
+<tr><th><code>store_country</code></th><td>Required</td><td>Static value</td><td>Two-letter code; standard uploads treat it as <code>US</code></td></tr>
+<tr><th><code>group_id</code></th><td>Conditional</td><td>Product <code>legacyResourceId</code></td><td>Shared by variants; must differ from every <code>item_id</code></td></tr>
+<tr><th><code>listing_has_variations</code></th><td>Conditional</td><td>Not <code>hasOnlyDefaultVariant</code></td><td><code>true</code> on every variant row</td></tr>
+<tr><th><code>variant_dict</code></th><td>Conditional</td><td><code>selectedOptions</code></td><td>Object of option name to value, consistent names across the group</td></tr>
+<tr><th><code>sale_price</code></th><td>Optional</td><td><code>price</code> when <code>compareAtPrice</code> is higher</td><td>Strictly lower than <code>price</code>, same currency</td></tr>
+<tr><th><code>gtin</code></th><td>Optional</td><td><code>barcodes</code></td><td>8, 12, 13 or 14 digits with a valid check digit</td></tr>
+<tr><th><code>mpn</code></th><td>Optional</td><td>Metafield</td><td>Real manufacturer part number only</td></tr>
+<tr><th><code>product_category</code></th><td>Optional</td><td><code>category.fullName</code></td><td>Broad to specific, separated by <code>&gt;</code></td></tr>
+<tr><th><code>color</code>, <code>size</code>, <code>material</code></th><td>Optional</td><td>Options or category metafields</td><td>Must agree with <code>variant_dict</code></td></tr>
+<tr><th><code>gender</code>, <code>age_group</code></th><td>Optional</td><td>Metafields or tags</td><td>Enum values only</td></tr>
+<tr><th><code>weight</code> + <code>item_weight_unit</code></th><td>Optional</td><td>A net-weight metafield, not the shipping weight</td><td>Positive decimal string; <code>g</code>, <code>kg</code>, <code>oz</code> or <code>lb</code></td></tr>
+<tr><th><code>dimensions</code></th><td>Optional</td><td>Metafields</td><td>At least two of length, width, height, plus <code>unit</code></td></tr>
+<tr><th><code>additional_image_urls</code></th><td>Optional</td><td>Product <code>media</code></td><td>Array in JSONL</td></tr>
+<tr><th><code>shipping_price</code></th><td>Optional</td><td>Shipping settings</td><td>Omitted means unknown, not free</td></tr>
+<tr><th>Returns fields</th><td>Optional</td><td>Refund policy</td><td><code>accepts_returns</code>, <code>return_deadline_in_days</code>, <code>return_policy</code></td></tr>
+<tr><th><code>review_count</code>, <code>star_rating</code></th><td>Optional</td><td>Review app metafields</td><td>Product reviews only; rating to two decimals</td></tr>
+</tbody>
+</table>
+
+<h3>Identifiers: stable or nothing</h3>
+<p>OpenAI separates three IDs: <code>item_id</code> for the specific item, <code>group_id</code> for its parent listing, and an optional <code>offer_id</code> for a seller's offer. All three must stay stable when price, stock, title or images change. The schema is blunt about one mistake: never put the price in an offer ID.</p>
+<p>Shopify's numeric variant ID is the safest <code>item_id</code>: it never changes when someone edits a SKU.</p>
+
+<h3>Titles</h3>
+<p>The schema wants the product name including the selected variant where relevant, with a guide of 150 characters. Shopify's <code>displayName</code> joins product and variant titles, but it includes "Default Title" on single-variant products. Build the title yourself from the product title and the option values that vary.</p>
+<pre><code>Shopify title:     Merino Crew Neck Jumper
+selectedOptions:   Colour = Navy, Size = M
+Feed title:        Merino Crew Neck Jumper, Navy, Size M</code></pre>
+
+<h3>Descriptions</h3>
+<p>OpenAI asks for a factual, plain-text description of this item, with a guide of 5,000 characters. Shopify gives you two options. <code>description</code> already strips HTML, but it returns a single line, so bullet lists run together into one long sentence. <code>descriptionHtml</code> keeps the structure, so convert it yourself: turn list items and paragraphs into separate sentences, decode entities and drop embedded size-chart tables.</p>
+<p>Shopify adds one more rule for its own route: put any legal disclosures within the first 6,000 characters of the description. That is good practice for the direct feed too. <a href="/blog/ai-product-description-optimisation">Writing descriptions for AI shopping assistants</a> covers the copy itself.</p>
+
+<h3>URLs and images</h3>
+<p>OpenAI wants the product page with the variant selected when possible. Shopify themes support variant deep links in the form <code>?variant=</code> followed by the variant ID, so append that to <code>onlineStoreUrl</code>. Product and image URLs must be publicly accessible, which rules out a store still behind its password page.</p>
+<p>The main image should show this variant. Use the variant's own media where it exists and fall back to the product's featured media. Send extra views in <code>additional_image_urls</code> as a JSON array. OpenAI drops invalid URLs from that list silently, so a broken image costs you a view, not the row.</p>
+
+<h3>Price, sale price and currency</h3>
+<p>Money is written as an amount in major units, a space and an uppercase ISO 4217 code, with a decimal point and no thousands separator. <code>price</code> is the regular price and <code>sale_price</code> is the current sale price. Shopify models a sale the other way round: <code>price</code> is what the shopper pays and <code>compareAtPrice</code> is the higher reference price.</p>
+<pre><code>IF compareAtPrice &gt; price
+THEN price = compareAtPrice, sale_price = price
+ELSE price = price, omit sale_price
+
+Shopify:  price 64.00, compareAtPrice 80.00 (USD market)
+Feed:     "price": "80.00 USD", "sale_price": "64.00 USD"</code></pre>
+<p>OpenAI ignores a <code>sale_price</code> that is zero, equal to or higher than <code>price</code>, or in another currency. Shopify notes that AI agents may show the list price as a strikethrough. Only send a compare-at price you would be happy to see displayed as a "was" price. Discount codes and automatic discounts are applied at Shopify checkout, so they do not change the variant price the API returns.</p>
+<p>Sale dates in the feed do not schedule anything. The schema says to update the feed when a sale starts or ends, which means your refresh schedule has to cover sale start and end times.</p>
+
+<h3>Availability</h3>
+<p>This is the one field that rejects rows outright. OpenAI accepts <code>in_stock</code>, <code>out_of_stock</code>, <code>pre_order</code>, <code>backorder</code> and <code>unknown</code>; anything omitted, empty or unrecognised rejects the row. Shopify's <code>inventoryPolicy</code> is <code>CONTINUE</code> when customers can buy after stock runs out and <code>DENY</code> when they cannot.</p>
+<pre><code>IF availableForSale = false                          THEN out_of_stock
+IF inventory not tracked                             THEN in_stock
+IF sellableOnlineQuantity &gt; 0                        THEN in_stock
+IF quantity &lt;= 0 AND inventoryPolicy = CONTINUE     THEN backorder
+IF quantity &lt;= 0 AND tag = "pre-order"              THEN pre_order
+OTHERWISE                                            out_of_stock</code></pre>
+<p>Use <code>unknown</code> only when you genuinely cannot tell. The schema says it does not assert that the item is in stock.</p>
+
+<h3>Brand and seller</h3>
+<p><code>brand</code> must match the brand shown on the product page. Many Shopify stores use <code>vendor</code> for a supplier code or their own company name, which is wrong for a feed. If that is you, move the brand into a metafield and map that instead. <code>seller_name</code> is required on every row; OpenAI's schema warns not to assume registration fills in row fields for you.</p>
+
+<h3>GTIN and MPN</h3>
+<p>A GTIN must be exactly 8, 12, 13 or 14 digits with a valid check digit, no spaces or dashes, and leading zeros kept. That means sending it as a string. OpenAI's own method for the check digit: start from the digit before the check digit, multiply alternate digits by 3 and 1 moving left, sum them, and pick the digit that makes the total divisible by 10.</p>
+<pre><code>Barcode body:   5 0 6 0 1 2 3 4 5 6 7 8
+Weights (R-L):  8x3 7x1 6x3 5x1 4x3 3x1 2x3 1x1 0x3 6x1 0x3 5x1
+Sum:            87
+Check digit:    3   (87 + 3 = 90)
+GTIN:           5060123456783</code></pre>
+<p>Omit the GTIN if it is unassigned or fails the check. Never put a SKU in the GTIN field. MPN should only be a real manufacturer part number sent with <code>brand</code>; OpenAI says not to invent one to replace a missing GTIN. Our <a href="/gtin-checker">GTIN checker</a> validates barcodes in bulk, and <a href="/blog/gtin-mpn-ean-which-identifiers">GTIN, MPN or EAN</a> explains which identifier applies to which products.</p>
+
+<h3>Weight and dimensions: the packaging trap</h3>
+<p>Shopify's <code>InventoryItemMeasurement</code> is documented as the item's weight when packaged, used for shipping calculations. OpenAI's <code>weight</code> asks for net product weight without packaging. They are different numbers.</p>
+<p>If you do not hold net weights, omit the field rather than sending shipping weight. Shopify has no native product dimensions field, so dimensions usually live in metafields. OpenAI prefers the structured object, with product dimensions rather than package dimensions:</p>
+<pre><code>"dimensions": {"length": "30", "width": "20", "height": "12", "unit": "cm"}</code></pre>
+
+<h3>Returns, shipping and reviews</h3>
+<p>Returns are three fields: <code>accepts_returns</code> (boolean), <code>return_deadline_in_days</code> (whole days, only with <code>accepts_returns</code> set to <code>true</code>) and <code>return_policy</code> (a URL, which does not set <code>accepts_returns</code> on its own). For final-sale items, send <code>false</code> and no window.</p>
+<p><code>shipping_price</code> must be in the same currency as <code>price</code>. Omitting it means unknown, not free. The tuple-style <code>shipping</code> field only works on integrations configured for it, so adding the column to a standard feed does nothing.</p>
+<p>Review aggregates must describe the product or variant on that row. If your review app shares reviews across variants, send the same group figures on each row rather than summing them.</p>
+
+<h3>Flags</h3>
+<p><code>is_eligible_search</code> defaults to <code>true</code> when omitted. Setting it to <code>false</code> also disables checkout, which makes it a clean way to hold back a row without deleting it. <code>is_eligible_checkout</code> does nothing unless checkout is separately enabled for your integration, so leave it off for a discovery feed. Send one name per value: the schema still accepts older aliases such as <code>id</code> and <code>enable_search</code>, with fixed precedence rules.</p>
+
+<h2>Step 3: handle variants properly</h2>
+<p>OpenAI's variant rules are specific:</p>
+<ol>
+<li>One row per variant, each with a distinct <code>item_id</code>.</li>
+<li>The same <code>group_id</code> on every row in the group, different from every <code>item_id</code>.</li>
+<li><code>listing_has_variations</code> set to <code>true</code> on every variant row.</li>
+<li>A <code>variant_dict</code> of the selected options, using the same option names across the group and unique combinations.</li>
+<li>Each row carries its own price, availability, URL and images.</li>
+<li>Group only variants of the same product as presented on your site.</li>
+</ol>
+<p>The failures are quiet. A missing <code>group_id</code>, or one equal to <code>item_id</code>, forms no group. Without <code>listing_has_variations</code>, <code>variant_dict</code> is ignored. Neither shows as an upload error.</p>
+<h3>Shopify quirks to normalise</h3>
+<ul>
+<li><strong>Single-variant products.</strong> When <code>hasOnlyDefaultVariant</code> is true, send one row with no group fields. The "Default Title" option is not a variant.</li>
+<li><strong>Option names.</strong> Shopify option names are free text, so one product says "Colour" and the next says "Color". Normalise names within a group; OpenAI requires consistency.</li>
+<li><strong>Single-value options.</strong> A product can carry an option with one value, such as Material: Wool on every variant. It distinguishes nothing. Dropping it from <code>variant_dict</code> keeps the group clean, and you can still send it in <code>material</code>.</li>
+<li><strong>Combined listings.</strong> On Shopify Plus, the Combined Listings app joins separate products into one listing. If your site presents them as one product, give the children a shared <code>group_id</code>.</li>
+<li><strong>Top-level attributes.</strong> If you send <code>color</code> or <code>size</code> as well as <code>variant_dict</code>, they must agree. The schema says neither representation reconciles conflicts for you.</li>
+<li><strong>Legacy pairs.</strong> Older feeds used <code>Custom_variant1_category</code> and <code>Custom_variant1_option</code>. They are still accepted, but migrate to <code>variant_dict</code> and never mix the two.</li>
+</ul>
+<h3>Worked example: one Shopify product, two rows</h3>
+<p>A UK store selling to US customers lists a jumper with two options. Navy in M is in stock and on sale. Navy in L is out of stock with overselling denied. The rows below are expanded for reading; in the file, each record sits on one line.</p>
+<pre><code>{"item_id": "44120001", "group_id": "8810001",
+ "listing_has_variations": true,
+ "variant_dict": {"color": "Navy", "size": "M"},
+ "title": "Merino Crew Neck Jumper, Navy, Size M",
+ "description": "Fine-gauge crew neck jumper knitted from 100% merino wool. Ribbed cuffs and hem. Machine washable on a wool cycle.",
+ "url": "https://example.com/products/merino-crew?variant=44120001",
+ "brand": "Northline", "seller_name": "Northline Knitwear",
+ "image_url": "https://cdn.example.com/merino-navy.jpg",
+ "availability": "in_stock",
+ "price": "80.00 USD", "sale_price": "64.00 USD",
+ "gtin": "5060123456783", "condition": "new",
+ "product_category": "Apparel &amp; Accessories &gt; Clothing &gt; Shirts &amp; Tops",
+ "accepts_returns": true, "return_deadline_in_days": 30,
+ "return_policy": "https://example.com/policies/refund-policy",
+ "target_countries": ["US"], "store_country": "GB"}
+
+{"item_id": "44120002", "group_id": "8810001",
+ "listing_has_variations": true,
+ "variant_dict": {"color": "Navy", "size": "L"},
+ "title": "Merino Crew Neck Jumper, Navy, Size L",
+ "url": "https://example.com/products/merino-crew?variant=44120002",
+ "availability": "out_of_stock",
+ "price": "80.00 USD", "sale_price": "64.00 USD",
+ ... remaining required fields as above ...}</code></pre>
+<p>The 30-day return window is an example; use your own policy. <code>store_country</code> says GB because that is true, but standard uploads treat it as US regardless, so confirm your market set-up in Business Hub.</p>
+
+<h2>Step 4: decide what to leave out</h2>
+<p>Filter these before export, as in <a href="/help/filtering-products">filtering and excluding products</a>:</p>
+<ul>
+<li>Draft, archived and Unlisted products, and anything without an <code>onlineStoreUrl</code>.</li>
+<li>Products priced at zero. Shopify Catalog excludes them too.</li>
+<li>Gift cards and B2B-only products. Shopify's agentic storefronts support direct-to-consumer sales only.</li>
+<li>Products in OpenAI's prohibited categories. Its commerce policies list, among others, alcohol above 0.5% ABV, tobacco and nicotine products, prescription-only medicines, most supplements, weapons and recalled products.</li>
+<li>Rows missing a required value you cannot fill honestly, such as a brand.</li>
+</ul>
+
+<h2>Step 5: validate before you deliver</h2>
+<p>OpenAI says its format guidance does not guarantee that every invalid value is rejected at upload. Some bad data gets through and simply performs badly, so validation is your job. Run these checks on every export:</p>
+<ol>
+<li>Every row has all nine product fields and both market fields.</li>
+<li><code>availability</code> is one of the five allowed values on every row.</li>
+<li>No placeholder strings: <code>null</code>, <code>n/a</code> or <code>unknown</code> as text in fields that do not list them.</li>
+<li>Prices match <code>^\d+\.\d{2} [A-Z]{3}$</code> for two-decimal currencies, and every row uses the currency agreed for the feed.</li>
+<li><code>sale_price</code> is strictly below <code>price</code> wherever present.</li>
+<li>GTINs pass the check digit; anything that fails is removed, not sent.</li>
+<li>Within each group: <code>group_id</code> differs from every <code>item_id</code>, option names match and no two rows share an option combination.</li>
+<li><code>item_id</code> is unique across the file.</li>
+<li>Booleans are JSON <code>true</code> or <code>false</code>, or lowercase strings in CSV.</li>
+<li>A sample of product and image URLs return a page, not a redirect to the homepage or a password screen.</li>
+<li>The file is UTF-8, one complete JSON record per line, with identifiers as strings.</li>
+</ol>
+<p>Trajekt validates a feed before it is delivered, and each run log shows products read, products converted, warnings, errors and delivery confirmation. <a href="/help/validation-warnings">Understanding validation warnings</a> and <a href="/help/run-log">reading the run log</a> explain the difference between a warning and an error. If you fix data with rules rather than in Shopify, <a href="/help/rule-order">rule order</a> matters: rules run top to bottom, so clean text before you build titles from it.</p>
+<h3>What errors look like</h3>
+<p>Business Hub reports problems on an Issues tab; the OpenAI Help Center says a successful upload confirms receipt, not that every item is live. OpenAI's Ads product feed guide publishes the diagnostic codes it uses for feeds submitted through the Ads API. They are the clearest public list of what OpenAI checks.</p>
+<table>
+<thead><tr><th>Code or status</th><th>Meaning</th><th>Usual Shopify cause</th></tr></thead>
+<tbody>
+<tr><th><code>missing_required_column</code></th><td>A required column is absent from the file</td><td><code>seller_name</code> or the market fields never added to the export</td></tr>
+<tr><th><code>invalid_value</code></th><td>A field fails format or allowed values</td><td>Price with a currency symbol, thousands separator or missing code</td></tr>
+<tr><th><code>unsupported_file_type</code></th><td>The file format is not accepted</td><td>A Google XML feed sent instead of the OpenAI schema</td></tr>
+<tr><th><code>invalid_sftp_directory_layout</code></th><td>Files sit in nested folders</td><td>Uploading into a dated subfolder instead of the SFTP root</td></tr>
+<tr><th><code>completed_with_errors</code></th><td>Some rows processed, some rejected</td><td>Blank availability on variants with untracked stock</td></tr>
+<tr><th><code>skipped</code></th><td>The upload was not processed</td><td>Check the file before assuming products changed</td></tr>
+</tbody>
+</table>
+<p>These codes are documented for the Ads feed API; OpenAI does not confirm that Business Hub uses the same wording.</p>
+
+<h2>Step 6: deliver full snapshots</h2>
+<p>OpenAI's Submit product feeds guide offers three delivery methods: manual upload, a hosted HTTPS URL or SFTP, all delivering full snapshots. A feed supplies catalogue data only. It does not update a cart or confirm a purchase, and your live site is checked again when a customer acts.</p>
+<ul>
+<li><strong>Manual upload</strong> suits a first test, not production.</li>
+<li><strong>Hosted URL</strong> means OpenAI fetches a URL that opens the feed file itself, not a page that links to it.</li>
+<li><strong>SFTP</strong> means you push the file. OpenAI's Ads guide says files go in the SFTP root with no nested folders, and that split files should together represent the catalogue with each product appearing once.</li>
+</ul>
+<p>Processing is asynchronous. The Ads guide is explicit that a successful file transfer only confirms the upload, and that you should check ingestion separately. For Ads feeds with catalogue replacement turned on, products missing from a full upload are deleted within a day. That makes a truncated export dangerous: a failed Shopify pagination run can delete half your catalogue.</p>
+<p>Some older guides, including earlier versions of this one, quoted gzip compression, 500,000-row file shards and a 15-minute minimum refresh interval. None of those figures appears in OpenAI's current commerce documentation, so treat them as unconfirmed and check the limits shown in Business Hub.</p>
+<p>Trajekt pushes the ChatGPT file to the SFTP destination on every run using a stable filename, so the channel always reads the latest version. SFTP delivery is included on the Growth plan and above, as listed on <a href="/pricing">the pricing page</a>; <a href="/help/feed-delivery">feed URL vs SFTP</a> explains both methods. How often to refresh depends on how fast your prices and stock move, which <a href="/blog/feed-scheduling-guide">the feed scheduling guide</a> covers channel by channel.</p>
+
+<h2>Step 7: monitor after go-live</h2>
+<h3>Daily</h3>
+<ul>
+<li>The last upload processed, not just transferred.</li>
+<li>Rejected rows on the Issues tab, grouped by field so you fix the cause once.</li>
+<li>Row count against your filtered Shopify count. A sudden drop usually means an export that stopped paginating.</li>
+</ul>
+<h3>Weekly</h3>
+<ul>
+<li>Spot-check ten products: feed price and stock against the live page. <a href="/help/price-stock-mismatches">Price and availability mismatches</a> lists the usual causes.</li>
+<li>New products with missing brand, GTIN or category, which tend to arrive with new suppliers.</li>
+<li>Business Hub insights. OpenAI says they show how often ChatGPT mentions your business and how many visits it sends, once activity passes a threshold.</li>
+</ul>
+<h3>When something changes</h3>
+<ul>
+<li><strong>A new CDN or firewall.</strong> ChatGPT's cloud browser can be blocked by bot rules. OpenAI says Akamai, Cloudflare, HUMAN and Vercel verify its request signatures automatically; other providers need manual set-up. Shopify says it handles bot management for stores on its platform and does not recommend a proxy in front.</li>
+<li><strong>A theme change or a sale.</strong> Confirm deep links still preselect the right variant, and that the feed ran when the sale started and ended.</li>
+</ul>
+<p>OpenAI's Help Center says shopping results are not ads, and that merchants are weighed on availability, price, quality and whether they make or primarily sell the item. You cannot buy your way up the organic results. Accurate stock and price are the levers you control.</p>
+
+<p>If you would rather a specialist build and watch this for you, the <a href="/managed-feed-management">managed feed service</a> covers AI shopping feeds alongside Google, Meta and Microsoft, with a named specialist watching them. To build it yourself, start from <a href="/help/chatgpt-shopping-setup">setting up a ChatGPT Shopping feed</a>.</p>
+
+<div class="post-verdict"><h3>The Trajekt verdict</h3><p><strong>Fix the product data inside Shopify first, then build a direct OpenAI feed only where it gives you control that Shopify Catalog does not.</strong> Both routes read the same Shopify fields, so clean variants, real brands, valid GTINs and factual descriptions pay off either way. The direct feed is worth the work for stores that sell to the US, need different copy in ChatGPT, or plan to run OpenAI product ads. The strongest counter-argument is Shopify's own: eligible stores need no feed at all. For UK-only sellers, neither route lists GB as a live market yet, so build to the spec but do not plan revenue around it.</p></div>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="/blog/shopify-to-chatgpt">How to get your Shopify store into ChatGPT Shopping</a></li>
+<li><a href="/blog/agentic-commerce-protocol-explained">What is the Agentic Commerce Protocol?</a></li>
+<li><a href="/blog/shopify-feed-management">Shopify product feed management: the full guide</a></li>
+</ul>
+
+<h2>Where to next</h2>
+<ul>
+<li><a href="/chatgpt-product-feed">ChatGPT shopping feed from your catalogue</a></li>
+<li><a href="/feed-audit">Book a free feed audit</a></li>
+<li><a href="/managed-feed-management">Managed feed management</a></li>
+</ul>
+
+<h2>Sources</h2>
+<ol class="post-sources">
+<li>OpenAI, "Product feed schema", https://developers.openai.com/commerce/specs/file-upload/products, accessed 14 December 2026</li>
+<li>OpenAI, "Submit product feeds", https://developers.openai.com/commerce/guides/submit-product-feeds, accessed 14 December 2026</li>
+<li>OpenAI, "Partner Playbook Overview", https://developers.openai.com/commerce/guides/overview, accessed 14 December 2026</li>
+<li>OpenAI, "Product Feeds" (Ads developer documentation), https://developers.openai.com/ads/product-feeds, accessed 14 December 2026</li>
+<li>OpenAI, "Help ensure cloud browser access to your site", https://developers.openai.com/commerce/agent-access, accessed 14 December 2026</li>
+<li>OpenAI Help Center, "Setting up your business on ChatGPT", https://help.openai.com/en/articles/20001635, accessed 14 December 2026</li>
+<li>OpenAI Help Center, "Shopping with ChatGPT Search", https://help.openai.com/en/articles/11128490, accessed 14 December 2026</li>
+<li>OpenAI Help Center, "Shopping from Shopify merchants in ChatGPT", https://help.openai.com/en/articles/20001241, accessed 14 December 2026</li>
+<li>OpenAI, "Power product discovery in ChatGPT", https://chatgpt.com/merchants, accessed 14 December 2026</li>
+<li>OpenAI, "Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol", https://openai.com/index/buy-it-in-chatgpt/, accessed 14 December 2026</li>
+<li>OpenAI, "Commerce policies", https://openai.com/policies/commerce-policies/, accessed 14 December 2026</li>
+<li>Shopify Help Center, "Shopify agentic storefronts", https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts, accessed 14 December 2026</li>
+<li>Shopify Help Center, "Selling on ChatGPT", https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/chatgpt, accessed 14 December 2026</li>
+<li>Shopify Help Center, "Shopify Catalog and product discovery for agentic storefronts", https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/products, accessed 14 December 2026</li>
+<li>Shopify Help Center, "Requirements for being included in Shopify Catalog", https://help.shopify.com/en/manual/shopify-catalog/requirements, accessed 14 December 2026</li>
+<li>Shopify Help Center, "Variants", https://help.shopify.com/en/manual/products/variants, accessed 14 December 2026</li>
+<li>Shopify, "Millions of merchants can sell in AI chats", https://shopify.com/news/agentic-commerce-momentum, accessed 14 December 2026</li>
+<li>Shopify.dev, "Product: GraphQL Admin", https://shopify.dev/docs/api/admin-graphql/latest/objects/Product, accessed 14 December 2026</li>
+<li>Shopify.dev, "ProductVariant: GraphQL Admin", https://shopify.dev/docs/api/admin-graphql/latest/objects/ProductVariant, accessed 14 December 2026</li>
+<li>Shopify.dev, "InventoryItemMeasurement: GraphQL Admin", https://shopify.dev/docs/api/admin-graphql/latest/objects/InventoryItemMeasurement, accessed 14 December 2026</li>
+<li>Shopify.dev, "ProductVariantInventoryPolicy: GraphQL Admin", https://shopify.dev/docs/api/admin-graphql/latest/enums/ProductVariantInventoryPolicy, accessed 14 December 2026</li>
+<li>Shopify.dev, "TaxonomyCategory: GraphQL Admin", https://shopify.dev/docs/api/admin-graphql/latest/objects/TaxonomyCategory, accessed 14 December 2026</li>
+<li>Shopify.dev, "Support product variants", https://shopify.dev/docs/storefronts/themes/product-merchandising/variants, accessed 14 December 2026</li>
+</ol>
+</div></div>
+<div class="post-author"><div class="av">GL</div><div><b><a href="/about#gav" rel="author" style="color:inherit;text-decoration:none">Gav Lowther</a></b><span>Founder, Trajekt</span><p>Gav founded Trajekt and leads its managed feed service. He works on product feeds and paid search for UK retailers, vehicle dealers and affiliate brands.</p></div></div>
 </article>
-<div style="margin-top:48px;padding-top:32px;border-top:1px solid var(--border);display:flex;gap:20px;align-items:flex-start">
- <div style="width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#7d6cff);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0"><span style="font-size:16px;font-weight:600;color:#fff">GL</span></div>
- <div>
- <div style="font-size:14px;font-weight:700;color:var(--t1);margin-bottom:4px"><a href="/about#gav" rel="author" style="color:inherit;text-decoration:none">Gav Lowther</a></div>
- <div style="font-size:13px;color:var(--t3);margin-bottom:8px">Founder, Trajekt</div>
- <p style="font-size:14px;color:var(--t2)">Gav founded Trajekt and leads its managed feed service. He works on product feeds and paid search for UK retailers, vehicle dealers and affiliate brands.</p>
- </div><div style="display:flex;gap:12px;margin-top:32px;padding-top:24px;border-top:1px solid var(--border)">
- <span style="font-size:13px;font-weight:600;color:var(--t3);align-self:center">Share:</span>
- <a id="tw-share" href="#" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:var(--ink-bg);color:#fff;border-radius:var(--r);font-size:13px;font-weight:600;text-decoration:none">&#88; / Twitter</a>
- <a id="li-share" href="#" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:#0A66C2;color:#fff;border-radius:var(--r);font-size:13px;font-weight:600;text-decoration:none">LinkedIn</a>
-</div>
-<script>
-(function(){
-  var url = encodeURIComponent(window.location.href);
-  var title = encodeURIComponent(document.title.replace(' | Trajekt',''));
-  document.getElementById('tw-share').href = 'https://twitter.com/intent/tweet?url=' + url + '&text=' + title + '&via=trajektco';
-  document.getElementById('li-share').href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + url;
-})();
-</script>
-</div>
-
-<h2>OpenAI merchant onboarding: what the process actually looks like</h2>
-<p>OpenAI's merchant registration for ChatGPT Shopping is separate from any Trajekt setup, it's the agreement you enter into with OpenAI to have your products indexed. The process involves completing OpenAI's merchant application, agreeing to their commerce policies (which mirror Google Shopping's prohibited products list closely), and receiving SFTP credentials for feed delivery. Processing time varies but typically runs 1–2 weeks from application to credential issuance.</p>
-<p>While waiting for SFTP credentials, the most productive use of time is generating and validating your JSONL feed. Trajekt produces your ChatGPT JSONL as soon as your store is connected, you can review the output, verify the field mapping, and check that descriptions are HTML-free and factually accurate before the SFTP endpoint is live. This means the day your credentials arrive, you can push your first feed immediately rather than starting the setup process.</p>
-
-<h2>Validating your JSONL output before first delivery</h2>
-<p>The ChatGPT Shopping feed spec requires strictly valid JSONL, each line must be a complete, parseable JSON object with no line breaks within field values. A single malformed line can cause the entire file to be rejected. Before your first SFTP delivery, run a local validation check: parse each line independently and confirm every line returns valid JSON, every required field (item_id, title, description, link, image_link, price, availability) is present on every row, no description field contains HTML tags, and the price format matches the spec (numeric value followed by ISO currency code, e.g. "49.99 GBP").</p>
-<p>Trajekt validates each output row against the ChatGPT spec before writing the JSONL file and before each SFTP delivery. Any row that would fail validation is excluded with a log entry, so your delivered file is always spec-compliant, even if some source products have data quality issues that would otherwise cause failures.</p>
-
-<h2>What to expect in the first 30 days after go-live</h2>
-<p>The initial indexing period after your first successful SFTP delivery typically takes 7–14 days. During this period your products are being evaluated against OpenAI's quality and policy standards. You may see a subset of products appear in ChatGPT Shopping results before your full catalogue is indexed, this is normal and reflects OpenAI's phased evaluation approach.</p>
-<p>In the first 30 days, monitor: SFTP delivery confirmations (Trajekt logs each delivery attempt and result), any error notifications from OpenAI about file format issues, and referral traffic from chatgpt.com in your analytics. The latter may be very low initially, ChatGPT Shopping UK access is expanding gradually and you may not see significant volume until UK access widens. The purpose of early setup is to be in the index when traffic scales, not to expect immediate high volume from day one.</p>
-
-<section class="section section-alt x-related"><div class="container"><div class="related-box"><h2>Related reading</h2><div class="related-links"><a href="/blog/openai-ads-explained">OpenAI Ads Explained</a><a href="/blog/bigcommerce-feed-management">BigCommerce Feed Management</a><a href="/product-feed-glossary">Product Feed Glossary</a><a href="/blog">All articles</a></div></div></div></section>
+<section class="section section-alt x-related"><div class="container"><div class="related-box"><h2>Related reading</h2><div class="related-links"><a href="/blog/woocommerce-google-shopping-guide">WooCommerce Google Shopping Guide (2026)</a><a href="/product-feed-glossary">Product Feed Glossary</a><a href="/blog">All articles</a></div></div></div></section>
 <section class="managed-panel" data-panel="managed"><div class="container"><div class="mp-head"><span class="eyebrow">Done for you</span><h2>Prefer a specialist to run your feeds?</h2><p>Trajekt is a feed platform and a managed service. If you would rather not run feeds yourself, our team builds, monitors and optimises them for you on the same engine, with a named specialist you can talk to.</p></div><div class="mp-grid"><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9z"/><path d="M9 12h6M9 16h4"/></svg><div><h3>Audit first</h3><p>We review your current feed and show you what is costing you.</p></div></div><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><div><h3>Built and connected</h3><p>Your catalogue connected, rules written, every channel set up.</p></div></div><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><div><h3>Watched daily</h3><p>Disapprovals and data drift caught and fixed, not just reported.</p></div></div><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><div><h3>Optimised weekly</h3><p>Titles, attributes and labels improved where it moves results.</p></div></div></div><div class="mp-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=blog/shopify-to-chatgpt-end-to-end" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="/managed-feed-management">How the managed service works</a></div></div></section>
-<section class="x-sec" data-block="faq"><div class="x-wrap x-narrow"><span class="x-eyebrow">Questions</span><h2 class="x-h2">Frequently asked questions</h2><div class="x-faq"><details><summary>How long does it take to get a Shopify store into ChatGPT Shopping?</summary><div class="a"><p>Allow around ten days. Merchant registration and verification at chatgpt.com/merchants take up to the first week, connecting the store and mapping fields follow around days seven and eight, and the first SFTP delivery happens on day eight. OpenAI then ingests, validates and indexes the feed, with indexing taking 24 to 48 hours for initial submissions.</p></div></details><details><summary>What should I monitor after my ChatGPT Shopping feed goes live?</summary><div class="a"><p>Watch three things. Keep the validation error rate below 5%, checking for common causes such as URLs returning non-200 responses, HTML in descriptions and price mismatches. Compare the indexed count with the submitted count, since a significant shortfall points to validation failures. Finally, check for product count inflation: an indexed count higher than submitted usually means variant_dict is wrong.</p></div></details><details><summary>What details do I need to register as a ChatGPT merchant?</summary><div class="a"><p>Registration at chatgpt.com/merchants asks for your business name, registered address, company number, website URL, trading categories and average order value. Shopify merchants have a faster path through verification because of the partnership between OpenAI and Shopify. Once approved, you receive SFTP credentials, including the hostname, port, username and password used to deliver your feed.</p></div></details></div></div></section>
+<section class="x-sec" data-block="faq"><div class="x-wrap x-narrow"><span class="x-eyebrow">Questions</span><h2 class="x-h2">Frequently asked questions</h2><div class="x-faq"><details><summary>Do Shopify stores need a product feed to appear in ChatGPT?</summary><div class="a"><p>Not always. Shopify&#x27;s Help Center says eligible products reach ChatGPT automatically through Shopify Catalog, with no feed to build, provided the store sells to customers in the US. A direct feed through OpenAI&#x27;s Business Hub is optional and gives you control over the data ChatGPT receives.</p></div></details><details><summary>Can UK Shopify stores sell through ChatGPT Shopping?</summary><div class="a"><p>Only partly confirmed. OpenAI&#x27;s merchant page says shopping is live in the US, and its feed schema says standard uploads target the US. A UK-based Shopify store that sells to US customers meets Shopify&#x27;s requirement for the ChatGPT channel; a store selling only in the UK has no documented live route yet.</p></div></details><details><summary>What are the required fields in OpenAI&#x27;s product feed?</summary><div class="a"><p>Nine product fields: item_id, title, description, url, brand, seller_name, image_url, availability and price. Two market fields are also required: target_countries and store_country. Variant rows additionally need group_id, listing_has_variations and variant_dict.</p></div></details><details><summary>What file format does a ChatGPT product feed use?</summary><div class="a"><p>OpenAI&#x27;s schema accepts JSONL, with one complete JSON record per line, and delimited files such as CSV, all in UTF-8. You deliver full snapshots by manual upload, a hosted HTTPS URL or SFTP. A Google Merchant Center XML feed is not the same schema and needs converting.</p></div></details><details><summary>How should Shopify variants be grouped in a ChatGPT feed?</summary><div class="a"><p>Send one row per variant with its own item_id, the same group_id on every row, listing_has_variations set to true and a variant_dict of the selected options. The group_id must differ from every item_id, or the rows will not form a group. Use the same option names across the group.</p></div></details><details><summary>How do Shopify sale prices map to OpenAI&#x27;s price fields?</summary><div class="a"><p>Shopify stores the price paid in price and the higher reference price in compareAtPrice. OpenAI wants the regular price in price and the current sale price in sale_price. So when compareAtPrice is higher, send it as price and send Shopify&#x27;s price as sale_price.</p></div></details><details><summary>Why are rows rejected from a ChatGPT product feed?</summary><div class="a"><p>The schema says a missing, empty or unrecognised availability value rejects the row, and every required field must have a value. Placeholder text such as n/a, malformed prices and invalid GTINs are other common faults. A successful upload only confirms receipt, so check the Issues tab in Business Hub.</p></div></details><details><summary>How often should a ChatGPT feed be updated?</summary><div class="a"><p>OpenAI&#x27;s current documentation does not publish a minimum refresh interval. It does say that sale and availability dates in the feed do not schedule changes, so update the feed whenever prices or stock change. For most Shopify stores that means at least daily, plus runs around sale start and end times.</p></div></details></div></div></section>
 <section id="main-content" style="padding:0 24px 80px"><div style="max-width:760px;margin:0 auto">
  <div class="cta-banner"><h2>Ready to automate your product feeds?</h2>
  <p>Trajekt connects your store to every channel, Google Shopping, ChatGPT, Meta, TikTok, and more. Start free in minutes.</p>

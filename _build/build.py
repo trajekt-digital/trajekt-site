@@ -794,6 +794,165 @@ def apply_shopify_connect(h, path):
     return h
 
 
+# ══ Rewritten long-form posts: _build/blog/<slug>.json replaces the article (Dec 2026 rewrite) ═════
+BLOG_DIR = BUILD / "blog"
+
+
+PUBLISHED = json.loads((Path(__file__).parent / "blog" / "PUBLISHED.json").read_text())
+_MONTHS = "January February March April May June July August September October November December".split()
+
+
+def _nice_date(iso, short=False):
+    y, m, d = (int(x) for x in iso[:10].split("-"))
+    mon = _MONTHS[m - 1][:3] if short else _MONTHS[m - 1]
+    return f"{d} {mon} {y}"
+
+
+def apply_blog_index(h, path):
+    """Blog index: cards carry the rewritten titles and summaries, newest first, with publish dates;
+    the featured card is the automotive flagship guide."""
+    if path != "blog/index.html":
+        return h
+    def data(slug):
+        f = BLOG_DIR / (slug + ".json")
+        return json.loads(f.read_text()) if f.exists() else None
+    def mins_of(d):
+        return max(1, round(len(htmllib.unescape(re.sub(r"<[^>]+>", " ", d["body_html"])).split()) / 230))
+    g0 = h.find('<div id="blog-grid"')
+    if g0 < 0:
+        return h
+    g1 = h.find(">", g0) + 1
+    cards = list(re.finditer(r'<a href="/blog/([a-z0-9-]+)" style="display:block;.*?</a>\s*', h[g1:], re.S))
+    if not cards:
+        return h
+    end = g1 + cards[-1].end()
+    out = []
+    for m in cards:
+        slug, card = m.group(1), m.group(0).strip()
+        d = data(slug)
+        if d:
+            card = re.sub(r'(<h2[^>]*>).*?(</h2>)', lambda x: x.group(1) + htmllib.escape(d["title"]) + x.group(2), card, count=1, flags=re.S)
+            card = re.sub(r'(<p style="font-size:14px[^>]*>).*?(</p>)', lambda x: x.group(1) + htmllib.escape(d["summary"]) + x.group(2), card, count=1, flags=re.S)
+            if slug in PUBLISHED:
+                card = card.replace('<span style="font-size:13px;color:var(--blue);font-weight:600">Read article</span>',
+                    f'<span style="display:flex;justify-content:space-between;gap:10px;align-items:center"><span style="font-size:13px;color:var(--blue);font-weight:600">Read article</span>'
+                    f'<span style="font-size:12px;color:var(--t3)">{_nice_date(PUBLISHED[slug], True)} &#183; {mins_of(d)} min read</span></span>', 1)
+        out.append((PUBLISHED.get(slug, ""), card))
+    out.sort(key=lambda x: x[0], reverse=True)
+    h = h[:g1] + "\n" + "\n".join(c for _, c in out) + "\n" + h[end:]
+    # Featured card
+    fs = 'google-vehicle-ads-uk-guide'
+    fd = data(fs)
+    f0 = h.find('<a href="/blog/why-chatgpt-product-feed-matters" style="text-decoration:none;display:grid')
+    if fd and f0 > -1:
+        f1 = h.find("</a>", f0) + 4
+        feat = (f'<a href="/blog/{fs}" style="text-decoration:none;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:var(--r-lg);padding:36px;margin-bottom:40px">\n'
+                '<div>\n<span class="article-cat cat-purple">Automotive, Featured</span>\n'
+                f'<h2 style="color:var(--t1);margin-bottom:12px;font-size:clamp(18px,2.5vw,26px)">{htmllib.escape(fd["title"])}</h2>\n'
+                f'<p style="margin-bottom:20px">{htmllib.escape(fd["summary"])}</p>\n'
+                '<div style="display:flex;gap:12px;align-items:center"><span class="btn btn-blue" style="font-size:13px;padding:8px 16px">Read article</span>'
+                f'<span style="font-size:12px;color:var(--t3)">Updated 14 Dec 2026 &#183; {mins_of(fd)} min read</span></div>\n</div>\n'
+                '<div style="background:var(--card2);border-radius:var(--r-lg);padding:28px;display:flex;flex-direction:column;gap:12px">'
+                '<div style="background:var(--ink-bg);border-radius:8px;padding:16px;font-family:monospace;font-size:11px;color:#a79dff;line-height:1.8">'
+                '<div style="color:rgba(255,255,255,.4);margin-bottom:6px">vehicles.xml, Google vehicle ads</div>'
+                '<div>&lt;g:id&gt;STK-20418&lt;/g:id&gt;</div><div>&lt;g:brand&gt;Ford&lt;/g:brand&gt;</div>'
+                '<div>&lt;g:model&gt;Puma&lt;/g:model&gt;</div><div>&lt;g:mileage&gt;18450 miles&lt;/g:mileage&gt;</div>'
+                '<div>&lt;g:price&gt;17995.00 GBP&lt;/g:price&gt;</div></div>'
+                '<div style="background:var(--blue-lt);border-radius:8px;padding:14px;font-size:13px;color:var(--blue)">'
+                'Since April 2026 Google checks every vehicle in the feed against its page. Price or mileage that disagree mean disapproval.</div>'
+                '</div>\n</a>')
+        h = h[:f0] + feat + h[f1:]
+    return h
+
+
+def _blog_data(path):
+    if not path.startswith("blog/") or path == "blog/index.html":
+        return None
+    f = BLOG_DIR / (path[5:-5] + ".json")
+    return json.loads(f.read_text()) if f.exists() else None
+
+
+def _attr(s):
+    return htmllib.escape(s, quote=True)
+
+
+def apply_blog_rewrite(h, path):
+    d = _blog_data(path)
+    if not d:
+        return h
+    a = h.find("<article")
+    ends = [h.find(x, a) for x in ('<section class="section section-alt x-related"', '<section class="managed-panel"',
+                                   '<section class="x-sec" data-block="faq"', '<section id="main-content"', "<footer")]
+    ends = [e for e in ends if e > a]
+    if a < 0 or not ends:
+        CORR_MISS.append((path, "blog rewrite: article region"))
+        return h
+    e = min(ends)
+    old = h[a:e]
+    ph = re.search(r'<div class="x-ph".*?</div>', old, re.S)
+    badges = re.findall(r'<span style="[^"]*background:var\(--blue-lt\)[^"]*">([^<]+)</span>', old)
+    crumb = d.get("crumb") or d["title"]
+    words = len(htmllib.unescape(re.sub(r"<[^>]+>", " ", d["body_html"])).split())
+    mins = max(1, round(words / 230))
+    pub = PUBLISHED.get(path[5:-5])
+    badge_html = "".join(
+        f'<span style="display:inline-flex;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:var(--blue-lt);color:var(--blue)">{x}</span>'
+        for x in badges[:3])
+    author = ('<div class="post-author"><div class="av">GL</div><div><b><a href="/about#gav" rel="author" style="color:inherit;text-decoration:none">'
+              'Gav Lowther</a></b><span>Founder, Trajekt</span><p>' + AUTHOR_BIO + "</p></div></div>")
+    new = (
+        '<article class="post">\n<header style="background:var(--card);border-bottom:1px solid var(--border);padding:56px 24px 48px" class="has-ph">'
+        + (ph.group(0) if ph else "")
+        + '<div style="max-width:760px;margin:0 auto"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a>'
+        '<span class="sl" aria-hidden="true">/</span><a href="/blog">Blog</a><span class="sl" aria-hidden="true">/</span>'
+        f'<span aria-current="page">{htmllib.escape(crumb)}</span></nav>'
+        f'<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px">{badge_html}</div>'
+        f'<h1>{htmllib.escape(d["title"])}</h1><p class="post-lede">{htmllib.escape(d["summary"])}</p>'
+        f'<div class="post-meta"><span>By <a href="/about#gav" rel="author">Gav Lowther</a> &nbsp;&#183;&nbsp; '
+        + (f'Published {_nice_date(pub)} &nbsp;&#183;&nbsp; ' if pub else '')
+        + f'Updated {d.get("updated", "14 December 2026")} &nbsp;&#183;&nbsp; {mins} min read</span></div></div></header>\n'
+        f'<div class="post-wrap"><div class="article-body post-body">{d["body_html"]}</div></div>\n{author}\n</article>\n')
+    h = h[:a] + new + h[e:]
+    # Old FAQ out (visible and schema); the new FAQs go in, and sync_faq rebuilds FAQPage from them.
+    h = re.sub(r'<section class="x-sec" data-block="faq".*?</section>\s*', "", h, flags=re.S)
+    def ld(m):
+        try:
+            j = json.loads(m.group(1))
+        except Exception:
+            return m.group(0)
+        items = j.get("@graph", [j]) if isinstance(j, dict) else j
+        keep = []
+        for it in items:
+            t = it.get("@type")
+            if t == "FAQPage":
+                continue
+            if t in ("BlogPosting", "Article"):
+                it["headline"] = d["title"][:110]
+                it["description"] = d["seo_description"]
+                it["dateModified"] = d.get("date_modified", "2026-12-14T09:00:00+00:00")
+                if pub: it["datePublished"] = pub
+                it["wordCount"] = words
+            keep.append(it)
+        if not keep:
+            return ""
+        if isinstance(j, dict) and "@graph" in j:
+            j["@graph"] = keep
+        else:
+            j = keep[0] if len(keep) == 1 else keep
+        return '<script type="application/ld+json">' + json.dumps(j, ensure_ascii=False, separators=(",", ":")) + "</script>"
+    h = re.sub(r'<script type="application/ld\+json">(.*?)</script>', ld, h, flags=re.S)
+    h = structured.append_faq(h, [(x["q"], x["a"]) for x in d["faqs"]])
+    title = d["seo_title"] if d["seo_title"].endswith("| Trajekt") else d["seo_title"] + " | Trajekt"
+    h = re.sub(r"<title>[^<]*</title>", f"<title>{htmllib.escape(title)}</title>", h, count=1)
+    for pat, val in ((r'(<meta name="description" content=")[^"]*', d["seo_description"]),
+                     (r'(<meta name="twitter:description" content=")[^"]*', d["seo_description"]),
+                     (r'(<meta property="og:description" content=")[^"]*', d["seo_description"]),
+                     (r'(<meta name="twitter:title" content=")[^"]*', d["title"]),
+                     (r'(<meta property="og:title" content=")[^"]*', d["title"])):
+        h = re.sub(pat, lambda m: m.group(1) + _attr(val), h, count=1)
+    return h
+
+
 GENERATED = set(errors.paths()) | set(glossary.paths())
 
 
@@ -826,6 +985,8 @@ def build_page(path):
     h = apply_author(h, path)
     h = strip_removed(h, path)
     h = apply_shopify_connect(h, path)
+    h = apply_blog_rewrite(h, path)
+    h = apply_blog_index(h, path)
     h = add_photos(h, path)
     h = set_og_image(h, path)
     h = structured.sync_faq(h)

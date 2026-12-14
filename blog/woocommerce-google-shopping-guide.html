@@ -17,17 +17,17 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
 <meta name="google-site-verification" content="mYo0kZVYjmc0syCSaVZJQ_J5CDAWYcdjkKAEsZ6JhR0"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WooCommerce to Google Shopping: Complete Guide | Trajekt</title>
-<meta name="description" content="How to connect WooCommerce to Google Merchant Center and keep your Shopping feed updated automatically, variable products, attributes and title rules covered.">
+<title>WooCommerce Google Shopping Guide (2026) | Trajekt</title>
+<meta name="description" content="What the Google for WooCommerce plugin sends and misses, the core GTIN field, variants, UK VAT and delivery settings, and when a feed tool beats the plugin.">
 <meta name="keywords" content="WooCommerce Google Shopping feed, WooCommerce Merchant Center UK, WooCommerce Shopping feed setup">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.trajekt.co.uk/blog/woocommerce-google-shopping-guide">
-<meta property="og:title" content="WooCommerce to Google Shopping: Complete Guide | Trajekt"><meta property="og:description" content="How to connect WooCommerce to Google Merchant Center and keep your Shopping feed updated automatically. Covers REST API setup, GTIN mapping, and the most common WooCommerce disapproval causes."><meta property="og:url" content="https://www.trajekt.co.uk/blog/woocommerce-google-shopping-guide"><meta property="og:type" content="article">
+<meta property="og:title" content="WooCommerce to Google Shopping: Plugin Limits, GTINs, VAT and Variants (2026)"><meta property="og:description" content="What the Google for WooCommerce plugin sends and misses, the core GTIN field, variants, UK VAT and delivery settings, and when a feed tool beats the plugin."><meta property="og:url" content="https://www.trajekt.co.uk/blog/woocommerce-google-shopping-guide"><meta property="og:type" content="article">
 <meta property="og:image" content="https://www.trajekt.co.uk/images/og/blog-woocommerce-google-shopping-guide.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:image" content="https://www.trajekt.co.uk/images/og/blog-woocommerce-google-shopping-guide.jpg"><meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"WooCommerce to Google Shopping: the complete feed setup guide","description":"How to connect WooCommerce to Google Merchant Center and keep your Shopping feed updated automatically. Covers REST API setup, GTIN mapping, and the most common WooCommerce disapproval causes.","datePublished":"2026-05-14T10:30:00+01:00","dateModified":"2026-05-14T10:30:00+01:00","author":{"@type":"Person","@id":"https://www.trajekt.co.uk/about#gav","name":"Gav Lowther","url":"https://www.trajekt.co.uk/about#gav","jobTitle":"Founder","worksFor":{"@id":"https://www.trajekt.co.uk/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.trajekt.co.uk/#organization","name":"Trajekt","url":"https://www.trajekt.co.uk/","logo":{"@type":"ImageObject","url":"https://www.trajekt.co.uk/images/trajekt-logo-512.png","width":512,"height":512}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.trajekt.co.uk/blog/woocommerce-google-shopping-guide"},"image":["https://www.trajekt.co.uk/images/og/blog-woocommerce-google-shopping-guide.jpg"],"inLanguage":"en-GB"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"WooCommerce to Google Shopping: Plugin Limits, GTINs, VAT and Variants (2026)","description":"What the Google for WooCommerce plugin sends and misses, the core GTIN field, variants, UK VAT and delivery settings, and when a feed tool beats the plugin.","datePublished":"2026-09-09T09:00:00+01:00","dateModified":"2026-12-14T09:00:00+00:00","author":{"@type":"Person","@id":"https://www.trajekt.co.uk/about#gav","name":"Gav Lowther","url":"https://www.trajekt.co.uk/about#gav","jobTitle":"Founder","worksFor":{"@id":"https://www.trajekt.co.uk/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.trajekt.co.uk/#organization","name":"Trajekt","url":"https://www.trajekt.co.uk/","logo":{"@type":"ImageObject","url":"https://www.trajekt.co.uk/images/trajekt-logo-512.png","width":512,"height":512}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.trajekt.co.uk/blog/woocommerce-google-shopping-guide"},"wordCount":4562,"image":["https://www.trajekt.co.uk/images/og/blog-woocommerce-google-shopping-guide.jpg"],"inLanguage":"en-GB"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -40,10 +40,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.trajekt.co.uk"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.trajekt.co.uk/blog"},{"@type":"ListItem","position":3,"name":"WooCommerce to Google Shopping","item":"https://www.trajekt.co.uk/blog/woocommerce-google-shopping-guide"}]}</script>
 
-<link rel="stylesheet" href="/assets/trajekt-33ce2449dd.css">
+<link rel="stylesheet" href="/assets/trajekt-6d662b7d71.css">
 <meta name="theme-color" content="#08080a">
 <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why is WooCommerce's native Google Shopping integration limited?","acceptedAnswer":{"@type":"Answer","text":"The Google for WooCommerce plugin, formerly Google Listings and Ads, gets products into Merchant Center, but it has no rules engine, does not support custom labels and handles variable products inconsistently. Stores that keep identifiers or other attributes in custom fields also need those mapped. For catalogues of more than a few hundred products, a dedicated feed approach is usually needed."}},{"@type":"Question","name":"How do I add GTINs to a WooCommerce Google Shopping feed?","acceptedAnswer":{"@type":"Answer","text":"Recent WooCommerce versions include a GTIN, UPC, EAN or ISBN field on each product's inventory settings. Older stores often keep barcodes in a custom attribute, a plugin or an ACF field instead. Either way, the key step is telling your feed tool which field holds the GTIN and mapping it to the gtin attribute. For products without barcodes, set identifier_exists to no."}},{"@type":"Question","name":"How should WooCommerce variable products appear in a Google Shopping feed?","acceptedAnswer":{"@type":"Answer","text":"Each variation should appear as a separate row with its own unique id and a shared item_group_id matching the parent product. If only the parent is included, Google sees no size or colour variants, which limits how well the products can match search queries. Leaving variations out in this way is the most common WooCommerce feed mistake."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I connect WooCommerce to Google Shopping?","acceptedAnswer":{"@type":"Answer","text":"Install the free Google for WooCommerce plugin and connect your WordPress.com, Google and Merchant Center accounts, or build a product feed from the WooCommerce REST API and add its URL to Merchant Center as a scheduled fetch. Either way, set VAT-inclusive prices, GTINs and delivery costs in WooCommerce and Merchant Center first."}},{"@type":"Question","name":"Is Google for WooCommerce free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The plugin is free on WordPress.org and syncing products to Merchant Center costs nothing. You pay Google only for ads, such as Performance Max campaigns, which are charged per click."}},{"@type":"Question","name":"Does Google for WooCommerce still work after the Content API shutdown?","acceptedAnswer":{"@type":"Answer","text":"Yes, if it is up to date. Version 3.8.0, released on 21 July 2026, moved the plugin to the Merchant API, and Google's Content API for Shopping reached sunset on 18 August 2026. Older versions call the retired API and will fail."}},{"@type":"Question","name":"Where do I add a GTIN in WooCommerce?","acceptedAnswer":{"@type":"Answer","text":"Since WooCommerce 9.2 there is a core field labelled GTIN, UPC, EAN or ISBN in the product's Inventory tab, and on each variation. Enter the manufacturer's barcode there; Google for WooCommerce sends it automatically, and the REST API exposes it as global_unique_id."}},{"@type":"Question","name":"Does Google for WooCommerce support custom labels?","acceptedAnswer":{"@type":"Answer","text":"No. Custom labels are not among the 15 attributes its mapping rules can fill. You can add them with a supplemental data source in Merchant Center, with custom code using the plugin's attribute filter, or by switching to a feed tool."}},{"@type":"Question","name":"Should WooCommerce prices sent to Google include VAT?","acceptedAnswer":{"@type":"Answer","text":"Yes. Google requires UK prices to include VAT and to match the landing page and checkout. The plugin adds tax for every country except the US and Canada, but a feed built from the REST API must add VAT itself if your store enters prices exclusive of tax."}},{"@type":"Question","name":"Why are my WooCommerce variations missing size or colour in Merchant Center?","acceptedAnswer":{"@type":"Answer","text":"Usually because a variation uses an \"Any\" attribute value or because colour and size were created as per-product attributes rather than global attributes. Define every attribute on every variation and convert them to global attributes so they can be mapped."}},{"@type":"Question","name":"Can I use Google for WooCommerce and a feed tool at the same time?","acceptedAnswer":{"@type":"Answer","text":"Not for the same products. Different IDs create duplicates in Merchant Center, and identical IDs from two sources overwrite each other. Stop the plugin's product sync before a new feed goes live, or keep the plugin and add only a supplemental source."}}]}</script>
 </head>
 <body>
 <a id="skip-to-content" href="#main-content">Skip to main content</a>
@@ -52,91 +52,280 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <nav class="nav" aria-label="Main"><div class="nav-inner"><a href="/" class="nav-logo" aria-label="Trajekt home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="4.5" cy="19.5" r="1.7" fill="#ab9fff" fill-opacity=".45"/><circle cx="9.6" cy="11.4" r="2.3" fill="#ab9fff" fill-opacity=".7"/><circle cx="18" cy="5.8" r="3.3" fill="#6f63ff"/></svg></span>trajekt</a><div class="nav-links"><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Services<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/managed-feed-management"><span class="nm-t">Managed feed management</span><span class="nm-d">We build, run and optimise your feeds</span></a><a href="/feed-audit"><span class="nm-t">Free feed audit</span><span class="nm-d">A specialist review of your live feed</span></a><a href="/for-agencies"><span class="nm-t">For agencies</span><span class="nm-d">White-label feed management for clients</span></a><a href="/custom-product-feed"><span class="nm-t">Custom feeds</span><span class="nm-d">A feed for any platform, built for you</span></a><a href="/how-it-works"><span class="nm-t">Self-serve platform</span><span class="nm-d">Run your own feeds on Trajekt</span></a><a href="/ai-product-feed-rules"><span class="nm-t">Rules and AI</span><span class="nm-d">What the feed engine can do</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Automotive<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/for-automotive"><span class="nm-t">Automotive feed management</span><span class="nm-d">Managed vehicle feeds for UK dealers</span></a><a href="/meta-vehicle-ads-feed"><span class="nm-t">Meta automotive inventory ads</span><span class="nm-d">Facebook and Instagram vehicle ads</span></a><a href="/google-vehicle-ads-feed"><span class="nm-t">Google vehicle ads</span><span class="nm-d">Vehicle listings in Google Search</span></a><a href="/microsoft-vehicle-ads"><span class="nm-t">Microsoft vehicle ads</span><span class="nm-d">Automotive ads on Bing</span></a><a href="/dms-vehicle-feeds"><span class="nm-t">DMS integrations</span><span class="nm-d">Keyloop, MotorDesk, Tekion and more</span></a><a href="/advertise-motorhomes"><span class="nm-t">Motorhomes and caravans</span><span class="nm-d">Leisure vehicle dealers</span></a><a href="/vehicle-ads-guide"><span class="nm-t">Vehicle ads guide</span><span class="nm-d">Google vs Meta for UK dealers</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Affiliate<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/awin-product-feed"><span class="nm-t">Awin product feeds</span><span class="nm-d">Feed setup, mapping and optimisation</span></a><a href="/blog/awin-affiliate-feed-guide"><span class="nm-t">Awin feed guide</span><span class="nm-d">How Awin feeds work, field by field</span></a><a href="/idealo-feed"><span class="nm-t">Idealo</span><span class="nm-d">UK price comparison feed</span></a><a href="/kelkoo-feed"><span class="nm-t">Kelkoo</span><span class="nm-d">Kelkoo offers and feed spec</span></a><a href="/criteo-product-feed"><span class="nm-t">Criteo</span><span class="nm-d">Retargeting product feed</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Channels<span class="chev" aria-hidden="true"></span></button><div class="nav-menu wide"><a href="/google-shopping-feed"><span class="nm-t">Google Shopping</span></a><a href="/google-merchant-center"><span class="nm-t">Google Merchant Center</span></a><a href="/meta-shopping-feed"><span class="nm-t">Meta catalogue</span></a><a href="/microsoft-shopping-feed"><span class="nm-t">Microsoft Shopping</span></a><a href="/tiktok-shopping-feed"><span class="nm-t">TikTok Shop</span></a><a href="/pinterest-product-feed"><span class="nm-t">Pinterest</span></a><a href="/amazon-product-feed"><span class="nm-t">Amazon</span></a><a href="/chatgpt-product-feed"><span class="nm-t">ChatGPT shopping</span></a><a href="/perplexity-product-feed"><span class="nm-t">Perplexity</span></a><a href="/google-ai-mode-feed"><span class="nm-t">Google AI Mode</span></a><a href="/custom-product-feed"><span class="nm-t">Custom feed for any platform</span></a><a href="/integrations"><span class="nm-t">All integrations</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Resources<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/blog"><span class="nm-t">Blog</span><span class="nm-d">Guides and analysis</span></a><a href="/help"><span class="nm-t">Help centre</span><span class="nm-d">Setup and troubleshooting</span></a><a href="/merchant-center-errors"><span class="nm-t">Merchant Center errors</span><span class="nm-d">Every Google issue, explained and fixed</span></a><a href="/meta-catalogue-errors"><span class="nm-t">Meta catalogue errors</span><span class="nm-d">Product and vehicle catalogue issues</span></a><a href="/tools"><span class="nm-t">Free tools</span><span class="nm-d">Error decoder, GTIN and title checkers</span></a><a href="/product-feed-glossary"><span class="nm-t">Glossary</span><span class="nm-d">Feed terms explained A to Z</span></a><a href="/blog/feed-audit-checklist"><span class="nm-t">Feed audit checklist</span><span class="nm-d">Check your own feed</span></a><a href="/vs"><span class="nm-t">Compare Trajekt</span><span class="nm-d">Against Feedonomics, Channable and others</span></a></div></div><a class="nav-top" href="/pricing">Pricing</a></div><div class="nav-right"><a class="nav-signin" href="https://app.trajekt.co.uk">Sign in</a><a href="https://app.trajekt.co.uk" class="nav-cta">Start for free</a></div><button class="nav-burger" id="nav-burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-drawer"><span></span><span></span><span></span></button></div></nav><div class="nav-drawer" id="nav-drawer" role="dialog" aria-label="Mobile navigation"><details><summary>Services</summary><a href="/managed-feed-management">Managed feed management</a><a href="/feed-audit">Free feed audit</a><a href="/for-agencies">For agencies</a><a href="/custom-product-feed">Custom feeds</a><a href="/how-it-works">Self-serve platform</a><a href="/ai-product-feed-rules">Rules and AI</a></details><details><summary>Automotive</summary><a href="/for-automotive">Automotive feed management</a><a href="/meta-vehicle-ads-feed">Meta automotive inventory ads</a><a href="/google-vehicle-ads-feed">Google vehicle ads</a><a href="/microsoft-vehicle-ads">Microsoft vehicle ads</a><a href="/dms-vehicle-feeds">DMS integrations</a><a href="/advertise-motorhomes">Motorhomes and caravans</a><a href="/vehicle-ads-guide">Vehicle ads guide</a></details><details><summary>Affiliate</summary><a href="/awin-product-feed">Awin product feeds</a><a href="/blog/awin-affiliate-feed-guide">Awin feed guide</a><a href="/idealo-feed">Idealo</a><a href="/kelkoo-feed">Kelkoo</a><a href="/criteo-product-feed">Criteo</a></details><details><summary>Channels</summary><a href="/google-shopping-feed">Google Shopping</a><a href="/google-merchant-center">Google Merchant Center</a><a href="/meta-shopping-feed">Meta catalogue</a><a href="/microsoft-shopping-feed">Microsoft Shopping</a><a href="/tiktok-shopping-feed">TikTok Shop</a><a href="/pinterest-product-feed">Pinterest</a><a href="/amazon-product-feed">Amazon</a><a href="/chatgpt-product-feed">ChatGPT shopping</a><a href="/perplexity-product-feed">Perplexity</a><a href="/google-ai-mode-feed">Google AI Mode</a><a href="/custom-product-feed">Custom feed for any platform</a><a href="/integrations">All integrations</a></details><details><summary>Resources</summary><a href="/blog">Blog</a><a href="/help">Help centre</a><a href="/merchant-center-errors">Merchant Center errors</a><a href="/meta-catalogue-errors">Meta catalogue errors</a><a href="/tools">Free tools</a><a href="/product-feed-glossary">Glossary</a><a href="/blog/feed-audit-checklist">Feed audit checklist</a><a href="/vs">Compare Trajekt</a></details><a class="nd-solo" href="/pricing">Pricing</a><a class="nd-solo" href="https://app.trajekt.co.uk">Sign in</a><a class="nd-solo" href="/feed-audit">Book a free feed audit</a><a href="https://app.trajekt.co.uk" class="nav-cta">Start for free</a></div>
-<article>
-<header style="background:var(--card);border-bottom:1px solid var(--border);padding:56px 24px 48px" class="has-ph"><div class="x-ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1770226415002-dbbd40327ec7?auto=format&fit=crop&w=1600&q=62" srcset="https://images.unsplash.com/photo-1770226415002-dbbd40327ec7?auto=format&fit=crop&w=768&q=62 768w, https://images.unsplash.com/photo-1770226415002-dbbd40327ec7?auto=format&fit=crop&w=1280&q=62 1280w, https://images.unsplash.com/photo-1770226415002-dbbd40327ec7?auto=format&fit=crop&w=1600&q=62 1600w, https://images.unsplash.com/photo-1770226415002-dbbd40327ec7?auto=format&fit=crop&w=2200&q=62 2200w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high" decoding="async"><span class="x-ph-veil"></span></div>
- <div style="max-width:760px;margin:0 auto">
- <nav class="crumbs crumbs-flow" aria-label="Breadcrumb"><a href="/">Home</a><span class="sl" aria-hidden="true">/</span><a href="/blog">Blog</a><span class="sl" aria-hidden="true">/</span><span aria-current="page">WooCommerce to Google Shopping</span></nav>
- <span style="display:inline-flex;align-items:center;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;margin-bottom:16px;background:var(--blue-lt);color:var(--blue)">Platforms</span>
- <h1 style="margin-bottom:16px">WooCommerce to Google Shopping: the complete feed setup guide</h1>
- <p style="font-size:17px;color:var(--t2);line-height:1.6;margin-bottom:20px">How to connect WooCommerce to Google Merchant Center and keep your Shopping feed updated automatically. Covers REST API setup, GTIN mapping, and the most common WooCommerce disapproval causes.</p>
- <div style="display:flex;align-items:center;gap:16px;font-size:12px;color:var(--t3)"><span>By <a href="/about#gav" rel="author">Gav Lowther</a> &nbsp;&#183;&nbsp; May 14, 2026 &nbsp;&middot;&nbsp; 9 min read</span></div>
- </div>
-</header>
-<div style="max-width:1140px;margin:0 auto;padding:60px 24px;display:grid;grid-template-columns:1fr 280px;gap:60px;align-items:start">
- <div class="article-body"><p>WooCommerce powers a significant slice of UK ecommerce. Flexible, open-source, and deeply customisable, which is exactly what makes its native Google Shopping integration frustrating to manage at scale.</p>
-<h2>Why the native Google integration falls short</h2>
-<p>The Google for WooCommerce plugin (formerly Google Listings &amp; Ads) gets products into Merchant Center, but with real limitations: it has no rules engine, doesn't support custom labels, and handles variable products inconsistently. For more than a few hundred products, you need a dedicated approach.</p>
-<figure class="x-photo x-photo-article"><img src="https://images.unsplash.com/photo-1513884923967-4b182ef167ab?auto=format&fit=crop&w=1400&q=62" srcset="https://images.unsplash.com/photo-1513884923967-4b182ef167ab?auto=format&fit=crop&w=640&q=62 640w, https://images.unsplash.com/photo-1513884923967-4b182ef167ab?auto=format&fit=crop&w=1024&q=62 1024w, https://images.unsplash.com/photo-1513884923967-4b182ef167ab?auto=format&fit=crop&w=1400&q=62 1400w, https://images.unsplash.com/photo-1513884923967-4b182ef167ab?auto=format&fit=crop&w=2000&q=62 2000w" sizes="(max-width: 1200px) 100vw, 1200px" alt="Paper shopping bags" width="1400" height="600" loading="lazy" decoding="async"></figure><h2>How WooCommerce data maps to Google Shopping fields</h2>
+<article class="post">
+<header style="background:var(--card);border-bottom:1px solid var(--border);padding:56px 24px 48px" class="has-ph has-ph"><div class="x-ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1770226415002-dbbd40327ec7?auto=format&fit=crop&w=1600&q=62" srcset="https://images.unsplash.com/photo-1770226415002-dbbd40327ec7?auto=format&fit=crop&w=768&q=62 768w, https://images.unsplash.com/photo-1770226415002-dbbd40327ec7?auto=format&fit=crop&w=1280&q=62 1280w, https://images.unsplash.com/photo-1770226415002-dbbd40327ec7?auto=format&fit=crop&w=1600&q=62 1600w, https://images.unsplash.com/photo-1770226415002-dbbd40327ec7?auto=format&fit=crop&w=2200&q=62 2200w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high" decoding="async"><span class="x-ph-veil"></span></div><div style="max-width:760px;margin:0 auto"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sl" aria-hidden="true">/</span><a href="/blog">Blog</a><span class="sl" aria-hidden="true">/</span><span aria-current="page">WooCommerce to Google Shopping</span></nav><div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><span style="display:inline-flex;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:var(--blue-lt);color:var(--blue)">Platforms</span></div><h1>WooCommerce to Google Shopping: Plugin Limits, GTINs, VAT and Variants (2026)</h1><p class="post-lede">What the Google for WooCommerce plugin really sends to Merchant Center, how to set up GTINs, variable products, VAT and delivery for UK shoppers, and when a feed tool or the Merchant API is the better route.</p><div class="post-meta"><span>By <a href="/about#gav" rel="author">Gav Lowther</a> &nbsp;&#183;&nbsp; Published 9 September 2026 &nbsp;&#183;&nbsp; Updated 14 December 2026 &nbsp;&#183;&nbsp; 20 min read</span></div></div></header>
+<div class="post-wrap"><div class="article-body post-body"><p>The fastest route from WooCommerce to Google Shopping is the free Google for WooCommerce plugin, which pushes products into Merchant Center through Google's Merchant API. It works, but it sends your WooCommerce product names unchanged, has no custom labels, produces no feed URL for other channels, and only gets identifiers, VAT and shipping right if your store settings are right first. Stores that need title control, bidding labels or more than one channel build a feed instead, usually with a feed tool reading the WooCommerce REST API. This guide sets out what the plugin really sends, how to use WooCommerce's own GTIN field, how variable products, VAT and delivery costs should be configured for UK shoppers, and how to choose between the plugin, a feed tool and a direct Merchant API build.</p>
+
+<p class="post-updated"><em>Updated 14 December 2026. Checked against Google Merchant Center Help, the Merchant API documentation, WooCommerce documentation and the Google for WooCommerce plugin source current at that date.</em></p>
+
+<div class="post-keyfacts">
+<div><b>18 Aug 2026</b><span>Content API for Shopping reached sunset</span></div>
+<div><b>v3.8.0</b><span>Google for WooCommerce moved to the Merchant API</span></div>
+<div><b>WooCommerce 9.2</b><span>added a core GTIN, UPC, EAN or ISBN field</span></div>
+<div><b>15</b><span>Google attributes the plugin's mapping rules can fill</span></div>
+</div>
+
+<aside class="post-callout"><strong>How this guide was put together.</strong> It draws on Google Merchant Center Help pages for each attribute discussed, Google's Merchant API and Content API sunset documentation, WooCommerce's product, tax and REST API documentation, the Google for WooCommerce documentation, its public changelog and its open-source product mapping code on WordPress.org, and trade press coverage of the API change. Where the documentation and the code disagree, both are described.</aside>
+
+<h2>Three routes from WooCommerce to Merchant Center</h2>
+<p>Every WooCommerce store reaches Google Shopping in one of three ways. The choice decides who controls your titles, how fast price changes land and whether the same data can feed other channels.</p>
+<p>The first is the Google for WooCommerce plugin, formerly Google Listings &amp; Ads. Its FAQ says plainly that it has no feed URL: it syncs products over the API. The second is a feed file, built by a WooCommerce feed extension or an external feed tool and fetched by Merchant Center from a URL. The third is your own code writing to the Merchant API.</p>
+
+<table>
+<thead><tr><th>Route</th><th>How data reaches Google</th><th>When changes land</th><th>Control over titles and labels</th><th>Other channels</th></tr></thead>
+<tbody>
+<tr><th>Google for WooCommerce plugin</th><td>Pushed into an API data source via the Merchant API (since version 3.8.0)</td><td>When a product is created or updated, plus a daily job at 3am store time</td><td>Product name sent as is; 15 mappable attributes; no custom labels</td><td>Google only</td></tr>
+<tr><th>Feed tool or feed extension</th><td>A file at a URL that Merchant Center fetches on a schedule or on demand</td><td>After the feed rebuilds and Merchant Center next fetches it</td><td>Full rule-based control, depending on the tool</td><td>One source, many channel formats</td></tr>
+<tr><th>Direct Merchant API build</th><td>Your code writes product inputs to an API data source</td><td>Whenever your code runs</td><td>Total, but you build every rule</td><td>Only what you build</td></tr>
+</tbody>
+</table>
+
+<p>Google's data source reference lists daily, weekly and monthly frequencies for scheduled fetches, with on-demand fetches available on top. That is the main argument for the plugin: an API push on product save can land faster than a once-a-day file fetch. It is also why a feed route needs a refresh plan that matches how often your prices change.</p>
+
+<figure class="x-photo x-photo-article"><img src="https://images.unsplash.com/photo-1513884923967-4b182ef167ab?auto=format&fit=crop&w=1400&q=62" srcset="https://images.unsplash.com/photo-1513884923967-4b182ef167ab?auto=format&fit=crop&w=640&q=62 640w, https://images.unsplash.com/photo-1513884923967-4b182ef167ab?auto=format&fit=crop&w=1024&q=62 1024w, https://images.unsplash.com/photo-1513884923967-4b182ef167ab?auto=format&fit=crop&w=1400&q=62 1400w, https://images.unsplash.com/photo-1513884923967-4b182ef167ab?auto=format&fit=crop&w=2000&q=62 2000w" sizes="(max-width: 1200px) 100vw, 1200px" alt="Paper shopping bags" width="1400" height="600" loading="lazy" decoding="async"></figure><h2>What Google for WooCommerce actually sends</h2>
+<p>The plugin lists 800,000+ active installations on WordPress.org and was at version 3.13.0 in December 2026. It needs WooCommerce 11.1 or later and PHP 7.4 or later, and its FAQ says a WordPress.com account is required for the connection. Its product mapping code is open source, so you can see exactly how a WooCommerce product becomes a Google product.</p>
+
+<table>
+<thead><tr><th>Google attribute</th><th>Where the plugin takes it from</th><th>What to watch</th></tr></thead>
+<tbody>
+<tr><th><code>id</code></th><td><code>gla_</code> plus the product or variation ID, for example <code>gla_23</code></td><td>The FAQ warns that changing the prefix re-adds products and old campaign reports stop matching</td></tr>
+<tr><th><code>title</code></th><td>The WooCommerce product name, unchanged</td><td>A variation's title comes from its parent in WooCommerce core, so every size and colour shares one title</td></tr>
+<tr><th><code>description</code></th><td>Long description; short description only if the long one is empty</td><td>Shortcodes stripped, invalid tags and all tag attributes removed, text cut at 5,000 characters; a filter can force the short description</td></tr>
+<tr><th><code>item_group_id</code></th><td>The parent product ID for each variation</td><td>Sync fails with "ItemGroupId needs to be set for variable products." if it is missing</td></tr>
+<tr><th><code>product_type</code></th><td>WooCommerce categories with their parents, joined with <code>&gt;</code></td><td>Up to 10 category paths per product</td></tr>
+<tr><th><code>gtin</code></th><td>WooCommerce's core GTIN field</td><td>Non-digits are removed; values must be 8, 12, 13 or 14 digits</td></tr>
+<tr><th><code>price</code>, <code>sale_price</code></th><td>Calculated from WooCommerce prices</td><td>VAT included for every target country except the US and Canada</td></tr>
+<tr><th><code>availability</code></th><td>Stock status: in stock, out of stock or backorder</td><td>Backorder items need an availability date or they fail validation</td></tr>
+<tr><th><code>image_link</code>, <code>additional_image_link</code></th><td>Variation or featured image; gallery images</td><td>Up to 10 additional images; since 3.9.6 the plugin flags main images under 500 x 500 pixels</td></tr>
+<tr><th><code>brand</code>, <code>mpn</code>, <code>color</code>, <code>size</code> and others</th><td>The product's Google tab or a category attribute rule</td><td>MPN is capped at 70 characters in the plugin's validator</td></tr>
+</tbody>
+</table>
+
+<h3>The attribute rules and their limits</h3>
+<p>The plugin's attribute mapping screen fills 15 attributes: adult, age group, brand, colour, condition, gender, GTIN, is bundle, material, MPN, multipack, pattern, size, size system and size type. Each rule applies to all categories, all categories except some, or one category. A value can come from an existing product field, a fixed value or a default chosen from Google's allowed list.</p>
+<p>Two limits catch stores out. Rules only fill blanks: a value typed on a product's Google tab overrides the rule. And attributes created on a single product page are not supported as a source, so a "Colour" attribute you added product by product has to become a global attribute before a rule can read it.</p>
+
+<h3>What it does not send</h3>
 <ul>
-<li><strong>Product name</strong><code>title</code> (usually needs optimisation)</li>
-<li><strong>Product description</strong><code>description</code> (HTML-heavy, needs stripping)</li>
-<li><strong>Regular price</strong><code>price</code></li>
-<li><strong>Sale price</strong><code>sale_price</code></li>
-<li><strong>Featured image</strong><code>image_link</code></li>
-<li><strong>SKU</strong><code>id</code></li>
-<li><strong>Custom attribute 'Brand'</strong><code>brand</code></li>
-<li><strong>Custom attribute 'GTIN' or 'EAN'</strong><code>gtin</code></li>
-<li><strong>Stock status</strong><code>availability</code></li>
+<li><strong>No custom labels.</strong> <code>custom_label_0</code> to <code>custom_label_4</code> are not in the plugin's attribute set, so margin or seasonality bidding needs another layer. The <a href="/custom-labels-guide">custom labels guide</a> explains what those labels are for.</li>
+<li><strong>No <code>google_product_category</code>.</strong> It is not among the mappable attributes. See <a href="/google-product-category">Google product category mapping</a> if your category matters for policy or apparel rules.</li>
+<li><strong>No title rewriting.</strong> Whatever you call the product on site is what Google sees.</li>
+<li><strong>No feed URL.</strong> Meta, Microsoft, Awin and AI shopping channels cannot reuse the data.</li>
+<li><strong>No multi-client accounts.</strong> The documentation says multi-client Merchant Center accounts are not supported, which matters to agencies.</li>
+<li><strong>No services or digital products.</strong> The FAQ lists simple, variable and simple bundle products only.</li>
 </ul>
-<h2>The GTIN problem specific to WooCommerce</h2>
-<p>Recent WooCommerce versions include a GTIN, UPC, EAN or ISBN field in each product's inventory settings, but many stores still keep barcodes in a custom product attribute named 'GTIN' or 'EAN', a dedicated plugin, or ACF. The key is telling your feed tool which field to read the GTIN from. Trajekt pulls all WooCommerce custom attributes via REST API and lets you map any attribute to the <code>gtin</code> field. Most stores can achieve 90%+ GTIN coverage this way.</p>
-<h2>Variable products: the most common mistake</h2>
-<p>WooCommerce variable products (parent + children per size/colour) need to appear as separate rows in your feed, each with a unique <code>id</code> and a shared <code>item_group_id</code> matching the parent. When only the parent is included, Google sees no size or colour variants, limiting match potential. Trajekt pulls WooCommerce variations correctly via the REST API.</p>
-<h2>Description HTML cleanup</h2>
-<p>WooCommerce descriptions frequently contain HTML, shortcodes, inline styles, and page builder markup. Google Shopping descriptions must be plain text. Strip all HTML before output. Short descriptions in WooCommerce are often cleaner, consider using them as your Shopping feed description source.</p>
-<h2>Setting up the WooCommerce REST API for Trajekt</h2>
+<p>Developers can set extra attributes, custom labels included, through the <code>woocommerce_gla_product_attribute_values</code> filter. That means writing and maintaining PHP.</p>
+
+<h2>The Merchant API switch: what changed for WooCommerce stores</h2>
+<p>Google's Content API for Shopping reached its sunset on 18 August 2026. Google's <a href="https://developers.google.com/shopping-content/guides/sunset" rel="noopener" target="_blank">deprecation and sunset page</a> says requests from clients without an extension have failed intermittently with HTTP 410 since 1 September 2026, the extension request form closed after 11 December 2026, and full shutdown is expected in early 2027, a date Google says may change.</p>
+<p>Google for WooCommerce moved to the Merchant API in version 3.8.0, released on 21 July 2026, according to its changelog. Google's guidance is that merchants on an ecommerce platform need no action because the platform partner handles migration. For WooCommerce that only holds if the plugin is up to date: a site still running a version older than 3.8.0 is calling the retired API.</p>
+<p>Several later releases fixed problems that sat directly on product data:</p>
+<ul>
+<li>3.9.2 stopped VAT being removed or added twice on tax-inclusive prices.</li>
+<li>3.10.1 stopped products with a sale end date but no start date being resubmitted on every sync.</li>
+<li>3.11.0 reduced data source checks so busy stores no longer hit the daily Merchant API quota, and fixed the daily expiring-products job stalling on large catalogues.</li>
+<li>3.12.0 began syncing delivery rates from WooCommerce's "Rest of the World" zone.</li>
+</ul>
+<p>If Merchant Center still shows "Content API" as the data source name, WooCommerce's common errors page says that label can persist after the switch. Check the plugin logs for a Merchant API entry from a successful sync before assuming anything is broken. Any custom script that called the Content API directly must be rewritten; PPC Land's coverage notes that Merchant API product IDs drop the channel component and use a tilde separator.</p>
+
+<h2>WooCommerce's GTIN field: get identifiers right at source</h2>
+<p>WooCommerce 9.2, released in August 2024, added a core field labelled "GTIN, UPC, EAN or ISBN" to the classic product editor, on both products and variations. Internally it is <code>global_unique_id</code>, and the REST API exposes it under that name on products and variations. It behaves like a SKU: any text is accepted, but each value must be unique across the store.</p>
+<p>WooCommerce's <a href="https://woocommerce.com/document/gtin/" rel="noopener" target="_blank">GTIN documentation</a> puts the field in the product's Inventory tab and recommends it for Google syncing. Google for WooCommerce 2.9.0 introduced a one-off migration that moves GTINs stored the older ways, including Yoast's GTIN field, into the core field. It runs as a background Action Scheduler task named <code>migrate_gtin</code>.</p>
+<p>Three WooCommerce behaviours to know:</p>
+<ul>
+<li><strong>Variations do not inherit.</strong> WooCommerce's variable product documentation says a blank variation GTIN stays blank even if the parent has one. That is correct behaviour, because Google says each size and colour needs its own GTIN.</li>
+<li><strong>Hyphens and spaces are tolerated.</strong> The field accepts digits and hyphens, and the plugin strips every non-digit before sending.</li>
+<li><strong>Uniqueness is enforced.</strong> Two products cannot share a value, which surfaces copy-and-paste errors early.</li>
+</ul>
+<p>On Google's side, the GTIN must be the manufacturer's, with a valid check digit. European barcodes are 13-digit EANs (GTIN-13). Google says not to guess or invent a GTIN, lists 02, 04 and 2 as restricted prefixes and 05, 98 and 99 as coupon prefixes, and treats products with an existing GTIN that is not submitted as candidates for disapproval. Run a sample through the <a href="/gtin-checker">GTIN checker</a> before a bulk import.</p>
+
+<h3>Products without a barcode</h3>
+<p>Own-brand, handmade and made-to-order products usually have no GTIN. Google's advice is to leave GTIN out and send <code>brand</code> and <code>mpn</code>. The plugin documentation goes further: use the SKU as MPN, use your domain without "https" or "www" as the brand, and it describes the old <code>identifier_exists = false</code> logic as deprecated in the plugin because it caused disapprovals.</p>
+<p>Google's own specification still lists <code>identifier_exists</code> as recommended for products with no GTIN, MPN or brand, and warns when it is set to <code>no</code> on a product that does have an identifier. In a feed you control, send <code>identifier_exists</code> as <code>no</code> only for genuinely custom or vintage items, never as a blanket fix. The <a href="/blog/gtin-mpn-ean-which-identifiers">GTIN, MPN or EAN guide</a> covers the decision in detail, and <a href="/merchant-center-errors/missing-gtin">missing or incorrect GTIN</a> covers the error.</p>
+
+<h3>Brand now has a home in core</h3>
+<p>WooCommerce 9.6, released in January 2025, turned Brands on by default and switched off the separate Brands plugin. Brands live in a taxonomy (<code>product_brand</code>), and the plugin's attribute rules can read a Brands taxonomy as the source for <code>brand</code>. If brand is still a free-text product attribute on your store, moving it into Brands gives both the plugin and any feed tool one clean field to read.</p>
+
+<h2>Variable products done properly</h2>
+<p>A WooCommerce variable product is a parent with child variations. Google wants each variation as its own item, and the plugin does this: its FAQ gives the example that 10 simple products plus one variable product with 5 variations become 15 products in Merchant Center. The parent itself is not submitted.</p>
+<p>For the UK, Google requires <code>item_group_id</code> on variants for Shopping ads, and for clothing it requires <code>color</code>, <code>gender</code> and <code>age_group</code>, with <code>size</code> required for clothing and shoes. Every variant in a group shares the same <code>item_group_id</code>, which Google says should stay stable once assigned and should never be used for bundles of different products.</p>
+
+<p>Here is a correct pair of rows for a hoodie with two variations, in a feed you control:</p>
+<pre><code>&lt;item&gt;
+  &lt;g:id&gt;HD-104-NVY-M&lt;/g:id&gt;
+  &lt;g:item_group_id&gt;HD-104&lt;/g:item_group_id&gt;
+  &lt;g:title&gt;Northfield Men's Heavyweight Hoodie, Navy, Size M&lt;/g:title&gt;
+  &lt;g:gtin&gt;5012345678900&lt;/g:gtin&gt;
+  &lt;g:brand&gt;Northfield&lt;/g:brand&gt;
+  &lt;g:color&gt;Navy&lt;/g:color&gt;
+  &lt;g:size&gt;M&lt;/g:size&gt;
+  &lt;g:size_system&gt;UK&lt;/g:size_system&gt;
+  &lt;g:gender&gt;male&lt;/g:gender&gt;
+  &lt;g:age_group&gt;adult&lt;/g:age_group&gt;
+  &lt;g:price&gt;45.00 GBP&lt;/g:price&gt;
+  &lt;g:link&gt;https://www.example.co.uk/hoodie/?attribute_pa_colour=navy&amp;amp;attribute_pa_size=m&lt;/g:link&gt;
+&lt;/item&gt;
+&lt;item&gt;
+  &lt;g:id&gt;HD-104-NVY-L&lt;/g:id&gt;
+  &lt;g:item_group_id&gt;HD-104&lt;/g:item_group_id&gt;
+  &lt;g:title&gt;Northfield Men's Heavyweight Hoodie, Navy, Size L&lt;/g:title&gt;
+  &lt;g:gtin&gt;5012345678917&lt;/g:gtin&gt;
+  ...
+&lt;/item&gt;</code></pre>
+<p>The brand, barcodes and URL are illustrative. Each row has its own ID, barcode and size, and a link that preselects the variation so the page matches the row.</p>
+
+<h3>WooCommerce habits that break variants</h3>
+<ul>
+<li><strong>"Any" attribute values.</strong> WooCommerce lets a variation cover "Any Size". WooCommerce's own documentation warns this can create duplicate variations and recommends defining every attribute on every variation. For Google, a variation with "Any Size" has no real size to send.</li>
+<li><strong>Blank variation SKUs.</strong> A variation with no SKU falls back to the parent SKU. If SKU feeds your MPN, every variant ends up with the same MPN, which the plugin documentation says must be unique.</li>
+<li><strong>Identical titles.</strong> Because variations inherit the parent name, the plugin sends "Heavyweight Hoodie" for every size. A feed tool can append colour and size; the plugin cannot.</li>
+<li><strong>Per-product attributes.</strong> Colours and sizes typed on one product, rather than set up as global attributes under Products, cannot be read by the plugin's rules.</li>
+<li><strong>Missing variation images.</strong> The plugin falls back to the parent image, so a red and a blue variant can show the same picture. Since WooCommerce 11.1 each variation can also carry its own gallery.</li>
+</ul>
+<p>If Merchant Center reports <a href="/merchant-center-errors/missing-variant-attribute">missing variant attribute values</a>, missing size, colour, gender or age group, or a duplicate variant, the cause is almost always one of the five habits above.</p>
+
+<h2>VAT: making the feed price match the page</h2>
+<p>Google's price specification says that for the United Kingdom the <code>price</code> must include VAT, and that the amount must match the landing page and checkout. Only the US and Canada submit prices without tax. Shipping is never included in the price.</p>
+<p>WooCommerce has four settings that decide what number reaches Google, all under WooCommerce, Settings, Tax:</p>
 <ol>
-<li>WooCommerce &gt; Settings &gt; Advanced &gt; REST API &gt; Add Key</li>
-<li>Set Permissions to Read. Copy the Consumer Key and Consumer Secret</li>
-<li>In Trajekt: Add Store &gt; WooCommerce &gt; store URL + credentials</li>
+<li><strong>Prices entered with tax.</strong> "Yes, I will enter prices inclusive of tax" or "No, I will enter prices exclusive of tax". Most UK consumer stores enter VAT-inclusive prices.</li>
+<li><strong>Calculate tax based on.</strong> Customer shipping address (the default), billing address or shop base address.</li>
+<li><strong>Display prices in the shop</strong> and <strong>Display prices during cart and checkout.</strong> Including or excluding tax.</li>
+<li><strong>Rounding.</strong> WooCommerce's documentation says off-by-one-penny errors come from mixing inclusive and exclusive choices across these settings, and offers a "Use recommended settings" button to align them.</li>
 </ol>
-<div class="cta-inline">
- <h3>WooCommerce to every channel: automatically</h3>
- <p>Trajekt connects via WooCommerce REST API and generates feeds for Google Shopping, ChatGPT, Meta, TikTok, and more. No plugin installation needed.</p>
- <a href="https://app.trajekt.co.uk" class="btn btn-blue">Start free</a>
-</div>
-<h2>Common WooCommerce-specific disapprovals</h2>
-<p><strong>Missing GTIN:</strong> Map your EAN/barcode custom attribute to the gtin field. For products without barcodes, set <code>identifier_exists: no</code>.</p>
-<p><strong>Price mismatch:</strong> WooCommerce sale prices with expiry dates, if the sale expires and your feed hasn't updated, Merchant Center sees a different price. Daily updates prevent this.</p>
-<p><strong>Product URLs returning redirects:</strong> If you've changed your WooCommerce permalink structure, old product URLs may 301 redirect. Ensure your feed uses current canonical URLs.</p></div>
- <aside style="position:sticky;top:80px">
- <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--r-lg);padding:20px;margin-bottom:20px">
- <div style="font-size:11px;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px">Related articles</div>
-<a href="/blog/what-is-a-product-feed" style="display:block;padding:14px 0;border-bottom:1px solid var(--border);font-size:14px;font-weight:500;color:var(--t1);text-decoration:none">What is a product feed? The definitive guide</a><a href="/blog/google-shopping-disapprovals" style="display:block;padding:14px 0;border-bottom:1px solid var(--border);font-size:14px;font-weight:500;color:var(--t1);text-decoration:none">Google Shopping disapprovals: 8 causes and fixes</a><a href="/blog/product-titles-guide" style="display:block;padding:14px 0;border-bottom:1px solid var(--border);font-size:14px;font-weight:500;color:var(--t1);text-decoration:none">Product feed titles: the complete UK guide</a><a href="/blog/gtin-mpn-ean-which-identifiers" style="display:block;padding:14px 0;border-bottom:1px solid var(--border);font-size:14px;font-weight:500;color:var(--t1);text-decoration:none">GTIN, MPN, EAN: which identifiers does your feed need?</a>
- </div>
- <div style="background:var(--card2);border:1px solid var(--blue-mid);border-radius:var(--r-lg);padding:20px">
- <div style="font-size:14px;font-weight:600;margin-bottom:8px;color:var(--ink)">Automate your feeds</div>
- <p style="font-size:13px;margin-bottom:14px">Connect your store and generate feeds for every channel. Free to start.</p>
- <a href="https://app.trajekt.co.uk" class="btn btn-blue" style="font-size:13px;padding:8px 16px;width:100%;justify-content:center">Start free</a>
- </div>
- <div style="margin-top:16px"><div style="font-size:11px;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px">Related pages</div>
- <div style="display:flex;flex-wrap:wrap;gap:6px"><a href="/woocommerce-product-feed" style="font-size:12px;color:var(--blue);background:var(--card);border:1px solid var(--blue-mid);border-radius:20px;padding:4px 12px;text-decoration:none">WooCommerce Feeds</a><a href="/google-shopping-feed" style="font-size:12px;color:var(--blue);background:var(--card);border:1px solid var(--blue-mid);border-radius:20px;padding:4px 12px;text-decoration:none">Google Shopping</a><a href="/gtin-mpn-ean-guide" style="font-size:12px;color:var(--blue);background:var(--card);border:1px solid var(--blue-mid);border-radius:20px;padding:4px 12px;text-decoration:none">GTIN Guide</a><a href="/product-feed-optimisation" style="font-size:12px;color:var(--blue);background:var(--card);border:1px solid var(--blue-mid);border-radius:20px;padding:4px 12px;text-decoration:none">Feed Optimisation</a></div></div>
- </aside>
-</div>
+<p>The plugin calculates prices including tax for every target country except the US and Canada, using your WooCommerce rates for that country. That is right for a UK consumer store, provided the UK rate table and each product's tax class are correct. Run version 3.9.2 or later, which fixed VAT being removed or added twice on tax-inclusive prices.</p>
+<p>A feed tool reading the REST API needs a different check. The REST API's <code>regular_price</code> and <code>sale_price</code> fields carry no tax flag; the documentation describes them only as the product's prices. If you enter prices exclusive of VAT, confirm your feed adds VAT before the price reaches Google. Using the 20% UK rate from WooCommerce's own tax example, a hoodie entered at £37.50 ex VAT should appear as <code>45.00 GBP</code> in the feed and on the page, not <code>37.50 GBP</code>.</p>
+<p>B2B stores that show ex-VAT prices on site have a harder problem: Google's rule is that the VAT-inclusive price must appear on the landing page and at checkout when VAT applies in the target country. Showing both prices on the product page is the usual answer. Price disagreements surface as <a href="/merchant-center-errors/mismatched-price">mismatched price</a> errors.</p>
+
+<h2>Shipping: delivery costs Google will accept</h2>
+<p>Google's product data specification lists the UK among the countries where delivery costs are required for Shopping ads and free listings. You can supply them as account-level settings in Merchant Center or with the <code>shipping</code> attribute, which Google describes as the override for costs not set in the account.</p>
+<p>The plugin offers two choices that apply store-wide: sync delivery from WooCommerce, or set it up manually in Merchant Center. Its FAQ lists two WooCommerce features that do not sync: Flat Rate advanced costs (formula-based rates) and the "Locations not covered by other zones" zone. It advises adding each delivery country as its own zone. Version 3.12.0's changelog says "Rest of the World" rates now sync for countries no other zone covers, so the documentation and the code have moved apart. Treat explicit zones as the safe route.</p>
+<p>For most UK stores, manual account-level settings in Merchant Center are simpler and more reliable than syncing. They support a free delivery threshold and delivery times, and they do not depend on how your WooCommerce zones are written. Whichever you choose, the cost Google shows must match checkout: the plugin FAQ notes that Google may penalise significant differences. It also says Merchant Center requires your payment methods to be visible before checkout, for example in the footer.</p>
+<p>Google's structured data documentation says Merchant Center product data takes precedence over product-level markup when delivery details are defined in both. Still, fix any theme <code>shippingDetails</code> markup that contradicts your settings. Missing costs show as <a href="/merchant-center-errors/missing-shipping">missing shipping costs</a>.</p>
+
+<h2>Sale prices, timezones and price freshness</h2>
+<p>WooCommerce stores sale schedules as <code>date_on_sale_from</code> and <code>date_on_sale_to</code>, in the site's timezone, with GMT copies alongside. Google's <code>sale_price_effective_date</code> takes a start and end in ISO 8601, separated by a slash, and defaults to UTC if no timezone is given.</p>
+<p>That default is a quiet trap in British Summer Time. A summer sale ending at 23:59 UK time, sent without an offset, is read by Google as 23:59 UTC, which is an hour later on UK clocks. Send the offset explicitly:</p>
+<pre><code>sale_price: 36.00 GBP
+sale_price_effective_date: 2026-07-01T00:00+0100/2026-07-14T23:59+0100</code></pre>
+<p>Rules a feed tool should apply, written as IF/THEN:</p>
+<pre><code>IF sale_price is set AND date_on_sale_to is empty
+THEN send sale_price without sale_price_effective_date
+     AND refresh the feed when the sale is removed
+
+IF date_on_sale_from or date_on_sale_to is set
+THEN build sale_price_effective_date from the _gmt values
+     and append Z (UTC), so no local offset is needed
+
+IF sale_price &gt;= regular_price
+THEN drop sale_price and send regular_price only</code></pre>
+<p>Freshness is the other half. The plugin syncs on product save, and its FAQ says synced products expire after 30 days unless updated, with a daily 3am job re-sending products due to expire within three days. Feed routes depend on the rebuild schedule and Merchant Center's fetch. Google's automatic item updates, on by default, can correct occasional price and availability mismatches from your product pages, but Google says they do not replace regular updates and may stop when mismatches become too frequent. Our <a href="/merchant-center-errors/automatic-updates-mismatched-price">automatic item updates guide</a> explains that warning.</p>
+
+<h2>Plugin, feed tool or Merchant API: how to choose</h2>
+<p>The plugin is the right starting point when product names already read well, Google is the only channel and nobody needs margin or seasonality labels. It costs nothing, pushes changes quickly and keeps the Google connection maintained for you.</p>
+<p>A feed tool earns its place once any of these is true:</p>
+<ul>
+<li>Titles need restructuring (brand, product, colour, size) without renaming products on site.</li>
+<li>Bidding needs custom labels for margin, price band or season.</li>
+<li>The same products go to Meta, Microsoft Shopping, Awin or ChatGPT shopping.</li>
+<li>GTINs, brands or colours live in fields the plugin cannot read, such as per-product attributes or a custom meta field.</li>
+<li>You run an agency multi-client account, which the plugin does not support.</li>
+</ul>
+<p>A direct Merchant API build makes sense only with in-house developers and a reason no tool covers, such as an ERP that already holds the cleanest data. Google's Products sub-API writes only to data sources of type API, so you would create your own data source and own every rule.</p>
+
+<h3>The hybrid option</h3>
+<p>You can keep the plugin and add a supplemental data source in Merchant Center keyed on the plugin's <code>gla_</code> IDs, carrying only <code>custom_label_0</code> to <code>custom_label_4</code> or replacement titles. Google's Merchant API documentation confirms that a final product is built from one primary input and any linked supplemental inputs. See the <a href="/supplemental-feed">supplemental feed guide</a> for setup. It works, but the sheet has to be kept in step with new products by hand or by script.</p>
+
+<h3>Switching without losing history</h3>
+<p>Never run the plugin and a feed for the same products at once. With different IDs you get duplicates in Merchant Center; with the same IDs, two sources overwrite each other. When moving off the plugin, decide on IDs first. Keeping <code>gla_</code> plus the WooCommerce ID in the new feed avoids the reporting break the plugin FAQ describes, while a fresh scheme such as variation SKU is cleaner but restarts product-level history. Then set products to "Don't Sync and Show" under the plugin's channel visibility control, or disconnect it, before the new feed goes live.</p>
+<p>On the feed tool side, a read-only REST API key is all a connector needs. Trajekt's WooCommerce connector works this way: products, variations, categories and stock come in through a Read key, and the <a href="/woocommerce-google-shopping">WooCommerce Google Shopping setup</a> page walks through mapping attributes and adding the feed URL as a scheduled fetch. The <a href="/help/connect-woocommerce">connection help article</a> covers hosts that block the REST API. Self-serve plans are on the <a href="/pricing">pricing page</a>; if you would rather have a person keep the feed right day to day, that is what the <a href="/managed-feed-management">managed feed service</a> is for.</p>
+
+<h2>Common WooCommerce to Google Shopping problems</h2>
+<table>
+<thead><tr><th>Symptom</th><th>Likely cause</th><th>Fix</th></tr></thead>
+<tbody>
+<tr><th>Products stopped updating in late 2026</th><td>Plugin older than 3.8.0 still calling the retired Content API</td><td>Update the plugin; check logs for a Merchant API sync entry</td></tr>
+<tr><th>"Google ID was not found in Merchant Center."</th><td>Product deleted in Merchant Center but marked as synced in WooCommerce</td><td>Run the "sync all products" option on the connection test page</td></tr>
+<tr><th>"Error submitting products to Google: Google Merchant Center has not been set up correctly. Please review your configuration."</th><td>Broken account connection</td><td>Disconnect all accounts in the plugin settings, then reconnect</td></tr>
+<tr><th>"Availability date is required if you set the product's availability to backorder or pre-order."</th><td>Backorders allowed on a product with no Google availability date</td><td>Set the availability date, or stop backorders for that product</td></tr>
+<tr><th>Feed price lower than the page by the VAT amount</th><td>An ex-VAT REST API price sent unchanged, or a wrong tax class on the product</td><td>Add VAT in the feed when prices are entered net; check the product's tax class</td></tr>
+<tr><th>Price off by a penny</th><td>Inclusive and exclusive settings mixed</td><td>Use WooCommerce's "Use recommended settings" for tax display</td></tr>
+<tr><th>Variants missing size or colour</th><td>"Any" variation values or per-product attributes</td><td>Define every attribute on every variation; convert to global attributes</td></tr>
+<tr><th>All variants share one MPN</th><td>Blank variation SKUs inheriting the parent SKU</td><td>Give each variation its own SKU</td></tr>
+<tr><th>Products listed as unsupported</th><td>Non-ASCII characters in URLs or names, per the plugin FAQ</td><td>Check WooCommerce, Status, Logs and clean the slug</td></tr>
+<tr><th>"Unable to update your contact information."</th><td>Host or security plugin blocking XML-RPC to WordPress.com</td><td>Allow Jetpack's published IP ranges for xmlrpc.php only</td></tr>
+</tbody>
+</table>
+<p>For anything not listed, the <a href="/merchant-center-errors">Merchant Center errors library</a> covers Google's side of the message.</p>
+
+<h2>Setup checklist for a UK WooCommerce store</h2>
+<ol>
+<li>Update WordPress, WooCommerce and, if used, Google for WooCommerce, which must be 3.8.0 or later for the Merchant API.</li>
+<li>Set up Merchant Center, verify and claim your domain, and complete the business details. The <a href="/google-merchant-center">Merchant Center setup guide</a> covers this.</li>
+<li>Under Tax, choose inclusive or exclusive entry once, set the UK standard rate table and align the display settings.</li>
+<li>Fill the core GTIN field on every variation that has a manufacturer barcode; run the plugin's GTIN migration if barcodes live elsewhere.</li>
+<li>Move brand into the core Brands taxonomy, and convert colour and size into global attributes.</li>
+<li>Give every variation its own SKU, price, image and fully defined attributes, with no "Any" values.</li>
+<li>Set delivery costs in Merchant Center or as explicit WooCommerce zones, and show payment methods on site.</li>
+<li>Decide the route: plugin, feed tool or hybrid, and the ID scheme you will keep.</li>
+<li>Send sale dates with a timezone, and match the feed refresh to how often your prices change.</li>
+<li>After the first sync, read Merchant Center diagnostics product by product, then work through the <a href="/blog/feed-audit-checklist">feed audit checklist</a>.</li>
+</ol>
+
+<div class="post-verdict"><h3>The Trajekt verdict</h3><p><strong>Start with Google for WooCommerce only if Google is your one channel and your product names already work as Shopping titles; otherwise build a feed from the WooCommerce REST API and keep the plugin out of product sync.</strong> The plugin is free, now runs on the Merchant API and pushes changes faster than a once-a-day fetch, which is the strongest case for it. But it sends product names unchanged, has no custom labels or feed URL, and its own changelog shows VAT, sale and quota bugs fixed as recently as late 2026. Whatever the route, the biggest wins sit in WooCommerce itself: the core GTIN field, global attributes, VAT-inclusive prices and fully defined variations.</p></div>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="/blog/gtin-mpn-ean-which-identifiers">GTIN, MPN or EAN: which does your feed need?</a></li>
+<li><a href="/blog/product-titles-guide">Product feed titles: the complete UK guide</a></li>
+<li><a href="/blog/feed-scheduling-guide">Feed scheduling: how often to refresh each channel</a></li>
+<li><a href="/blog/custom-labels-advanced-guide">Google custom labels: advanced guide for UK stores</a></li>
+<li><a href="/blog/google-shopping-disapprovals">Google Shopping disapprovals: 8 common causes</a></li>
+</ul>
+
+<h2>Where to next</h2>
+<ul>
+<li><a href="/woocommerce-product-feed">WooCommerce product feeds for every channel</a></li>
+<li><a href="/feed-audit">Book a free feed audit of your WooCommerce feed</a></li>
+<li><a href="/managed-feed-management">Managed feed management for UK retailers</a></li>
+</ul>
+
+<h2>Sources</h2>
+<ol class="post-sources">
+<li>WordPress.org, "Google for WooCommerce" plugin page, https://wordpress.org/plugins/google-listings-and-ads/, accessed 14 December 2026</li>
+<li>WordPress.org plugin repository, "Google for WooCommerce changelog.txt", https://plugins.svn.wordpress.org/google-listings-and-ads/trunk/changelog.txt, accessed 14 December 2026</li>
+<li>WordPress.org plugin repository, "WCProductAdapter.php" (Google for WooCommerce source), https://plugins.svn.wordpress.org/google-listings-and-ads/trunk/src/Product/WCProductAdapter.php, accessed 14 December 2026</li>
+<li>WooCommerce, "Google for WooCommerce" documentation, https://woocommerce.com/document/google-for-woocommerce/, accessed 14 December 2026</li>
+<li>WooCommerce, "Google for WooCommerce FAQ", https://woocommerce.com/document/google-for-woocommerce/faq/, accessed 14 December 2026</li>
+<li>WooCommerce, "Attribute mapping" (Google for WooCommerce), https://woocommerce.com/document/google-for-woocommerce/attribute-mapping, accessed 14 December 2026</li>
+<li>WooCommerce, "How to resolve common Google for WooCommerce errors", https://woocommerce.com/document/google-for-woocommerce/common-errors, accessed 14 December 2026</li>
+<li>WooCommerce, "GTIN Documentation", https://woocommerce.com/document/gtin/, accessed 14 December 2026</li>
+<li>WooCommerce, "Variable product", https://woocommerce.com/document/variable-product/, accessed 14 December 2026</li>
+<li>WooCommerce, "Setting up taxes in WooCommerce", https://woocommerce.com/document/setting-up-taxes-in-woocommerce/, accessed 14 December 2026</li>
+<li>WooCommerce, "WooCommerce REST API documentation", https://woocommerce.github.io/woocommerce-rest-api-docs/, accessed 14 December 2026</li>
+<li>WooCommerce Developer Blog, "WooCommerce 9.2: A better experience for all users", https://developer.woocommerce.com/2024/08/21/woocommerce-9-2-a-better-experience-for-all-users/, accessed 14 December 2026</li>
+<li>WooCommerce Developer Blog, "Enabling Brands: Update for WooCommerce 9.6", https://developer.woocommerce.com/2025/01/17/enabling-brands-update-for-woocommerce-9-6, accessed 14 December 2026</li>
+<li>WooCommerce on GitHub, "class-wc-product-variation.php", https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/includes/class-wc-product-variation.php, accessed 14 December 2026</li>
+<li>Google for Developers, "Content API for Shopping: Deprecation and sunset", https://developers.google.com/shopping-content/guides/sunset, accessed 14 December 2026</li>
+<li>Google for Developers, "Merchant API overview", https://developers.google.com/merchant/api/overview, accessed 14 December 2026</li>
+<li>Google for Developers, "Products sub-API overview" (Merchant API), https://developers.google.com/merchant/api/guides/products/overview, accessed 14 December 2026</li>
+<li>Google for Developers, "REST Resource: accounts.dataSources" (Merchant API), https://developers.google.com/merchant/api/reference/rest/datasources_v1/accounts.dataSources, accessed 14 December 2026</li>
+<li>Google Search Central, "Merchant listing (Product, Offer) structured data", https://developers.google.com/search/docs/appearance/structured-data/merchant-listing, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "Product data specification", https://support.google.com/merchants/answer/7052112, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "GTIN [gtin]", https://support.google.com/merchants/answer/6324461, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "Item group ID [item_group_id]", https://support.google.com/merchants/answer/6324507, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "Price [price]", https://support.google.com/merchants/answer/6324371, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "Sale price effective date [sale_price_effective_date]", https://support.google.com/merchants/answer/6324460, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "Identifier exists [identifier_exists]", https://support.google.com/merchants/answer/6324478, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "Custom label 0 to 4 [custom_label_0 to 4]", https://support.google.com/merchants/answer/6324473, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "Automatic item updates", https://support.google.com/merchants/answer/3246284, accessed 14 December 2026</li>
+<li>PPC Land, "Google launches Merchant API, signals transition from Content API", https://ppc.land/google-launches-merchant-api-signals-transition-from-content-api/, accessed 14 December 2026</li>
+</ol></div></div>
+<div class="post-author"><div class="av">GL</div><div><b><a href="/about#gav" rel="author" style="color:inherit;text-decoration:none">Gav Lowther</a></b><span>Founder, Trajekt</span><p>Gav founded Trajekt and leads its managed feed service. He works on product feeds and paid search for UK retailers, vehicle dealers and affiliate brands.</p></div></div>
 </article>
-<div style="margin-top:48px;padding-top:32px;border-top:1px solid var(--border);display:flex;gap:20px;align-items:flex-start">
- <div style="width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#7d6cff);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0"><span style="font-size:16px;font-weight:600;color:#fff">GL</span></div>
- <div>
- <div style="font-size:14px;font-weight:700;color:var(--t1);margin-bottom:4px"><a href="/about#gav" rel="author" style="color:inherit;text-decoration:none">Gav Lowther</a></div>
- <div style="font-size:13px;color:var(--t3);margin-bottom:8px">Founder, Trajekt</div>
- <p style="font-size:14px;color:var(--t2)">Gav founded Trajekt and leads its managed feed service. He works on product feeds and paid search for UK retailers, vehicle dealers and affiliate brands.</p>
- </div><div style="display:flex;gap:12px;margin-top:32px;padding-top:24px;border-top:1px solid var(--border)">
- <span style="font-size:13px;font-weight:600;color:var(--t3);align-self:center">Share:</span>
- <a id="tw-share" href="#" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:var(--ink-bg);color:#fff;border-radius:var(--r);font-size:13px;font-weight:600;text-decoration:none">&#88; / Twitter</a>
- <a id="li-share" href="#" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:#0A66C2;color:#fff;border-radius:var(--r);font-size:13px;font-weight:600;text-decoration:none">LinkedIn</a>
-</div>
-<script>
-(function(){
-  var url = encodeURIComponent(window.location.href);
-  var title = encodeURIComponent(document.title.replace(' | Trajekt',''));
-  document.getElementById('tw-share').href = 'https://twitter.com/intent/tweet?url=' + url + '&text=' + title + '&via=trajektco';
-  document.getElementById('li-share').href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + url;
-})();
-</script>
-</div>
-<section class="section section-alt x-related"><div class="container"><div class="related-box"><h2>Related reading</h2><div class="related-links"><a href="/blog/product-feed-keyword-research-google-shopping">Find Google Shopping Keyword Gaps in Your Feed</a><a href="/blog/custom-labels-advanced-guide">Google Custom Labels</a><a href="/blog/seasonal-feed-bidding-strategy-google-shopping">Seasonal Google Shopping Bidding With Your Feed</a><a href="/product-feed-glossary">Product Feed Glossary</a><a href="/blog">All articles</a></div></div></div></section>
+<section class="section section-alt x-related"><div class="container"><div class="related-box"><h2>Related reading</h2><div class="related-links"><a href="/blog/bigcommerce-feed-management">BigCommerce Feed Management Guide for UK Stores</a><a href="/blog/kelkoo-vs-google-shopping">Kelkoo vs Google Shopping</a><a href="/blog/shopify-to-chatgpt-end-to-end">Shopify to ChatGPT Feed</a><a href="/product-feed-glossary">Product Feed Glossary</a><a href="/blog">All articles</a></div></div></div></section>
 <section class="managed-panel" data-panel="managed"><div class="container"><div class="mp-head"><span class="eyebrow">Done for you</span><h2>Prefer a specialist to run your feeds?</h2><p>Trajekt is a feed platform and a managed service. If you would rather not run feeds yourself, our team builds, monitors and optimises them for you on the same engine, with a named specialist you can talk to.</p></div><div class="mp-grid"><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9z"/><path d="M9 12h6M9 16h4"/></svg><div><h3>Audit first</h3><p>We review your current feed and show you what is costing you.</p></div></div><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><div><h3>Built and connected</h3><p>Your catalogue connected, rules written, every channel set up.</p></div></div><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><div><h3>Watched daily</h3><p>Disapprovals and data drift caught and fixed, not just reported.</p></div></div><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><div><h3>Optimised weekly</h3><p>Titles, attributes and labels improved where it moves results.</p></div></div></div><div class="mp-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=blog/woocommerce-google-shopping-guide" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="/managed-feed-management">How the managed service works</a></div></div></section>
-<section class="x-sec" data-block="faq"><div class="x-wrap x-narrow"><span class="x-eyebrow">Questions</span><h2 class="x-h2">Frequently asked questions</h2><div class="x-faq"><details><summary>Why is WooCommerce&#x27;s native Google Shopping integration limited?</summary><div class="a"><p>The Google for WooCommerce plugin, formerly Google Listings and Ads, gets products into Merchant Center, but it has no rules engine, does not support custom labels and handles variable products inconsistently. Stores that keep identifiers or other attributes in custom fields also need those mapped. For catalogues of more than a few hundred products, a dedicated feed approach is usually needed.</p></div></details><details><summary>How do I add GTINs to a WooCommerce Google Shopping feed?</summary><div class="a"><p>Recent WooCommerce versions include a GTIN, UPC, EAN or ISBN field on each product&#x27;s inventory settings. Older stores often keep barcodes in a custom attribute, a plugin or an ACF field instead. Either way, the key step is telling your feed tool which field holds the GTIN and mapping it to the gtin attribute. For products without barcodes, set identifier_exists to no.</p></div></details><details><summary>How should WooCommerce variable products appear in a Google Shopping feed?</summary><div class="a"><p>Each variation should appear as a separate row with its own unique id and a shared item_group_id matching the parent product. If only the parent is included, Google sees no size or colour variants, which limits how well the products can match search queries. Leaving variations out in this way is the most common WooCommerce feed mistake.</p></div></details></div></div></section>
+<section class="x-sec" data-block="faq"><div class="x-wrap x-narrow"><span class="x-eyebrow">Questions</span><h2 class="x-h2">Frequently asked questions</h2><div class="x-faq"><details><summary>How do I connect WooCommerce to Google Shopping?</summary><div class="a"><p>Install the free Google for WooCommerce plugin and connect your WordPress.com, Google and Merchant Center accounts, or build a product feed from the WooCommerce REST API and add its URL to Merchant Center as a scheduled fetch. Either way, set VAT-inclusive prices, GTINs and delivery costs in WooCommerce and Merchant Center first.</p></div></details><details><summary>Is Google for WooCommerce free?</summary><div class="a"><p>Yes. The plugin is free on WordPress.org and syncing products to Merchant Center costs nothing. You pay Google only for ads, such as Performance Max campaigns, which are charged per click.</p></div></details><details><summary>Does Google for WooCommerce still work after the Content API shutdown?</summary><div class="a"><p>Yes, if it is up to date. Version 3.8.0, released on 21 July 2026, moved the plugin to the Merchant API, and Google&#x27;s Content API for Shopping reached sunset on 18 August 2026. Older versions call the retired API and will fail.</p></div></details><details><summary>Where do I add a GTIN in WooCommerce?</summary><div class="a"><p>Since WooCommerce 9.2 there is a core field labelled GTIN, UPC, EAN or ISBN in the product&#x27;s Inventory tab, and on each variation. Enter the manufacturer&#x27;s barcode there; Google for WooCommerce sends it automatically, and the REST API exposes it as global_unique_id.</p></div></details><details><summary>Does Google for WooCommerce support custom labels?</summary><div class="a"><p>No. Custom labels are not among the 15 attributes its mapping rules can fill. You can add them with a supplemental data source in Merchant Center, with custom code using the plugin&#x27;s attribute filter, or by switching to a feed tool.</p></div></details><details><summary>Should WooCommerce prices sent to Google include VAT?</summary><div class="a"><p>Yes. Google requires UK prices to include VAT and to match the landing page and checkout. The plugin adds tax for every country except the US and Canada, but a feed built from the REST API must add VAT itself if your store enters prices exclusive of tax.</p></div></details><details><summary>Why are my WooCommerce variations missing size or colour in Merchant Center?</summary><div class="a"><p>Usually because a variation uses an &quot;Any&quot; attribute value or because colour and size were created as per-product attributes rather than global attributes. Define every attribute on every variation and convert them to global attributes so they can be mapped.</p></div></details><details><summary>Can I use Google for WooCommerce and a feed tool at the same time?</summary><div class="a"><p>Not for the same products. Different IDs create duplicates in Merchant Center, and identical IDs from two sources overwrite each other. Stop the plugin&#x27;s product sync before a new feed goes live, or keep the plugin and add only a supplemental source.</p></div></details></div></div></section>
 <section id="main-content" style="padding:0 24px 80px"><div style="max-width:760px;margin:0 auto">
  <div class="cta-banner">
 <h3 style="font-size:17px;margin-bottom:12px;margin-top:24px">The WooCommerce sale price expiry problem</h3>

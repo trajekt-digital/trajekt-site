@@ -17,17 +17,17 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
 <meta name="google-site-verification" content="mYo0kZVYjmc0syCSaVZJQ_J5CDAWYcdjkKAEsZ6JhR0"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Rules vs Manual Rules: When to Use Each | Trajekt</title>
-<meta name="description" content="When to use AI enrichment and when a plain rule is better in your feed, how each approach performs, and how to combine them for quality without wasted spend.">
+<title>AI Feed Rules vs Manual Rules: When to Use Each | Trajekt</title>
+<meta name="description" content="When to use fixed feed rules or AI rules: a decision test, failure modes, Google&#x27;s AI labelling, cost maths and 12 IF/THEN rules that combine both safely.">
 <meta name="keywords" content="AI feed rules, manual feed rules, product feed AI enrichment, feed rule engine guide UK">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.trajekt.co.uk/blog/ai-feed-rules-guide">
-<meta property="og:title" content="AI rules vs manual rules: when to use each in your feed management"><meta property="og:description" content="A practical guide to choosing between rule-based and AI-powered product feed optimisation, when each approach works best, how to combine them, and what to expect in terms of cost and results."><meta property="og:url" content="https://www.trajekt.co.uk/blog/ai-feed-rules-guide"><meta property="og:type" content="article">
+<meta property="og:title" content="AI Feed Rules vs Manual Rules: When to Use Each, With IF/THEN Examples"><meta property="og:description" content="When to use fixed feed rules or AI rules: a decision test, failure modes, Google&#x27;s AI labelling, cost maths and 12 IF/THEN rules that combine both safely."><meta property="og:url" content="https://www.trajekt.co.uk/blog/ai-feed-rules-guide"><meta property="og:type" content="article">
 <meta property="og:image" content="https://www.trajekt.co.uk/images/og/blog-ai-feed-rules-guide.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:image" content="https://www.trajekt.co.uk/images/og/blog-ai-feed-rules-guide.jpg"><meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"AI rules vs manual rules: when to use each in your feed management","description":"A practical guide to choosing between rule-based and AI-powered product feed optimisation, when each approach works best, how to combine them, and what to expect in terms of cost and results.","datePublished":"2026-06-04T11:30:00+01:00","dateModified":"2026-06-04T11:30:00+01:00","author":{"@type":"Person","@id":"https://www.trajekt.co.uk/about#gav","name":"Gav Lowther","url":"https://www.trajekt.co.uk/about#gav","jobTitle":"Founder","worksFor":{"@id":"https://www.trajekt.co.uk/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.trajekt.co.uk/#organization","name":"Trajekt","url":"https://www.trajekt.co.uk/","logo":{"@type":"ImageObject","url":"https://www.trajekt.co.uk/images/trajekt-logo-512.png","width":512,"height":512}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.trajekt.co.uk/blog/ai-feed-rules-guide"},"image":["https://www.trajekt.co.uk/images/og/blog-ai-feed-rules-guide.jpg"],"inLanguage":"en-GB"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"AI Feed Rules vs Manual Rules: When to Use Each, With IF/THEN Examples","description":"When to use fixed feed rules or AI rules: a decision test, failure modes, Google's AI labelling, cost maths and 12 IF/THEN rules that combine both safely.","datePublished":"2026-09-18T09:00:00+01:00","dateModified":"2026-12-14T09:00:00+00:00","author":{"@type":"Person","@id":"https://www.trajekt.co.uk/about#gav","name":"Gav Lowther","url":"https://www.trajekt.co.uk/about#gav","jobTitle":"Founder","worksFor":{"@id":"https://www.trajekt.co.uk/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.trajekt.co.uk/#organization","name":"Trajekt","url":"https://www.trajekt.co.uk/","logo":{"@type":"ImageObject","url":"https://www.trajekt.co.uk/images/trajekt-logo-512.png","width":512,"height":512}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.trajekt.co.uk/blog/ai-feed-rules-guide"},"wordCount":4515,"image":["https://www.trajekt.co.uk/images/og/blog-ai-feed-rules-guide.jpg"],"inLanguage":"en-GB"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -38,12 +38,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-WCT2PCQT');</script>
 <!-- End Google Tag Manager -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.trajekt.co.uk"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.trajekt.co.uk/blog"},{"@type":"ListItem","position":3,"name":"AI rules vs manual rules","item":"https://www.trajekt.co.uk/blog/ai-feed-rules-guide"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.trajekt.co.uk"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.trajekt.co.uk/blog"},{"@type":"ListItem","position":3,"name":"AI Feed Rules vs Manual Rules","item":"https://www.trajekt.co.uk/blog/ai-feed-rules-guide"}]}</script>
 
-<link rel="stylesheet" href="/assets/trajekt-33ce2449dd.css">
+<link rel="stylesheet" href="/assets/trajekt-6d662b7d71.css">
 <meta name="theme-color" content="#08080a">
 <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between AI rules and manual rules in feed management?","acceptedAnswer":{"@type":"Answer","text":"Manual rules are deterministic transformations, like spreadsheet formulas applied to every product on each feed run: the same input always gives the same output, and they are instant and free to run. AI rules use a large language model to generate new content or make nuanced judgements that pattern matching cannot, such as rewriting descriptions or extracting attributes, but their output can vary and needs review."}},{"@type":"Question","name":"When should you use manual feed rules instead of AI rules?","acceptedAnswer":{"@type":"Answer","text":"Manual rules suit unambiguous transformations: combining brand, title, colour and size into a title, substituting values, setting custom labels conditionally, stripping HTML or phrases, mapping categories, setting default values and filtering products. They run in milliseconds and give predictable results. For around 80 per cent of feed management tasks, manual rules are the right tool, with AI rules applied afterwards to clean, structured data."}},{"@type":"Question","name":"Which products should AI feed rules target?","acceptedAnswer":{"@type":"Answer","text":"AI enrichment pays off most on products with descriptions under 100 characters, HTML-only descriptions, descriptions that simply repeat the title, products added in the last seven days and high-value lines where the return is clearest. Excluding products that do not need enrichment saves credits and focuses the AI on work with measurable impact. A sample of outputs should still be reviewed before full rollout."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between feed rules and AI feed rules?","acceptedAnswer":{"@type":"Answer","text":"A feed rule applies a fixed condition and action, so the same input always gives the same output. An AI feed rule sends product data and a prompt to a language model and writes back its reply, which can vary between runs and can include facts not in the input. Fixed rules suit prices, identifiers and labels; AI suits wording and extraction from free text."}},{"@type":"Question","name":"Do I have to label AI-generated product titles in Google Merchant Center?","acceptedAnswer":{"@type":"Answer","text":"Yes. Google's help page on AI-generated content says titles and descriptions created with generative AI should be sent in structured_title and structured_description with digital_source_type set to trained_algorithmic_media. If you send both title and structured_title for a product, Google uses only title."}},{"@type":"Question","name":"Where have feed rules gone in Merchant Center?","acceptedAnswer":{"@type":"Answer","text":"Google renamed them attribute rules. You find them under Data sources, on a primary product source, in the Attribute rules tab. Google's help page says you need the Advanced data source management add-on, enabled from Settings and Add-ons, before the tab appears."}},{"@type":"Question","name":"Can Merchant Center attribute rules use AI?","acceptedAnswer":{"@type":"Answer","text":"No. Google documents operations such as Set to, Extract, Find and replace, Calculate, Split and choose and Clear, all of which are deterministic. Generated text has to come from your own source data, a supplemental feed or a feed tool, and should be labelled as AI-generated."}},{"@type":"Question","name":"How much does it cost to rewrite product descriptions with AI?","acceptedAnswer":{"@type":"Answer","text":"Model costs are low. At Anthropic's published prices, about 700 input and 250 output tokens per product costs roughly $1.95 per 10,000 products on Claude Haiku 5.5, or $39 on Claude Sonnet 5.5, with the Batch API halving both. The larger costs are prompt design, review time and the risk of publishing a wrong claim."}},{"@type":"Question","name":"Can AI fill in missing GTINs?","acceptedAnswer":{"@type":"Answer","text":"No. A GTIN is assigned by the manufacturer and cannot be inferred from text. Google's GTIN help page advises that when in doubt you should not provide one, and missing or incorrect GTINs can limit visibility."}},{"@type":"Question","name":"Should AI rules run before or after manual rules?","acceptedAnswer":{"@type":"Answer","text":"In between. Fixed rules should fill gaps and clean the data first, AI should then work on a narrow scope, and fixed rules should check its output for length, allowed values and banned phrases. Filters run last so they act on final values."}},{"@type":"Question","name":"How do I stop AI-written titles changing on every feed refresh?","acceptedAnswer":{"@type":"Answer","text":"Cache each AI output against the product's input data and only regenerate when those inputs change. Trajekt's help centre describes this caching for its AI rules, which also means unchanged products do not use credits again. Stable titles keep performance data readable."}}]}</script>
 </head>
 <body>
 <a id="skip-to-content" href="#main-content">Skip to main content</a>
@@ -52,124 +52,298 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <nav class="nav" aria-label="Main"><div class="nav-inner"><a href="/" class="nav-logo" aria-label="Trajekt home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="4.5" cy="19.5" r="1.7" fill="#ab9fff" fill-opacity=".45"/><circle cx="9.6" cy="11.4" r="2.3" fill="#ab9fff" fill-opacity=".7"/><circle cx="18" cy="5.8" r="3.3" fill="#6f63ff"/></svg></span>trajekt</a><div class="nav-links"><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Services<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/managed-feed-management"><span class="nm-t">Managed feed management</span><span class="nm-d">We build, run and optimise your feeds</span></a><a href="/feed-audit"><span class="nm-t">Free feed audit</span><span class="nm-d">A specialist review of your live feed</span></a><a href="/for-agencies"><span class="nm-t">For agencies</span><span class="nm-d">White-label feed management for clients</span></a><a href="/custom-product-feed"><span class="nm-t">Custom feeds</span><span class="nm-d">A feed for any platform, built for you</span></a><a href="/how-it-works"><span class="nm-t">Self-serve platform</span><span class="nm-d">Run your own feeds on Trajekt</span></a><a href="/ai-product-feed-rules"><span class="nm-t">Rules and AI</span><span class="nm-d">What the feed engine can do</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Automotive<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/for-automotive"><span class="nm-t">Automotive feed management</span><span class="nm-d">Managed vehicle feeds for UK dealers</span></a><a href="/meta-vehicle-ads-feed"><span class="nm-t">Meta automotive inventory ads</span><span class="nm-d">Facebook and Instagram vehicle ads</span></a><a href="/google-vehicle-ads-feed"><span class="nm-t">Google vehicle ads</span><span class="nm-d">Vehicle listings in Google Search</span></a><a href="/microsoft-vehicle-ads"><span class="nm-t">Microsoft vehicle ads</span><span class="nm-d">Automotive ads on Bing</span></a><a href="/dms-vehicle-feeds"><span class="nm-t">DMS integrations</span><span class="nm-d">Keyloop, MotorDesk, Tekion and more</span></a><a href="/advertise-motorhomes"><span class="nm-t">Motorhomes and caravans</span><span class="nm-d">Leisure vehicle dealers</span></a><a href="/vehicle-ads-guide"><span class="nm-t">Vehicle ads guide</span><span class="nm-d">Google vs Meta for UK dealers</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Affiliate<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/awin-product-feed"><span class="nm-t">Awin product feeds</span><span class="nm-d">Feed setup, mapping and optimisation</span></a><a href="/blog/awin-affiliate-feed-guide"><span class="nm-t">Awin feed guide</span><span class="nm-d">How Awin feeds work, field by field</span></a><a href="/idealo-feed"><span class="nm-t">Idealo</span><span class="nm-d">UK price comparison feed</span></a><a href="/kelkoo-feed"><span class="nm-t">Kelkoo</span><span class="nm-d">Kelkoo offers and feed spec</span></a><a href="/criteo-product-feed"><span class="nm-t">Criteo</span><span class="nm-d">Retargeting product feed</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Channels<span class="chev" aria-hidden="true"></span></button><div class="nav-menu wide"><a href="/google-shopping-feed"><span class="nm-t">Google Shopping</span></a><a href="/google-merchant-center"><span class="nm-t">Google Merchant Center</span></a><a href="/meta-shopping-feed"><span class="nm-t">Meta catalogue</span></a><a href="/microsoft-shopping-feed"><span class="nm-t">Microsoft Shopping</span></a><a href="/tiktok-shopping-feed"><span class="nm-t">TikTok Shop</span></a><a href="/pinterest-product-feed"><span class="nm-t">Pinterest</span></a><a href="/amazon-product-feed"><span class="nm-t">Amazon</span></a><a href="/chatgpt-product-feed"><span class="nm-t">ChatGPT shopping</span></a><a href="/perplexity-product-feed"><span class="nm-t">Perplexity</span></a><a href="/google-ai-mode-feed"><span class="nm-t">Google AI Mode</span></a><a href="/custom-product-feed"><span class="nm-t">Custom feed for any platform</span></a><a href="/integrations"><span class="nm-t">All integrations</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Resources<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/blog"><span class="nm-t">Blog</span><span class="nm-d">Guides and analysis</span></a><a href="/help"><span class="nm-t">Help centre</span><span class="nm-d">Setup and troubleshooting</span></a><a href="/merchant-center-errors"><span class="nm-t">Merchant Center errors</span><span class="nm-d">Every Google issue, explained and fixed</span></a><a href="/meta-catalogue-errors"><span class="nm-t">Meta catalogue errors</span><span class="nm-d">Product and vehicle catalogue issues</span></a><a href="/tools"><span class="nm-t">Free tools</span><span class="nm-d">Error decoder, GTIN and title checkers</span></a><a href="/product-feed-glossary"><span class="nm-t">Glossary</span><span class="nm-d">Feed terms explained A to Z</span></a><a href="/blog/feed-audit-checklist"><span class="nm-t">Feed audit checklist</span><span class="nm-d">Check your own feed</span></a><a href="/vs"><span class="nm-t">Compare Trajekt</span><span class="nm-d">Against Feedonomics, Channable and others</span></a></div></div><a class="nav-top" href="/pricing">Pricing</a></div><div class="nav-right"><a class="nav-signin" href="https://app.trajekt.co.uk">Sign in</a><a href="https://app.trajekt.co.uk" class="nav-cta">Start for free</a></div><button class="nav-burger" id="nav-burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-drawer"><span></span><span></span><span></span></button></div></nav><div class="nav-drawer" id="nav-drawer" role="dialog" aria-label="Mobile navigation"><details><summary>Services</summary><a href="/managed-feed-management">Managed feed management</a><a href="/feed-audit">Free feed audit</a><a href="/for-agencies">For agencies</a><a href="/custom-product-feed">Custom feeds</a><a href="/how-it-works">Self-serve platform</a><a href="/ai-product-feed-rules">Rules and AI</a></details><details><summary>Automotive</summary><a href="/for-automotive">Automotive feed management</a><a href="/meta-vehicle-ads-feed">Meta automotive inventory ads</a><a href="/google-vehicle-ads-feed">Google vehicle ads</a><a href="/microsoft-vehicle-ads">Microsoft vehicle ads</a><a href="/dms-vehicle-feeds">DMS integrations</a><a href="/advertise-motorhomes">Motorhomes and caravans</a><a href="/vehicle-ads-guide">Vehicle ads guide</a></details><details><summary>Affiliate</summary><a href="/awin-product-feed">Awin product feeds</a><a href="/blog/awin-affiliate-feed-guide">Awin feed guide</a><a href="/idealo-feed">Idealo</a><a href="/kelkoo-feed">Kelkoo</a><a href="/criteo-product-feed">Criteo</a></details><details><summary>Channels</summary><a href="/google-shopping-feed">Google Shopping</a><a href="/google-merchant-center">Google Merchant Center</a><a href="/meta-shopping-feed">Meta catalogue</a><a href="/microsoft-shopping-feed">Microsoft Shopping</a><a href="/tiktok-shopping-feed">TikTok Shop</a><a href="/pinterest-product-feed">Pinterest</a><a href="/amazon-product-feed">Amazon</a><a href="/chatgpt-product-feed">ChatGPT shopping</a><a href="/perplexity-product-feed">Perplexity</a><a href="/google-ai-mode-feed">Google AI Mode</a><a href="/custom-product-feed">Custom feed for any platform</a><a href="/integrations">All integrations</a></details><details><summary>Resources</summary><a href="/blog">Blog</a><a href="/help">Help centre</a><a href="/merchant-center-errors">Merchant Center errors</a><a href="/meta-catalogue-errors">Meta catalogue errors</a><a href="/tools">Free tools</a><a href="/product-feed-glossary">Glossary</a><a href="/blog/feed-audit-checklist">Feed audit checklist</a><a href="/vs">Compare Trajekt</a></details><a class="nd-solo" href="/pricing">Pricing</a><a class="nd-solo" href="https://app.trajekt.co.uk">Sign in</a><a class="nd-solo" href="/feed-audit">Book a free feed audit</a><a href="https://app.trajekt.co.uk" class="nav-cta">Start for free</a></div>
-<article>
-<header style="background:var(--card);border-bottom:1px solid var(--border);padding:56px 24px 48px" class="has-ph"><div class="x-ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1576975220179-dd57b19f7537?auto=format&fit=crop&w=1600&q=62" srcset="https://images.unsplash.com/photo-1576975220179-dd57b19f7537?auto=format&fit=crop&w=768&q=62 768w, https://images.unsplash.com/photo-1576975220179-dd57b19f7537?auto=format&fit=crop&w=1280&q=62 1280w, https://images.unsplash.com/photo-1576975220179-dd57b19f7537?auto=format&fit=crop&w=1600&q=62 1600w, https://images.unsplash.com/photo-1576975220179-dd57b19f7537?auto=format&fit=crop&w=2200&q=62 2200w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high" decoding="async"><span class="x-ph-veil"></span></div>
- <div style="max-width:760px;margin:0 auto">
- <nav class="crumbs crumbs-flow" aria-label="Breadcrumb"><a href="/">Home</a><span class="sl" aria-hidden="true">/</span><a href="/blog">Blog</a><span class="sl" aria-hidden="true">/</span><span aria-current="page">AI rules vs manual rules</span></nav>
- <span style="display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;margin-bottom:16px;background:var(--blue-lt);color:var(--blue)">Feed Strategy</span>
- <h1 style="margin-bottom:16px">AI rules vs manual rules: when to use each in your feed management</h1>
- <p style="font-size:17px;color:var(--t2);line-height:1.6;margin-bottom:20px">A practical guide to choosing between rule-based and AI-powered product feed optimisation, when each approach works best, how to combine them, and what to expect in terms of cost and results.</p>
- <div style="display:flex;align-items:center;gap:16px;font-size:12px;color:var(--t3)">
- <span>By <a href="/about#gav" rel="author">Gav Lowther</a></span>
- <span>·</span>
- <span>1 June 2026</span>
- <span>·</span>
- <span>June 4, 2026 &nbsp;&middot;&nbsp; 7 min read</span>
- </div>
- </div>
-</header>
+<article class="post">
+<header style="background:var(--card);border-bottom:1px solid var(--border);padding:56px 24px 48px" class="has-ph has-ph"><div class="x-ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1576975220179-dd57b19f7537?auto=format&fit=crop&w=1600&q=62" srcset="https://images.unsplash.com/photo-1576975220179-dd57b19f7537?auto=format&fit=crop&w=768&q=62 768w, https://images.unsplash.com/photo-1576975220179-dd57b19f7537?auto=format&fit=crop&w=1280&q=62 1280w, https://images.unsplash.com/photo-1576975220179-dd57b19f7537?auto=format&fit=crop&w=1600&q=62 1600w, https://images.unsplash.com/photo-1576975220179-dd57b19f7537?auto=format&fit=crop&w=2200&q=62 2200w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high" decoding="async"><span class="x-ph-veil"></span></div><div style="max-width:760px;margin:0 auto"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sl" aria-hidden="true">/</span><a href="/blog">Blog</a><span class="sl" aria-hidden="true">/</span><span aria-current="page">AI Feed Rules vs Manual Rules</span></nav><div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><span style="display:inline-flex;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:var(--blue-lt);color:var(--blue)">Feed Strategy</span></div><h1>AI Feed Rules vs Manual Rules: When to Use Each, With IF/THEN Examples</h1><p class="post-lede">Deterministic feed rules should handle anything you can state as a condition and a fixed result. AI rules earn a place on wording and extraction, but only inside fixed rules that set their scope and check their output.</p><div class="post-meta"><span>By <a href="/about#gav" rel="author">Gav Lowther</a> &nbsp;&#183;&nbsp; Published 18 September 2026 &nbsp;&#183;&nbsp; Updated 14 December 2026 &nbsp;&#183;&nbsp; 20 min read</span></div></div></header>
+<div class="post-wrap"><div class="article-body post-body"><p>Use deterministic rules for anything you can state as a condition and a fixed result: prices, stock, identifiers, category mapping, custom labels and title templates. Use AI rules only where the job needs language judgement, such as rewriting a thin description or reading a colour out of free text, and only on the products that need it. Then wrap every AI output in deterministic checks before it reaches a channel. The reason is not cost, which is now small for text generation. It is that a fixed rule can be read, tested and explained line by line, while a model can return a confident, plausible and wrong answer that only a person or a validator will catch.</p>
 
-<div style="max-width:1140px;margin:0 auto;padding:60px 24px;display:grid;grid-template-columns:1fr 280px;gap:60px;align-items:start">
- <div class="article-body"><p>Feed management has two flavours of automation: manual rules (deterministic transformations based on conditions) and AI rules (generative transformations using large language models). Both are valuable. Neither replaces the other. The skill is knowing which to reach for.</p>
-<h2>Manual rules: fast, free, deterministic</h2>
-<p>Manual rules work like Excel formulas applied to your entire catalogue on every feed run. They're deterministic, the same input always produces the same output. They're free to run. They're instant.</p>
-<p>Manual rules are the right tool for:</p>
-<ul>
-<li><strong>Field concatenation:</strong> Combine brand + title + colour + size into a single optimised title string</li>
-<li><strong>Value substitution:</strong> Replace "in_stock" with "In Stock" for display compatibility</li>
-<li><strong>Conditional logic:</strong> If price > 100, set custom_label_0 = "premium"</li>
-<li><strong>Text cleaning:</strong> Remove specific HTML tags, strip certain phrases ("Sale:", "New:")</li>
-<li><strong>Category mapping:</strong> If product_type = "Jackets", set google_product_category = "1604"</li>
-<li><strong>Default values:</strong> If brand is empty, set brand = "Own Brand"</li>
-<li><strong>Filtering:</strong> Exclude products where availability = "out_of_stock" and price < 5</li>
-</ul>
-<p>These transformations are unambiguous. You know exactly what they'll produce. They run in milliseconds. There's no cost per product. For 80% of feed management tasks, manual rules are the right tool.</p>
-<figure class="x-photo x-photo-article"><img src="https://images.unsplash.com/photo-1618143416214-16501f28d943?auto=format&fit=crop&w=1400&q=62" srcset="https://images.unsplash.com/photo-1618143416214-16501f28d943?auto=format&fit=crop&w=640&q=62 640w, https://images.unsplash.com/photo-1618143416214-16501f28d943?auto=format&fit=crop&w=1024&q=62 1024w, https://images.unsplash.com/photo-1618143416214-16501f28d943?auto=format&fit=crop&w=1400&q=62 1400w, https://images.unsplash.com/photo-1618143416214-16501f28d943?auto=format&fit=crop&w=2000&q=62 2000w" sizes="(max-width: 1200px) 100vw, 1200px" alt="Purple and blue light" width="1400" height="600" loading="lazy" decoding="async"></figure><h2>AI rules: slower, cost-per-product, generative</h2>
-<p>AI rules use a large language model (Trajekt uses Claude) to generate new content or make nuanced decisions that pattern matching can't handle. They're generative, the same input might produce slightly different outputs, and the output requires human review to validate initially.</p>
-<p>AI rules are the right tool for:</p>
-<ul>
-<li><strong>Description generation:</strong> Rewriting thin, HTML-laden, or marketing-speak descriptions into clean, factual, keyword-rich copy</li>
-<li><strong>Attribute extraction:</strong> Identifying colour, material, or style from unstructured product names and descriptions when these fields aren't in your source data</li>
-<li><strong>Category disambiguation:</strong> When your product falls into multiple potential Google taxonomy categories and you need intelligent selection</li>
-<li><strong>Channel-specific copy:</strong> Writing different descriptions for Google Shopping (keyword-focused) vs ChatGPT (conversational, factual) from the same source product</li>
-<li><strong>Missing data inference:</strong> Intelligently filling in fields where the information is implied by other fields but not explicitly stated</li>
-</ul>
-<p>These tasks require understanding context, making judgements, and generating original text. No manual rule can do this reliably at scale.</p>
-<h2>Cost and caching</h2>
-<p>AI rules cost money, typically around £0.001 per product per rule. For a 10,000-product catalogue, a full description rewrite costs approximately £10. For most merchants, this is excellent value compared to paying a copywriter to rewrite descriptions manually.</p>
-<p>The key economics tool is caching. Trajekt caches AI rule results against a hash of the product data. If a product hasn't changed between feed runs, the cached result is used and no credits are consumed. In practice, after the initial processing run, ongoing AI costs are minimal, only new or changed products consume credits.</p>
-<h2>The right combination</h2>
-<p>The most effective feed management combines both types in sequence:</p>
+<p class="post-updated"><em>Updated 14 December 2026. Checked against Google Merchant Center Help, the Merchant API reference, Meta catalogue developer documentation, Anthropic model documentation and the CAP Code current at that date.</em></p>
+
+<div class="post-keyfacts">
+<div><b>150</b><span>max characters in a Google title, AI-written or not</span></div>
+<div><b>10 to 20 min</b><span>Google's stated time for a Merchant Center rule test</span></div>
+<div><b>50%</b><span>Anthropic Batch API discount on input and output tokens</span></div>
+<div><b>7 days</b><span>minimum warning before suspension for unreliable claims</span></div>
+</div>
+
+<aside class="post-callout"><strong>How this guide was put together.</strong> It draws on Google Merchant Center Help pages for attribute rules, rule testing, AI-generated content and the product data specification; the Merchant API reference; Meta's catalogue developer documentation on feed rules and supplementary feeds; Anthropic's published pricing and hallucination guidance; and UK rules from the CAP Code and the CMA. Rule examples are illustrative and written for this guide. Prices and limits are quoted as published on 14 December 2026.</aside>
+
+<h2>A four-question test for choosing the rule type</h2>
+<p>Compare tasks, not tools. For each field, on each group of products, ask which kind of rule gives an output you can stand behind. Four questions settle almost every case.</p>
 <ol>
-<li><strong>Manual rules first:</strong> Clean the source data, extract fields that can be extracted mechanically, set up title structure, apply custom labels. This is fast, free, and handles the majority of transformation work.</li>
-<li><strong>AI rules after:</strong> Apply AI enrichment to the fields that benefit from it, description quality, attribute extraction for products with unstructured data, channel-specific copy generation. AI rules run on the output of your manual rules, so the AI is working with clean, structured input.</li>
+<li><strong>Is the correct output fully determined by data you already hold?</strong> If the answer sits in a column, or follows from columns by a fixed formula, a deterministic rule is correct by construction. A model adds nothing except risk.</li>
+<li><strong>What happens if the output is wrong?</strong> A wrong price, GTIN or availability value can disapprove a product or breach advertising rules. A slightly flat description costs a little relevance. The higher the cost of an error, the stronger the case for a fixed rule.</li>
+<li><strong>Does the task need language judgement?</strong> Summarising, rephrasing, choosing which of six facts matters most to a shopper: these are what models are for. No regular expression will write a readable paragraph.</li>
+<li><strong>Can you check the output automatically?</strong> If a validator can confirm the result (length, allowed values, presence of the brand), AI is safer to use. If only a human can judge it, the review cost belongs in your sums.</li>
 </ol>
-<p>This staged approach maximises the value of AI credits and minimises unnecessary processing.</p>
-<h2>Targeting AI rules wisely</h2>
-<p>Not all products benefit equally from AI enrichment. Target your AI rules at:</p>
-<ul>
-<li>Products with descriptions under 100 characters</li>
-<li>Products with HTML-only descriptions</li>
-<li>Products where description equals title (a common data quality issue)</li>
-<li>New products (added to the catalogue in the last 7 days)</li>
-<li>High-value products where the ROI on enrichment is clearest</li>
-</ul>
-<p>Excluding products that don't need enrichment from your AI rules saves credits and focuses the AI on work that will have measurable impact.</p>
-<div class="cta-inline">
- <h3>AI Rules included in all paid plans</h3>
- <p>Trajekt's AI Rules engine uses Claude to enrich your product data at scale, with caching to control costs and targeting to focus on products that need it most.</p>
- <a href="https://app.trajekt.co.uk" class="btn btn-blue">Start free</a>
-</div>
-<h2>Validating AI output</h2>
-<p>The most important practice with AI rules: validate a sample of outputs before applying at full scale. Review 20-30 AI-generated descriptions across different product categories to confirm:</p>
-<ul>
-<li>The AI is using only information from the source product data (no hallucination)</li>
-<li>The output matches your brand's tone and style</li>
-<li>The descriptions are factual and specific, not vague or generic</li>
-<li>No legal or compliance issues in the generated content</li>
-</ul>
-<p>Trajekt's AI rules are constrained to only use data present in your product record, this significantly reduces hallucination risk. But human review of initial output is always best practice before rolling out to your full catalogue.</p></div>
- <aside style="position:sticky;top:80px">
- <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--r-lg);padding:20px;margin-bottom:20px">
- <div style="font-size:11px;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px">Related articles</div>
- <a href="/blog/product-titles-guide" style="display:block;padding:14px 0;border-bottom:1px solid var(--border);font-size:14px;font-weight:500;color:var(--t1);text-decoration:none">Product feed titles: the complete UK guide</a><a href="/blog/why-chatgpt-product-feed-matters" style="display:block;padding:14px 0;border-bottom:1px solid var(--border);font-size:14px;font-weight:500;color:var(--t1);text-decoration:none">Why your ChatGPT feed matters</a><a href="/blog/feed-audit-checklist" style="display:block;padding:14px 0;border-bottom:1px solid var(--border);font-size:14px;font-weight:500;color:var(--t1);text-decoration:none">The UK ecommerce manager's feed audit checklist</a><a href="/blog/what-is-a-product-feed" style="display:block;padding:14px 0;border-bottom:1px solid var(--border);font-size:14px;font-weight:500;color:var(--t1);text-decoration:none">What is a product feed? The definitive UK guide</a>
- </div>
- <div style="background:var(--card2);border:1px solid var(--blue-mid);border-radius:var(--r-lg);padding:20px">
- <div style="font-size:14px;font-weight:600;margin-bottom:8px;color:var(--ink)">Start managing your feeds</div>
- <p style="font-size:13px;margin-bottom:14px">Connect your store and generate feeds for every channel, free to start.</p>
- <a href="https://app.trajekt.co.uk" class="btn btn-blue" style="font-size:13px;padding:8px 16px;width:100%;justify-content:center">Start free</a>
- </div>
- <div style="margin-top:16px">
- <div style="font-size:11px;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px">Related pages</div>
- <div style="display:flex;flex-wrap:wrap;gap:6px"><a href="/ai-product-feed-rules">AI Feed Rules</a><a href="/product-feed-optimisation">Feed Optimisation</a><a href="/chatgpt-product-feed">ChatGPT Feed</a><a href="/google-shopping-feed">Google Shopping</a></div>
- </div>
- </aside>
-</div>
-</article>
+<p>Judgement needed, a low cost of error and a cheap automatic check together justify an AI rule. Price, identifiers and legal claims stay deterministic regardless. The table applies the test to common jobs.</p>
 
-<div style="margin-top:48px;padding-top:32px;border-top:1px solid var(--border);display:flex;gap:20px;align-items:flex-start">
- <div style="width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#7d6cff);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0"><span style="font-size:16px;font-weight:600;color:#fff">GL</span></div>
- <div>
- <div style="font-size:14px;font-weight:700;color:var(--t1);margin-bottom:4px"><a href="/about#gav" rel="author" style="color:inherit;text-decoration:none">Gav Lowther</a></div>
- <div style="font-size:13px;color:var(--t3);margin-bottom:8px">Founder, Trajekt</div>
- <p style="font-size:14px;color:var(--t2)">Gav founded Trajekt and leads its managed feed service. He works on product feeds and paid search for UK retailers, vehicle dealers and affiliate brands.</p>
- </div><div style="display:flex;gap:12px;margin-top:32px;padding-top:24px;border-top:1px solid var(--border)">
- <span style="font-size:13px;font-weight:600;color:var(--t3);align-self:center">Share:</span>
- <a id="tw-share" href="#" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:var(--ink-bg);color:#fff;border-radius:var(--r);font-size:13px;font-weight:600;text-decoration:none">&#88; / Twitter</a>
- <a id="li-share" href="#" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:#0A66C2;color:#fff;border-radius:var(--r);font-size:13px;font-weight:600;text-decoration:none">LinkedIn</a>
-</div>
-<script>
-(function(){
-  var url = encodeURIComponent(window.location.href);
-  var title = encodeURIComponent(document.title.replace(' | Trajekt',''));
-  document.getElementById('tw-share').href = 'https://twitter.com/intent/tweet?url=' + url + '&text=' + title + '&via=trajektco';
-  document.getElementById('li-share').href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + url;
-})();
-</script>
-</div>
-<section class="section section-alt x-related"><div class="container"><div class="related-box"><h2>Related reading</h2><div class="related-links"><a href="/blog/ghost-campaigns-google-shopping">Ghost Campaigns</a><a href="/blog/product-feed-keyword-research-google-shopping">Find Google Shopping Keyword Gaps in Your Feed</a><a href="/blog/seasonal-feed-bidding-strategy-google-shopping">Seasonal Google Shopping Bidding With Your Feed</a><a href="/product-feed-glossary">Product Feed Glossary</a><a href="/blog">All articles</a></div></div></div></section>
+<table>
+<thead><tr><th>Feed task</th><th>Best rule type</th><th>Why</th></tr></thead>
+<tbody>
+<tr><th>Price, sale price, VAT-inclusive pricing</th><td>Deterministic only</td><td>A calculation on known numbers. CAP Code rule 3.18 requires quoted prices to include non-optional taxes, so the arithmetic must be exact.</td></tr>
+<tr><th>Availability and stock filters</th><td>Deterministic only</td><td>Binary and time-sensitive. Google can also check price and availability against your landing page.</td></tr>
+<tr><th>GTIN, MPN, brand</th><td>Deterministic only</td><td>Google's own advice on GTINs is not to submit one you are unsure of. A model cannot know a barcode.</td></tr>
+<tr><th>Custom labels (margin, price band, season)</th><td>Deterministic</td><td>Bidding logic must be repeatable and explainable to whoever owns the budget.</td></tr>
+<tr><th>Category mapping</th><td>Deterministic lookup, AI to draft the lookup</td><td>A model can propose a mapping per <code>product_type</code>; a person approves it once; a fixed table applies it on every run.</td></tr>
+<tr><th>Title structure</th><td>Deterministic template</td><td>Brand, product, attributes in a fixed order. Easy to test against the 150-character limit.</td></tr>
+<tr><th>Title wording for messy source names</th><td>AI, then validated</td><td>Useful when supplier names are inconsistent. Needs labelling and length and wording checks.</td></tr>
+<tr><th>Thin or missing descriptions</th><td>AI, scoped and validated</td><td>Genuine language work. Restrict the model to facts in the record.</td></tr>
+<tr><th>Colour, material, pattern from free text</th><td>AI extraction into a closed list</td><td>Judgement to read the text, then a fixed list of allowed values to reject anything else.</td></tr>
+<tr><th>Removing promotional text, HTML, capitals</th><td>Deterministic</td><td>Find and replace and letter case rules do this exactly and for free.</td></tr>
+</tbody>
+</table>
+
+<figure class="x-photo x-photo-article"><img src="https://images.unsplash.com/photo-1618143416214-16501f28d943?auto=format&fit=crop&w=1400&q=62" srcset="https://images.unsplash.com/photo-1618143416214-16501f28d943?auto=format&fit=crop&w=640&q=62 640w, https://images.unsplash.com/photo-1618143416214-16501f28d943?auto=format&fit=crop&w=1024&q=62 1024w, https://images.unsplash.com/photo-1618143416214-16501f28d943?auto=format&fit=crop&w=1400&q=62 1400w, https://images.unsplash.com/photo-1618143416214-16501f28d943?auto=format&fit=crop&w=2000&q=62 2000w" sizes="(max-width: 1200px) 100vw, 1200px" alt="Purple and blue light" width="1400" height="600" loading="lazy" decoding="async"></figure><h2>What a deterministic rule can do in Merchant Center today</h2>
+<p>Google's own tooling shows what deterministic rules cover. Google renamed feed rules to attribute rules, and its help page says they let you transform data to meet the product data specification. To see them you need a primary product data source and the "Advanced data source management" add-on, enabled from Settings and then Add-ons. If the Attribute rules tab is missing from a data source, the add-on is not switched on.</p>
+
+<h3>The operations Google documents</h3>
+<p>Google splits operations into two groups. Data source operations decide where a value comes from:</p>
+<ul>
+<li><strong>Set to</strong>: fill an attribute from source columns, static text or a combination, such as brand plus a space plus title.</li>
+<li><strong>Set to multiple</strong>: create a repeated field, limited to included destination, excluded destination and excluded countries for Shopping ads.</li>
+<li><strong>Extract</strong>: pull matching text, with options for case sensitivity, first match only, whole words and regular expressions.</li>
+<li><strong>Take latest</strong>: for price and availability attributes only, use whichever source was updated most recently.</li>
+</ul>
+<p>Modification operations then change the value:</p>
+<ul>
+<li><strong>Prepend</strong> and <strong>Append</strong>, for adding words or other attribute values.</li>
+<li><strong>Add repeated field</strong>, for a second value on an attribute that already has one.</li>
+<li><strong>Optimise URL</strong>, for adding or replacing tracking parameters.</li>
+<li><strong>Find and replace</strong>, with the same regular expression and whole-word options as Extract.</li>
+<li><strong>Calculate</strong>, to add, subtract, multiply or divide numbers.</li>
+<li><strong>Split and choose</strong>, for example to take the last node of a product type path.</li>
+<li><strong>Clear</strong>, which removes the value and stops later rules acting on that product.</li>
+</ul>
+<p>Conditions can test a source attribute or an already processed attribute, joined with AND or OR. Google notes that "equals" needs an exact match but is case insensitive, and that prices in conditions are entered as numbers without currency. Rules cascade: the first runs, then the second, and so on. That ordering is the single most common source of surprises, which is why the <a href="/help/rule-order">guide to rule order and how rules combine</a> recommends filling gaps first, cleaning second, deriving fields third and filtering last.</p>
+
+<h3>Testing before rules go live</h3>
+<p>The part of Google's tooling most worth copying is its test step. You save a rule as a draft, preview how values change product by product, then select Test rules. Google says the test report may take between 10 and 20 minutes. It shows how many products would move between Approved, Disapproved and Excluded, lists the attributes that change with up to five before and after examples, and flags item issues the draft would resolve or introduce. Google also warns that rules can take products offline, so the status summary deserves a careful read before you apply anything.</p>
+
+<h3>Meta's narrower rule set</h3>
+<p>Meta's catalogue documentation describes three rule types for data feeds. A mapping rule renames a column Meta does not recognise. A value mapping rule converts field values, such as an unrecognised stock status, into accepted ones; through the API it allows at most 10 mappings, with strings up to 20 characters. A letter case rule changes capitalisation, with options such as <code>capitalize_first</code> and <code>to_lower</code>. Meta can also suggest rules for errors found in an upload session. For anything beyond that, Meta's supplementary feeds can update fields on existing items by <code>id</code>, though they cannot add or remove products. Google's equivalent is the <a href="/supplemental-feed">supplemental feed</a>, and both are a reasonable home for values you have generated elsewhere and approved.</p>
+
+<table>
+<thead><tr><th>Capability</th><th>Google attribute rules</th><th>Meta data feed rules</th></tr></thead>
+<tbody>
+<tr><th>Combine fields into a title</th><td>Yes, Set to with Prepend and Append</td><td>No, use a supplementary feed or fix at source</td></tr>
+<tr><th>Find and replace with regex</th><td>Yes</td><td>Not among the three documented rule types</td></tr>
+<tr><th>Map values</th><td>Via conditions and Set to</td><td>Value mapping rule, up to 10 mappings via API</td></tr>
+<tr><th>Change letter case</th><td>Not a named operation</td><td>Letter case rule</td></tr>
+<tr><th>Arithmetic on numbers</th><td>Calculate</td><td>Not documented</td></tr>
+<tr><th>Preview and test before applying</th><td>Draft, preview, Test rules report</td><td>Suggested rules per upload error</td></tr>
+<tr><th>Generative AI</th><td>None in attribute rules</td><td>None in feed rules</td></tr>
+</tbody>
+</table>
+<p>The last row matters. Neither platform's rule system generates text, so when a feed tool adds AI rules, responsibility for that step sits with whoever runs the feed.</p>
+
+<h2>What an AI rule really is</h2>
+<p>An AI rule is a prompt, a set of input fields, an output field and a scope. For each product in scope, the tool sends the prompt and the inputs to a language model and writes the reply into the output field. Trajekt's <a href="/ai-product-feed-rules">AI feed rules</a> work this way, using Claude, and its help centre describes <a href="/help/ai-fill-attributes">filling missing attributes with AI</a> such as colour, material, gender and age group from existing titles and descriptions.</p>
+<p>Two properties separate this from a fixed rule. First, the output is not guaranteed to be the same on every run. Anthropic's own guidance suggests running the same prompt several times and comparing the results, because inconsistencies between them can indicate a hallucination. A rule that can return different answers to the same input cannot be audited the same way as one that cannot.</p>
+<p>Second, the model can add facts that are not in the input. Anthropic lists ways to reduce this: give the model permission to say it does not know, restrict it to the documents provided, and make it check each claim against a supporting quote. Its documentation is candid that these techniques reduce hallucinations but "don't eliminate them entirely." Shopify's help centre makes the same point about its own AI tools and tells merchants to review anything a tool creates or changes. In a feed that refreshes daily, that review has to be designed in rather than remembered.</p>
+
+<h2>How each kind of rule fails</h2>
+<p>Both rule types fail, differently. Deterministic failures are systematic: one bad rule breaks every product it touches the same way, so the fault is loud and easy to trace. AI failures are scattered: most outputs are fine and a few are wrong in ways that look right.</p>
+
+<h3>Deterministic failure modes</h3>
+<ul>
+<li><strong>Over-matching.</strong> <code>IF title contains "red" THEN color = "Red"</code> also matches "Redwood garden bench" and "shredder". Use whole-word matching, which Google's Extract and Find and replace both offer.</li>
+<li><strong>Order bugs.</strong> A find and replace placed after a title template edits the new title, not the source one. Move it and the result changes.</li>
+<li><strong>Empty-field joins.</strong> A template of brand, title and colour produces a double space or a stray hyphen when colour is blank. Add a condition so the separator only appears when the field has a value.</li>
+<li><strong>Stale static values.</strong> <code>custom_label_2 = "AW26"</code> set by hand stays in the feed after the season ends.</li>
+<li><strong>Over-broad filters.</strong> An exclusion rule whose condition matches an empty field can remove the whole catalogue. Filters belong last, acting on final values, and a sudden drop in product count should stop a run.</li>
+</ul>
+
+<h3>AI failure modes</h3>
+<ul>
+<li><strong>Invented specifics.</strong> A description says "100% cotton" or "machine washable" because those are typical for the product type, not because the record says so. Under CAP Code rule 3.7 you must hold documentary evidence for objective claims.</li>
+<li><strong>Promotional drift.</strong> Phrases such as "free delivery" or "best price" creep in. Google's title guidance excludes promotional text, delivery information and company names, and the <a href="/merchant-center-errors/misrepresentation">misrepresentation policy</a> covers claims that are not accurate, realistic and truthful.</li>
+<li><strong>Length overruns.</strong> Google truncates titles over 150 characters and sends a warning; descriptions stop at 5,000. Models count characters poorly, so a hard clamp is needed. See <a href="/merchant-center-errors/text-too-long">fixing "text too long" warnings</a>.</li>
+<li><strong>Values outside a closed list.</strong> Asked for a colour, a model may return "Midnight Ocean" where your filters expect "Navy".</li>
+<li><strong>Plausible wrong categories.</strong> A model will always pick a category. It will not tell you that the honest answer was "unclear".</li>
+<li><strong>Run-to-run churn.</strong> If outputs are regenerated on every refresh, titles change without any change in the product, which makes performance data hard to read.</li>
+</ul>
+
+<table>
+<thead><tr><th>Failure</th><th>Typical symptom</th><th>Guard that catches it</th></tr></thead>
+<tbody>
+<tr><th>Rule over-matches</th><td>Wrong colour or label on unrelated products</td><td>Whole-word matching; preview with Google's draft test</td></tr>
+<tr><th>Filter matches blanks</th><td>Product count falls sharply</td><td>Stop the run if count drops past a threshold you set</td></tr>
+<tr><th>AI invents a fact</th><td>Material or care claim not in source data</td><td>Prompt restricted to given fields; claim check against source</td></tr>
+<tr><th>AI adds promotional text</th><td>Title warning or misrepresentation review</td><td>Banned-phrase list applied after the AI step</td></tr>
+<tr><th>AI exceeds limits</th><td>Truncated title and warning</td><td>Deterministic length clamp after the AI step</td></tr>
+<tr><th>AI returns free-form value</th><td>Colour filters and variants break</td><td>Map to an allowed list; reject and leave blank otherwise</td></tr>
+<tr><th>AI output churns</th><td>Titles change between runs</td><td>Cache per product; regenerate only when inputs change</td></tr>
+</tbody>
+</table>
+<p>Notice where the guards sit. Almost every protection against AI failure is itself a deterministic rule that runs after the model. That is the practical case for combining the two rather than choosing one.</p>
+
+<h2>Auditability: proving what you sent and why</h2>
+<p>Sooner or later a client, Google's policy team or the Advertising Standards Authority asks why a product said what it said. A deterministic rule answers that question by itself: the rule text, its position in the list and the source value explain the output exactly. An AI output needs a record kept alongside it.</p>
+
+<h3>What to log for every AI output</h3>
+<ul>
+<li>The product <code>id</code> and the exact input fields sent.</li>
+<li>The prompt version, not just the prompt name.</li>
+<li>The model name and the date of the run.</li>
+<li>The output, and whether any post-AI check changed or rejected it.</li>
+<li>Who approved the sample review for that prompt version.</li>
+</ul>
+<p>The CAP Code requires advertisers to hold evidence for objective claims before they publish them (rule 3.7) and not to omit material information (rule 3.3). The CMA's guidance on unfair commercial practices, first published in April 2025, sets out what the Digital Markets, Competition and Consumers Act 2024 prohibits in business-to-consumer trading. None of these rules makes an exception for text a model wrote. The advertiser owns the claim.</p>
+
+<h3>Labelling AI text for Google</h3>
+<p>Google now asks merchants to identify AI-generated titles and descriptions. Its help page on AI-generated content says titles and descriptions created with generative AI belong in <code>structured_title</code> and <code>structured_description</code>, with the <code>digital_source_type</code> sub-attribute set to <code>trained_algorithmic_media</code>. The Merchant API reference defines that value as text "created algorithmically using a model derived from sampled content." AI-generated images carry the equivalent IPTC metadata, which Google says should be preserved.</p>
+<pre><code>&lt;g:structured_title&gt;
+  &lt;g:digital_source_type&gt;trained_algorithmic_media&lt;/g:digital_source_type&gt;
+  &lt;g:content&gt;Waterproof Hiking Jacket, Women's, Size 12, Forest Green&lt;/g:content&gt;
+&lt;/g:structured_title&gt;</code></pre>
+<p>One detail catches people out. Google's title page says that if you send both <code>title</code> and <code>structured_title</code>, only <code>title</code> is used. A feed that keeps the original title and adds an AI version in <code>structured_title</code> therefore shows the original, and the AI work is wasted. For each product, send one or the other. A deterministic rule is the right tool for that switch: <code>IF title_source = "ai" THEN clear title AND populate structured_title</code>. A template title built by fixed rules from your own fields is not generative AI, so it stays in <code>title</code>.</p>
+
+<h2>Cost: tokens are cheap, review and risk are not</h2>
+<p>A deterministic rule costs nothing per product to run. Trajekt's <a href="/help/ai-vs-manual-rules">AI rules versus manual rules help article</a> describes manual rules as free and instant, with credits used only by AI actions. Its pricing page puts AI enrichment at typically £0.001 per product on pay-as-you-go credits, with cached results meaning unchanged products do not use credits again.</p>
+<p>To see what the underlying model cost looks like, take Anthropic's published API prices, which are in US dollars. Assume a description rewrite uses about 700 input tokens and 250 output tokens per product; your real figures depend on prompt length and how much product data you send.</p>
+<table>
+<thead><tr><th>Model (Anthropic list price)</th><th>Input / output per million tokens</th><th>Per product at 700 in, 250 out</th><th>10,000 products</th><th>10,000 via Batch API</th></tr></thead>
+<tbody>
+<tr><th>Claude Haiku 5.5</th><td>$0.10 / $0.50</td><td>$0.000195</td><td>$1.95</td><td>$0.98</td></tr>
+<tr><th>Claude Sonnet 5.5</th><td>$2 / $10</td><td>$0.0039</td><td>$39</td><td>$19.50</td></tr>
+<tr><th>Claude Opus 5.5</th><td>$4 / $20</td><td>$0.0078</td><td>$78</td><td>$39</td></tr>
+</tbody>
+</table>
+<p>The Batch API discount of 50 percent applies to asynchronous jobs, which suits overnight feed enrichment. Prompt caching cuts the cost of a long shared instruction block further. Anthropic also notes that newer models use a tokenizer that produces roughly 30 percent more tokens for the same text, so estimate with the model you will actually run.</p>
+<p>The real costs sit elsewhere. Someone has to write the prompt, read a sample of outputs per category, and handle the exceptions. A wrong claim can lead to a product disapproval, or worse. Google's misrepresentation policy suspends accounts for egregious breaches without warning, and gives at least seven days' warning for unreliable claims and unavailable offers. Set against that, saving a few pounds in tokens is not the deciding factor. The question is whether the output is checkable. The <a href="/blog/ai-enrich-10000-descriptions">guide to enriching 10,000 descriptions with AI</a> works through the full scale-up, including sampling and prompt design.</p>
+
+<h2>Worked examples written as IF/THEN rules</h2>
+<p>Below is a full pipeline for a clothing catalogue, in run order. Deterministic rules are marked FIXED, AI rules AI. Field names follow Google's specification.</p>
+<pre><code>1  FIXED  IF brand is empty AND vendor is not empty
+          THEN brand = vendor
+
+2  FIXED  IF description contains HTML tags
+          THEN find and replace tags with nothing
+
+3  FIXED  IF title contains "SALE" or "NEW IN" (whole words)
+          THEN find and replace with nothing
+
+4  FIXED  IF product_type starts with "Womens &gt; Dresses"
+          THEN google_product_category = 2271
+
+5  FIXED  IF price is greater than 100
+          THEN custom_label_0 = "over-100"
+
+6  AI     IF color is empty AND product_type contains "Clothing"
+          THEN color = model reads title and description,
+               returns one value from the approved colour list,
+               or returns blank if none is stated
+
+7  FIXED  IF color is not in approved colour list
+          THEN clear color
+
+8  AI     IF description length is under 200 characters
+          THEN description = model rewrites using only brand,
+               title, material, color, size and existing description;
+               no prices, delivery, offers or comparisons
+
+9  FIXED  IF description contains any banned phrase
+          ("free delivery", "best", "guaranteed", "cheapest")
+          THEN restore original description and flag for review
+
+10 FIXED  IF description_source = "ai"
+          THEN populate structured_description with
+               digital_source_type = trained_algorithmic_media
+
+11 FIXED  title = brand + " " + product name + ", " + gender
+               + ", Size " + size + ", " + color
+          IF title length is over 150
+          THEN drop the colour segment, then truncate at last word
+
+12 FIXED  IF availability = "out_of_stock" AND custom_label_3 = "discontinued"
+          THEN exclude</code></pre>
+<p>A few points about the choices made. Rule 4 is a fixed lookup even though a model could guess the category. Google assigns categories automatically, and its help page says <code>google_product_category</code> is optional and only overrides that assignment in specific cases, so a wrong AI guess is worse than none. The <a href="/google-product-category">guide to Google product category mapping</a> covers when the override is worth sending. AI can help build the lookup table once, per <code>product_type</code>, for a person to approve.</p>
+<p>Rules 6 and 7 work as a pair. The model reads, the fixed rule enforces. A colour that is not on your list is cleared rather than published, because a blank is honest and a wrong value is not. Rules 8 and 9 follow the same pattern for descriptions, with a banned-phrase check that falls back to the original text rather than shipping a doubtful rewrite.</p>
+<p>Rule 11 builds the title from fields with no model involved. That is deliberate: most title improvement is ordering and completeness, which a template handles exactly. The <a href="/blog/google-shopping-title-formula-uk">UK Google Shopping title formula</a> sets out templates by vertical. Google says shoppers often see only the first 70 characters or fewer, so the template puts brand and product first. Rule 5's price band and its siblings are covered in the <a href="/blog/custom-labels-advanced-guide">advanced guide to custom labels</a>, and more performance-led examples are in <a href="/blog/product-feed-rules-that-improve-roas">eight feed rules that improve Shopping ROAS</a>.</p>
+
+<h2>Fields AI should never write</h2>
+<p>Some attributes are facts about stock, money or identity. They should come from your store, your DMS or your supplier, then pass through fixed rules only.</p>
+<ul>
+<li><strong>Price and sale price.</strong> Google can update price, sale price, availability and condition from your landing page using structured data and its own extractors. A generated value that disagrees with the page is a mismatch waiting to happen.</li>
+<li><strong>Availability.</strong> Same reason, and it changes too often for generation to make sense.</li>
+<li><strong>GTIN and MPN.</strong> Google's GTIN page says "When in doubt, don't provide a GTIN." A model has no way to know one. The <a href="/blog/gtin-mpn-ean-which-identifiers">identifier guide</a> explains what to send instead, and <a href="/merchant-center-errors/incorrect-gtin">incorrect GTIN errors</a> shows the fix when one goes wrong.</li>
+<li><strong>Condition, shipping and tax.</strong> These have legal weight under CAP Code rules on prices and material information.</li>
+<li><strong>Vehicle facts.</strong> Mileage, registration year, VIN and finance terms must come straight from the dealer's system. Dealers running vehicle feeds can see how Trajekt handles them on the <a href="/for-automotive">automotive feed management page</a>.</li>
+<li><strong>Health, safety or performance claims.</strong> Google's policy lists improbable results and health claims that contradict scientific consensus as unreliable claims.</li>
+</ul>
+
+<h2>How to combine the two: a seven-stage pipeline</h2>
+<p>The structure that keeps both kinds of rule honest is a sandwich: fixed rules clean the input, AI works on a narrow scope, fixed rules check the output. Trajekt's help centre describes the same principle, noting that clean inputs give better and more cache-friendly AI output.</p>
+<ol>
+<li><strong>Fill gaps from data you hold.</strong> Default brand, condition and other values from source columns or static values.</li>
+<li><strong>Clean.</strong> Strip HTML, promotional prefixes and shouting capitals. Google's title guidance rules out all caps for emphasis, and the <a href="/merchant-center-errors/excessive-capitalization">excessive capitalisation fix</a> covers the error.</li>
+<li><strong>Derive with fixed rules.</strong> Titles from templates, custom labels, category lookups.</li>
+<li><strong>Scope the AI.</strong> Only products with a real gap: short descriptions, missing colour, messy supplier names. Never the whole catalogue by default.</li>
+<li><strong>Validate after the AI.</strong> Length clamps, allowed-value lists, banned phrases, a check that the brand is still present.</li>
+<li><strong>Label.</strong> Move AI-written titles and descriptions into the structured attributes with the AI source type.</li>
+<li><strong>Filter last.</strong> Exclusions act on final values, with a guard on sudden drops in product count.</li>
+</ol>
+<p>Two habits keep it stable. Cache AI outputs per product and regenerate only when an input changes, so titles do not churn. Keep channel differences in fixed rules, so one approved AI description is trimmed per destination without asking the model again. The help article on <a href="/help/per-channel-rules">different rules for different channels</a> shows how that split works.</p>
+
+<h2>A rollout checklist for a new AI rule</h2>
+<ol>
+<li>Write the rule's purpose in one sentence and name the single output field it may change.</li>
+<li>Define the scope as a fixed condition, such as description under 200 characters in two categories.</li>
+<li>List the input fields the model may use and tell it to return blank when the answer is not in them.</li>
+<li>Write the post-AI checks before the prompt: length, allowed values, banned phrases.</li>
+<li>Run it on a sample from each category and read every output against the source record.</li>
+<li>Log prompt version, model and inputs with each output.</li>
+<li>Label generated titles and descriptions for Google with <code>trained_algorithmic_media</code>.</li>
+<li>Publish to one channel first and compare diagnostics before and after. In Merchant Center, Google's draft test shows status changes for fixed rules; for AI output, watch the diagnostics on the next few runs.</li>
+<li>Set a review date to re-sample, and re-sample whenever the prompt or model changes.</li>
+</ol>
+<p>Scoping and checking are often harder than the prompt. That is where a <a href="/managed-feed-management">managed feed service</a> can take the work on, with a named specialist writing and maintaining the rules and checks.</p>
+
+<h2>The strongest case for using more AI</h2>
+<p>There is a fair argument that this approach is too cautious. Google already rewrites titles dynamically to match search queries, using landing page content and other signals, so the platform itself is applying machine judgement to your data. Catalogues with tens of thousands of inconsistent supplier titles cannot be fixed by templates alone, because the source fields are not there to template. And a well-constrained model with a closed output list behaves much more like a rule than a free-writing one.</p>
+<p>That argues for using AI more widely on wording and extraction, not for removing the fixed checks. The messiest inputs, where AI helps most, are also the likeliest to produce a confident wrong answer. The checks are cheap. A misrepresentation review is not.</p>
+
+<div class="post-verdict"><h3>The Trajekt verdict</h3><p><strong>Make deterministic rules the backbone of every feed and treat AI as a scoped, labelled, validated step inside them, never as a replacement.</strong> Fixed rules are exact, free to run and explain themselves, which is what prices, identifiers, labels and categories need. AI earns its place on wording and extraction where source data is messy, but only when a fixed rule decides its scope and another checks its output. The best counter-argument is scale: some catalogues are too inconsistent for templates, and models now cost very little per product. That is a reason to widen where AI is used, not to drop the checks around it.</p></div>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="/blog/ai-enrich-10000-descriptions">How to enrich 10,000 product descriptions with AI</a></li>
+<li><a href="/blog/product-feed-rules-that-improve-roas">8 product feed rules that improve Shopping ROAS</a></li>
+<li><a href="/blog/ai-product-description-optimisation">Product descriptions for AI shopping assistants</a></li>
+</ul>
+
+<h2>Where to next</h2>
+<ul>
+<li><a href="/ai-product-feed-rules">AI product feed rules in Trajekt</a></li>
+<li><a href="/feed-audit">Book a free feed audit</a> to have a specialist review your current rules and data</li>
+<li><a href="/managed-feed-management">Managed feed management</a> if you would rather a specialist ran the rules for you</li>
+</ul>
+
+<h2>Sources</h2>
+<ol class="post-sources">
+<li>Google Merchant Center Help, "Set up your attribute rules", https://support.google.com/merchants/answer/14994083, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "Test and preview your attribute rules", https://support.google.com/merchants/answer/15000388, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "AI-generated content", https://support.google.com/merchants/answer/14743464, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "Title [title] and structured title [structured_title]", https://support.google.com/merchants/answer/6324415, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "Product data specification", https://support.google.com/merchants/answer/7052112, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "Misrepresentation", https://support.google.com/merchants/answer/6150127, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "Google product category [google_product_category]", https://support.google.com/merchants/answer/6324436, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "GTIN [gtin]", https://support.google.com/merchants/answer/6324461, accessed 14 December 2026</li>
+<li>Google Merchant Center Help, "Allow Merchant Center to update product information automatically", https://support.google.com/merchants/answer/3246284, accessed 14 December 2026</li>
+<li>Google for Developers, "Merchant API reference: ProductAttributes (products_v1)", https://developers.google.com/merchant/api/reference/rest/products_v1/ProductAttributes, accessed 14 December 2026</li>
+<li>Meta for Developers, "Troubleshoot Your Data Feed (Catalog)", https://developers.facebook.com/docs/marketing-api/catalog/support, accessed 14 December 2026</li>
+<li>Meta for Developers, "Supplementary Feeds (Catalog)", https://developers.facebook.com/docs/marketing-api/catalog/guides/supplementary-feeds, accessed 14 December 2026</li>
+<li>Anthropic, "Reduce hallucinations", https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations, accessed 14 December 2026</li>
+<li>Anthropic, "Pricing", https://platform.claude.com/docs/en/about-claude/pricing, accessed 14 December 2026</li>
+<li>Advertising Standards Authority / CAP, "CAP Code, section 03: Misleading advertising", https://www.asa.org.uk/type/non_broadcast/code_section/03.html, accessed 14 December 2026</li>
+<li>Competition and Markets Authority (GOV.UK), "Unfair commercial practices (CMA207)", https://www.gov.uk/government/publications/unfair-commercial-practices-cma207, accessed 14 December 2026</li>
+<li>Shopify Help Center, "AI-powered tools", https://help.shopify.com/en/manual/shopify-admin/productivity-tools/shopify-magic/product-descriptions, accessed 14 December 2026</li>
+</ol></div></div>
+<div class="post-author"><div class="av">GL</div><div><b><a href="/about#gav" rel="author" style="color:inherit;text-decoration:none">Gav Lowther</a></b><span>Founder, Trajekt</span><p>Gav founded Trajekt and leads its managed feed service. He works on product feeds and paid search for UK retailers, vehicle dealers and affiliate brands.</p></div></div>
+</article>
+<section class="section section-alt x-related"><div class="container"><div class="related-box"><h2>Related reading</h2><div class="related-links"><a href="/product-feed-glossary">Product Feed Glossary</a><a href="/blog">All articles</a></div></div></div></section>
 <section class="managed-panel" data-panel="managed"><div class="container"><div class="mp-head"><span class="eyebrow">Done for you</span><h2>Prefer a specialist to run your feeds?</h2><p>Trajekt is a feed platform and a managed service. If you would rather not run feeds yourself, our team builds, monitors and optimises them for you on the same engine, with a named specialist you can talk to.</p></div><div class="mp-grid"><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9z"/><path d="M9 12h6M9 16h4"/></svg><div><h3>Audit first</h3><p>We review your current feed and show you what is costing you.</p></div></div><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><div><h3>Built and connected</h3><p>Your catalogue connected, rules written, every channel set up.</p></div></div><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><div><h3>Watched daily</h3><p>Disapprovals and data drift caught and fixed, not just reported.</p></div></div><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><div><h3>Optimised weekly</h3><p>Titles, attributes and labels improved where it moves results.</p></div></div></div><div class="mp-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=blog/ai-feed-rules-guide" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="/managed-feed-management">How the managed service works</a></div></div></section>
-<section class="x-sec" data-block="faq"><div class="x-wrap x-narrow"><span class="x-eyebrow">Questions</span><h2 class="x-h2">Frequently asked questions</h2><div class="x-faq"><details><summary>What is the difference between AI rules and manual rules in feed management?</summary><div class="a"><p>Manual rules are deterministic transformations, like spreadsheet formulas applied to every product on each feed run: the same input always gives the same output, and they are instant and free to run. AI rules use a large language model to generate new content or make nuanced judgements that pattern matching cannot, such as rewriting descriptions or extracting attributes, but their output can vary and needs review.</p></div></details><details><summary>When should you use manual feed rules instead of AI rules?</summary><div class="a"><p>Manual rules suit unambiguous transformations: combining brand, title, colour and size into a title, substituting values, setting custom labels conditionally, stripping HTML or phrases, mapping categories, setting default values and filtering products. They run in milliseconds and give predictable results. For around 80 per cent of feed management tasks, manual rules are the right tool, with AI rules applied afterwards to clean, structured data.</p></div></details><details><summary>Which products should AI feed rules target?</summary><div class="a"><p>AI enrichment pays off most on products with descriptions under 100 characters, HTML-only descriptions, descriptions that simply repeat the title, products added in the last seven days and high-value lines where the return is clearest. Excluding products that do not need enrichment saves credits and focuses the AI on work with measurable impact. A sample of outputs should still be reviewed before full rollout.</p></div></details></div></div></section>
+<section class="x-sec" data-block="faq"><div class="x-wrap x-narrow"><span class="x-eyebrow">Questions</span><h2 class="x-h2">Frequently asked questions</h2><div class="x-faq"><details><summary>What is the difference between feed rules and AI feed rules?</summary><div class="a"><p>A feed rule applies a fixed condition and action, so the same input always gives the same output. An AI feed rule sends product data and a prompt to a language model and writes back its reply, which can vary between runs and can include facts not in the input. Fixed rules suit prices, identifiers and labels; AI suits wording and extraction from free text.</p></div></details><details><summary>Do I have to label AI-generated product titles in Google Merchant Center?</summary><div class="a"><p>Yes. Google&#x27;s help page on AI-generated content says titles and descriptions created with generative AI should be sent in structured_title and structured_description with digital_source_type set to trained_algorithmic_media. If you send both title and structured_title for a product, Google uses only title.</p></div></details><details><summary>Where have feed rules gone in Merchant Center?</summary><div class="a"><p>Google renamed them attribute rules. You find them under Data sources, on a primary product source, in the Attribute rules tab. Google&#x27;s help page says you need the Advanced data source management add-on, enabled from Settings and Add-ons, before the tab appears.</p></div></details><details><summary>Can Merchant Center attribute rules use AI?</summary><div class="a"><p>No. Google documents operations such as Set to, Extract, Find and replace, Calculate, Split and choose and Clear, all of which are deterministic. Generated text has to come from your own source data, a supplemental feed or a feed tool, and should be labelled as AI-generated.</p></div></details><details><summary>How much does it cost to rewrite product descriptions with AI?</summary><div class="a"><p>Model costs are low. At Anthropic&#x27;s published prices, about 700 input and 250 output tokens per product costs roughly $1.95 per 10,000 products on Claude Haiku 5.5, or $39 on Claude Sonnet 5.5, with the Batch API halving both. The larger costs are prompt design, review time and the risk of publishing a wrong claim.</p></div></details><details><summary>Can AI fill in missing GTINs?</summary><div class="a"><p>No. A GTIN is assigned by the manufacturer and cannot be inferred from text. Google&#x27;s GTIN help page advises that when in doubt you should not provide one, and missing or incorrect GTINs can limit visibility.</p></div></details><details><summary>Should AI rules run before or after manual rules?</summary><div class="a"><p>In between. Fixed rules should fill gaps and clean the data first, AI should then work on a narrow scope, and fixed rules should check its output for length, allowed values and banned phrases. Filters run last so they act on final values.</p></div></details><details><summary>How do I stop AI-written titles changing on every feed refresh?</summary><div class="a"><p>Cache each AI output against the product&#x27;s input data and only regenerate when those inputs change. Trajekt&#x27;s help centre describes this caching for its AI rules, which also means unchanged products do not use credits again. Stable titles keep performance data readable.</p></div></details></div></div></section>
 <section id="main-content" style="padding:0 24px 80px"><div style="max-width:760px;margin:0 auto">
  <div class="cta-banner">
  <h2>Ready to automate your product feeds?</h2>
