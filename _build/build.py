@@ -18,6 +18,9 @@ import shell  # noqa: E402
 import images  # noqa: E402
 import errors  # noqa: E402
 import glossary  # noqa: E402
+import structured  # noqa: E402
+import dms  # noqa: E402
+import related  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 BUILD = ROOT / "_build"
@@ -597,9 +600,13 @@ def build_page(path):
         h = insert_panel(h, path)
     h = apply_seo(h, path)
     h = insert_error_library(h, path)
+    h = dms.apply(h, path)
     h = apply_offer(h, path)
     h = add_photos(h, path)
     h = set_og_image(h, path)
+    h = structured.sync_faq(h)
+    h = structured.fix_breadcrumbs(h, path)
+    h = structured.enrich_schema(h, path, TODAY)
     # audit form endpoint
     h = h.replace('data-endpoint=""', f'data-endpoint="{AUDIT_API}"')
     return h, (n1, n2)
@@ -663,12 +670,14 @@ def main():
         out = ROOT / p
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(h)
+    n_rel = related.run(ROOT, pages)
     cards = []
     for p in pages:
         if p != "404.html":
             cards.append(og_card((ROOT / p).read_text(), p))
     (BUILD / "og-cards.json").write_text(json.dumps(cards, indent=1))
     n = write_sitemap(pages)
+    print(f"related links added on {n_rel} pages")
     print(f"built {len(pages)} pages  css={len(css)//1024}KB  chrome-miss={miss}  sitemap={n}")
 
 

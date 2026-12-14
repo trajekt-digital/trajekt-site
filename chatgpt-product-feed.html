@@ -18,13 +18,13 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
 <meta name="google-site-verification" content="mYo0kZVYjmc0syCSaVZJQ_J5CDAWYcdjkKAEsZ6JhR0">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ChatGPT Product Feed: Get Into ChatGPT Shopping | Trajekt</title>
-<meta name="description" content="Get your products into ChatGPT Shopping with a correct JSONL feed. Trajekt converts your Shopify or WooCommerce catalogue and delivers it via SFTP, free plan.">
+<title>ChatGPT Shopping Feed: Submit Products to ChatGPT | Trajekt</title>
+<meta name="description" content="How to submit your products to ChatGPT Shopping: the product feed format OpenAI reads, required fields, and automatic delivery from Shopify or WooCommerce.">
 <meta name="keywords" content="ChatGPT product feed, OpenAI shopping feed, ChatGPT shopping UK, JSONL product feed, AI commerce feed, get products into ChatGPT">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.trajekt.co.uk/chatgpt-product-feed">
-<meta property="og:title" content="ChatGPT Product Feed: Submit Your Products to ChatGPT Shopping | Trajekt">
-<meta property="og:description" content="Get your products into ChatGPT Shopping. Trajekt converts your catalogue into OpenAI's JSONL spec and delivers it via SFTP automatically.">
+<meta property="og:title" content="ChatGPT Shopping Feed: Submit Products to ChatGPT | Trajekt">
+<meta property="og:description" content="How to submit your products to ChatGPT Shopping: the product feed format OpenAI reads, required fields, and automatic delivery from Shopify or WooCommerce.">
 <meta property="og:url" content="https://www.trajekt.co.uk/chatgpt-product-feed">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://www.trajekt.co.uk/images/og/chatgpt-product-feed.jpg">
@@ -32,109 +32,14 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.trajekt.co.uk/images/og/chatgpt-product-feed.jpg">
-<meta name="twitter:title" content="ChatGPT Product Feed | Trajekt">
-<meta name="twitter:description" content="Convert your product catalogue to OpenAI's JSONL spec. Delivered via SFTP automatically. Trajekt does it all.">
+<meta name="twitter:title" content="ChatGPT Shopping Feed: Submit Products to ChatGPT | Trajekt">
+<meta name="twitter:description" content="How to submit your products to ChatGPT Shopping: the product feed format OpenAI reads, required fields, and automatic delivery from Shopify or WooCommerce.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebPage",
-      "@id": "https://www.trajekt.co.uk/chatgpt-product-feed",
-      "url": "https://www.trajekt.co.uk/chatgpt-product-feed",
-      "name": "ChatGPT Product Feed, Submit Your Products to ChatGPT Shopping",
-      "description": "Get your products into ChatGPT Shopping with a correctly formatted JSONL product feed, delivered via SFTP automatically.",
-      "inLanguage": "en-GB",
-      "isPartOf": { "@id": "https://www.trajekt.co.uk/#website" },
-      "breadcrumb": { "@id": "https://www.trajekt.co.uk/chatgpt-product-feed#breadcrumb" }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://www.trajekt.co.uk/chatgpt-product-feed#breadcrumb",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.trajekt.co.uk" },
-        { "@type": "ListItem", "position": 2, "name": "Channels", "item": "https://www.trajekt.co.uk/integrations" },
-        { "@type": "ListItem", "position": 3, "name": "ChatGPT Product Feed", "item": "https://www.trajekt.co.uk/chatgpt-product-feed" }
-      ]
-    },
-    {
-      "@type": "SoftwareApplication",
-      "name": "Trajekt, ChatGPT Product Feed",
-      "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Web",
-      "description": "Automatically convert and deliver product feeds to ChatGPT Shopping via SFTP in OpenAI's JSONL format.",
-      "url": "https://www.trajekt.co.uk/chatgpt-product-feed",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP", "description": "Free plan available" },
-      "provider": { "@type": "Organization", "name": "Trajekt", "url": "https://www.trajekt.co.uk" }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What format does the ChatGPT product feed use?",
-          "acceptedAnswer": { "@type": "Answer", "text": "OpenAI's preferred format is Parquet with zstd compression for large catalogues. For most merchants, compressed JSONL (.jsonl.gz) or compressed CSV (.csv.gz) works perfectly. All formats must use UTF-8 encoding. Trajekt generates JSONL by default as it handles nested variant data more cleanly than CSV." }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I get my products into ChatGPT Shopping?",
-          "acceptedAnswer": { "@type": "Answer", "text": "You need to: 1) Register at chatgpt.com/merchants and get approved, 2) Receive your unique SFTP endpoint from OpenAI, 3) Format your product catalogue to OpenAI's spec (JSONL with required fields), 4) Push the file to OpenAI's SFTP endpoint on a regular schedule. Trajekt automates steps 3 and 4 completely, you just connect your store and we handle everything else." }
-        },
-        {
-          "@type": "Question",
-          "name": "Is the ChatGPT shopping feed the same as my Google Shopping feed?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. The ChatGPT product feed is a distinct specification with its own format, required fields, and delivery method. It uses JSONL (not XML), is delivered via SFTP push (not uploaded to a merchant centre), and includes unique OpenAI flags like is_eligible_search and is_eligible_checkout that don't exist in Google's spec. You cannot simply submit your Google Shopping XML to ChatGPT." }
-        },
-        {
-          "@type": "Question",
-          "name": "What are the required fields for the OpenAI product feed?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Required fields include: item_id (unique product identifier), title (product name), description (plain text, no HTML), url (product page URL), image_url (product image), price (with currency code, e.g. 12.50 GBP), availability (in_stock / out_of_stock / preorder / backorder), seller_name, seller_url, return_policy, target_countries, store_country, is_eligible_search, and is_eligible_checkout. Trajekt maps all of these automatically from your Shopify or XML source." }
-        },
-        {
-          "@type": "Question",
-          "name": "How often should I update my ChatGPT product feed?",
-          "acceptedAnswer": { "@type": "Answer", "text": "OpenAI accepts updates as frequently as every 15 minutes, though full feed submissions are currently required (no incremental updates). For most retailers, twice daily is sufficient to keep pricing and availability accurate. Fashion and fast-moving stock should update more frequently. Trajekt supports any schedule from every 30 minutes to once per day." }
-        },
-        {
-          "@type": "Question",
-          "name": "Does ChatGPT Shopping cost money for merchants?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Organic product discovery in ChatGPT is currently free, there are no fees for products appearing in ChatGPT's shopping results. OpenAI has indicated that Instant Checkout (where users can buy directly inside ChatGPT) may involve a small transaction fee, but organic product recommendations are free. Trajekt's ChatGPT feed conversion is included in all plans." }
-        },
-        {
-          "@type": "Question",
-          "name": "How many products can I submit to the ChatGPT product feed?",
-          "acceptedAnswer": { "@type": "Answer", "text": "OpenAI supports up to 500,000 products per shard file, with file sizes targeting under 500MB per shard. If your catalogue is larger, you split it into multiple consistent shard files. There is no stated upper limit on total catalogue size. Trajekt handles sharding automatically for large catalogues." }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I use my existing Shopify store to feed ChatGPT Shopping?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Shopify merchants have a streamlined path as Shopify is a pre-qualified platform with OpenAI's infrastructure. Trajekt connects directly to your Shopify store via the Admin GraphQL API, pulls all product and variant data, converts it to OpenAI's JSONL spec with proper field mapping, and pushes the file to your SFTP endpoint automatically on schedule." }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the variant_dict field in the ChatGPT feed?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The variant_dict is a JSON object that describes dimensions by which product variants differ, such as {\"color\": \"Navy\", \"size\": \"M\"}. It must only contain dimensions that actually vary within the product group, if all variants of a product share the same colour, do not include colour in variant_dict. Including unnecessary dimensions causes OpenAI to inflate your product count significantly. Trajekt calculates variant dimensions correctly by analysing your entire catalogue before output." }
-        },
-        {
-          "@type": "Question",
-          "name": "My products are getting disapproved in ChatGPT, what's wrong?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Common causes of ChatGPT feed disapprovals include: URLs returning 404 errors, price mismatches between feed and website, descriptions containing HTML markup, non-ASCII characters in text fields, double quote characters in descriptions (they break CSV parsing), incorrect variant_dict causing product inflation, and missing required fields. Trajekt automatically strips HTML, cleans descriptions of problematic characters, and validates all URLs before submission." }
-        },
-        {
-          "@type": "Question",
-          "name": "Is ChatGPT Shopping available in the UK?",
-          "acceptedAnswer": { "@type": "Answer", "text": "ChatGPT Shopping launched with US merchants first, with OpenAI confirming international expansion throughout 2026. UK merchants should register at chatgpt.com/merchants now to secure early access as the programme expands. Trajekt is already supporting UK merchants in preparing their feeds so they are ready the moment the UK programme opens fully." }
-        }
-      ]
-    }
-  ]
-}
-</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.trajekt.co.uk/chatgpt-product-feed","url":"https://www.trajekt.co.uk/chatgpt-product-feed","name":"ChatGPT Product Feed, Submit Your Products to ChatGPT Shopping","description":"Get your products into ChatGPT Shopping with a correctly formatted JSONL product feed, delivered via SFTP automatically.","inLanguage":"en-GB","isPartOf":{"@id":"https://www.trajekt.co.uk/#website"},"breadcrumb":{"@id":"https://www.trajekt.co.uk/chatgpt-product-feed#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://www.trajekt.co.uk/images/og/chatgpt-product-feed.jpg"}},{"@type":"BreadcrumbList","@id":"https://www.trajekt.co.uk/chatgpt-product-feed#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.trajekt.co.uk"},{"@type":"ListItem","position":2,"name":"Channels","item":"https://www.trajekt.co.uk/integrations"},{"@type":"ListItem","position":3,"name":"ChatGPT Product Feed","item":"https://www.trajekt.co.uk/chatgpt-product-feed"}]},{"@type":"SoftwareApplication","name":"Trajekt, ChatGPT Product Feed","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Automatically convert and deliver product feeds to ChatGPT Shopping via SFTP in OpenAI's JSONL format.","url":"https://www.trajekt.co.uk/chatgpt-product-feed","offers":{"@type":"AggregateOffer","priceCurrency":"GBP","lowPrice":"0","highPrice":"149","offerCount":5,"url":"https://www.trajekt.co.uk/pricing"},"provider":{"@type":"Organization","name":"Trajekt","url":"https://www.trajekt.co.uk"}}]}</script>
 
 
 <!-- Google Tag Manager -->
@@ -145,9 +50,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-WCT2PCQT');</script>
 <!-- End Google Tag Manager -->
 
-<link rel="stylesheet" href="/assets/trajekt-b42c68a235.css">
+<link rel="stylesheet" href="/assets/trajekt-aedf262361.css">
 <meta name="theme-color" content="#08080a">
 <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What format does the ChatGPT product feed use?","acceptedAnswer":{"@type":"Answer","text":"OpenAI's preferred format is Parquet with zstd compression for large catalogues. For most merchants under 50,000 products, compressed JSONL (.jsonl.gz) is the recommended choice, it handles nested variant data cleanly without the escaping headaches that CSV creates. CSV (.csv.gz) also works. All formats must use UTF-8 encoding. Trajekt outputs JSONL by default."}},{"@type":"Question","name":"How do I get my products into ChatGPT Shopping?","acceptedAnswer":{"@type":"Answer","text":"The process has four steps: 1) Register at chatgpt.com/merchants and complete business verification, 2) Receive your unique SFTP endpoint credentials from OpenAI after approval, 3) Format your product catalogue to OpenAI's spec with all required fields in JSONL format, 4) Push the compressed file to your SFTP endpoint on a regular schedule. Trajekt automates steps 3 and 4 entirely, connect your Shopify or XML source, set your schedule, and Trajekt handles the rest."}},{"@type":"Question","name":"Is the ChatGPT shopping feed the same as my Google Shopping feed?","acceptedAnswer":{"@type":"Answer","text":"No, they are completely different specifications. The ChatGPT feed uses JSONL format (not XML), is delivered via SFTP push rather than uploaded to a merchant centre, and includes unique OpenAI flags (is_eligible_search, is_eligible_checkout) that don't exist in Google's spec. The field names are similar in some cases but the structure, delivery method, and approval criteria are entirely different. You cannot submit your Google XML feed to ChatGPT."}},{"@type":"Question","name":"What are the required fields for the OpenAI product feed?","acceptedAnswer":{"@type":"Answer","text":"Required fields include: item_id, title, description (plain text only), url, image_url, price (with currency code), availability, seller_name, seller_url, return_policy, target_countries, store_country, is_eligible_search, and is_eligible_checkout. Missing any of these will cause the product to be rejected. Trajekt maps all required fields automatically from your Shopify or XML source data."}},{"@type":"Question","name":"How often should I update my ChatGPT product feed?","acceptedAnswer":{"@type":"Answer","text":"OpenAI accepts updates as frequently as every 15 minutes. Full feed submissions are currently required, there is no support for incremental updates, so the entire catalogue must be resubmitted each time. For most retailers, twice daily is sufficient to keep pricing and availability current. Fashion retailers and those with frequent stock changes should update more often. Trajekt supports any schedule from every 30 minutes to once daily."}},{"@type":"Question","name":"Does ChatGPT Shopping cost anything for merchants?","acceptedAnswer":{"@type":"Answer","text":"Organic product discovery in ChatGPT is currently free, products appearing in ChatGPT's shopping results incur no fees. OpenAI's Instant Checkout feature (where users purchase directly inside ChatGPT) may involve a small transaction fee when it becomes widely available, but the current organic programme is free. Trajekt's ChatGPT feed conversion is included in all plans including the free tier."}},{"@type":"Question","name":"What is the variant_dict field and why does it matter?","acceptedAnswer":{"@type":"Answer","text":"The variant_dict field is a JSON object that describes the dimensions by which product variants differ, for example {\"color\": \"Navy\", \"size\": \"M\"}. Critically, it must only contain dimensions that actually vary within a product group. Including a colour dimension for a single-colour product causes OpenAI to generate all possible colour combinations from your catalogue, multiplying your product count dramatically and causing most products to be rejected. Trajekt calculates variant dimensions correctly by analysing your entire catalogue before generating output."}},{"@type":"Question","name":"My products keep getting disapproved, what's causing it?","acceptedAnswer":{"@type":"Answer","text":"Common ChatGPT disapproval causes include: product URLs returning 404 or 301 redirect errors, price mismatches between feed and live website, HTML markup in description fields, non-ASCII characters (curly quotes, em dashes, copyright symbols), double-quote characters in text fields, missing required fields, incorrect variant_dict causing product count inflation, and description content OpenAI considers promotional rather than factual. Trajekt automatically resolves all of these before submission."}},{"@type":"Question","name":"How many products can I submit to ChatGPT?","acceptedAnswer":{"@type":"Answer","text":"OpenAI supports up to 500,000 products per shard file, with each file targeting under 500MB. If your catalogue exceeds this, split it into multiple consistently-named shard files. There is no stated upper limit on total catalogue size. Trajekt handles large catalogues and automatic sharding, the shard filenames stay consistent across updates so OpenAI's ingestion pipeline treats each as a stable source."}},{"@type":"Question","name":"Can I use my Shopify store to feed ChatGPT Shopping?","acceptedAnswer":{"@type":"Answer","text":"Yes. Shopify merchants have a streamlined path as Shopify is a pre-qualified platform within OpenAI's merchant programme. Trajekt connects to your Shopify store via the Admin GraphQL API, pulls your complete product catalogue including all variants, metafields, collections, and images, converts it to OpenAI's JSONL spec with correct field mapping, and pushes to your SFTP endpoint automatically on schedule. No Shopify app needed, just your API credentials."}},{"@type":"Question","name":"Is ChatGPT Shopping available in the UK?","acceptedAnswer":{"@type":"Answer","text":"ChatGPT Shopping launched with US merchants first in late 2026, with OpenAI confirming international expansion throughout 2026. UK merchants should register at chatgpt.com/merchants now to join the waitlist and secure early access as the programme expands internationally. Preparing your feed now means you can launch the moment UK access opens, Trajekt can generate your compliant JSONL feed immediately, ready to push when your SFTP credentials arrive."}},{"@type":"Question","name":"Does ChatGPT Shopping cost money for merchants?","acceptedAnswer":{"@type":"Answer","text":"Organic product discovery in ChatGPT is currently free, there are no fees for products appearing in ChatGPT's shopping results. OpenAI has indicated that Instant Checkout (where users can buy directly inside ChatGPT) may involve a small transaction fee, but organic product recommendations are free. Trajekt's ChatGPT feed conversion is included in all plans."}},{"@type":"Question","name":"How many products can I submit to the ChatGPT product feed?","acceptedAnswer":{"@type":"Answer","text":"OpenAI supports up to 500,000 products per shard file, with file sizes targeting under 500MB per shard. If your catalogue is larger, you split it into multiple consistent shard files. There is no stated upper limit on total catalogue size. Trajekt handles sharding automatically for large catalogues."}},{"@type":"Question","name":"Can I use my existing Shopify store to feed ChatGPT Shopping?","acceptedAnswer":{"@type":"Answer","text":"Yes. Shopify merchants have a streamlined path as Shopify is a pre-qualified platform with OpenAI's infrastructure. Trajekt connects directly to your Shopify store via the Admin GraphQL API, pulls all product and variant data, converts it to OpenAI's JSONL spec with proper field mapping, and pushes the file to your SFTP endpoint automatically on schedule."}},{"@type":"Question","name":"What is the variant_dict field in the ChatGPT feed?","acceptedAnswer":{"@type":"Answer","text":"The variant_dict is a JSON object that describes dimensions by which product variants differ, such as {\"color\": \"Navy\", \"size\": \"M\"}. It must only contain dimensions that actually vary within the product group, if all variants of a product share the same colour, do not include colour in variant_dict. Including unnecessary dimensions causes OpenAI to inflate your product count significantly. Trajekt calculates variant dimensions correctly by analysing your entire catalogue before output."}},{"@type":"Question","name":"My products are getting disapproved in ChatGPT, what's wrong?","acceptedAnswer":{"@type":"Answer","text":"Common causes of ChatGPT feed disapprovals include: URLs returning 404 errors, price mismatches between feed and website, descriptions containing HTML markup, non-ASCII characters in text fields, double quote characters in descriptions (they break CSV parsing), incorrect variant_dict causing product inflation, and missing required fields. Trajekt automatically strips HTML, cleans descriptions of problematic characters, and validates all URLs before submission."}}]}</script>
 </head>
 
 <body>
@@ -163,13 +69,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- HERO -->
 <section id="main-content" class="has-ph hero"><div class="x-ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1618386230353-3631c1365be2?auto=format&fit=crop&w=1600&q=62" srcset="https://images.unsplash.com/photo-1618386230353-3631c1365be2?auto=format&fit=crop&w=768&q=62 768w, https://images.unsplash.com/photo-1618386230353-3631c1365be2?auto=format&fit=crop&w=1280&q=62 1280w, https://images.unsplash.com/photo-1618386230353-3631c1365be2?auto=format&fit=crop&w=1600&q=62 1600w, https://images.unsplash.com/photo-1618386230353-3631c1365be2?auto=format&fit=crop&w=2200&q=62 2200w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high" decoding="async"><span class="x-ph-veil"></span></div>
  <div class="hero-inner">
- <div class="breadcrumb">
- <a href="/">Home</a> <span>›</span> <a href="/google-shopping-feed">Channels</a> <span>›</span> ChatGPT Product Feed
- </div>
+ <nav class="crumbs crumbs-flow" aria-label="Breadcrumb"><a href="/">Home</a><span class="sl" aria-hidden="true">/</span><a href="/integrations">Channels</a><span class="sl" aria-hidden="true">/</span><span aria-current="page">ChatGPT Product Feed</span></nav>
  <div class="hero-cols" style="margin-top:32px;">
  <div>
  <span class="badge badge-blue"> ChatGPT Shopping</span>
- <h1>Your products inside <em>ChatGPT Shopping</em>: automatically</h1>
+ <h1>ChatGPT shopping feed: put your products inside ChatGPT</h1>
  <p class="hero-sub">ChatGPT processes over 50 million shopping queries every day. Trajekt converts your catalogue to OpenAI's JSONL spec and delivers it via SFTP on schedule, no manual work, no errors, no disapprovals.</p>
  <div class="hero-actions"><a href="https://app.trajekt.co.uk" class="btn btn-primary btn-lg">Start free</a><a href="/feed-audit?ref=chatgpt-product-feed" class="btn btn-outline btn-lg" data-cta="audit">Or book a free feed audit</a></div>
  <div class="hero-meta">
@@ -535,7 +439,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <div class="faq-item">
  <button class="faq-q">Is ChatGPT Shopping available in the UK?</button>
  <div class="faq-a">ChatGPT Shopping launched with US merchants first in late 2026, with OpenAI confirming international expansion throughout 2026. UK merchants should register at chatgpt.com/merchants now to join the waitlist and secure early access as the programme expands internationally. Preparing your feed now means you can launch the moment UK access opens, Trajekt can generate your compliant JSONL feed immediately, ready to push when your SFTP credentials arrive.</div>
- </div>
+ </div><div class="faq-item"><button class="faq-q">Does ChatGPT Shopping cost money for merchants?</button><div class="faq-a">Organic product discovery in ChatGPT is currently free, there are no fees for products appearing in ChatGPT&#x27;s shopping results. OpenAI has indicated that Instant Checkout (where users can buy directly inside ChatGPT) may involve a small transaction fee, but organic product recommendations are free. Trajekt&#x27;s ChatGPT feed conversion is included in all plans.</div></div><div class="faq-item"><button class="faq-q">How many products can I submit to the ChatGPT product feed?</button><div class="faq-a">OpenAI supports up to 500,000 products per shard file, with file sizes targeting under 500MB per shard. If your catalogue is larger, you split it into multiple consistent shard files. There is no stated upper limit on total catalogue size. Trajekt handles sharding automatically for large catalogues.</div></div><div class="faq-item"><button class="faq-q">Can I use my existing Shopify store to feed ChatGPT Shopping?</button><div class="faq-a">Yes. Shopify merchants have a streamlined path as Shopify is a pre-qualified platform with OpenAI&#x27;s infrastructure. Trajekt connects directly to your Shopify store via the Admin GraphQL API, pulls all product and variant data, converts it to OpenAI&#x27;s JSONL spec with proper field mapping, and pushes the file to your SFTP endpoint automatically on schedule.</div></div><div class="faq-item"><button class="faq-q">What is the variant_dict field in the ChatGPT feed?</button><div class="faq-a">The variant_dict is a JSON object that describes dimensions by which product variants differ, such as {&quot;color&quot;: &quot;Navy&quot;, &quot;size&quot;: &quot;M&quot;}. It must only contain dimensions that actually vary within the product group, if all variants of a product share the same colour, do not include colour in variant_dict. Including unnecessary dimensions causes OpenAI to inflate your product count significantly. Trajekt calculates variant dimensions correctly by analysing your entire catalogue before output.</div></div><div class="faq-item"><button class="faq-q">My products are getting disapproved in ChatGPT, what&#x27;s wrong?</button><div class="faq-a">Common causes of ChatGPT feed disapprovals include: URLs returning 404 errors, price mismatches between feed and website, descriptions containing HTML markup, non-ASCII characters in text fields, double quote characters in descriptions (they break CSV parsing), incorrect variant_dict causing product inflation, and missing required fields. Trajekt automatically strips HTML, cleans descriptions of problematic characters, and validates all URLs before submission.</div></div>
  </div>
  </div>
 </section>
@@ -558,7 +462,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <a href="/woocommerce-product-feed">WooCommerce Feeds</a>
  <a href="/ai-product-feed-rules">AI Feed Rules</a>
  <a href="/product-feed-optimisation">Feed Optimisation Guide</a>
- </div>
+ <a href="/blog/openai-ads-explained">OpenAI Ads Explained</a><a href="/blog/ai-commerce-rise-of-conversational">Conversational Commerce and Your Product Feed</a><a href="/blog/shopify-to-chatgpt-end-to-end">Shopify to ChatGPT Shopping</a></div>
  </div>
  </div>
 </section>

@@ -219,3 +219,35 @@ All on growth-exec, NOT deployed.
 - **Cache safety**: `/assets/` is served immutable for a year, but the file name was fixed (`trajekt-2026c`), so any later
   CSS/JS change would never have reached returning visitors. Asset names are now content hashes, set by the build.
 - Error page descriptions are now whole sentences, 110 to 160 characters.
+
+## N. SEO build, third pass: review and rework (2026-12-14, night)
+
+All on growth-exec, NOT deployed. Audits: `python3 _build/audit.py` (per page) and `python3 _build/audit.py --structure`
+(duplicates, breadcrumbs, alt text, links). Both write JSON into `_build/`.
+- **Schema** (`_build/structured.py`, runs on every page): FAQPage is now built only from the questions visible on the page.
+  98 questions that existed only in schema were added to their pages. Articles have image, datePublished (from git),
+  author, publisher (full Organization with logo) and mainEntityOfPage. HowTo steps were filled from the page.
+  SoftwareApplication shows the real £0 to £149 price range. Tested: 140 type and property pairs on validator.schema.org,
+  0 invalid. Google Rich Results Test passes for Article, Breadcrumb and Software app. The only notice is the optional
+  aggregateRating, which we leave out because there are no real reviews.
+  Note: Google shows FAQ rich results only for government and health sites, so FAQ markup now helps Bing and AI answers,
+  not Google snippets.
+- **Breadcrumbs**: one visible trail on every page, matching its BreadcrumbList. Placeholder crumbs now show the page name.
+  Middle crumbs point at real hubs (Compare to /vs, Channels to /integrations and so on).
+- **Titles and descriptions for click-through** (seo.json): about 36 pages rewritten from Search Console queries
+  (`_build/data/gsc-queries-2026-12.md`), plus 17 titles that were cut off mid-phrase. Keyword-led H1s on 20 money and
+  comparison pages.
+- **Dealer-system pages** (`_build/dms.py`, facts in `_build/data/dms-facts.json` with sources): each of the 20 pages now
+  has an "at a glance" section (maker, base, who it is for, what it already sends, whether it has its own Google or Meta
+  feed, where Trajekt fits) and 1 or 2 questions specific to that system. The repeated card grid, steps and FAQ were trimmed.
+  Shared text between any two pages went from 74% to under 35%. Stale claims fixed: incadea is no longer Cox Automotive,
+  Titan's "170+ reports" removed, and the Navigator stock list is described as a web service, not an export.
+  MotorDesk and Vehiso already give dealers Google and Meta feed URLs, and the copy says so.
+- **Internal links** (`_build/related.py`, a pass after the build): related-reading boxes by cluster, weighted towards weakly
+  linked pages. Before: 4 pages with no in-body links pointing to them and 45 with only 1 or 2. After: /terms has none and
+  /privacy has 2 (both fine). Every page is within 2 clicks of the home page.
+- **FAQs on blog and help pages**: drafted only from each page's own text. See the commit message for coverage.
+- **Decisions for Gav**: (1) real sameAs profiles (LinkedIn, etc.) and named authors with bios would strengthen E-E-A-T;
+  none were invented. (2) The US and overseas DMS pages (AutoManager, DealerCenter, Goxee, Autologica, autoX) have no UK
+  presence. Redirect or keep them (section B3). (3) Research flags to check: Spidersnet's 2019 Facebook Marketplace
+  feed may have ended, and MyDealershipView's Google Vehicle Ads add-on shows as "coming soon" on one of its sites.

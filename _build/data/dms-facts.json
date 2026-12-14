@@ -1,0 +1,671 @@
+{
+  "updated": "2026-12-14",
+  "systems": [
+    {
+      "slug": "autologica",
+      "name": "Autologica Sky",
+      "vendor": "Autologica S.A. (trades as Autologica Global)",
+      "hq": "Argentina",
+      "markets": [
+        "global"
+      ],
+      "us_only": false,
+      "for_whom": "Vehicle dealerships of all kinds: cars, EVs, trucks, motorcycles, agricultural and construction equipment, importers and workshop or service chains. Third-party listings describe it as aimed at medium and large, multi-brand and multi-site dealers.",
+      "what_it_does": "Autologica Sky is a cloud-based dealer management system covering sales, service (fixed ops), parts, administration and accounting, with analytics and AI assistant modules. It includes OEM interfaces and is described as integrable with other systems via APIs.",
+      "existing_feeds_and_exports": [
+        "APIs for integration with other systems (vendor states it is integrable via APIs and has an integrations centre with 50+ integrations)",
+        "OEM manufacturer interfaces for parts, vehicle stock, sales and KPI data exchange",
+        "Integrations with third-party CRMs (unnamed)"
+      ],
+      "native_google_vehicle_ads": null,
+      "native_meta_aia": null,
+      "uk_specifics": [],
+      "notes": "Vendor's only listed office is in Rosario, Argentina. The product page says it is available in 15 countries and meets local tax and accounting rules; press releases mention Latin America, the Caribbean, the Middle East, South East Asia and Africa. No UK or European presence, customers or UK integrations (VRM lookup, HPI, DVLA, UK finance providers, UK portals) were found. No classified portal, website, Google or Meta feed is mentioned on the vendor pages read; the 'global' market label reflects the vendor's own 'around the world' wording, not a verified country list. Country counts vary between vendor sources (15 vs 20+), so treat them with caution. Likely low relevance for a UK feed company.",
+      "sources": [
+        "https://autologica.com/?p=2594",
+        "https://autologica.com/about-us//?lang=en",
+        "https://autologica.com/?p=7401"
+      ]
+    },
+    {
+      "slug": "automanager",
+      "name": "AutoManager",
+      "vendor": "AutoManager",
+      "hq": "US",
+      "markets": [
+        "US"
+      ],
+      "us_only": true,
+      "for_whom": "Used car dealers, including independent and Buy Here Pay Here (BHPH) dealers.",
+      "what_it_does": "A suite of dealer software: DeskManager (dealer management system, with a DeskManager Online version and a parts and service module), WebManager (dealer websites with inventory management) and an automotive CRM, plus marketing and payments add-ons.",
+      "existing_feeds_and_exports": [
+        "Inventory exports to 250+ partners (vendor claim, partners not listed on the page read)",
+        "Facebook Marketplace auto posting",
+        "Craigslist posting",
+        "YouTube auto video posting",
+        "eBay Motors auction management (partner logo)",
+        "Integrations with Dealertrack, RouteOne, 700Credit, CUDL, Carfax, AutoCheck, Kelley Blue Book, J.D. Power/NADA, QuickBooks, PassTime"
+      ],
+      "native_google_vehicle_ads": null,
+      "native_meta_aia": null,
+      "uk_specifics": [],
+      "notes": "Name is ambiguous. The clearest product is AutoManager of Canoga Park, California (automanager.com), which software directories say has operated since 1987 and one profile describes as serving dealers across the USA and Canada; Canada was not confirmed on the vendor's own pages, so markets lists only US. All its listed integrations are North American (Dealertrack, RouteOne, Kelley Blue Book, etc.). It appears in UK software directories (Capterra UK), but no UK office, UK pricing or UK integrations were found. No separate UK product called AutoManager aimed at vehicle dealers was found. The vendor homepage claims 'Facebook Marketplace Auto Posting'; this is described as posting, not a catalogue feed or Automotive Inventory Ads, and a search snippet of an AutoManager support article (which could not be opened) suggests automated Marketplace feeds were replaced by a manual push-button posting utility, so native_meta_aia is left null. Google Vehicle Ads / vehicle listings are not mentioned on the vendor pages read; one third-party review site mentions 'Google listings' but this is unverified.",
+      "sources": [
+        "https://www.automanager.com/",
+        "https://www.automanager.com/contact-us/"
+      ]
+    },
+    {
+      "slug": "autopromotor",
+      "name": "AutoPromotor",
+      "vendor": "Spidersnet",
+      "hq": "UK",
+      "markets": [
+        "UK"
+      ],
+      "us_only": false,
+      "for_whom": "Independent car dealers (vendor says it is designed for independent dealers). Support documentation also references motorhome stock.",
+      "what_it_does": "Autopromotor is Spidersnet's dealer management system for managing stock, customer enquiries, pricing and daily tasks, with integrated accounting, valuations and vehicle checks, garage service management and social media posting. It pairs with Spidersnet dealer websites so stock and enquiries stay in sync.",
+      "existing_feeds_and_exports": [
+        "eBay Motors feed (with upload and failure reports)",
+        "Auto Trader 'Profile Only' feed (vehicles shown on the dealer's Auto Trader profile, not in search results; described in a 2019 update)",
+        "Facebook Marketplace stock feed via FB Automotive (announced Q2 2019, live for 50+ dealers in Q3 2019, priced at £25+VAT per month at that time)",
+        "BuyaCar feed partner (2019 update)",
+        "Spidersnet dealer website stock sync",
+        "Google Vehicle Ads feed generated from Autopromotor stock (Spidersnet managed service)",
+        "Instagram and Facebook social posting from inside Autopromotor (Autopromotor Social)"
+      ],
+      "native_google_vehicle_ads": true,
+      "native_meta_aia": null,
+      "uk_specifics": [
+        "Valuation and vehicle checks (data provider not named)",
+        "Dealer accounting module (VAT and margin scheme handling not confirmed on pages read)"
+      ],
+      "notes": "Google: Spidersnet's Google Vehicle Ads page states 'If your stock is managed through Autopromotor, your Google Vehicle Ads feed is generated automatically and kept up to date', delivered as a fully managed service (Merchant Center setup, feed compliance, campaign management) by the Spidersnet team, not a self-serve export. Meta: the claim is a Facebook Marketplace stock feed via 'FB Automotive' from 2019 support updates; current availability was not verified. Spidersnet also publishes a 2023 guide to Facebook Automotive Inventory Ads, but that guide does not say the catalogue is generated from Autopromotor and tells dealers to set up a catalogue themselves or with their web developer, so native AIA catalogue support is not confirmed. A full list of current portal feeds (e.g. Motors.co.uk, CarGurus) was not found on vendor pages. No named VRM lookup, HPI, DVLA or finance providers (Codeweavers, iVendi) were found. Third-party search results mention Auto Trader Connect price indicators inside Autopromotor, but this was not confirmed on a page read. autopromotor.co.uk returned HTTP 403. native_meta_aia set to null: the only Facebook claim found is Facebook Marketplace listing, which is not a Meta Automotive Inventory Ads catalogue feed.",
+      "sources": [
+        "https://spidersnet.co.uk/services/dealer-management-system/",
+        "https://spidersnet.co.uk/services/marketing/google-vehicle-ads/",
+        "https://support.spidersnet.co.uk/platform-updates/spidersnet-update-quarter-3-2019/",
+        "https://support.spidersnet.co.uk/general-faq/ebay-motors-bulk-listing-upload-failure/"
+      ]
+    },
+    {
+      "slug": "autox",
+      "name": "autoX",
+      "vendor": "IntelliSoft (IntelliSoft Services DMCC)",
+      "hq": "United Arab Emirates",
+      "markets": [
+        "UAE",
+        "Oman"
+      ],
+      "us_only": false,
+      "for_whom": "OEMs, distributors, dealers, dealer groups and fleet operators across passenger vehicles, commercial vehicles, commercial equipment and powersports; positioned at enterprise automotive groups.",
+      "what_it_does": "autoX is an SAP-based automotive ERP and DMS built on SAP S/4HANA and delivered through RISE with SAP (SAP Cloud ERP Private). Modules cover units, parts, service, fleet, rental, leasing, marketing, financials and HR, with B2C showroom, pre-owned marketplace and B2B portals.",
+      "existing_feeds_and_exports": [
+        "API access (vendor mentions integrated APIs for B2C vehicle sales and leasing/rental)",
+        "SAP S/4HANA integration",
+        "Own Units B2C, Digital Showroom and Pre-Owned Marketplace web portals"
+      ],
+      "native_google_vehicle_ads": null,
+      "native_meta_aia": null,
+      "uk_specifics": [],
+      "notes": "Name is ambiguous and no UK dealer product called autoX was found. The candidate with the clearest evidence is IntelliSoft's autoX (SAP-based, Dubai DMCC entity), which is listed on Capterra UK and Ireland (as 'autoExpress' URL slug) but whose vendor page names only projects in Oman and the UAE; markets reflect those projects only. Other similarly named products that should not be confused with it: AutoXplorer (cloud DMS for independent dealers, listed on Capterra/GetApp UK, origin not verified), AutoXloo (dealer website software), and the unrelated AutoX autonomous-driving company. A Product Hunt listing describes an 'autoX' as ERP software and marketplace for car dealers, possibly the same IntelliSoft product. No UK portal feeds, Google or Meta feeds, or UK data integrations were found for any candidate. If the intended product is a different UK autoX, it needs confirming with the source of the list. Likely low relevance for a UK feed company.",
+      "sources": [
+        "https://intellisoft.co/solutions/autox/",
+        "https://sourceforge.net/software/product/autoX/"
+      ]
+    },
+    {
+      "slug": "cardealer5",
+      "name": "CarDealer5",
+      "vendor": "Car Dealer 5 Limited",
+      "hq": "UK",
+      "markets": [
+        "UK"
+      ],
+      "us_only": false,
+      "for_whom": "Independent UK used car dealers. Vendor claims 2,300+ dealers on the platform (footer figure 2,333) and around 63,000 to 65,000 live vehicles advertised.",
+      "what_it_does": "Car Dealer 5 is primarily a dealer website platform with a Dealer Admin back office (enquiries, leads, diary, workflow, customer records). Its DMS-5 module, included with Symphony Lite and Symphony packages, records purchase and preparation costs, sales invoices, VAT margin and profit per vehicle and produces branded invoices.",
+      "existing_feeds_and_exports": [
+        "Inbound stock from Auto Trader via Auto Trader Connect / Dealer Portal (vendor claims 1,049 dealers updating this way)",
+        "Inbound stock feeds from DealerKit and MotorDesk into the CD5 website",
+        "Outbound advertising to third-party platforms named on the homepage: eBay Motors, AA Cars, CarGurus, Facebook, AutoTrader, PistonHeads, RAC Cars, Motors.co.uk, CarSite, AutoVillage, Exchange and Mart, Gumtree, cinch, CarCliq, YesAuto, Local Cars 4 Sale",
+        "Auto Trader feed stock rotator module (2019 news item; Elite platform)",
+        "Google Vehicle Ads via partner Auto.Social"
+      ],
+      "native_google_vehicle_ads": null,
+      "native_meta_aia": null,
+      "uk_specifics": [
+        "VRM lookup (Responsive package)",
+        "Finance integrations named: iVendi, Codeweavers, Evolution Funding, Santander, CarFinance 247",
+        "Auto Trader Connect integration",
+        "VAT margin reporting in DMS-5"
+      ],
+      "notes": "Google: Car Dealer 5 promotes Google Vehicle Ads, but delivered through partner Auto.Social ('By Partnering with Auto.Social'; homepage says run through Auto Social's self-management platform, 'exclusive through Car Dealer 5'), not as a native CD5 feed. The dedicated page, written after a March 2024 announcement, said Google's programme was in closed beta and the step was 'not yet live'; current status was not verified, so the field is null rather than true. Meta: Facebook appears only as a logo in the list of advertising platforms; no catalogue, Marketplace or Automotive Inventory Ads feed is described, so null. Feed formats (XML, CSV, FTP) and any public API are not documented on pages read. HPI and DVLA integrations were not found. Dealer and vehicle counts are vendor claims and vary across the site. The vendor states it will build feeds to other advertisers on request (2013 news item).",
+      "sources": [
+        "https://www.cardealer5.co.uk/",
+        "https://cardealer5.co.uk/dms.php",
+        "https://www.cardealer5.co.uk/googlevehicleads.php",
+        "https://cardealer5.co.uk/news/new-feeds-to-your-advertisers-67.php"
+      ]
+    },
+    {
+      "slug": "clickdms",
+      "name": "ClickDMS",
+      "vendor": "Click Dealer Ltd",
+      "hq": "UK",
+      "markets": [
+        "UK"
+      ],
+      "us_only": false,
+      "for_whom": "Used car dealers. The product page says it is 'Built specifically for used car dealerships'; the Click Dealer homepage describes the wider offer as for independent dealers, 'from small independents to growing groups'. No dealer count or size range is stated for ClickDMS.",
+      "what_it_does": "A cloud dealer management system (hosted on AWS) covering stock entry, lead tracking, sales and invoicing, finance applications, e-signatures and reporting including VAT and FCA submissions. It sits alongside Click Dealer's other products (dealer websites, finance tools, stock funding, warranty and digital marketing).",
+      "existing_feeds_and_exports": [
+        "Automated stock feeds to portals: Click Dealer states 'Update once and feed to Auto Trader, eBay Motors, CarGurus, and more'",
+        "Partner logos on the Click Dealer homepage also include Motors, PistonHeads, AA Cars and UsedCars NI (logos only, no feed detail)",
+        "Auto Trader price indicators and metrics shown inside ClickDMS",
+        "Connects to the dealer's Click Dealer website",
+        "Accounting integration with Sage and Xero; HMRC recognised for Making Tax Digital (VAT)",
+        "Signable e-signature integration (announced October 2026)"
+      ],
+      "native_google_vehicle_ads": true,
+      "native_meta_aia": null,
+      "uk_specifics": [
+        "HMRC recognised for Making Tax Digital (VAT)",
+        "FCA reporting",
+        "Instant vehicle lookups and automated spec population (providers not named on the product page)",
+        "Finance integration: Codeweavers and iVendi shown as finance integration partner logos; Close Brothers logo on the homepage",
+        "Stock funding (ClickFunding) and warranty (ClickWarranty) products"
+      ],
+      "notes": "Google Vehicle Ads: Click Dealer sells Google Vehicle Ads as a separate product (stock feed to Google Merchant Centre plus a Performance Max campaign, 'Our system syncs your vehicle inventory with Google in real time') and calls itself 'one of an elite group of Google-approved vehicle ads providers'. The pages read do not say whether the Google feed is built from ClickDMS stock or website stock, so this is a Click Dealer service rather than a documented ClickDMS feature. Meta: no claim of Facebook or Meta inventory ads or catalogue feeds was found; ClickSocial is described only as social media campaigns. Finance partners (Codeweavers, iVendi) appear as logos only, with no description of the integration. VRM, HPI and DVLA providers are not named. No export formats (CSV, XML, FTP) or public API were documented. Company address not shown on the pages read; the phone number is 01782 (Stoke-on-Trent area code) and third-party search summaries place the company in Stoke-on-Trent, not confirmed on a vendor page. A Click Dealer news headline (August 2026) says it 'puts independent dealer stock into ChatGPT', article not read. Ambiguity: not to be confused with DealerClick, a separate US DMS for independent dealers.",
+      "sources": [
+        "https://www.clickdealer.co.uk/dealer-management-system/",
+        "https://www.clickdealer.co.uk/?p=30978",
+        "https://www.clickdealer.co.uk/google-vehicle-ads/",
+        "https://clickdealer.co.uk/"
+      ]
+    },
+    {
+      "slug": "dealercenter",
+      "name": "DealerCenter",
+      "vendor": "Nowcom Corporation",
+      "hq": "US",
+      "markets": [
+        "US"
+      ],
+      "us_only": true,
+      "for_whom": "Mainly independent used car dealers, including Buy Here Pay Here (BHPH) dealers; the vendor site also lists franchise, franchise-backed independent, finance and wholesale operations. The vendor states it is 'Trusted by more than 20,000+ dealerships'.",
+      "what_it_does": "A web and mobile dealer management system covering deal desking, F&I, inventory, CRM, BHPH portfolio management, dealer websites, digital marketing and reporting.",
+      "existing_feeds_and_exports": [
+        "Inventory distribution to '30+ marketing sites such as Facebook Marketplace, OfferUp, and CarGurus' (vendor homepage)",
+        "Craigslist classified posting ('Online Ad Post (with Craigslist)')",
+        "CarZing named as a listing destination",
+        "Facebook Inventory and Facebook scheduled business page posting",
+        "Inventory import and auto-sync to dealer websites",
+        "Listed integrations (SourceForge): AutoSweet, Birdeye, Carpay, QuickBooks Online, Spyne, Lead Friendly, CoreConnect, CoreRecon"
+      ],
+      "native_google_vehicle_ads": null,
+      "native_meta_aia": true,
+      "uk_specifics": [],
+      "notes": "US only: the sign-up form lists US states and Puerto Rico, US data sources are used (NADA, KBB, Black Book, Manheim MMR, Carfax, AutoCheck, US credit bureaus), and no UK presence was found. Vendor confirmed as Nowcom Corporation (SourceForge lists the vendor as Nowcom, founded 1996, United States; third-party sources place Nowcom in Los Angeles, not confirmed on a vendor page). Meta: the vendor homepage names 'Facebook Inventory' and Facebook Marketplace as destinations; it does not use the term Automotive Inventory Ads. Search results also refer to a 2021 AutoSweet partnership for Facebook, Facebook Marketplace and Google advertising using DealerCenter inventory feeds, but the AutoSweet page returned 403 and could not be read, and it may be out of date. Google Vehicle Ads: no vendor claim found, so null. Dealer counts vary between sources (19,000 to 22,000); only the vendor's '20,000+' is recorded. No export format or public API documentation found.",
+      "sources": [
+        "https://www.dealercenter.com/",
+        "https://sourceforge.net/software/product/DealerCenter/"
+      ]
+    },
+    {
+      "slug": "dealerkit",
+      "name": "DealerKit",
+      "vendor": "DealerKit",
+      "hq": "UK",
+      "markets": [
+        "UK"
+      ],
+      "us_only": false,
+      "for_whom": "Car dealerships; the vendor describes it as 'Made by dealers, for dealers'. Trade press describes it as built by car dealers and used at a used car dealership. No dealer count is stated on the vendor site.",
+      "what_it_does": "A cloud dealer management system covering stock management and advertising, sales and finance, customer engagement, workshop and bodyshop management, and performance reporting.",
+      "existing_feeds_and_exports": [
+        "Stock synchronised to online platforms ('Synchronise inventory with online platforms to optimise reach')",
+        "Partner logos on the vendor site: Auto Trader, CarGurus, Motors, eBay",
+        "Website stock feed supported by Car Dealer 5 ('DealerKit feed supported': 'Update your CD5 website using the stock data already managed inside DealerKit')",
+        "Accounting partners shown as logos: Xero, Sage"
+      ],
+      "native_google_vehicle_ads": null,
+      "native_meta_aia": null,
+      "uk_specifics": [
+        "CAP HPI shown as a partner logo (nature of integration not described)",
+        "Stock funding mentioned in general terms"
+      ],
+      "notes": "dealerkit.uk redirects to dealerkit.com. The vendor page gives no address or legal company name; it lists a UK 020 phone number. Google appears only as a partner logo with no description, and Facebook only as a social link, so both native fields are null. Car Dealer Magazine pages (Car Dealer Recommends review, Dealer Management System of the Year highly commended entries for 2024, 2025 and 2026) returned 403 and could not be read in full; search snippets from them say DealerKit was co-founded in 2021 by Lee Shayler and Oliver Green, costs from 149 GBP per month, and that the reviewing dealer used it to feed Auto Trader, CarGurus and Motors/Cazoo. These are not confirmed from a page read. No export formats, API documentation, VRM or DVLA lookups were found. No other product called DealerKit sold to UK vehicle dealers was found.",
+      "sources": [
+        "https://dealerkit.com/",
+        "https://www.cardealer5.co.uk/"
+      ]
+    },
+    {
+      "slug": "dragondms",
+      "name": "Dragon DMS",
+      "vendor": "Dragon2000 Ltd",
+      "hq": "UK",
+      "markets": [
+        "UK"
+      ],
+      "us_only": false,
+      "for_whom": "Independent and franchised car dealers, used car dealers, garages and service centres; the vendor FAQ also lists van and commercial, classic car, motorhome and motorcycle dealers. The vendor states it is used by over 1,000 UK car dealers and service centres.",
+      "what_it_does": "A cloud dealer management system (DragonDMS) covering vehicle stock and sales, workshop, parts, CRM and leads, websites, accounting and vehicle appraisals. Dragon2000 also builds dealer websites.",
+      "existing_feeds_and_exports": [
+        "Stock entered once in the DragonDMS stock book and sent to the dealer's Dragon2000 website and advertisers",
+        "Auto Trader Connect real-time stock updates; Auto Trader leads fed back into DragonDMS",
+        "Advertiser feeds listed in the knowledge base: AA Cars, AutoTrader, Car Finance 247, CarGurus, CarWow, eBay Motors Pro, eBay Motors Group, Exchange & Mart, PistonHeads, Used Cars NI",
+        "Stock broadcast page also names Motors; logos include Carhuna, Gumtree, RAC, Facebook and Stellantis (logos only)",
+        "Sage accounts integration and Making Tax Digital package",
+        "Google Vehicle Ads for Dragon2000-built websites"
+      ],
+      "native_google_vehicle_ads": true,
+      "native_meta_aia": null,
+      "uk_specifics": [
+        "HPI provenance checks with NMR, Glass or CAP valuations and vehicle spec add-ons",
+        "Experian AutoCheck and MotorCheck provenance reports",
+        "CAP black book and red book valuations and NVD specification data",
+        "MotorSpecs specification data per lookup",
+        "Royal Mail postcode lookup and TPS telephone checks",
+        "Making Tax Digital via Sage",
+        "Car finance integration and leads from a finance provider (provider not named)"
+      ],
+      "notes": "Google Vehicle Ads: Dragon2000 says it was 'one of the select few companies taking part in the beta program' and that the feature is for 'users of Dragon2000-built car dealer websites' (post dated 16 October 2024); a later post covers motorhomes and caravans. The knowledge base also links an article titled 'Managed Google Vehicle Ads', not read. It is not stated that DragonDMS stock alone (without a Dragon2000 website) can feed Google. Meta: a Facebook logo appears among channel logos on the stock broadcast page, but no Facebook or Meta inventory feed is described, so null. Feed transport or file formats (FTP, XML, CSV, API) are not documented; most feeds are enabled by ticking vehicles and contacting support. VRM and DVLA lookups are not named. Company address: The Byre, Blisworth Hill Business Park, Northamptonshire; founded 1995. The product has also been listed as 'Dragon2000 DMS' on software directories.",
+      "sources": [
+        "https://www.dragon2000.co.uk/dragondms-overview/",
+        "https://dragon2000.co.uk/stock-broadcast",
+        "https://knowledgebase.dragon2000.co.uk/knowledge-base/setting-up-online-advertisers/",
+        "https://www.dragon2000.co.uk/google-vehicle-ads-now-available-to-uk-car-dealers/"
+      ]
+    },
+    {
+      "slug": "gemini-evolution",
+      "name": "Gemini Evolution",
+      "vendor": "Gemini Computer Systems Ltd (trading as Gemini Systems)",
+      "hq": "UK",
+      "markets": [
+        "UK"
+      ],
+      "us_only": false,
+      "for_whom": "Franchised and independent dealers from single sites to multi-site and multi-franchise groups; case studies on the vendor site include a PLC group, a multi-site used car business, a Ford dealer and a van dealer. The vendor states it is 'Trusted at over 600 dealership sites'.",
+      "what_it_does": "Evolution is a dealer management system covering workshop, parts, vehicle sales, CRM, accounts, marketing and dashboards, with technician and eVHC apps. Gemini is also building Gemini Cloud, a browser-based layer that works alongside Evolution DX through its own API.",
+      "existing_feeds_and_exports": [
+        "Portal and marketplace integrations named on the vendor site: Auto Trader, Autoweb, CarGurus",
+        "Dealer website integrations: Dealer Internet, DealerWeb",
+        "Open API: vendor cites '35+ API Integration Partners'",
+        "Over 100 manufacturer interfaces (for example Ford, Honda, Fiat, Jaguar, Citroen, BYD)",
+        "Accounting: own accounts module or Sage or Xero",
+        "Other named integrations: Paymentsense, Royal Mail, WhatsApp, Manheim Auctions"
+      ],
+      "native_google_vehicle_ads": null,
+      "native_meta_aia": null,
+      "uk_specifics": [
+        "CAP HPI, MotorCheck and Motordat vehicle data and valuation integrations",
+        "MotorCheck vehicle history reports ordered from within the Evolution vehicle order process (2019 trade report)",
+        "Royal Mail integration"
+      ],
+      "notes": "Vendor and country confirmed: Gemini Computer Systems Ltd, trading as Gemini Systems, Kingsley Road, Lincoln, UK. Founding date conflicts: the vendor footer says 'since 1993' while third-party directory summaries say 1990. The product is marketed as Evolution DMS and also Evolution DX; not to be confused with Softbase Evolution, a separate US dealer system. Integrations are listed as partner names or logos; the vendor site does not describe how the Auto Trader or CarGurus feeds work. No mention of Google Vehicle Ads or Facebook/Meta inventory feeds was found (Facebook appears only as a social link). No finance lender (Codeweavers, iVendi) is named. Ireland or other markets not confirmed. AM-online coverage returned 403 and could not be read.",
+      "sources": [
+        "https://www.gemini-systems.co.uk/",
+        "https://www.fleetpoint.org/?p=59092"
+      ]
+    },
+    {
+      "slug": "goxee",
+      "name": "Goxee",
+      "vendor": "Goxee Dealer Corp.",
+      "hq": "US",
+      "markets": [
+        "US",
+        "Canada"
+      ],
+      "us_only": true,
+      "for_whom": "Independent dealerships, franchise dealerships and dealer groups (vendor About page). No dealer count is stated by the vendor.",
+      "what_it_does": "Cloud dealership software covering vehicle inventory management, dealer websites, CRM, phone and messaging, an AI voice agent, video calls and market pricing tools. Inventory can be exported to listing sites and connected providers listed in its integrations directory.",
+      "existing_feeds_and_exports": [
+        "Inventory export to listing sites via its integrations directory (148 companies listed), including CarGurus, Cars.com and AutoTrader (US) shown as 'Inventory export'",
+        "Help Center 'Certified Partners' list includes eBay Motors, Edmunds, TrueCar, OfferUp, Carsforsale.com, KBB, Vast, autoTRADER.ca, Kijiji and EDealer.ca",
+        "Automatic Craigslist posting (Craigslist Poster, credit based)",
+        "Facebook Marketplace Poster: a Google Chrome extension that publishes multiple selected vehicles to the Facebook Marketplace Vehicles section from the dealer's own browser session",
+        "Meta Facebook connection: connect a Facebook Page and Messenger 'to sync your inventory for Facebook Ads'",
+        "Inventory import from other providers, including FTPS (port 21) and SFTP (port 22) upload to import.goxeedealer.com",
+        "Manual inventory export as PDF or spreadsheet from Inventory Manager"
+      ],
+      "native_google_vehicle_ads": null,
+      "native_meta_aia": true,
+      "uk_specifics": [],
+      "notes": "North American product: the vendor says it is 'Designed and built in California, USA', the site is offered in English and Spanish, prices are in US dollars and the partner list includes Canadian sites (autoTRADER.ca, Kijiji, EDealer.ca, Carpages.ca). No UK presence, UK portals or UK data services (VRM, DVLA, HPI) were found. Meta: the Help Center article 'Meta Facebook' says connecting a Facebook Page and Messenger syncs inventory 'for Facebook Ads'; it does not name Automotive Inventory Ads or a vehicle catalogue, so the exact ad product is unverified. The Facebook Marketplace tool is a browser extension that automates posting, not a server-side feed. No mention of Google Vehicle Ads, Google vehicle listings or Merchant Center was found on the site or Help Center topics checked (Inventory, Marketing, Website). The integrations page rendered only 48 of 148 listed companies without JavaScript, so the full export list was not checked. The 'Certified Partners' list does not state the direction (import or export) of each connection.",
+      "sources": [
+        "https://www.goxeedealer.com/about",
+        "https://www.goxeedealer.com/integrations",
+        "https://www.goxeedealer.com/docs.php?questionid=435",
+        "https://www.goxeedealer.com/docs.php?questionid=438"
+      ]
+    },
+    {
+      "slug": "incadea",
+      "name": "incadea",
+      "vendor": "incadea GmbH (part of Volaris Group and Constellation Software Inc.)",
+      "hq": "Germany",
+      "markets": [
+        "global"
+      ],
+      "us_only": false,
+      "for_whom": "Dealerships from small workshops to large dealer groups, importers, commercial vehicle and truck businesses and independent workshops, with integrations to 60+ OEM brands. The vendor states 4,000+ dealerships, 76,000+ users and presence in more than 100 countries or markets.",
+      "what_it_does": "A dealer management system built on Microsoft Dynamics 365 Business Central, alongside the cloud-based incadea Automotive Cloud and the web-based incadea Automotive Suite. It covers dealership operations across sales, aftersales, parts and accounting, with OEM integrations.",
+      "existing_feeds_and_exports": [
+        "OEM integrations (vendor states 60+ OEM brands)",
+        "Open CRM Interface for data exchange with external CRMs",
+        "Open Accounting Interface (OAI) exporting DMS data to external accounting software",
+        "Vehicle damage calculation interface (Audatex, SilverDAT)",
+        "PartsLink24 interface for parts ordering",
+        "API-first automotive cloud platform and partner ecosystem (CRM, accounting, marketing automation, customer communication, online payments)"
+      ],
+      "native_google_vehicle_ads": null,
+      "native_meta_aia": null,
+      "uk_specifics": [],
+      "notes": "Registered office in Munich, Germany (incadea GmbH legal notice). The vendor site lists no UK office, UK portals (Auto Trader etc.) or UK data services. UK history: in November 2017 the UK dealer group Thurlow Nunn (Vauxhall franchised) agreed to adopt incadea, then a Cox Automotive business, and an 'incadea UK' managing director was quoted (Finance Connect report). Current UK customer base and UK support could not be verified. No vehicle advertising portal feeds, Google Vehicle Ads or Meta automotive feeds were found on the vendor site; any advertising feed would likely need to come from a third party via its APIs, but this is not documented.",
+      "sources": [
+        "https://www.incadea.com/en/company/about-us/",
+        "https://www.incadea.com/en/automotive-solutions/connected-solutions/native-integrations/",
+        "https://www.incadea.com/en/legal-notice/",
+        "https://finance-connect.com/thurlow-nunn-adopts-incadea-technology/"
+      ]
+    },
+    {
+      "slug": "keyloop",
+      "name": "Keyloop",
+      "vendor": "Keyloop (Keyloop Holdings (UK) Limited)",
+      "hq": "UK",
+      "markets": [
+        "global"
+      ],
+      "us_only": false,
+      "for_whom": "Car retailers, including multi-site franchised retail groups, and vehicle manufacturers. The vendor states more than 25,000 retailers and 90 OEMs use its software.",
+      "what_it_does": "Keyloop provides dealer management systems (including Autoline, Drive and a cloud SaaS version of Autoline) and the Fusion Automotive Retail Platform, which adds products such as Vehicle Hub (vehicle inventory management), Sales Hub, Service Hub and Acquisition Hub.",
+      "existing_feeds_and_exports": [
+        "Open APIs: an open API operational layer connecting DMS data to approved manufacturer and partner applications, with an approved partner programme",
+        "Vehicle Hub: Autotrader integration (UK product updates note that adverts stay live on AutoTrader during negotiations or reservations until the vehicle is sold)",
+        "Vehicle Hub: pushes tagged vehicle sets to the retailer's ecommerce platform and keeps marketplaces in sync (marketplaces not named)",
+        "Integration to third-party vehicle valuation providers (providers not named)"
+      ],
+      "native_google_vehicle_ads": null,
+      "native_meta_aia": null,
+      "uk_specifics": [
+        "Autotrader integration through Vehicle Hub",
+        "Keyloop (UK) Limited is an FCA appointed representative of Product Partnerships Limited for arranging regulated credit"
+      ],
+      "notes": "Keyloop (UK) Limited and Keyloop Holdings (UK) Limited are UK companies; the trading entities page gives a registered office in Reading, UK, but the site does not use the word 'headquarters'. Trading entities exist across Europe, Asia, the Middle East, South Africa, Mexico and Canada, and the contact form offers a 'Canada & United States' region. Keyloop Marketing Services offers managed PPC on Google and Bing and paid social on Meta, TikTok and LinkedIn, but no Google Vehicle Ads or Meta automotive inventory feed is advertised. AM-online reported a live Autotrader stock sync for Vehicle Hub (publish, reserve and remove in real time); that article was blocked to automated access and was not read directly. Names such as 'Keyloop Interface' or 'Keyloop Marketplace' were not found on the vendor site; the site refers to 'Open APIs' and a partner programme. Third-party vendor documentation refers to a developer portal at developer.keyloop.io, which was not checked.",
+      "sources": [
+        "https://keyloop.com/about-us",
+        "https://keyloop.com/dms",
+        "https://keyloop.com/uk-product-updates",
+        "https://keyloop.com/keyloop-trading-entities"
+      ]
+    },
+    {
+      "slug": "motordesk",
+      "name": "MotorDesk",
+      "vendor": "Chief Mechanic Limited (trading as MotorDesk)",
+      "hq": "UK",
+      "markets": [
+        "UK",
+        "Ireland"
+      ],
+      "us_only": false,
+      "for_whom": "The vendor lists used car, independent, franchised and new car, multi-site and supermarket, van, truck, motorcycle, motorhome, caravan, prestige, plant and machinery dealers, and garages and workshops. No customer count is stated.",
+      "what_it_does": "Cloud dealer management system built around one vehicle record, covering stock management, buying and appraisals, prep and workshop, marketing, leads and CRM, sales and invoicing, accounting, finance and compliance, dealer websites and mobile apps. It publishes stock to marketplaces and advertising feeds from that record.",
+      "existing_feeds_and_exports": [
+        "AutoTrader (AutoTrader Connect partner; updates sent instantly via API)",
+        "Cazoo (formerly eBay Motors Group), reaching eBay, Gumtree and Motors.co.uk",
+        "CarGurus",
+        "AA Cars",
+        "Car & Classic",
+        "carwow",
+        "Google Vehicle Ads (feed URL for a Google Merchant Centre data source)",
+        "Facebook Automotive Ads ('Facebook Auto' sales channel feed URL for a Meta 'Auto - Vehicles' catalogue)",
+        "TikTok Auto Inventory",
+        "Google Business Profile",
+        "XML feed for custom destinations",
+        "WordPress plugin for existing dealer websites",
+        "REST API v2 with webhooks (Growth plan and above)",
+        "Vendor states 50+ sales channels; non-AutoTrader channels update on their own schedules, from every 30 minutes to daily"
+      ],
+      "native_google_vehicle_ads": true,
+      "native_meta_aia": true,
+      "uk_specifics": [
+        "Registration lookup (UK and Ireland)",
+        "AutoTrader trade account gives free lookups, valuations and market data; otherwise lookups, history checks and valuations are pay as you go",
+        "Website finance calculators with iVendi, Codeweavers, Evolution Funding, DSG, Jigsaw Finance, CarFinance 247 and Santander",
+        "Full finance application journey with AutoTrader Finance and AU Finance",
+        "Accounting sync with Xero, QuickBooks and Sage",
+        "UK tax rules supported"
+      ],
+      "notes": "Google: the help article 'Connecting Google Vehicle Ads' says MotorDesk 'provides a feed for use with Google Vehicle Ads'; the dealer adds a Google Vehicle Ads sales channel, sets a matching Google store (shop) code, and adds the MotorDesk feed URL in Merchant Centre via 'Add products from a file'. Google account setup and campaign management are left to the dealer and Google support. Meta: the help article 'Connecting Facebook/Meta Catalogue & Automotive Ads' says MotorDesk feeds a Facebook catalogue (type 'Auto - Vehicles') automatically via a feed URL, for Facebook Automotive Ads and carousels; the dealer creates the catalogue and ads in Meta. The Meta integration FAQ says the integration provided is Facebook Automotive Ads, not Facebook Marketplace listing. The regions page says MotorDesk is built primarily for the UK and Ireland, with partial support (VIN lookup, some features) elsewhere. DVLA and HPI are not named on the pages read; vehicle data partners named are AutoTrader, AutoGrab and MotorCheck.ie (MotorCheck logo also appears on the homepage). Registered office in Ipswich per the site's organisation data; founded February 2021.",
+      "sources": [
+        "https://help.motordesk.com/docs/advertising/sales-channels/connecting-google-vehicle-ads/",
+        "https://help.motordesk.com/docs/setup/setup-facebook-meta-catalogue-automotive-ads",
+        "https://motordesk.com/integrations/marketplaces/",
+        "https://motordesk.com/region/"
+      ]
+    },
+    {
+      "slug": "mydealershipview",
+      "name": "MyDealershipView",
+      "vendor": "MYTRADEVIEW LTD (trading as MYDEALERSHIPVIEW)",
+      "hq": "UK",
+      "markets": [
+        "UK"
+      ],
+      "us_only": false,
+      "for_whom": "Independent used car dealerships in the UK, from small family businesses to prestige and performance specialists and new dealers starting from home. An Enterprise option is offered for larger dealers. No customer count is stated.",
+      "what_it_does": "Dealer management system for independent UK used car dealers covering stock management, sales and VAT margin scheme invoicing, CRM and lead management, test drive records, workshop job cards and prep, dealer website templates and free public listing pages. Optional paid add-ons cover social media automation and a managed Google Vehicle Ads and PPC service.",
+      "existing_feeds_and_exports": [
+        "AutoTrader (authorised integration partner; AutoTrader Connect APIs including Deal Builder, stock, adverts and valuations)",
+        "CarGurus and PistonHeads adverts, and CarGurus leads",
+        "Motors (leads; also listed as an advertising channel)",
+        "AA Cars, CarsLinkAI and MotifyMe (listed advertising channels)",
+        "Facebook Marketplace and Google (listed as advertising channels on the features page)",
+        "Free public MYDV listings pages for every vehicle",
+        "Dealer website templates fed from live stock",
+        "Social media automation posting stock to Facebook, Instagram, X, YouTube Shorts and TikTok (paid add-on)",
+        "Data export on request and invoice exports for accountants"
+      ],
+      "native_google_vehicle_ads": true,
+      "native_meta_aia": null,
+      "uk_specifics": [
+        "DVLA vehicle data and registration lookup",
+        "DVSA MOT history on vehicle lookup",
+        "VAT margin scheme invoicing",
+        "Codeweavers and iVendi finance on dealer websites",
+        "AutoTrader valuations via AutoTrader Connect",
+        "UK data centres"
+      ],
+      "notes": "Google: the features page describes 'Managed Google Vehicle Ads and PPC', run by the MYDV team, putting every car in stock on Google with photos, price and mileage linking to the dealer website, priced as a one-time setup fee plus ad spend paid to Google. This is a managed service rather than a self-serve feed, and the separate marketing site (marketing.mydealershipview.com) still lists Google Vehicle Ads as 'Coming soon', so current availability is ambiguous. Meta: the features page lists 'Facebook Marketplace' among the channels a car can be advertised on; no Facebook Automotive Inventory Ads or vehicle catalogue feed is claimed, and managed 'Meta Ads' is listed as 'Coming soon' on the marketing site. How the Facebook Marketplace listing is delivered (feed, partner or manual posting) is not documented. No CSV or XML feed export for third parties was found. Registered in England and Wales (company number 16123003); the town of the head office is not stated on the pages read. native_meta_aia set to null: the only Facebook claim found is Facebook Marketplace listing, which is not a Meta Automotive Inventory Ads catalogue feed.",
+      "sources": [
+        "https://mydealershipview.com/about",
+        "https://mydealershipview.com/features",
+        "https://mydealershipview.com/integrations",
+        "https://marketing.mydealershipview.com/"
+      ]
+    },
+    {
+      "slug": "navigator",
+      "name": "Navigator",
+      "vendor": "Dealer Management Services Ltd (trading as DMS Navigator)",
+      "hq": "UK",
+      "markets": [
+        "UK"
+      ],
+      "us_only": false,
+      "for_whom": "UK dealers in three groups named by the vendor: independent dealers, motorhome and leisure dealers, and franchised dealers. Its Trustpilot business listing describes the users as car, van, motorhome and caravan dealerships, including car supermarkets. No scale figures are stated.",
+      "what_it_does": "A cloud-based dealer management system covering sales, aftersales, workshop, CRM and accounts. Modules named by the vendor are Sales 360 CRM, Accounts, Vehicle Stock Administration, Integration, After Sales, the My Auto Companion app and Marketing.",
+      "existing_feeds_and_exports": [
+        "Auto Trader Connect: described by the vendor as two-way advert synchronisation, with Auto Trader enquiries passed into Navigator as tagged leads",
+        "Separate one-way overnight sync that imports Auto Trader listing data (colour, descriptions, images) into existing Navigator stock records, matched on registration and chassis number",
+        "Vehicle web services stock feed: report XML_VEHICLE_STOCK_LIST, returned as XML, JSON or HTML via an API key on services.dmservices.co.uk, with a separate image endpoint; the vendor asks websites to refresh no more than once per hour",
+        "Free API for website providers; named website integrations are 67 Degrees, Gforces, Starkwood Media, Blueskies and AutoWeb",
+        "Web updates sent to scheduled third parties, including Auto Trader (vendor wording)",
+        "Lead integrations: enquiries from eBay, Gumtree and Auto Trader into Sales 360 CRM; API-key lead integrations named for CarGurus and Auto Trader in the support centre"
+      ],
+      "native_google_vehicle_ads": null,
+      "native_meta_aia": null,
+      "uk_specifics": [
+        "Motor Check vehicle history integration (vendor page about four years old)",
+        "Manufacturer franchise interfaces (parts files, price updates, reporting) for brands including Audi, Citroen, Fiat, Alfa Romeo, Honda, Hyundai, Omoda and Jaecoo",
+        "Book a Movement vehicle delivery and transfer integration",
+        "JudgeService and Trustpilot review integrations",
+        "Integrations with valuation tools, parts suppliers and finance providers are stated in general terms; no finance provider is named"
+      ],
+      "notes": "Only one UK product called Navigator matched the brief: Navigator DMS from Dealer Management Services Ltd (company no. 03394726), 70 to 76 Attercliffe Road, Sheffield. The old domain dmservices.co.uk redirects to dmsnavigator.com. Its XML_VEHICLE_STOCK_LIST web service matches the description of exporting a vehicle stock list report as XML, but it is a pull API for website developers rather than a file export, and adding or removing feed fields carries a consultancy fee. No other dealer system named Navigator with UK leisure-vehicle use was found. Nothing on the vendor pages read mentions Google Vehicle Ads, Meta catalogues or Facebook Marketplace; Facebook appears only as a social media link. Motors.co.uk and PistonHeads feeds were not found. Pricing (from 50 GBP per user on Capterra) is from a directory, not the vendor.",
+      "sources": [
+        "https://www.dmsnavigator.com/",
+        "https://www.dmsnavigator.com/navigatordms/autotrader-connect",
+        "https://www.dmsnavigator.com/navigatordms/website-integration",
+        "https://dmsnavigator.freshdesk.com/support/solutions/articles/103000347042-vehicle-web-services-guide"
+      ]
+    },
+    {
+      "slug": "reynolds-power",
+      "name": "Reynolds and Reynolds POWER",
+      "vendor": "Reynolds and Reynolds (UK business: Reynolds and Reynolds Limited, Birmingham)",
+      "hq": "US",
+      "markets": [
+        "UK",
+        "US",
+        "Germany",
+        "France"
+      ],
+      "us_only": false,
+      "for_whom": "The UK site says it serves franchise and independent dealerships, commercial vehicle operators, motorcycle retailers and OEMs. Manufacturer work is named with Ford, DAF, Renault-Nissan, VW Group and Stellantis. No dealer or rooftop counts are stated.",
+      "what_it_does": "POWER is the dealer management system sold by Reynolds and Reynolds UK, covering sales, service, parts and accounts from a single point of data entry, with standard and custom management reports. It connects to the vendor's Claro CRM and showroom system.",
+      "existing_feeds_and_exports": [
+        "Third-party connectivity stated as 'OEMs, RTC, ATG, and many more'",
+        "Partner list includes Autotrader (described as an automotive marketplace and vehicle advertising partner)",
+        "Partner list includes ATG (digital retailing and dealer website technology) and AutoWeb Design (websites and digital marketing)",
+        "Partner list includes TrackBack (vehicle tracking and stock management), CitNOW (video) and Qube (data and systems integration)",
+        "2017 press release: POWER works with Reynolds' Contact Advantage and Aptus Websites platforms"
+      ],
+      "native_google_vehicle_ads": null,
+      "native_meta_aia": null,
+      "uk_specifics": [
+        "Ford Certified Provider",
+        "DAF Trucks Gold Integration Level certification",
+        "Added to Hyundai Motor UK's approved DMS list (December 2017)",
+        "Partner list includes Solera CAP HPI, Experian, Codeweavers and Mobilize Financial Services",
+        "UK-based support team in Birmingham"
+      ],
+      "notes": "Reynolds and Reynolds UK still trades: the UK site lists POWER DMS, Claro CRM, the Reynolds Integrated Telephone System and REYDAR, with a UK headquarters at 1200 Bristol Road South, Birmingham (Reynolds and Reynolds Limited, registered in England and Wales no. 4286244). The UK business descends from Kalamazoo (Birmingham), acquired by UCS in 2001, which merged with Reynolds and Reynolds in 2006; corporate HQ is Dayton, Ohio. ERA-IGNITE is not listed on the UK site, so this entry covers POWER as sold in the UK only. The partner page lists logos with one-line descriptions but does not say what each integration does, so it is not confirmed that POWER pushes stock to Auto Trader itself rather than through a partner such as a website supplier. No stock export format (XML, CSV, FTP) or public API is documented on the pages read. No Google Vehicle Ads or Meta catalogue claims were found.",
+      "sources": [
+        "https://www.reyrey.co.uk/en-gb/solutions/power-dms",
+        "https://www.reyrey.co.uk/en-gb/company/our_partners",
+        "https://www.reyrey.co.uk/en-gb/company/contact-us",
+        "https://prnewswire.co.uk/news-releases/reynolds-power-dms-added-to-hyundai-motor-uks-dms-approved-list-664965933.html"
+      ]
+    },
+    {
+      "slug": "tekion",
+      "name": "Tekion",
+      "vendor": "Tekion Corp",
+      "hq": "US",
+      "markets": [
+        "North America",
+        "UK"
+      ],
+      "us_only": false,
+      "for_whom": "Franchised dealer groups. In the UK its announced customers are two privately owned franchised groups: Hartwell (11 locations; Ford, BYD, Omoda, Jaecoo, GWM) and Haynes Automotive (Ford, Changan, Vauxhall).",
+      "what_it_does": "Automotive Retail Cloud (ARC) is a cloud-native platform that includes DMS functions for sales, service, parts and accounting, plus CRM, analytics, digital retail and digital service tools. Tekion also offers Automotive Enterprise Cloud and Automotive Partner Cloud.",
+      "existing_feeds_and_exports": [
+        "Automotive Partner Cloud for third-party integrations (named as a separate offering; specific UK partners not listed)",
+        "UK landing page refers to integrations and data flow between dealer systems only in general terms"
+      ],
+      "native_google_vehicle_ads": null,
+      "native_meta_aia": null,
+      "uk_specifics": [
+        "UK landing page promotes FCA compliance features: regulatory documentation, digital disclosures and an audit trail"
+      ],
+      "notes": "UK presence is recent and small: Hartwell was announced on 16 September 2025 as Tekion's first UK partnership, with a phased rollout starting at one store; Haynes Automotive was announced on 20 October 2026, switching two sites (Maidstone and Canterbury) from 1 December 2026. No UK office address was found. The HQ (Pleasanton, California) comes from a Business Wire dateline seen in search results, not from a page read in full. Tekion's UK page does not mention Auto Trader, VRM lookup, HPI, DVLA, finance providers, OEM approvals, export formats or APIs. No Tekion source was found claiming native Google Vehicle Ads or Meta automotive inventory feeds; in the US, ad and listing syndication appears to run through third-party partners, which was not verified.",
+      "sources": [
+        "https://go.tekion.com/uk",
+        "https://tekion.com/blog/hartwell-selects-tekions-ai-powered-automotive-retail-cloud-to-transform-its-uk-dealerships",
+        "https://nfda-uk.co.uk/hartwell-selects-tekions-ai-powered-retail-cloud-to-transform-its-uk-dealerships/",
+        "https://www.bastillepost.com/global/article/6270700-haynes-bros-ltd-selects-tekions-automotive-retail-cloud-ai-to-modernise-operations"
+      ]
+    },
+    {
+      "slug": "titan-dms",
+      "name": "Titan DMS",
+      "vendor": "Titan Dealer Management Solutions (Titan DMS)",
+      "hq": "Australia",
+      "markets": [
+        "Australia",
+        "New Zealand",
+        "UK",
+        "Japan",
+        "South Africa",
+        "Thailand",
+        "Middle East",
+        "Vietnam"
+      ],
+      "us_only": false,
+      "for_whom": "Automotive OEMs and dealerships, plus agriculture, construction, motorcycle and truck dealers. The UK page shows testimonials from UK car, agricultural and construction equipment dealers. No scale figures are stated.",
+      "what_it_does": "A hosted dealer management system covering showroom (vehicle sales), service, parts, administration, CRM and reporting, with add-ons such as appraisal, parts eCommerce, eSign and analytics.",
+      "existing_feeds_and_exports": [
+        "Open APIs ('over 150 API endpoints') for connecting data to third-party applications",
+        "Titan API Connections; vendor claims integration with 'over 80' partners and lists 34",
+        "Listed partners are mostly Australian, e.g. Carsales, Bikesales, Drive, Auto Buyers Guide, Country Cars, Cox Automotive; the vendor notes regional access to partners may vary",
+        "Power BI connectivity"
+      ],
+      "native_google_vehicle_ads": null,
+      "native_meta_aia": null,
+      "uk_specifics": [],
+      "notes": "Only one product called Titan DMS was found: the Australian vendor (founded 2005 per Capterra; CB Insights places HQ in North Lakes, Queensland). It is not related to Pinewood or CitNOW. It has a UK office at Unit 13a, Warwick Innovation Centre, Warwick Technology Park, Warwick, and a UK regional site. The UK integrations page lists the same 34 partners as the global page and names no UK portals (Auto Trader, Motors, eBay, CarGurus), UK finance providers or UK vehicle data services (HPI, DVLA). The UK page shows an OEM logo wall (including JCB, Land Rover, Triumph and Ducati) and a newsroom headline about BMW network approval, but gives no detail. No stock export format, Google Vehicle Ads or Meta catalogue support was found.",
+      "sources": [
+        "https://www.titandms.com/",
+        "https://www.titandms.com/uk",
+        "https://www.titandms.com/uk/integrations"
+      ]
+    },
+    {
+      "slug": "vehiso",
+      "name": "Vehiso",
+      "vendor": "Vehiso Ltd",
+      "hq": "UK",
+      "markets": [
+        "UK"
+      ],
+      "us_only": false,
+      "for_whom": "Independent car, van and motorbike dealers, from single sites to multi-site groups (the vendor mentions dealer groups with 200+ vehicles and used-car supermarkets). Plans range from a free tier (up to 5 vehicles) to custom group pricing.",
+      "what_it_does": "A combined dealer website platform and dealer management system covering stock, enquiries and CRM, diary, invoicing, e-signatures, payments, workshop management and AI tools. It also manages stock feeds to marketplaces and ad channels.",
+      "existing_feeds_and_exports": [
+        "Auto Trader: official Auto Trader Connect integration partner, stock pushed and kept in sync",
+        "CarGurus, PistonHeads, Motors.co.uk, eBay Motors, Cazoo and Gumtree Motors stock syncs",
+        "The AA Cars: daily file of selected vehicles",
+        "Meta vehicle catalogue feed URL for Facebook and Instagram automotive inventory ads",
+        "Google vehicle ads feed URL for Google Merchant Center scheduled fetch",
+        "Social posting of vehicles to Facebook, Instagram and TikTok (organic posts)",
+        "JSON REST API and signed webhooks for stock, enquiries, customers, sales and workshop",
+        "Leads forwarded to another DMS or CRM by email in ADF/XML"
+      ],
+      "native_google_vehicle_ads": true,
+      "native_meta_aia": true,
+      "uk_specifics": [
+        "Registration lookup that fills vehicle details including MOT due date; 'Enhanced Vehicle Data lookups' and valuations on paid plans",
+        "DVLA and Vehicle Data Group logos in the partner strip (not explained)",
+        "Finance integrations: Codeweavers, iVendi, CarFinance247 and AU Finance",
+        "Margin VAT scheme invoicing",
+        "Accounting integrations: Sage, Xero, QuickBooks",
+        "ULEZ checker tool"
+      ],
+      "notes": "Vehiso launched in 2022. Google claim, in its words: it gives dealers 'a private feed of your stock for your own Google Merchant Center'; the dealer needs their own UK Merchant Center account, applies to Google for vehicle ads (described as open beta in the UK) and runs them as Performance Max in their own Google Ads account; vehicles Google would reject are held back with the reason. Meta claim: it 'generates a Meta vehicle catalogue feed of your stock' for a Vehicles catalogue in Commerce Manager on a scheduled fetch, for automotive inventory ads; it states this is not Facebook Marketplace listings, which Meta stopped for partners in 2021. Both are included in every paid plan. No street address was found on the pages read. Pricing is shown in GBP, USD and EUR and one page mentions a US FTC Buyers Guide, so it may accept non-UK dealers, but the integrations are UK-focused. HPI is not mentioned.",
+      "sources": [
+        "https://vehiso.com/dealer-management-system",
+        "https://vehiso.com/google-vehicle-ads-for-car-dealers",
+        "https://vehiso.com/facebook-and-instagram-integration-for-car-dealers",
+        "https://vehiso.com/company/about-us"
+      ]
+    }
+  ]
+}

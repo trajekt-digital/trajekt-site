@@ -18,8 +18,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Awin Product Feed: Setup, API and Optimisation | Trajekt</title>
-<meta name="description" content="How Awin product data feeds work: formats, required columns, the advertiser API and Enhanced feeds, Feed Health errors and optimisation. Or let us run it.">
+<title>Awin Product Data Feeds: API, Setup and Fixes | Trajekt</title>
+<meta name="description" content="Awin product data feeds explained: required columns, the product feed API, Enhanced feeds, Feed Health errors and how to optimise. Or we run your Awin feed.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://www.trajekt.co.uk/awin-product-feed">
 <link rel="icon" type="image/svg+xml" href="/images/trajekt-icon.svg">
@@ -30,129 +30,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Trajekt">
 <meta property="og:locale" content="en_GB">
-<meta property="og:title" content="Awin Product Feed: Setup, API and Optimisation | Trajekt">
-<meta property="og:description" content="How Awin product data feeds work: formats, required columns, the advertiser API and Enhanced feeds, Feed Health errors and optimisation. Or let us run it.">
+<meta property="og:title" content="Awin Product Data Feeds: API, Setup and Fixes | Trajekt">
+<meta property="og:description" content="Awin product data feeds explained: required columns, the product feed API, Enhanced feeds, Feed Health errors and how to optimise. Or we run your Awin feed.">
 <meta property="og:url" content="https://www.trajekt.co.uk/awin-product-feed">
 <meta property="og:image" content="https://www.trajekt.co.uk/images/og/awin-product-feed.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Awin Product Feed: Setup, API and Optimisation | Trajekt">
-<meta name="twitter:description" content="How Awin product data feeds work: formats, required columns, the advertiser API and Enhanced feeds, Feed Health errors and optimisation. Or let us run it.">
+<meta name="twitter:title" content="Awin Product Data Feeds: API, Setup and Fixes | Trajekt">
+<meta name="twitter:description" content="Awin product data feeds explained: required columns, the product feed API, Enhanced feeds, Feed Health errors and how to optimise. Or we run your Awin feed.">
 <meta name="twitter:image" content="https://www.trajekt.co.uk/images/og/awin-product-feed.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/trajekt-b42c68a235.css">
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "Organization",
-   "@id": "https://www.trajekt.co.uk/#organization",
-   "name": "Trajekt",
-   "url": "https://www.trajekt.co.uk",
-   "logo": "https://www.trajekt.co.uk/images/trajekt-logo-512.png",
-   "email": "hello@trajekt.co.uk",
-   "areaServed": "GB",
-   "description": "Specialist product feed management for UK automotive, affiliate and ecommerce brands: managed service and feed platform."
-  },
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Home",
-     "item": "https://www.trajekt.co.uk"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Affiliate",
-     "item": "https://www.trajekt.co.uk/awin-product-feed"
-    },
-    {
-     "@type": "ListItem",
-     "position": 3,
-     "name": "Awin product feed",
-     "item": "https://www.trajekt.co.uk/awin-product-feed"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.trajekt.co.uk/awin-product-feed#service",
-   "name": "Awin product feed management",
-   "serviceType": "Affiliate product feed management",
-   "provider": {
-    "@id": "https://www.trajekt.co.uk/#organization"
-   },
-   "areaServed": {
-    "@type": "Country",
-    "name": "United Kingdom"
-   },
-   "description": "Awin advertiser product feeds built to Awin's column specification, mapped, monitored through Feed Health and kept accurate on schedule, as a managed service or on the Trajekt platform."
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "What is an Awin product data feed?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "It is a file of your products that Awin fetches on a schedule, by URL, SFTP or manual upload, and makes available to publishers such as comparison, cashback and content sites. Awin prefers CSV. Each product needs at least a product_id, product_name, price, deep_link and image_url, and in practice a description and merchant_category too."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Is there an Awin product feed API?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "There are two. Advertisers can submit Enhanced feeds through Awin's Advertiser API as JSON Lines in Google's product format, currently for the retail vertical and labelled by Awin as a pilot. Publishers use a separate download API and Create-a-Feed to pull advertisers' feeds. Most advertisers still supply a scheduled CSV through My Product Feeds."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How often does Awin update a product feed?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Scheduled feeds can be processed daily, up to four times a day, or weekly. Awin recommends updating at least every 24 hours so prices and stock stay accurate for publishers. Manual uploads only change when you upload a new file."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Why is my Awin feed amber or red?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Amber means the feed works but has issues, such as products with a missing or invalid price, name or URL, duplicate product IDs, unmapped descriptions or unmapped merchant categories. Red is fatal: usually incomplete column mapping, an unreachable URL or FTP path, or the wrong file type selected. A scheduled feed that goes red is unscheduled, and publishers keep seeing the last working version."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Why do Awin column names differ between documents?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Advertisers import with columns such as product_id, deep_link, image_url and price. Publisher downloads from Create-a-Feed use Awin's own prefixed names such as aw_product_id and aw_deep_link. Both describe the same products, seen from different sides of the network."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Can you manage our Awin feed for us?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes. We build the feed from your store, map every column and category with you, monitor Feed Health and keep prices, stock and deep links accurate on schedule. The same data can power your Google, Meta and AI shopping feeds."
-     }
-    }
-   ]
-  }
- ]
-}
-</script>
+<link rel="stylesheet" href="/assets/trajekt-aedf262361.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.trajekt.co.uk/#organization","name":"Trajekt","url":"https://www.trajekt.co.uk","logo":"https://www.trajekt.co.uk/images/trajekt-logo-512.png","email":"hello@trajekt.co.uk","areaServed":"GB","description":"Specialist product feed management for UK automotive, affiliate and ecommerce brands: managed service and feed platform."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.trajekt.co.uk"},{"@type":"ListItem","position":2,"name":"Awin product feed","item":"https://www.trajekt.co.uk/awin-product-feed"}]},{"@type":"Service","@id":"https://www.trajekt.co.uk/awin-product-feed#service","name":"Awin product feed management","serviceType":"Affiliate product feed management","provider":{"@type":"Organization","@id":"https://www.trajekt.co.uk/#organization","name":"Trajekt","url":"https://www.trajekt.co.uk/","logo":{"@type":"ImageObject","url":"https://www.trajekt.co.uk/images/trajekt-logo-512.png","width":512,"height":512}},"areaServed":{"@type":"Country","name":"United Kingdom"},"description":"Awin advertiser product feeds built to Awin's column specification, mapped, monitored through Feed Health and kept accurate on schedule, as a managed service or on the Trajekt platform."}]}</script>
 <meta name="theme-color" content="#08080a">
 <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is an Awin product data feed?","acceptedAnswer":{"@type":"Answer","text":"It is a file of your products that Awin fetches on a schedule, by URL, SFTP or manual upload, and makes available to publishers such as comparison, cashback and content sites. Awin prefers CSV. Each product needs at least a product_id , product_name , price , deep_link and image_url , and in practice a description and merchant_category too."}},{"@type":"Question","name":"Is there an Awin product feed API?","acceptedAnswer":{"@type":"Answer","text":"There are two. Advertisers can submit Enhanced feeds through Awin's Advertiser API as JSON Lines in Google's product format, currently for the retail vertical and labelled by Awin as a pilot. Publishers use a separate download API and Create-a-Feed to pull advertisers' feeds. Most advertisers still supply a scheduled CSV through My Product Feeds."}},{"@type":"Question","name":"How often does Awin update a product feed?","acceptedAnswer":{"@type":"Answer","text":"Scheduled feeds can be processed daily, up to four times a day, or weekly. Awin recommends updating at least every 24 hours so prices and stock stay accurate for publishers. Manual uploads only change when you upload a new file."}},{"@type":"Question","name":"Why is my Awin feed amber or red?","acceptedAnswer":{"@type":"Answer","text":"Amber means the feed works but has issues, such as products with a missing or invalid price, name or URL, duplicate product IDs, unmapped descriptions or unmapped merchant categories. Red is fatal: usually incomplete column mapping, an unreachable URL or FTP path, or the wrong file type selected. A scheduled feed that goes red is unscheduled, and publishers keep seeing the last working version."}},{"@type":"Question","name":"Why do Awin column names differ between documents?","acceptedAnswer":{"@type":"Answer","text":"Advertisers import with columns such as product_id , deep_link , image_url and price . Publisher downloads from Create-a-Feed use Awin's own prefixed names such as aw_product_id and aw_deep_link . Both describe the same products, seen from different sides of the network."}},{"@type":"Question","name":"Can you manage our Awin feed for us?","acceptedAnswer":{"@type":"Answer","text":"Yes. We build the feed from your store, map every column and category with you, monitor Feed Health and keep prices, stock and deep links accurate on schedule. The same data can power your Google, Meta and AI shopping feeds."}}]}</script>
 </head>
 <body class="v26">
 <a id="skip-to-content" href="#main-content">Skip to main content</a>
@@ -161,7 +56,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <main id="main-content">
 <section class="has-ph x-hero"><div class="x-ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1600&q=62" srcset="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=768&q=62 768w, https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1280&q=62 1280w, https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1600&q=62 1600w, https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=2200&q=62 2200w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high" decoding="async"><span class="x-ph-veil"></span></div>
  <div class="x-wrap">
- <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sl" aria-hidden="true">/</span><a href="/awin-product-feed">Affiliate</a><span class="sl" aria-hidden="true">/</span><span aria-current="page">Awin product feed</span></nav>
+ <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sl" aria-hidden="true">/</span><span aria-current="page">Awin product feed</span></nav>
  <span class="pill"><span class="d"></span>Awin advertiser feeds</span>
  <h1 class="x-h1">Awin product feeds, set up right and kept right.</h1>
  <p class="x-lead">Everything that decides whether publishers can promote you: the format Awin accepts, the columns it needs, the API question, Feed Health errors and how to optimise. Or hand it to us and we will run it.</p>
