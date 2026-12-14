@@ -907,3 +907,399 @@ CLAIMS = {
          "Trajekt generates your TikTok catalogue feed with sku_id, prices with a currency code, titles within the 150-character limit, video links and TikTok's 27 optional fields."),
     ],
 }
+
+
+# Follow-up sweep (Dec 2026, second pass). Written against the built pages AFTER the pairs above,
+# so each list here runs after that page's CLAIMS list.
+CLAIMS2 = {
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Removed three unattributed testimonials (no named, verifiable source) and the whole block. Removed unverified claims: 7,000 to 22,000+ phantom products, '3x or more', non-ASCII and double-quote rejection (not in OpenAI's product feed spec), 'resolves all of these'.
+    # ------------------------------------------------------------------------------------------
+    'chatgpt-product-feed.html': [
+        ('<!-- HOW IT WORKS -->\n<section style="background:var(--card2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:56px 24px">\n<div style="max-width:var(--max);margin:0 auto">\n <div style="text-align:center;margin-bottom:36px">\n <div style="font-size:13px;font-weight:600;color:var(--t3);text-transform:uppercase;letter-spacing:.07em">Trusted by UK merchants and agencies</div>\n </div>\n <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">\n <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--r-lg);padding:24px">\n <div style="display:flex;gap:4px;margin-bottom:12px">\n <span style="color:#F59E0B;font-size:16px"></span>\n </div>\n <p style="font-size:15px;color:var(--t1);margin-bottom:16px;line-height:1.65">&#8220;Finally a feed tool that handles ChatGPT Shopping. Set it up in an afternoon, feeds running the same day. The rules engine is exactly what we needed for custom label management.&#8221;</p>\n <div style="font-size:13px;font-weight:600;color:var(--t1)">PPC agency, London</div>\n <div style="font-size:12px;color:var(--t3)">Managing 8 client stores</div>\n </div>\n <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--r-lg);padding:24px">\n <div style="display:flex;gap:4px;margin-bottom:12px">\n <span style="color:#F59E0B;font-size:16px"></span>\n </div>\n <p style="font-size:15px;color:var(--t1);margin-bottom:16px;line-height:1.65">&#8220;Switched from DataFeedWatch. The UK-specific handling, EAN validation, GBP pricing, Vehicle Ad VIN support, actually works without workarounds. Saved hours of manual feed fixes every week.&#8221;</p>\n <div style="font-size:13px;font-weight:600;color:var(--t1)">Automotive retailer, Midlands</div>\n <div style="font-size:12px;color:var(--t3)">3,200 vehicle listings</div>\n </div>\n <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--r-lg);padding:24px">\n <div style="display:flex;gap:4px;margin-bottom:12px">\n <span style="color:#F59E0B;font-size:16px"></span>\n </div>\n <p style="font-size:15px;color:var(--t1);margin-bottom:16px;line-height:1.65">&#8220;The free plan is genuinely useful, not a crippled trial. We used it to validate the setup for a month before moving a 12,000-product WooCommerce store onto the Growth plan.&#8221;</p>\n <div style="font-size:13px;font-weight:600;color:var(--t1)">Fashion retailer, Manchester</div>\n <div style="font-size:12px;color:var(--t3)">12,000 products across Google, Meta &amp; TikTok</div>\n </div>\n </div>\n</div>\n</section>\n',
+         ''),
+        ('<li>Non-ASCII characters in any text field</li>',
+         '<li>Missing required fields such as brand or seller_name</li>'),
+        ('<li>Double quotes in product titles or descriptions</li>',
+         '<li>Prices that differ from your product page</li>'),
+        ('Strips all HTML, non-ASCII chars, and special characters',
+         'Strips HTML from descriptions'),
+        ('We strip HTML, remove non-ASCII characters, delete "Stylist Notes" and "Product Features" sections, remove double quotes, and normalise whitespace. ChatGPT rejects any HTML in descriptions.',
+         'We strip HTML, delete "Stylist Notes" and "Product Features" sections and normalise whitespace, so descriptions reach OpenAI as plain text.'),
+        ('Incorrect variant_dict causes ChatGPT to multiply your product count by 3× or more.',
+         'Dimensions that do not vary are left out of variant_dict.'),
+        ('If you include a colour dimension in variant_dict for every product, even single-colour products, OpenAI\'s internal engine generates all possible colour × size combinations from your catalogue. A 7,000-product catalogue becomes 22,000+ "products" in ChatGPT, most of which are phantom. This tanks approval rates and wastes your feed budget.',
+         'If you include a colour dimension in variant_dict for every product, even single-colour products, the feed describes variation that does not exist. Keep variant_dict to the dimensions that genuinely change within each group_id.'),
+        ('Including a colour dimension for a single-colour product causes OpenAI to generate all possible colour combinations from your catalogue, multiplying your product count dramatically and causing most products to be rejected. Trajekt calculates variant dimensions correctly by analysing your entire catalogue before generating output.',
+         'Including a dimension that does not vary, such as colour on a single-colour product, misdescribes the product group to ChatGPT. Trajekt calculates variant dimensions correctly by analysing your entire catalogue before generating output.'),
+        ('non-ASCII characters (curly quotes, em dashes, copyright symbols), double-quote characters in text fields, missing required fields, incorrect variant_dict causing product count inflation, and description content OpenAI considers promotional rather than factual. Trajekt automatically resolves all of these before submission.',
+         'missing required fields, variant_dict listing dimensions that do not vary, and promotional wording in descriptions. Trajekt checks for these before each run, and price or URL problems are fixed at source in your store.'),
+        ('non-ASCII characters in text fields, double quote characters in descriptions (they break CSV parsing), incorrect variant_dict causing product inflation, and missing required fields.',
+         'variant_dict listing dimensions that do not vary, and missing required fields.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Model name removed (neutral 'AI').
+    # ------------------------------------------------------------------------------------------
+    'about.html': [
+        ('Our AI enrichment layer (powered by Claude) rewrites',
+         'Our AI enrichment layer rewrites'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Model name removed; 'without hallucination', 'outperforms your competitors' and '100% validated' (unverified) removed.
+    # ------------------------------------------------------------------------------------------
+    'ai-product-feed-rules.html': [
+        ("Trajekt's AI Rules use Claude to process thousands of products automatically",
+         "Trajekt's AI Rules process thousands of products automatically"),
+        ('instructions that apply Claude AI to specific fields',
+         'instructions that apply AI to specific fields'),
+        ('Which AI model does Trajekt use for feed rules?',
+         'How does Trajekt keep AI feed rules accurate?'),
+        ('Trajekt uses Claude (by Anthropic) for AI feed rules. Claude is particularly well-suited for product data enrichment because of its ability to follow precise instructions, maintain consistent formatting, and generate factual content without hallucination.',
+         'Each AI rule works from the source fields you choose and the prompt you write, so output stays tied to your own product data. Results are cached, and you can review output before it goes into a feed.'),
+        ('structured prompts that instruct Claude to only use',
+         'structured prompts that instruct the AI to only use'),
+        ('the exact prompt that Claude follows',
+         'the exact prompt the AI follows'),
+        ("Yes. Trajekt uses Claude (Anthropic's AI) for description enrichment",
+         'Yes. Trajekt uses AI for description enrichment'),
+        ('Yes. Trajekt uses Claude (Anthropic&#x27;s AI) for description enrichment',
+         'Yes. Trajekt uses AI for description enrichment'),
+        ("Trajekt's AI Rules use Claude AI to rewrite product data at scale, improving titles, enriching descriptions, extracting missing attributes, and generating channel-specific copy that outperforms your competitors.",
+         "Trajekt's AI Rules rewrite product data at scale, improving titles, enriching descriptions, extracting missing attributes and generating channel-specific copy."),
+        ('> Claude AI powered</span>',
+         '> AI powered</span>'),
+        ('<span class="hi">100%</span></div><div class="stat-lbl">of your AI enriched output is validated before being included in feeds</div>',
+         '<span class="hi">Your prompt</span></div><div class="stat-lbl">you set the prompt, source fields and output field for every rule</div>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Model name removed (neutral 'AI').
+    # ------------------------------------------------------------------------------------------
+    'for-agencies.html': [
+        ('Trajekt uses Claude to rewrite',
+         'Trajekt uses AI to rewrite'),
+        ('Screenshot the Merchant Center Diagnostics tab',
+         "Screenshot Merchant Center's Needs attention tab"),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Model name removed (neutral 'AI').
+    # ------------------------------------------------------------------------------------------
+    'how-it-works.html': [
+        ('Trajekt uses Claude to rewrite',
+         'Trajekt uses AI to rewrite'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Model name removed (neutral 'AI').
+    # ------------------------------------------------------------------------------------------
+    'openai-ads.html': [
+        ('Trajekt uses Claude to rewrite',
+         'Trajekt uses AI to rewrite'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Model name removed (neutral 'AI').
+    # ------------------------------------------------------------------------------------------
+    'pricing.html': [
+        ('AI description enrichment (Claude)',
+         'AI description enrichment'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Model name removed (neutral 'AI').
+    # ------------------------------------------------------------------------------------------
+    'product-feed-automation.html': [
+        ('Claude-powered description rewriting',
+         'AI description rewriting'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Model name removed (neutral 'AI').
+    # ------------------------------------------------------------------------------------------
+    'product-feed-management-software.html': [
+        ('Claude-powered description rewriting',
+         'AI description rewriting'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Model name removed (neutral 'AI').
+    # ------------------------------------------------------------------------------------------
+    'product-feed-optimisation.html': [
+        ('apply Claude AI to specific fields',
+         'apply AI to specific fields'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Model name removed (neutral 'AI').
+    # ------------------------------------------------------------------------------------------
+    'help/ai-enrichment-overview.html': [
+        ('Which AI model does Trajekt use to improve product data?',
+         'How does Trajekt use AI to improve product data?'),
+        ('Trajekt uses Claude to improve product data at scale.',
+         'Trajekt uses AI to improve product data at scale.'),
+        ('AI enrichment uses Claude to improve your product data',
+         'AI enrichment uses AI models to improve your product data'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. BigCommerce has native gtin, upc and mpn fields on variants (BigCommerce Catalog API, product variants reference, fetched).
+    # ------------------------------------------------------------------------------------------
+    'bigcommerce-product-feed.html': [
+        ('BigCommerce doesn&#8217;t have a native barcode field in all versions. Trajekt maps your custom barcode/EAN attribute directly to the gtin feed field via a rule.',
+         'BigCommerce stores GTIN, UPC and MPN on each variant. Where a store keeps EANs in a custom field instead, Trajekt maps that field to gtin via a rule.'),
+        ('and 11+ other channels from the same store connection. One connect, all channels updated automatically.',
+         'and the other channels Trajekt supports, from the same store connection. One connection keeps every channel updated.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. PrestaShop has native EAN-13 or JAN, UPC, ISBN and MPN fields on products and combinations (PrestaShop 1.7 user guide, Managing products, fetched).
+    # ------------------------------------------------------------------------------------------
+    'prestashop-product-feed.html': [
+        ('PrestaShop doesn&#8217;t have a native barcode field in all versions. Trajekt maps your custom barcode/EAN attribute directly to the gtin feed field via a rule.',
+         'PrestaShop has EAN-13 or JAN, UPC, ISBN and MPN fields on products and combinations, but they are often left empty. Trajekt maps whichever field holds the barcode to gtin via a rule.'),
+        ('and 11+ other channels from the same store connection. One connect, all channels updated automatically.',
+         'and the other channels Trajekt supports, from the same store connection. One connection keeps every channel updated.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. '11+ other channels' (uncounted) made neutral.
+    # ------------------------------------------------------------------------------------------
+    'criteo-product-feed.html': [
+        ('<span class="hi">20K+</span></div><div class="stat-lbl">websites and apps in the Criteo publisher network</div>',
+         '<span class="hi">XML</span></div><div class="stat-lbl">feed in Criteo\'s format, generated from your store data</div>'),
+        ('across 20,000+ websites, apps, and retail media networks.',
+         'across publisher websites, apps and retail media networks.'),
+        ('20,000+ publisher network',
+         'Publisher and retail media network'),
+        ('Criteo works best with sufficient website traffic to build retargeting audiences, typically 10,000+ monthly visitors minimum.',
+         'Criteo works best with enough website traffic to build retargeting audiences.'),
+        ('Google Shopping and Meta advertising typically offer better options for lower-traffic merchants.',
+         'For smaller sites, Google Shopping and Meta are usually the better place to start.'),
+        ('and 11+ other channels from the same store connection. One connect, all channels updated automatically.',
+         'and the other channels Trajekt supports, from the same store connection. One connection keeps every channel updated.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. '11+ other channels' (uncounted) made neutral.
+    # ------------------------------------------------------------------------------------------
+    'ebay-product-feed.html': [
+        ('<span class="hi">30M</span></div><div class="stat-lbl">UK shoppers visit eBay monthly</div>',
+         '<span class="hi">2×</span></div><div class="stat-lbl">daily automatic refresh on Growth and above, so stock and prices stay current</div>'),
+        ('<span class="hi">2B</span></div><div class="stat-lbl">live listings on eBay globally</div>',
+         '<span class="hi">90 days</span></div><div class="stat-lbl">free on every paid plan, no card needed</div>'),
+        ('<span class="hi">300+</span></div><div class="stat-lbl">item specifics per eBay category, Trajekt maps the right ones</div>',
+         '<span class="hi">Item specifics</span></div><div class="stat-lbl">mapped from your product attributes for each eBay category</div>'),
+        ('<span class="hi">24h</span></div><div class="stat-lbl">typical time for eBay to index new listings in search</div>',
+         '<span class="hi">EAN</span></div><div class="stat-lbl">matching lets listings use eBay\'s product catalogue records</div>'),
+        ("eBay remains one of the UK's largest marketplaces with 30 million UK visitors monthly.",
+         'eBay is a long-established UK marketplace for new and used goods.'),
+        ('30M UK monthly visitors',
+         'New and used goods'),
+        ('has pre-existing product records for millions of products identified by EAN/barcode.',
+         'has product records for many branded products, identified by EAN or other barcode.'),
+        ('eBay charges: insertion fees (zero for first 1000 listings per month for private sellers), final value fees (typically 10-12.8% depending on category), and optional promoted listings fees.',
+         "eBay's fees depend on whether you sell as a private or business seller, your category and any shop subscription, and promoted listings cost extra. Check eBay's current UK fees page before setting prices."),
+        ('and 11+ other channels from the same store connection. One connect, all channels updated automatically.',
+         'and the other channels Trajekt supports, from the same store connection. One connection keeps every channel updated.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. '11+ other channels' (uncounted) made neutral.
+    # ------------------------------------------------------------------------------------------
+    'google-ai-mode-feed.html': [
+        ('and 11+ other channels from the same store connection. One connect, all channels updated automatically.',
+         'and the other channels Trajekt supports, from the same store connection. One connection keeps every channel updated.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. '11+ other channels' (uncounted) made neutral.
+    # ------------------------------------------------------------------------------------------
+    'idealo-feed.html': [
+        ('<span class="hi">70M</span></div><div class="stat-lbl">monthly visitors across Idealo\'s European platform</div>',
+         '<span class="hi">90 days</span></div><div class="stat-lbl">free on every paid plan, no card needed</div>'),
+        ('<span class="hi">18M</span></div><div class="stat-lbl">monthly UK shoppers using price comparison sites</div>',
+         '<span class="hi">CSV</span></div><div class="stat-lbl">feed generated from your store data in Idealo\'s format</div>'),
+        ("Europe's largest price comparison platform",
+         'a price comparison platform founded in Germany'),
+        ("Idealo attracts 70 million monthly visitors across Europe, including millions from the UK. As Europe's largest price comparison engine, Idealo connects",
+         'Idealo connects'),
+        ('70M European monthly visitors',
+         'Price comparison shoppers'),
+        ("Idealo is Europe's largest price comparison and product discovery platform, founded in Germany and operating in 6 European markets: Germany, UK, France, Austria, Italy, and Spain. Idealo attracts 70 million monthly visitors comparing prices across millions of products.",
+         'Idealo is a price comparison and product discovery platform founded in Germany.'),
+        ('and 11+ other channels from the same store connection. One connect, all channels updated automatically.',
+         'and the other channels Trajekt supports, from the same store connection. One connection keeps every channel updated.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. '11+ other channels' (uncounted) made neutral.
+    # ------------------------------------------------------------------------------------------
+    'instagram-shopping-feed.html': [
+        ('<span class="hi">2B</span></div><div class="stat-lbl">monthly active Instagram users globally</div>',
+         '<span class="hi">2×</span></div><div class="stat-lbl">daily automatic refresh on Growth and above, so stock and prices stay current</div>'),
+        ('<span class="hi">130M</span></div><div class="stat-lbl">accounts tap product tags in Instagram posts each month</div>',
+         '<span class="hi">90 days</span></div><div class="stat-lbl">free on every paid plan, no card needed</div>'),
+        ('<span class="hi">4</span></div><div class="stat-lbl">maximum product tags per Instagram post from your catalogue</div>',
+         '<span class="hi">Tags</span></div><div class="stat-lbl">link posts to products in your Meta catalogue</div>'),
+        ('2B monthly active users',
+         'One catalogue for Facebook and Instagram'),
+        ('Approval typically takes 1-5 business days.',
+         'Meta does not publish a fixed review time.'),
+        ('and 11+ other channels from the same store connection. One connect, all channels updated automatically.',
+         'and the other channels Trajekt supports, from the same store connection. One connection keeps every channel updated.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. '11+ other channels' (uncounted) made neutral.
+    # ------------------------------------------------------------------------------------------
+    'kelkoo-feed.html': [
+        ('and 11+ other channels from the same store connection. One connect, all channels updated automatically.',
+         'and the other channels Trajekt supports, from the same store connection. One connection keeps every channel updated.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. '11+ other channels' (uncounted) made neutral.
+    # ------------------------------------------------------------------------------------------
+    'magento-product-feed.html': [
+        ('and 11+ other channels from the same store connection. One connect, all channels updated automatically.',
+         'and the other channels Trajekt supports, from the same store connection. One connection keeps every channel updated.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. '11+ other channels' (uncounted) made neutral.
+    # ------------------------------------------------------------------------------------------
+    'microsoft-shopping-feed.html': [
+        ('and 11+ other channels from the same store connection. One connect, all channels updated automatically.',
+         'and the other channels Trajekt supports, from the same store connection. One connection keeps every channel updated.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. '11+ other channels' (uncounted) made neutral.
+    # ------------------------------------------------------------------------------------------
+    'onbuy-product-feed.html': [
+        ('and 11+ other channels from the same store connection. One connect, all channels updated automatically.',
+         'and the other channels Trajekt supports, from the same store connection. One connection keeps every channel updated.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. '11+ other channels' (uncounted) made neutral.
+    # ------------------------------------------------------------------------------------------
+    'perplexity-product-feed.html': [
+        ('Perplexity evaluates descriptions for factual accuracy and relevance to natural language queries.',
+         'Perplexity answers natural-language questions, so clear, factual descriptions give it more to work with.'),
+        ('and 11+ other channels from the same store connection. One connect, all channels updated automatically.',
+         'and the other channels Trajekt supports, from the same store connection. One connection keeps every channel updated.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. '11+ other channels' (uncounted) made neutral.
+    # ------------------------------------------------------------------------------------------
+    'pinterest-product-feed.html': [
+        ('and 11+ other channels from the same store connection. One connect, all channels updated automatically.',
+         'and the other channels Trajekt supports, from the same store connection. One connection keeps every channel updated.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. '11+ other channels' (uncounted) made neutral.
+    # ------------------------------------------------------------------------------------------
+    'snapchat-product-feed.html': [
+        ('<span class="hi">21M</span></div><div class="stat-lbl">UK monthly active Snapchat users</div>',
+         '<span class="hi">2×</span></div><div class="stat-lbl">daily automatic refresh on Growth and above, so stock and prices stay current</div>'),
+        ('<span class="hi">75%</span></div><div class="stat-lbl">of UK Snapchat users are aged 13-34</div>',
+         '<span class="hi">Snap Pixel</span></div><div class="stat-lbl">events match shoppers to products in your catalogue</div>'),
+        ('21M UK Snapchat users',
+         'Dynamic Product Ads'),
+        ('Snapchat reaches 21 million UK users, with 75% aged 13-34.',
+         "Snapchat's UK audience skews young."),
+        ('Snapchat reaches 21 million UK users monthly. The demographic is heavily skewed young: 75% aged 13-34.',
+         "Snapchat's UK audience skews young."),
+        ('CPMs are typically lower than Instagram for the same young demographic.',
+         'Compare cost per sale with your Meta campaigns before scaling spend.'),
+        ('75% aged 13-34',
+         'Snap Pixel retargeting'),
+        ('and 11+ other channels from the same store connection. One connect, all channels updated automatically.',
+         'and the other channels Trajekt supports, from the same store connection. One connection keeps every channel updated.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. '12 channels' (uncounted) made neutral.
+    # ------------------------------------------------------------------------------------------
+    'for-ecommerce.html': [
+        ('<span class="hi">12</span></div><div class="stat-lbl">channels Trajekt can feed simultaneously from one store connection</div>',
+         '<span class="hi">1</span></div><div class="stat-lbl">store connection feeds every channel you add</div>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. 'Infinite combinations' replaced with Google's 24 to 48 hour label update time (via _build/blog/custom-labels-advanced-guide.json).
+    # ------------------------------------------------------------------------------------------
+    'custom-labels-guide.html': [
+        ('<span class="hi">Infinite</span></div><div class="stat-lbl">combinations of labels possible across your 5 custom label fields</div>',
+         '<span class="hi">24 to 48 hours</span></div><div class="stat-lbl">for a new or edited label value to reach Google Ads</div>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Awin 'one of the largest' (unsourced) made neutral.
+    # ------------------------------------------------------------------------------------------
+    'product-feed-glossary.html': [
+        ('One of the largest affiliate networks in the UK and Europe.',
+         'An affiliate network used by many UK and European retailers.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Merchant Center renamed Diagnostics to the Needs attention tab on the Products page (Google Merchant Center Help, via _build/blog/google-shopping-disapprovals.json).
+    # ------------------------------------------------------------------------------------------
+    'feed-disapprovals.html': [
+        ('go to Products > Diagnostics to see all disapprovals by issue type. You can filter by disapproval reason and use the \\"Fix\\" functionality for some issues.',
+         'open Products in the left menu and select the Needs attention tab to see products grouped by issue. Some issues offer a fix directly in Merchant Center.'),
+        ('go to Products > Diagnostics to see all disapprovals by issue type. You can filter by disapproval reason and use the "Fix" functionality for some issues.',
+         'open Products in the left menu and select the Needs attention tab to see products grouped by issue. Some issues offer a fix directly in Merchant Center.'),
+        ('Products > All Products and filter by Status: Disapproved. Or go to Products > Diagnostics for a breakdown by issue type showing affected product counts.',
+         'Products in the left menu, then the Needs attention tab, which groups products by issue and shows how many are affected.'),
+        ('Check Merchant Center Diagnostics tab for your specific issues.',
+         "Check the Needs attention tab on Merchant Center's Products page for your specific issues."),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Placement wording aligned with the vehicle ads blog JSON ('match your stock to people searching on Google').
+    # ------------------------------------------------------------------------------------------
+    'vehicle-ads-guide.html': [
+        ('Google Vehicle Ads appear in Google Search results and the Shopping tab when users actively search for vehicles',
+         'Google Vehicle Ads match your stock to people searching for vehicles on Google'),
+        ('They appear in Google Search and Shopping.',
+         'They show when people search for vehicles on Google.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Unsourced 60%, 385M, 40+, 24h and processing times removed; replaced with Trajekt plan facts from /pricing.
+    # ------------------------------------------------------------------------------------------
+    'amazon-product-feed.html': [
+        ('<span class="hi">60%</span></div><div class="stat-lbl">of UK online shoppers start product searches on Amazon</div>',
+         '<span class="hi">2×</span></div><div class="stat-lbl">daily automatic refresh on Growth and above, so stock and prices stay current</div>'),
+        ('<span class="hi">385M</span></div><div class="stat-lbl">active product listings on Amazon.co.uk</div>',
+         '<span class="hi">90 days</span></div><div class="stat-lbl">free on every paid plan, no card needed</div>'),
+        ('<span class="hi">40+</span></div><div class="stat-lbl">Amazon product categories each with their own flat-file format</div>',
+         '<span class="hi">Per category</span></div><div class="stat-lbl">Amazon flat-file templates differ by category, and Trajekt maps each one</div>'),
+        ('<span class="hi">24h</span></div><div class="stat-lbl">Amazon processing time after feed submission</div>',
+         '<span class="hi">1</span></div><div class="stat-lbl">store connection for Amazon and your other channels</div>'),
+        ('Amazon typically processes product feeds within 15-30 minutes for inventory updates and 1-24 hours for new product listings or substantial product updates.',
+         'Amazon does not publish fixed processing times, and new listings usually take longer than stock and price updates.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Merchant Center's old Diagnostics page is now the Needs attention tab on the Products page (Google Merchant Center Help, via _build/blog/google-shopping-disapprovals.json).
+    # ------------------------------------------------------------------------------------------
+    'google-merchant-center.html': [
+        ('You can monitor progress in the Diagnostics tab.',
+         'You can monitor progress on the Products page.'),
+        ('check the Diagnostics tab in Merchant Center.',
+         'check the Needs attention tab on the Products page in Merchant Center.'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Merchant Center's old Diagnostics page is now the Needs attention tab on the Products page (Google Merchant Center Help, via _build/blog/google-shopping-disapprovals.json).
+    # ------------------------------------------------------------------------------------------
+    'product-feed-errors.html': [
+        ('check the Diagnostics tab for specific error codes',
+         'check the Needs attention tab on the Products page for the specific issue'),
+        ('Check the Merchant Center Diagnostics tab immediately',
+         "Check Merchant Center's Needs attention tab immediately"),
+        ('Check Google Merchant Center Diagnostics at least weekly',
+         "Check Google Merchant Center's Needs attention tab at least weekly"),
+        ('3. Click <strong>Diagnostics</strong></div>',
+         '3. Click the <strong>Needs attention</strong> tab</div>'),
+        ('4. Click <strong>Item issues</strong> tab</div>',
+         '4. Switch off <strong>Prioritised fixes</strong> to see every issue</div>'),
+        ('5. Filter by <strong>Disapproved</strong></div>',
+         '5. Download the list to count products per issue</div>'),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Merchant Center's old Diagnostics page is now the Needs attention tab on the Products page (Google Merchant Center Help, via _build/blog/google-shopping-disapprovals.json).
+    # ------------------------------------------------------------------------------------------
+    'shopify-google-shopping.html': [
+        ('(check Diagnostics tab)',
+         '(check the Needs attention tab)'),
+        ('Check Merchant Center Diagnostics first, it shows',
+         "Check Merchant Center's Needs attention tab first, it shows"),
+    ],
+    # ------------------------------------------------------------------------------------------
+    # Second pass. Non-ASCII rule for ChatGPT is not in OpenAI's product feed spec; removed.
+    # ------------------------------------------------------------------------------------------
+    'product-feed-fields.html': [
+        (' For ChatGPT, must also be free of non-ASCII characters (curly quotes, em dashes).',
+         ''),
+    ],
+}
+
+for _page, _pairs in CLAIMS2.items():
+    CLAIMS.setdefault(_page, []).extend(_pairs)
