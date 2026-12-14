@@ -86,13 +86,20 @@ def _title(e, L):
 
 
 def _desc(e, L):
-    tail = " Causes, step-by-step fixes and feed examples."
-    s = e["summary"].strip()
-    d = s + tail
-    if len(d) > 160:
-        d = s if len(s) <= 160 else _clip(s, 158)
+    """110 to 160 characters: whole sentences of the summary, topped up with what the page offers."""
+    import re as _re
+    sents = _re.split(r"(?<=[.?!]) ", e["summary"].strip())
+    d = ""
+    for x in sents:
+        if len((d + " " + x).strip()) > 158:
+            break
+        d = (d + " " + x).strip()
+    for tail in (" Causes, step-by-step fixes and feed examples.", " Causes, fixes and feed examples.",
+                 f" Fix it in {L['short']} and stop it coming back.", " How to fix it, step by step."):
+        if len(d) < 110 and len(d + tail) <= 160:
+            d += tail
     if len(d) < 110:
-        d = (d + f" Fix it in {L['short']} and stop it coming back.")[:165]
+        d = e["summary"][:157].rsplit(" ", 1)[0].rstrip(",;:") + "\u2026"
     return d
 
 
