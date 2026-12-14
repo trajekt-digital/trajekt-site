@@ -23,8 +23,10 @@
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.trajekt.co.uk/blog/vehicle-id-url-matching-meta">
 <meta property="og:title" content="Meta Vehicle Ads Not Matching? Fix the Vehicle ID | Trajekt"><meta property="og:description" content="Meta dynamic vehicle ads only retarget when the feed&#x27;s vehicle ID matches the ID your Pixel sends. Why they drift for UK dealers and how to line them up."><meta property="og:url" content="https://www.trajekt.co.uk/blog/vehicle-id-url-matching-meta"><meta property="og:type" content="article">
-<meta property="og:image" content="https://www.trajekt.co.uk/images/og-blog.png">
-<meta name="twitter:image" content="https://www.trajekt.co.uk/images/og-blog.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://www.trajekt.co.uk/images/og/blog-vehicle-id-url-matching-meta.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://www.trajekt.co.uk/images/og/blog-vehicle-id-url-matching-meta.jpg"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Why Meta vehicle ads won't match, and how the URL fixes it","description":"Meta dynamic vehicle ads only retarget when the feed's vehicle ID matches what your Pixel reports. Here's how to rewrite the ID from your URL so they line up.","datePublished":"2026-08-17T10:30:00+01:00","dateModified":"2026-08-17T10:30:00+01:00","author":{"@type":"Organization","name":"Trajekt"},"publisher":{"@type":"Organization","name":"Trajekt","url":"https://www.trajekt.co.uk"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.trajekt.co.uk/blog/vehicle-id-url-matching-meta"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -75,7 +77,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div style="background:var(--blue-lt);border-radius:8px;padding:16px;font-size:14px;color:var(--blue);margin:20px 0">
  <strong>The rule in one line:</strong> the <code>id</code> in your feed must be byte-for-byte identical to the <code>content_ids</code> your Pixel reports for the same vehicle.
 </div>
-<figure class="x-photo x-photo-article"><img src="https://images.unsplash.com/photo-1556448851-9359658faa54?auto=format&fit=crop&w=1400&q=62" srcset="https://images.unsplash.com/photo-1556448851-9359658faa54?auto=format&fit=crop&w=640&q=62 640w, https://images.unsplash.com/photo-1556448851-9359658faa54?auto=format&fit=crop&w=1024&q=62 1024w, https://images.unsplash.com/photo-1556448851-9359658faa54?auto=format&fit=crop&w=1400&q=62 1400w, https://images.unsplash.com/photo-1556448851-9359658faa54?auto=format&fit=crop&w=2000&q=62 2000w" sizes="(max-width: 1200px) 100vw, 1200px" alt="A modern LED headlight" width="1400" height="600" loading="lazy" decoding="async"></figure><h2>Why the two drift apart for vehicles</h2>
+<figure class="x-photo x-photo-article"><img src="https://images.unsplash.com/photo-1770319942638-a5989632f2ad?auto=format&fit=crop&w=1400&q=62" srcset="https://images.unsplash.com/photo-1770319942638-a5989632f2ad?auto=format&fit=crop&w=640&q=62 640w, https://images.unsplash.com/photo-1770319942638-a5989632f2ad?auto=format&fit=crop&w=1024&q=62 1024w, https://images.unsplash.com/photo-1770319942638-a5989632f2ad?auto=format&fit=crop&w=1400&q=62 1400w, https://images.unsplash.com/photo-1770319942638-a5989632f2ad?auto=format&fit=crop&w=2000&q=62 2000w" sizes="(max-width: 1200px) 100vw, 1200px" alt="Rows of new cars in a large lot" width="1400" height="600" loading="lazy" decoding="async"></figure><h2>Why the two drift apart for vehicles</h2>
 <p>On a normal ecommerce store the Pixel and the feed usually agree, because the same platform generates both. Vehicles are different. The feed and the website are frequently driven by different systems:</p>
 <ul>
 <li>Your <strong>feed ID</strong> tends to come from your DMS or stock-management system, an internal reference like <code>STK-58821</code> or a compound of make/model/reg.</li>

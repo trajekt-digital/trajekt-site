@@ -384,6 +384,63 @@ def expand_photo_tokens(s):
     return re.sub(r"\{\{CARDIMG:([0-9a-f-]+)\|([^}]*)\}\}", card, s)
 
 
+
+# ══ Share cards (og:image) ══════════════════════════════════════════════════════
+OG_DIR = "images/og"
+
+
+def og_slug(path):
+    p = path[:-5] if path.endswith(".html") else path
+    if p == "index":
+        return "home"
+    if p.endswith("/index"):
+        p = p[:-6]
+    return p.replace("/", "-")
+
+
+def og_eyebrow(path):
+    p = path.lower()
+    if p.startswith("help/"):
+        return "Help centre"
+    if p.startswith("blog/"):
+        return "Trajekt blog"
+    if p.startswith("vs/"):
+        return "Compare"
+    if re.search(r"motorhome|caravan|campervan|leisure", p):
+        return "Leisure vehicles"
+    if re.search(r"vehicle|automotive|dms|dealer|navigator", p):
+        return "Automotive"
+    if "awin" in p:
+        return "Affiliate"
+    if re.search(r"feed-audit|managed|for-agencies", p):
+        return "Managed feed management"
+    return "Product feed management"
+
+
+def set_og_image(h, path):
+    url = f"{shell.SITE}/{OG_DIR}/{og_slug(path)}.jpg"
+    h = re.sub(r'(<meta\s+property="og:image"\s+content=")[^"]*"', rf'\g<1>{url}"', h)
+    h = re.sub(r'(<meta\s+name="twitter:image"\s+content=")[^"]*"', rf'\g<1>{url}"', h)
+    if 'property="og:image"' not in h:
+        h = h.replace("</head>", f'<meta property="og:image" content="{url}">\n</head>', 1)
+    if 'name="twitter:image"' not in h:
+        h = h.replace("</head>", f'<meta name="twitter:image" content="{url}">\n</head>', 1)
+    if 'og:image:width' not in h:
+        h = re.sub(r'(<meta\s+property="og:image"[^>]*>)', r'\1\n<meta property="og:image:width" content="1200">'
+                   r'\n<meta property="og:image:height" content="630">', h, count=1)
+    return h
+
+
+def og_card(h, path):
+    t = re.search(r'<meta\s+property="og:title"\s+content="([^"]*)"', h) or re.search(r"<title>(.*?)</title>", h, re.S)
+    title = htmllib.unescape(t.group(1)) if t else "Trajekt"
+    title = re.sub(r"\s*[|:]\s*Trajekt( Help)?\s*$", "", title).strip()
+    ph = re.search(r'class="x-ph"[^>]*><img src="[^"]*photo-([0-9a-f-]+)\?', h)
+    if path == "index.html":
+        title = "We run your product feeds. You run your business."
+    return {"slug": og_slug(path), "title": title, "eyebrow": og_eyebrow(path), "photo": ph.group(1) if ph else ""}
+
+
 # ══ Build ═══════════════════════════════════════════════════════════════════════
 def page_list():
     names = git("ls-tree", "-r", "--name-only", BASE).split("\n")
@@ -407,6 +464,7 @@ def build_page(path):
         h = insert_panel(h, path)
     h = apply_seo(h, path)
     h = add_photos(h, path)
+    h = set_og_image(h, path)
     # audit form endpoint
     h = h.replace('data-endpoint=""', f'data-endpoint="{AUDIT_API}"')
     return h, (n1, n2)
@@ -463,6 +521,11 @@ def main():
         out = ROOT / p
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(h)
+    cards = []
+    for p in pages:
+        if p != "404.html":
+            cards.append(og_card((ROOT / p).read_text(), p))
+    (BUILD / "og-cards.json").write_text(json.dumps(cards, indent=1))
     n = write_sitemap(pages)
     print(f"built {len(pages)} pages  css={len(css)//1024}KB  chrome-miss={miss}  sitemap={n}")
 

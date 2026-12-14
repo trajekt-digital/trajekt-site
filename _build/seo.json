@@ -88,7 +88,7 @@
   "description": "How UK dealers set up a Google Vehicle ads feed: the open beta and allowlist, required attributes, price and mileage matching, and fixing disapprovals."
  },
  "vehicle-ads-guide.html": {
-  "title": "Google vs Meta Vehicle Ads: UK Dealer Guide (2026) | Trajekt",
+  "title": "Vehicle Ads UK: Dealer Guide for Google, Meta, Bing | Trajekt",
   "description": "Google Vehicle ads vs Meta Automotive Inventory Ads for UK dealers: feed formats, required fields, UK availability, costs and which to start with."
  },
  "blog/dms-google-meta-vehicle-ads.html": {
@@ -181,5 +181,41 @@
  },
  "help/white-label.html": {
   "description": "Present Trajekt under your own agency branding on the Agency plan, with sub-accounts for each client. Step-by-step help from the Trajekt feed team."
+ },
+ "vs/channable.html": {
+  "title": "Channable Alternative: Trajekt vs Channable Compared | Trajekt",
+  "description": "Looking for a Channable alternative? Compare Channable and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists."
+ },
+ "vs/channeladvisor.html": {
+  "title": "ChannelAdvisor Alternative: Trajekt vs Rithum | Trajekt",
+  "description": "Looking for a ChannelAdvisor alternative? Compare ChannelAdvisor and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists."
+ },
+ "vs/datafeedwatch.html": {
+  "title": "DataFeedWatch Alternative: Trajekt vs DataFeedWatch | Trajekt",
+  "description": "Looking for a DataFeedWatch alternative? Compare DataFeedWatch and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists."
+ },
+ "vs/feedonomics.html": {
+  "title": "Feedonomics Alternative: Trajekt vs Feedonomics | Trajekt",
+  "description": "Looking for a Feedonomics alternative? Compare Feedonomics and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists."
+ },
+ "vs/feedoptimise.html": {
+  "title": "Feedoptimise Alternative: Trajekt vs Feedoptimise | Trajekt",
+  "description": "Looking for a Feedoptimise alternative? Compare Feedoptimise and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists."
+ },
+ "vs/feedseo.html": {
+  "title": "FeedSEO Alternative: Trajekt vs FeedSEO Compared | Trajekt",
+  "description": "Looking for a FeedSEO alternative? Compare FeedSEO and Trajekt on features, channels, pricing and support, plus a managed option where UK specialists run your feeds."
+ },
+ "vs/shoptimised.html": {
+  "title": "Shoptimised Alternative: Trajekt vs Shoptimised | Trajekt",
+  "description": "Looking for a Shoptimised alternative? Compare Shoptimised and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists."
+ },
+ "vs/simprosys.html": {
+  "title": "Simprosys Alternative: Trajekt vs Simprosys Compared | Trajekt",
+  "description": "Looking for a Simprosys alternative? Compare Simprosys and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists."
+ },
+ "perplexity-product-feed.html": {
+  "title": "Perplexity Product Feed and Shopping Feed Setup | Trajekt",
+  "description": "How to get your products into Perplexity shopping: the product feed it reads, the fields that matter, and how to keep it accurate. Set it up yourself or we run it."
  }
 }

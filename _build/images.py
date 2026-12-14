@@ -40,7 +40,7 @@ RULES = [  # first match wins: (pattern on path, pools in order of preference)
 HERO_MAX_LUM = 140      # a strong veil sits over heroes; very bright photos still wash out
 INLINE_MAX_LUM = 175
 
-_used = {}
+_used = {"hero": {}, "inline": {}}  # separate counters: editing a page's body never reshuffles heroes
 
 
 def pools_for(path):
@@ -51,6 +51,7 @@ def pools_for(path):
 
 
 def _pick(path, slot, max_lum, avoid=()):
+    used = _used["hero" if slot == "hero" else "inline"]
     pools = pools_for(path)
     cands = [x for x in LIB if x["theme"] in pools and x["lum"] <= max_lum
              and x["id"] not in RESERVED and x["id"] not in avoid]
@@ -58,9 +59,9 @@ def _pick(path, slot, max_lum, avoid=()):
         cands = [x for x in LIB if x["id"] not in RESERVED and x["id"] not in avoid and x["theme"] != "moto"]
     seed = zlib.crc32(f"{path}:{slot}".encode())
     # least used first; earlier pool preferred; stable hash breaks ties
-    best = min(cands, key=lambda x: (_used.get(x["id"], 0), pools.index(x["theme"]) if x["theme"] in pools else 9,
+    best = min(cands, key=lambda x: (used.get(x["id"], 0), pools.index(x["theme"]) if x["theme"] in pools else 9,
                                      zlib.crc32(f"{seed}{x['id']}".encode())))
-    _used[best["id"]] = _used.get(best["id"], 0) + 1
+    used[best["id"]] = used.get(best["id"], 0) + 1
     return best
 
 
