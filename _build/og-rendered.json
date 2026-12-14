@@ -533,11 +533,17 @@
 "eyebrow": "Automotive",
 "photo": "1758411897888-3ca658535fdf"
 },
+"gtin-checker": {
+"slug": "gtin-checker",
+"title": "Free GTIN Checker: Validate EAN and UPC Barcodes",
+"eyebrow": "Product feed management",
+"photo": "1638376776402-9a4b75fe21bb"
+},
 "gtin-mpn-ean-guide": {
 "slug": "gtin-mpn-ean-guide",
 "title": "GTIN, MPN & EAN: Product Identifier Guide for UK Merchants",
 "eyebrow": "Product feed management",
-"photo": "1638376776402-9a4b75fe21bb"
+"photo": "1636190742981-8a2e4885da65"
 },
 "help-ai-credits": {
 "slug": "help-ai-credits",
@@ -651,7 +657,7 @@
 "slug": "help-google-merchant-center-setup",
 "title": "Set Up Google Merchant Center",
 "eyebrow": "Help centre",
-"photo": "1636190742981-8a2e4885da65"
+"photo": "1758691737124-05c5bffe46f0"
 },
 "help-image-issues": {
 "slug": "help-image-issues",
@@ -681,7 +687,7 @@
 "slug": "help-manual-reruns",
 "title": "Manual and Partial Re-Runs",
 "eyebrow": "Help centre",
-"photo": "1758691737124-05c5bffe46f0"
+"photo": "1768471125958-78556538fadc"
 },
 "help-marketplace-feeds": {
 "slug": "help-marketplace-feeds",
@@ -693,13 +699,13 @@
 "slug": "help-merchant-center-disapprovals",
 "title": "Fixing Merchant Center Disapprovals",
 "eyebrow": "Help centre",
-"photo": "1768471125958-78556538fadc"
+"photo": "1613909207039-6b173b755cc1"
 },
 "help-meta-catalogue-setup": {
 "slug": "help-meta-catalogue-setup",
 "title": "Set Up a Meta (Facebook & Instagram) Catalogue",
 "eyebrow": "Help centre",
-"photo": "1613909207039-6b173b755cc1"
+"photo": "1558494949-ef010cbdcc31"
 },
 "help-microsoft-bing-setup": {
 "slug": "help-microsoft-bing-setup",
@@ -891,7 +897,7 @@
 "slug": "merchant-center-errors-broken-image-link",
 "title": "Broken image link in Merchant Center: How to Fix",
 "eyebrow": "Merchant Center errors",
-"photo": "1558494949-ef010cbdcc31"
+"photo": "1576975220179-dd57b19f7537"
 },
 "merchant-center-errors-duplicate-variant": {
 "slug": "merchant-center-errors-duplicate-variant",
@@ -939,7 +945,7 @@
 "slug": "merchant-center-errors",
 "title": "Google Merchant Center Errors: Fix Guide Library",
 "eyebrow": "Merchant Center errors",
-"photo": "1576975220179-dd57b19f7537"
+"photo": "1618386230353-3631c1365be2"
 },
 "merchant-center-errors-invalid-gtin": {
 "slug": "merchant-center-errors-invalid-gtin",
@@ -963,7 +969,7 @@
 "slug": "merchant-center-errors-mismatched-availability",
 "title": "Mismatched product availability: How to Fix It",
 "eyebrow": "Merchant Center errors",
-"photo": "1618386230353-3631c1365be2"
+"photo": "1688494963827-9f9dc1c51bd0"
 },
 "merchant-center-errors-mismatched-price": {
 "slug": "merchant-center-errors-mismatched-price",
@@ -987,7 +993,7 @@
 "slug": "merchant-center-errors-missing-brand",
 "title": "Missing brand in Merchant Center: How to Fix",
 "eyebrow": "Merchant Center errors",
-"photo": "1688494963827-9f9dc1c51bd0"
+"photo": "1606814540563-5c02d62fd409"
 },
 "merchant-center-errors-missing-gtin": {
 "slug": "merchant-center-errors-missing-gtin",
@@ -1005,13 +1011,13 @@
 "slug": "merchant-center-errors-missing-shipping",
 "title": "Missing shipping costs: How to Fix It",
 "eyebrow": "Merchant Center errors",
-"photo": "1606814540563-5c02d62fd409"
+"photo": "1504384308090-c894fdcc538d"
 },
 "merchant-center-errors-missing-variant-attribute": {
 "slug": "merchant-center-errors-missing-variant-attribute",
 "title": "Missing Variant Attribute Value: How to Fix It",
 "eyebrow": "Merchant Center errors",
-"photo": "1504384308090-c894fdcc538d"
+"photo": "1758640920659-0bb864175983"
 },
 "merchant-center-errors-product-limit": {
 "slug": "merchant-center-errors-product-limit",
@@ -1149,7 +1155,7 @@
 "slug": "product-feed-automation",
 "title": "Automated Product Feed Management: Set It Once, Every Channel",
 "eyebrow": "Product feed management",
-"photo": "1758640920659-0bb864175983"
+"photo": "1636190742981-8a2e4885da65"
 },
 "product-feed-errors": {
 "slug": "product-feed-errors",
@@ -1161,7 +1167,7 @@
 "slug": "product-feed-fields",
 "title": "Google Shopping Feed Fields: Complete Attribute Reference",
 "eyebrow": "Product feed management",
-"photo": "1636190742981-8a2e4885da65"
+"photo": "1521737604893-d14cc237f11d"
 },
 "product-feed-management-software": {
 "slug": "product-feed-management-software",
@@ -1173,19 +1179,19 @@
 "slug": "product-feed-management",
 "title": "Product Feed Management Service and Software",
 "eyebrow": "Product feed management",
-"photo": "1521737604893-d14cc237f11d"
+"photo": "1758873268695-1b55590e507a"
 },
 "product-feed-optimisation": {
 "slug": "product-feed-optimisation",
 "title": "Product Feed Optimisation: The Complete UK Guide",
 "eyebrow": "Product feed management",
-"photo": "1758873268695-1b55590e507a"
+"photo": "1603201667141-5a2d4c673378"
 },
 "product-title-optimisation": {
 "slug": "product-title-optimisation",
 "title": "Product Title Optimisation: Google Shopping Title Guide UK",
 "eyebrow": "Product feed management",
-"photo": "1603201667141-5a2d4c673378"
+"photo": "1588620353536-ded12e518f45"
 },
 "reynolds-power-vehicle-feed": {
 "slug": "reynolds-power-vehicle-feed",
@@ -1263,7 +1269,7 @@
 "slug": "vs-channable",
 "title": "Channable Alternative: Trajekt vs Channable Compared",
 "eyebrow": "Compare",
-"photo": "1588620353536-ded12e518f45"
+"photo": "1763568258143-904ea924ac53"
 },
 "vs-channeladvisor": {
 "slug": "vs-channeladvisor",
@@ -1275,7 +1281,7 @@
 "slug": "vs-datafeedwatch",
 "title": "DataFeedWatch Alternative: Trajekt vs DataFeedWatch",
 "eyebrow": "Compare",
-"photo": "1763568258143-904ea924ac53"
+"photo": "1766066014237-00645c74e9c6"
 },
 "vs-feedonomics": {
 "slug": "vs-feedonomics",

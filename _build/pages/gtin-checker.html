@@ -1,0 +1,184 @@
+<!--META
+{
+ "title": "Free GTIN Checker: Validate EAN and UPC Barcodes | Trajekt",
+ "description": "Check GTIN, EAN and UPC barcodes in bulk before Google rejects them. Validates length, check digit and ranges Google does not accept. Free, runs in your browser.",
+ "path": "/gtin-checker",
+ "breadcrumb": [["Home", "/"], ["GTIN checker", "/gtin-checker"]],
+ "schema": [
+  {"@type": "WebApplication", "@id": "https://www.trajekt.co.uk/gtin-checker#app", "name": "Trajekt GTIN checker",
+   "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript",
+   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"},
+   "description": "Free bulk GTIN, EAN and UPC validator. Checks length, GS1 check digit, spreadsheet damage and number ranges that Google Merchant Center does not accept. Runs in the browser; nothing is uploaded.",
+   "provider": {"@id": "https://www.trajekt.co.uk/#organization"}},
+  {"@type": "FAQPage", "mainEntity": [
+   {"@type": "Question", "name": "What makes a GTIN valid for Google Shopping?", "acceptedAnswer": {"@type": "Answer", "text": "Google accepts GTINs that are numbers only, 8, 12, 13 or 14 digits long, with a correct GS1 check digit, assigned by the manufacturer to that exact product. Codes from restricted ranges, such as in-store codes starting with 2 or coupon numbers, are not accepted."}},
+   {"@type": "Question", "name": "How is a GTIN check digit calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Starting from the digit next to the check digit and moving left, multiply the digits alternately by 3 and 1 and add them up. The check digit is the number that brings that total up to the next multiple of 10."}},
+   {"@type": "Question", "name": "Can I make up a GTIN if my product does not have one?", "acceptedAnswer": {"@type": "Answer", "text": "No. A GTIN must come from the manufacturer or from your own GS1 membership. If a product genuinely has no GTIN, such as a handmade or custom item, leave the field blank and send brand and MPN instead, or set identifier_exists to no where Google allows it."}},
+   {"@type": "Question", "name": "Why do my barcodes look like 5.01235E+12?", "acceptedAnswer": {"@type": "Answer", "text": "A spreadsheet has turned the barcode into a number in scientific notation and the original digits are lost. Format the barcode column as text before opening or importing the file, then re-export from the original source."}},
+   {"@type": "Question", "name": "Does this tool upload my barcodes?", "acceptedAnswer": {"@type": "Answer", "text": "No. The checks run entirely in your browser. Nothing you paste is sent to Trajekt or anyone else."}}
+  ]}
+ ]
+}
+-->
+<section class="x-hero">
+ <div class="x-wrap">
+  {{BREADCRUMB}}
+  <span class="pill"><span class="d"></span>Free tool</span>
+  <h1 class="x-h1">GTIN checker: find the barcodes Google will reject.</h1>
+  <p class="x-lead">Paste your GTINs, EANs or UPCs, one per line or straight from a spreadsheet column. Each one is checked for length, check digit, spreadsheet damage and the number ranges Google does not accept. It runs in your browser, so nothing is uploaded.</p>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <div class="x-form x-tool">
+   <label for="gt-in">Barcodes to check</label>
+   <textarea id="gt-in" rows="8" spellcheck="false" autocomplete="off" placeholder="5012345678900&#10;012345678905&#10;5.01235E+12&#10;2001234567893"></textarea>
+   <div class="x-tool-bar">
+    <button type="button" class="btn btn-primary" id="gt-run">Check barcodes</button>
+    <button type="button" class="btn btn-outline" id="gt-sample">Try an example</button>
+    <button type="button" class="btn btn-outline" id="gt-csv" hidden>Download results (CSV)</button>
+    <span class="x-tool-note" id="gt-count"></span>
+   </div>
+  </div>
+  <div id="gt-summary" class="x-facts x-tool-sum" hidden></div>
+  <div id="gt-out" class="x-tablewrap x-tool-out" hidden></div>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap">
+  <span class="x-eyebrow">What it checks</span>
+  <h2 class="x-h2">The same checks Google runs, before you submit.</h2>
+  <div class="x-grid3" style="margin-top:28px">
+   <div class="x-card">{{ICON:hash}}<h3>Format and length</h3><p>Digits only, and 8, 12, 13 or 14 digits long. Catches SKUs, MPNs and stray characters typed into the barcode field.</p></div>
+   <div class="x-card">{{ICON:check}}<h3>GS1 check digit</h3><p>Recalculates the last digit from the others. A mismatch means a typo, a transposed digit or a code that was never a real barcode.</p></div>
+   <div class="x-card">{{ICON:ban}}<h3>Ranges Google refuses</h3><p>In-store codes starting with 2, restricted ranges starting 02 and 04, and coupon numbers starting 05, 99 or 981 to 984.</p></div>
+   <div class="x-card">{{ICON:alert}}<h3>Spreadsheet damage</h3><p>Scientific notation such as 5.01235E+12, and 11-digit codes that have usually lost a leading zero.</p></div>
+   <div class="x-card">{{ICON:book}}<h3>Books and old formats</h3><p>Recognises ISBN-13 book codes, and flags 10-digit ISBNs that need converting to the 13-digit form.</p></div>
+   <div class="x-card">{{ICON:layers}}<h3>Duplicates</h3><p>The same GTIN on more than one line usually means variants were given the parent's barcode.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap x-narrow">
+  <span class="x-eyebrow">How it works</span>
+  <h2 class="x-h2">How a GTIN check digit works.</h2>
+  <p class="x-sub" style="margin-top:18px">The last digit of every GTIN is calculated from the others, so most typing mistakes are caught. Take the digits before the check digit. Starting from the one nearest the check digit and moving left, multiply them alternately by 3 and 1, then add the results. The check digit is whatever brings that total up to the next multiple of 10.</p>
+  <div class="x-tablewrap" style="margin-top:22px"><table class="x-table">
+   <thead><tr><th>Format</th><th>Digits</th><th>Typical use</th></tr></thead>
+   <tbody>
+    <tr><td>EAN-13</td><td>13</td><td>Most products sold in the UK and Europe</td></tr>
+    <tr><td>UPC-A</td><td>12</td><td>Products made for the North American market</td></tr>
+    <tr><td>EAN-8</td><td>8</td><td>Small packs with little room for a barcode</td></tr>
+    <tr><td>GTIN-14</td><td>14</td><td>Outer cases and multipacks</td></tr>
+    <tr><td>ISBN-13</td><td>13, starting 978 or 979</td><td>Books</td></tr>
+   </tbody>
+  </table></div>
+  <div class="x-callout">{{ICON:pin}}<div><strong>UK note:</strong> EAN-13 codes issued through GS1 UK usually start with 50. The prefix shows where the code was issued, not where the product was made. Codes starting with 2 are printed by tills and scales for loose or weighed goods and are only meaningful inside your own business.</div></div>
+  <div class="x-callout">{{ICON:shield}}<div><strong>A valid check digit is not the whole story.</strong> A code can pass every check here and still belong to a different product. Google compares it with the brand and the product it knows, so always take GTINs from the manufacturer or your supplier's data. See <a href="/merchant-center-errors/incorrect-gtin">Incorrect GTIN</a> and <a href="/merchant-center-errors/gtin-not-related-to-brand">GTIN not related to brand</a>.</div></div>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap x-narrow">
+  <span class="x-eyebrow">Questions</span>
+  <h2 class="x-h2">GTINs, answered.</h2>
+  <div class="x-faq">
+   <details open><summary>What makes a GTIN valid for Google Shopping?</summary><div class="a"><p>Google accepts GTINs that are numbers only, 8, 12, 13 or 14 digits long, with a correct GS1 check digit, assigned by the manufacturer to that exact product. Codes from restricted ranges, such as in-store codes starting with 2 or coupon numbers, are not accepted.</p></div></details>
+   <details><summary>How is a GTIN check digit calculated?</summary><div class="a"><p>Starting from the digit next to the check digit and moving left, multiply the digits alternately by 3 and 1 and add them up. The check digit is the number that brings that total up to the next multiple of 10.</p></div></details>
+   <details><summary>Can I make up a GTIN if my product does not have one?</summary><div class="a"><p>No. A GTIN must come from the manufacturer or from your own GS1 membership. If a product genuinely has no GTIN, such as a handmade or custom item, leave the field blank and send brand and MPN instead, or set identifier_exists to no where Google allows it.</p></div></details>
+   <details><summary>Why do my barcodes look like 5.01235E+12?</summary><div class="a"><p>A spreadsheet has turned the barcode into a number in scientific notation and the original digits are lost. Format the barcode column as text before opening or importing the file, then re-export from the original source.</p></div></details>
+   <details><summary>Does this tool upload my barcodes?</summary><div class="a"><p>No. The checks run entirely in your browser. Nothing you paste is sent to Trajekt or anyone else.</p></div></details>
+  </div>
+  <p style="margin-top:26px"><a class="x-more" href="/gtin-mpn-ean-guide">Read the full GTIN, MPN and EAN guide</a></p>
+ </div>
+</section>
+
+<section class="x-band">
+ <div class="x-wrap">
+  <h2 class="x-h2">Hundreds of barcodes to fix?</h2>
+  <p class="x-lead">We map, clean and fill product identifiers across whole catalogues, then keep them right on every feed refresh. Start with a free audit of your feed.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=gtin-checker" data-cta="audit">Get a free feed audit</a><a class="btn btn-outline btn-lg" href="/merchant-center-errors">Merchant Center errors</a></div>
+ </div>
+</section>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id) }
+  var input = $('gt-in'), out = $('gt-out'), sum = $('gt-summary'), csvBtn = $('gt-csv'), count = $('gt-count')
+  var LIB = '/merchant-center-errors/'
+  var last = []
+
+  function checkDigitOk(d) {
+    var total = 0
+    for (var i = d.length - 2, w = 3; i >= 0; i--, w = (w === 3 ? 1 : 3)) total += Number(d[i]) * w
+    return (10 - (total % 10)) % 10 === Number(d[d.length - 1])
+  }
+
+  // status: ok | bad | refused | check
+  function analyse(raw) {
+    var v = String(raw).trim().replace(/^["']|["']$/g, '')
+    if (!v) return null
+    if (/^\d(\.\d+)?e\+?\d+$/i.test(v)) return { code: v, status: 'bad', label: 'Damaged by a spreadsheet', detail: 'Scientific notation: the original digits are lost. Format the column as text and re-export from the source.', link: 'invalid-gtin' }
+    var d = v.replace(/[\s-]/g, '')
+    if (!/^\d+$/.test(d)) return { code: v, status: 'bad', label: 'Not a GTIN', detail: 'Contains letters or symbols. This looks like an SKU or MPN, which belong in their own fields.', link: 'invalid-gtin' }
+    if (d.length === 10) return { code: v, status: 'bad', label: 'ISBN-10', detail: 'Convert 10-digit ISBNs to the 13-digit ISBN printed on the book.', link: 'invalid-gtin' }
+    if (d.length === 11) return { code: v, status: 'bad', label: 'Lost a leading zero', detail: 'Eleven digits usually means a 12-digit UPC lost its leading 0 in a spreadsheet. Check it against the pack.', link: 'invalid-gtin' }
+    if ([8, 12, 13, 14].indexOf(d.length) < 0) return { code: v, status: 'bad', label: 'Wrong length', detail: 'GTINs are 8, 12, 13 or 14 digits. This has ' + d.length + '.', link: 'invalid-gtin' }
+    if (/^0+$/.test(d)) return { code: v, status: 'bad', label: 'All zeros', detail: 'A placeholder, not a barcode. Leave the field blank if the product has no GTIN.', link: 'missing-gtin' }
+    if (!checkDigitOk(d)) return { code: v, status: 'bad', label: 'Check digit wrong', detail: 'The last digit does not match the others. Usually a typo or transposed digit: copy it again from the pack or supplier data.', link: 'invalid-gtin' }
+    var g13 = d.length === 14 ? d.slice(1) : ('0000000000000' + d).slice(-13)
+    if (d.length !== 8) {
+      if (/^2/.test(g13)) return { code: v, status: 'refused', label: 'In-store code', detail: 'Starts with 2: a restricted code used inside one business, often printed by tills or scales. Google does not accept it.', link: 'unsupported-gtin' }
+      if (/^0[24]/.test(g13)) return { code: v, status: 'refused', label: 'Restricted range', detail: 'Restricted circulation range (02 or 04). Google does not accept it.', link: 'unsupported-gtin' }
+      if (/^(05|99|98[1-4])/.test(g13)) return { code: v, status: 'refused', label: 'Coupon number', detail: 'This range is used for coupons and vouchers, not products. Google does not accept it.', link: 'unsupported-gtin' }
+    }
+    if (/^97[89]/.test(g13) && d.length === 13) return { code: v, status: 'ok', label: 'Valid (ISBN)', detail: 'A valid book ISBN-13.' }
+    var kind = { 8: 'EAN-8', 12: 'UPC-A', 13: 'EAN-13', 14: 'GTIN-14' }[d.length]
+    return { code: v, status: 'ok', label: 'Valid ' + kind, detail: 'Format and check digit are correct. Make sure it belongs to this exact product and brand.' }
+  }
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c] }) }
+
+  function run() {
+    var lines = input.value.split(/[\r\n,;\t]+/)
+    var seen = {}, rows = []
+    lines.forEach(function (l) {
+      var r = analyse(l); if (!r) return
+      var key = r.code.replace(/[\s-]/g, '')
+      if (seen[key]) { r = { code: r.code, status: 'check', label: 'Duplicate', detail: 'Already appears above. Each variant needs its own GTIN.', link: 'incorrect-gtin' } }
+      seen[key] = 1
+      rows.push(r)
+    })
+    last = rows
+    if (!rows.length) { out.hidden = sum.hidden = csvBtn.hidden = true; count.textContent = 'Paste at least one barcode.'; return }
+    var n = { ok: 0, bad: 0, refused: 0, check: 0 }
+    rows.forEach(function (r) { n[r.status]++ })
+    sum.innerHTML = [['Valid', n.ok], ['Invalid', n.bad], ['Not accepted by Google', n.refused], ['Duplicates', n.check]]
+      .map(function (x) { return '<div class="x-fact"><div class="n">' + x[1] + '</div><div class="l">' + x[0] + '</div></div>' }).join('')
+    out.innerHTML = '<table class="x-table"><thead><tr><th>Barcode</th><th>Result</th><th>What it means</th></tr></thead><tbody>' +
+      rows.slice(0, 2000).map(function (r) {
+        return '<tr class="gt-' + r.status + '"><td><code>' + esc(r.code) + '</code></td><td><span class="gt-badge">' + esc(r.label) + '</span></td><td>' + esc(r.detail) +
+          (r.link ? ' <a href="' + LIB + r.link + '">How to fix</a>' : '') + '</td></tr>'
+      }).join('') + '</tbody></table>' + (rows.length > 2000 ? '<p class="x-tool-note">Showing the first 2,000. Download the CSV for all ' + rows.length + '.</p>' : '')
+    out.hidden = sum.hidden = false; csvBtn.hidden = false
+    count.textContent = rows.length + ' checked'
+    try { (window.dataLayer = window.dataLayer || []).push({ event: 'tool_use', tool: 'gtin_checker', items: rows.length, invalid: n.bad + n.refused }) } catch (e) {}
+  }
+
+  $('gt-run').addEventListener('click', run)
+  $('gt-sample').addEventListener('click', function () {
+    input.value = ['5012345678900', '012345678905', '5.01235E+12', '2001234567893', '9780141036144', '5012345678901', '12345678905', 'ABC-1234', '5012345678900'].join('\n')
+    run()
+  })
+  csvBtn.addEventListener('click', function () {
+    var q = function (s) { return '"' + String(s).replace(/"/g, '""') + '"' }
+    var csv = 'barcode,result,detail\n' + last.map(function (r) { return [q(r.code), q(r.label), q(r.detail)].join(',') }).join('\n')
+    var a = document.createElement('a')
+    a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' }))
+    a.download = 'gtin-check-results.csv'; document.body.appendChild(a); a.click(); a.remove()
+  })
+})()
+</script>

@@ -146,6 +146,7 @@ NAV = [
         ("Merchant Center errors", "/merchant-center-errors", "Every Google issue, explained and fixed"),
         ("Feed audit checklist", "/blog/feed-audit-checklist", "Check your own feed"),
         ("Title checker", "/google-shopping-title-checker", "Free Google Shopping title tool"),
+        ("GTIN checker", "/gtin-checker", "Validate EAN and UPC barcodes in bulk"),
         ("Compare Trajekt", "/vs/feedonomics", "Against Feedonomics, Channable and others"),
     ]),
 ]
