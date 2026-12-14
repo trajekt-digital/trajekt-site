@@ -503,7 +503,8 @@ def page_list():
     names = git("ls-tree", "-r", "--name-only", BASE).split("\n")
     pages = [n for n in names if n.endswith(".html") and not n.startswith("_") and "/_" not in n]
     extra = [str(p.relative_to(BUILD / "pages")) for p in (BUILD / "pages").rglob("*.html")] if (BUILD / "pages").exists() else []
-    return sorted((set(pages) | set(extra) | set(errors.paths()) | set(glossary.paths())) - {r + ".html" for r in REMOVED})
+    news = {f"blog/{s}.html" for s in NEW_POSTS}
+    return sorted((set(pages) | set(extra) | news | set(errors.paths()) | set(glossary.paths())) - {r + ".html" for r in REMOVED})
 
 
 # ── Offer: "Every plan free for 90 days. No card needed. Then from £19 a month, or stay on the free plan."
@@ -809,6 +810,45 @@ def _nice_date(iso, short=False):
     return f"{d} {mon} {y}"
 
 
+# New posts (2027 schedule): a _build/blog/<slug>.json with "new": true and no page in BASE. The page is
+# made from a template post (slug swapped), then apply_blog_rewrite fills it from the JSON exactly as for
+# a rewrite. Optional "category" sets the badge. A post goes live only once PUBLISHED.json has its date.
+NEW_POST_TEMPLATE = "feed-audit-checklist"
+NEW_POST_TEMPLATE_BADGE = "Feed Strategy"
+
+
+def new_posts():
+    out = {}
+    for f in sorted(BLOG_DIR.glob("*.json")):
+        if f.name in ("ANGLES.json", "PUBLISHED.json"):
+            continue
+        try:
+            d = json.loads(f.read_text())
+        except Exception:
+            continue
+        if isinstance(d, dict) and d.get("new") and d.get("slug") == f.stem and f.stem in PUBLISHED:
+            out[f.stem] = d
+    return out
+
+
+NEW_POSTS = new_posts()
+
+
+def new_post_source(path):
+    slug = path[5:-5]
+    d = NEW_POSTS[slug]
+    src = base_file(f"blog/{NEW_POST_TEMPLATE}.html").replace(f"/blog/{NEW_POST_TEMPLATE}", f"/blog/{slug}")
+    return src.replace(f">{NEW_POST_TEMPLATE_BADGE}</span>", f">{htmllib.escape(d.get('category') or 'Guide')}</span>", 1)
+
+
+def _new_post_card(slug, d):
+    return (f'<a href="/blog/{slug}" style="display:block;background:var(--card);border:1px solid var(--border);border-radius:var(--r-lg);padding:24px;text-decoration:none;transition:box-shadow .15s" onmouseover="this.style.boxShadow=\'0 4px 20px rgba(0,0,0,.08)\'" onmouseout="this.style.boxShadow=\'none\'">\n'
+            '  <div style="margin-bottom:10px"></div>\n'
+            f'  <h2 style="font-size:17px;font-weight:700;color:var(--t1);margin-bottom:8px;line-height:1.35">{htmllib.escape(d["title"])}</h2>\n'
+            f'  <p style="font-size:14px;color:var(--t2);line-height:1.6;margin-bottom:14px">{htmllib.escape(d["summary"])}</p>\n'
+            '  <span style="font-size:13px;color:var(--blue);font-weight:600">Read article</span>\n</a>\n')
+
+
 def apply_blog_index(h, path):
     """Blog index: cards carry the rewritten titles and summaries, newest first, with publish dates;
     the featured card is the automotive flagship guide."""
@@ -823,6 +863,10 @@ def apply_blog_index(h, path):
     if g0 < 0:
         return h
     g1 = h.find(">", g0) + 1
+    have = set(re.findall(r'<a href="/blog/([a-z0-9-]+)" style="display:block;', h[g1:]))
+    extra = "".join(_new_post_card(s, d) for s, d in NEW_POSTS.items() if s not in have)
+    if extra:
+        h = h[:g1] + "\n" + extra + h[g1:]
     cards = list(re.finditer(r'<a href="/blog/([a-z0-9-]+)" style="display:block;.*?</a>\s*', h[g1:], re.S))
     if not cards:
         return h
@@ -963,7 +1007,12 @@ def build_page(path):
     if generated:
         src = shell.shell(glossary.fragment(path) if path in glossary.paths() else errors.fragment(path))
     else:
-        src = shell.shell(bespoke.read_text()) if bespoke.exists() else base_file(path)
+        if bespoke.exists():
+            src = shell.shell(bespoke.read_text())
+        elif path.startswith("blog/") and path[5:-5] in NEW_POSTS:
+            src = new_post_source(path)
+        else:
+            src = base_file(path)
     src = re.sub(r"\{\{ICON:([a-z]+)\}\}", lambda m: chrome.icon(m.group(1)), src)
     src = expand_photo_tokens(src)
     if '{{ERROR_' in src:

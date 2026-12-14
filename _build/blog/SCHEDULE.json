@@ -1,0 +1,226 @@
+[
+ {
+  "date": "2026-12-15",
+  "slug": "meta-automotive-inventory-ads-uk-setup",
+  "category": "Automotive",
+  "working_title": "Meta Automotive Inventory Ads in the UK: setup, feed and catalogue",
+  "angle": "Step-by-step UK setup of Meta Automotive Inventory Ads (AIA): business manager, vehicle catalogue, feed fields Meta requires for vehicles, dealer/offer data, pixel and events, campaign types, and what is and is not available in the UK. Distinct from /blog/vehicle-ads-google-vs-meta (comparison) and /blog/vehicle-id-url-matching-meta (one error).",
+  "target_queries": [
+   "meta automotive inventory ads",
+   "automotive inventory ads meta",
+   "facebook automotive inventory ads"
+  ],
+  "supports": "/meta-vehicle-ads-feed",
+  "status": "planned"
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "optimise-awin-product-data-feed",
+  "category": "Affiliate",
+  "working_title": "Optimising an Awin product data feed: what publishers filter on",
+  "angle": "How Awin publishers actually consume advertiser feeds (Create-a-Feed, filters, product search) and which fields drive inclusion: categories, rrp vs search price, stock, delivery cost, custom fields, image quality; classic CSV vs Enhanced feed. Distinct from /blog/awin-affiliate-feed-guide (setup).",
+  "target_queries": [
+   "optimize awin product data feed",
+   "awin product data feeds",
+   "awin product feed api"
+  ],
+  "supports": "/awin-product-feed",
+  "status": "planned"
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "auto-trader-stock-to-vehicle-ads",
+  "category": "Automotive",
+  "working_title": "Using your Auto Trader stock for Google and Meta vehicle ads",
+  "angle": "Whether and how UK dealers can reuse stock already on Auto Trader as the source for Google Vehicle Ads and Meta AIA: Auto Trader Connect and data export routes, what the data includes, gaps versus the ad feed specs, and the alternatives (DMS export, website feed). Cite Auto Trader developer docs; say plainly what is not confirmed.",
+  "target_queries": [
+   "auto trader feed",
+   "auto trader stock feed",
+   "car dealer stock feeds"
+  ],
+  "supports": "/for-automotive",
+  "status": "planned"
+ },
+ {
+  "date": "2026-12-24",
+  "slug": "microsoft-merchant-center-feed-requirements",
+  "category": "Channels",
+  "working_title": "Microsoft Merchant Center feed requirements, field by field",
+  "angle": "Every field Microsoft Merchant Center accepts, which are required in the UK, and exactly where Microsoft differs from Google (advertiser_ai_label, seller name, unsupported fields kept for compatibility), plus Google import pitfalls. Distinct from /blog/microsoft-shopping-overlooked (why the channel matters).",
+  "target_queries": [
+   "bing shopping feed requirements",
+   "product feed for microsoft shopping",
+   "microsoft advertising product feed"
+  ],
+  "supports": "/microsoft-shopping-feed",
+  "status": "planned"
+ },
+ {
+  "date": "2026-12-29",
+  "slug": "google-vehicle-ads-disapprovals-landing-page",
+  "category": "Automotive",
+  "working_title": "Google Vehicle Ads disapprovals: the landing page checks",
+  "angle": "Google's vehicle ads policy and the automated checks of each vehicle against its landing page (price, mileage, VIN, condition, dealership details), the disapproval reasons in Merchant Center wording where confirmable, and fixes per DMS/website setup.",
+  "target_queries": [
+   "google vehicle ads disapproved",
+   "google vehicle ads feed",
+   "vehicle listing ads"
+  ],
+  "supports": "/google-vehicle-ads-feed",
+  "status": "planned"
+ },
+ {
+  "date": "2026-12-31",
+  "slug": "outsource-product-feed-management",
+  "category": "Managed service",
+  "working_title": "Outsourcing product feed management: options, costs and what to ask",
+  "angle": "In-house vs self-serve tool vs agency vs managed feed service: what each involves, what typically drives cost (sourced ranges only, never Trajekt managed prices, which are priced on scope), a vendor question checklist, and signs you have outgrown DIY. Mention Trajekt's managed service once, plainly.",
+  "target_queries": [
+   "product feed management",
+   "feed management services",
+   "outsource product feed management"
+  ],
+  "supports": "/managed-feed-management",
+  "status": "planned"
+ },
+ {
+  "date": "2027-01-05",
+  "slug": "vehicle-finance-ads-fca-cap-rules",
+  "category": "Automotive",
+  "working_title": "Vehicle finance in ads: FCA and CAP rules for dealer feeds",
+  "angle": "UK rules when vehicle ads or feeds mention finance: FCA CONC financial promotions, representative APR and example triggers, CAP Code, ASA rulings on car price and finance claims, how that limits titles, descriptions and price fields in Google/Meta vehicle feeds. Not legal advice; cite FCA, ASA, CAP directly.",
+  "target_queries": [
+   "car finance advertising rules",
+   "representative apr advertising",
+   "fca financial promotion car dealers"
+  ],
+  "supports": "/vehicle-ads-guide",
+  "status": "planned"
+ },
+ {
+  "date": "2027-01-07",
+  "slug": "google-merchant-center-promotions-feed-uk",
+  "category": "Google",
+  "working_title": "Google Merchant Center promotions feed: UK guide",
+  "angle": "Merchant promotions in the UK: eligibility, the promotions feed spec, promotion types, linking to products (all products vs product filters vs promotion_id), review times, common rejections. Trajekt supports a Google promotions feed from Shopify discounts: read the local pages before describing it.",
+  "target_queries": [
+   "google merchant promotions feed",
+   "google shopping promotions uk",
+   "merchant center promotions"
+  ],
+  "supports": "/google-merchant-center",
+  "status": "planned"
+ },
+ {
+  "date": "2027-01-12",
+  "slug": "electric-vehicles-vehicle-ads-feeds",
+  "category": "Automotive",
+  "working_title": "Electric vehicles in vehicle ads feeds: range, battery and charging",
+  "angle": "What Google Vehicle Ads and Meta AIA feeds can carry for EVs and hybrids (fuel type, range, battery, charging fields where they exist), UK buyer questions (range, battery health, grants), and how to present them honestly in titles and descriptions. Only fields confirmed in the specs.",
+  "target_queries": [
+   "ev dealer google vehicle ads",
+   "electric car dealer advertising",
+   "used ev advertising"
+  ],
+  "supports": "/for-automotive",
+  "status": "planned"
+ },
+ {
+  "date": "2027-01-14",
+  "slug": "perplexity-shopping-uk-retailers",
+  "category": "AI shopping",
+  "working_title": "Perplexity shopping for UK retailers: how products get in",
+  "angle": "How Perplexity's shopping features source products (merchant programme, feeds, crawling), UK availability stated plainly, feed fields that matter, and how it compares to ChatGPT shopping for a UK retailer. Distinct from the ChatGPT posts.",
+  "target_queries": [
+   "perplexity product feed",
+   "perplexity shopping feed",
+   "product feeds for perplexity shopping"
+  ],
+  "supports": "/perplexity-product-feed",
+  "status": "planned"
+ },
+ {
+  "date": "2027-01-19",
+  "slug": "van-lcv-dealers-vehicle-ads",
+  "category": "Automotive",
+  "working_title": "Van and LCV dealers: which vehicle ad formats you can use",
+  "angle": "Whether light commercial vehicles are eligible for Google Vehicle Ads and Meta AIA in the UK (check current specs and policy), alternatives if not, VAT display on commercial prices, and the fields vans need (payload, wheelbase) and where they go.",
+  "target_queries": [
+   "van dealer advertising",
+   "commercial vehicle ads",
+   "van dealer stock feed"
+  ],
+  "supports": "/used-car-dealer-feed",
+  "status": "planned"
+ },
+ {
+  "date": "2027-01-21",
+  "slug": "merchant-center-next-supplemental-feeds-rules",
+  "category": "Google",
+  "working_title": "Supplemental feeds and feed rules in Merchant Center Next",
+  "angle": "How supplemental data sources and attribute rules work in the current Merchant Center: what changed from Classic, when to use a supplemental feed vs rules vs fixing the source, limits, order of operations, worked examples.",
+  "target_queries": [
+   "supplemental feed google merchant center next",
+   "google merchant center next feed rules",
+   "merchant center supplemental feed"
+  ],
+  "supports": "/supplemental-feed",
+  "status": "planned"
+ },
+ {
+  "date": "2027-01-26",
+  "slug": "motorcycle-dealers-google-meta-ads",
+  "category": "Automotive",
+  "working_title": "Motorcycle dealers: getting stock into Google and Meta ads",
+  "angle": "Eligibility of motorcycles for Google Vehicle Ads and Meta AIA in the UK (confirm current policy), required fields, alternatives (Shopping for parts and gear, marketplaces), and UK specifics such as licence categories in descriptions.",
+  "target_queries": [
+   "motorcycle dealer advertising",
+   "motorbike dealer facebook ads",
+   "motorcycle dealer software uk"
+  ],
+  "supports": "/for-automotive",
+  "status": "planned"
+ },
+ {
+  "date": "2027-01-28",
+  "slug": "affiliate-feeds-rakuten-webgains-cj",
+  "category": "Affiliate",
+  "working_title": "Affiliate feeds beyond Awin: Rakuten, Webgains and CJ compared",
+  "angle": "Feed formats, required fields, delivery methods and update frequency for the main UK affiliate networks other than Awin, in one comparison table, with network documentation as sources.",
+  "target_queries": [
+   "rakuten product feed specification",
+   "webgains product feed",
+   "cj product feed"
+  ],
+  "supports": "/awin-product-feed",
+  "status": "planned"
+ },
+ {
+  "date": "2027-02-02",
+  "slug": "tiktok-automotive-ads-uk",
+  "category": "Automotive",
+  "working_title": "TikTok automotive ads in the UK: what exists and what feeds need",
+  "angle": "TikTok's automotive ad products (Automotive Ads / Model Ads / inventory) and whether each is available in the UK, the catalogue/feed they require, and how a dealer would test it. State plainly what is US-only or unconfirmed.",
+  "target_queries": [
+   "tiktok automotive ads",
+   "tiktok car dealer ads",
+   "tiktok vehicle catalog"
+  ],
+  "supports": "/for-automotive",
+  "status": "planned"
+ },
+ {
+  "date": "2027-02-04",
+  "slug": "agency-feed-management-many-clients",
+  "category": "Agencies",
+  "working_title": "Running feeds for many clients: an agency playbook",
+  "angle": "How agencies organise feed work across many clients: account structure, access (MCC, Business Manager), naming, rule libraries, QA and change logs, reporting, white-label options, when to hand feeds to a specialist. Supports /for-agencies.",
+  "target_queries": [
+   "feed management for agencies",
+   "white label feed management",
+   "agency product feed management"
+  ],
+  "supports": "/for-agencies",
+  "status": "planned"
+ }
+]
