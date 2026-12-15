@@ -4,6 +4,16 @@ Each entry is (old, new) on the built HTML of that page. build.py warns if an `o
 longer found, so a fix never silently stops applying after the source page changes.
 """
 FIX = {
+    # Cookie consent banner + Meta pixel (Dec 2026): the policy must name what runs and how to choose.
+    "privacy.html": [
+        ('<h2 style="font-size:20px;margin-bottom:12px">8. Cookies</h2>',
+         '<h2 id="cookies" style="font-size:20px;margin-bottom:12px">8. Cookies</h2>'),
+        ("Last updated: 1 July 2026", "Last updated: 15 December 2026"),
+        ("Trajekt uses the following third-party services: Google Tag Manager and Google Analytics (usage analytics), Stripe",
+         "Trajekt uses the following third-party services: Google Tag Manager and Google Analytics (usage analytics, with your consent), Google Ads and Meta Platforms (advertising measurement, with your consent), Stripe"),
+        ("Trajekt uses cookies for: session management (essential), analytics via Google Analytics (performance), and preference storage (functional). You can control cookies through your browser settings. Disabling analytics cookies does not affect your ability to use Trajekt.",
+         "Essential cookies and local storage keep you signed in and remember your cookie choice; these are always on. With your consent we also use Google Analytics to understand how the site is used, and Google Ads and Meta (Facebook and Instagram) tags to measure our advertising and show our ads to people who have visited. Nothing in that second group runs until you choose Accept on the cookie banner. You can change your choice at any time with the Cookie settings link at the foot of every page, and you can also block cookies in your browser. Turning these off does not affect your ability to use Trajekt."),
+    ],
     # GS1 UK fees changed on 1 April 2025 (entry band now £50 a year plus VAT, 10 GTINs).
     "gtin-mpn-ean-guide.html": [
         ("GS1 UK membership starts from £119/year for small businesses and includes a company prefix for up to 10 products. Each additional product range increases the membership level.",

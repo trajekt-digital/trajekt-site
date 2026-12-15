@@ -1119,6 +1119,29 @@ def app_link_intent(h):
     return APP_LINK_RE.sub(rep, h)
 
 
+CONSENT_DEFAULT = """<!-- Consent Mode v2: nothing non-essential until the visitor chooses (site.js banner) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  (function(){var c=(document.cookie.match(/(?:^|; )tj_consent=([^;]+)/)||[])[1];
+  var g=c==='granted'?'granted':'denied';
+  gtag('consent','default',{ad_storage:g,ad_user_data:g,ad_personalization:g,analytics_storage:g,wait_for_update:500});
+  gtag('set','ads_data_redaction',g==='denied');gtag('set','url_passthrough',true);})();
+</script>"""
+
+
+def consent_default(h):
+    """Consent defaults must run before gtag.js and GTM, so they go first in <head>."""
+    if "gtag('consent','default'" in h:
+        return h
+    i = h.find("<!-- Google tag (gtag.js) -->")
+    if i < 0:
+        i = h.find('<script async src="https://www.googletagmanager.com/gtag/js')
+    if i < 0:
+        return h
+    return h[:i] + CONSENT_DEFAULT + "\n" + h[i:]
+
+
 def main():
     global CSS_PATH, JS_PATH
     (ROOT / "assets").mkdir(exist_ok=True)
@@ -1146,6 +1169,7 @@ def main():
         if n1 != 1 or n2 != 1:
             miss.append((p, n1, n2))
         h = app_link_intent(h)
+        h = consent_default(h)
         out = ROOT / p
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(h)

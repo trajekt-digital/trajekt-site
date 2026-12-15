@@ -230,7 +230,7 @@ def footer_html():
         '</div>'
         f'<div class="footer-grid">{cols}</div></div>'
         '<div class="footer-bottom"><span>&#169; 2026 Trajekt. Built in the UK for UK businesses.</span>'
-        '<div class="fb-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a>'
+        '<div class="fb-links"><a href="/privacy">Privacy</a><a href="/privacy#cookies" data-cookie-settings>Cookie settings</a><a href="/terms">Terms</a>'
         '<a href="/sitemap.xml">Sitemap</a><a href="/llms.txt">llms.txt</a></div></div></footer>'
     )
 

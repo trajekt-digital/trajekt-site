@@ -610,3 +610,11 @@ article.post header .crumbs{margin-bottom:14px}
 @media (max-width:560px){.gpc-list li{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"id copy" "path path";row-gap:6px}.gpc-id{grid-area:id}.gpc-copy{grid-area:copy}.gpc-path{grid-area:path}}
 .fc-tool{display:inline-block;margin:2px 0 6px;font-size:13.5px;font-weight:500;color:var(--accent2);text-decoration:underline;text-underline-offset:3px}
 .fc-tool:hover{color:var(--ink)}
+
+/* Cookie consent banner (site.js). Reject and Accept are the same size: rejecting is as easy as accepting. */
+.cc{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:760px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:18px 20px;background:rgba(16,16,20,.97);border:1px solid var(--border2,rgba(255,255,255,.14));border-radius:12px;box-shadow:0 24px 60px -20px rgba(0,0,0,.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.cc p{margin:0;font-size:13.5px;line-height:1.55;color:var(--t2)}
+.cc p strong{color:var(--ink)}
+.cc-b{display:flex;gap:10px;flex:none}
+.cc-b .btn{min-height:40px;min-width:96px;padding:0 18px;font-size:13.5px}
+@media (max-width:640px){.cc{flex-direction:column;align-items:stretch;gap:14px;left:10px;right:10px;bottom:10px}.cc-b .btn{flex:1}}
