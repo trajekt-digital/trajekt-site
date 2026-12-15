@@ -17,7 +17,7 @@
      Consent Mode v2 defaults are set in <head> by build.py (denied until the visitor chooses).
      The choice is a cookie on .trajekt.co.uk so the app subdomain can honour it too.
      The Meta pixel loads only after Accept, and only once META_PIXEL_ID is filled in. */
-  var META_PIXEL_ID = '';
+  var META_PIXEL_ID = '2356115801905432';
   var CONSENT_COOKIE = 'tj_consent';
   function readConsent() { var m = document.cookie.match(/(?:^|; )tj_consent=([^;]+)/); return m ? m[1] : null; }
   function writeConsent(v) {
