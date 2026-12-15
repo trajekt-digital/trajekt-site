@@ -207,7 +207,7 @@
       '<div class="n">' + n(l.count) + '<small>products</small></div></div></li>';
   }
   function cta(r) {
-    return '<div class="fc-cta"><a class="btn btn-primary btn-lg" href="https://app.trajekt.co.uk" data-fc="signup">Fix these free for 90 days</a>' +
+    return '<div class="fc-cta"><a class="btn btn-primary btn-lg" href="https://app.trajekt.co.uk/?view=signup" data-fc="signup">Fix these free for 90 days</a>' +
       '<a class="btn btn-outline btn-lg" href="#request" data-fc="specialist">Have a specialist review it</a></div>';
   }
   function animate() {

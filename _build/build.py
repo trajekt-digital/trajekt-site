@@ -1106,6 +1106,19 @@ def write_sitemap(pages):
     return len(rows)
 
 
+# Every link into the app says which tab to open: "Sign in" links land on the Sign in tab, every other
+# app link (Start for free, Get started, Start 90 days free ...) on Create account. The app reads ?view=.
+APP_LINK_RE = re.compile(r'(<a\b[^>]*?\bhref=")https://app\.trajekt\.co\.uk/?(?:\?view=\w+)?("[^>]*>)(.*?)(</a>)', re.S)
+
+
+def app_link_intent(h):
+    def rep(m):
+        text = re.sub(r"<[^>]+>", " ", m.group(3))
+        view = "signin" if re.search(r"\b(sign|log)\s*in\b", text, re.I) else "signup"
+        return f"{m.group(1)}https://app.trajekt.co.uk/?view={view}{m.group(2)}{m.group(3)}{m.group(4)}"
+    return APP_LINK_RE.sub(rep, h)
+
+
 def main():
     global CSS_PATH, JS_PATH
     (ROOT / "assets").mkdir(exist_ok=True)
@@ -1132,6 +1145,7 @@ def main():
         h, (n1, n2) = build_page(p)
         if n1 != 1 or n2 != 1:
             miss.append((p, n1, n2))
+        h = app_link_intent(h)
         out = ROOT / p
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(h)
