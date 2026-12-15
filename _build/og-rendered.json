@@ -473,6 +473,12 @@
 "eyebrow": "Automotive",
 "photo": "1781246804736-d9713ba6f803"
 },
+"google-ads-motorbike-dealers": {
+"slug": "google-ads-motorbike-dealers",
+"title": "Google Ads for Motorbike Dealers: What Works",
+"eyebrow": "Motorbike dealers",
+"photo": "1558981033-0f0309284409"
+},
 "google-ai-mode-feed": {
 "slug": "google-ai-mode-feed",
 "title": "Google AI Mode Feed: Product Feed for Google's AI Search",
@@ -1187,6 +1193,12 @@
 "eyebrow": "Automotive",
 "photo": "1532268116505-8c59cc37d2e6"
 },
+"meta-motorbike-inventory-ads": {
+"slug": "meta-motorbike-inventory-ads",
+"title": "Meta Inventory Ads for Motorbike Dealers: Feed",
+"eyebrow": "Motorbike dealers",
+"photo": "1568772585407-9361f9bf3a87"
+},
 "meta-shopping-feed": {
 "slug": "meta-shopping-feed",
 "title": "Facebook Product Feed: Meta Catalogue Setup",
@@ -1210,6 +1222,18 @@
 "title": "Microsoft Vehicle Ads: Bing Automotive Feed Setup",
 "eyebrow": "Automotive",
 "photo": "1772440503427-fe71cec89d9b"
+},
+"motorbike-dealers": {
+"slug": "motorbike-dealers",
+"title": "Motorbike Dealer Feeds: Meta, Google and Parts",
+"eyebrow": "Motorbike dealers",
+"photo": "1552306062-29a5560e1c31"
+},
+"motorcycle-parts-gear-feed": {
+"slug": "motorcycle-parts-gear-feed",
+"title": "Motorcycle Parts and Gear Feeds for Google Shopping",
+"eyebrow": "Motorbike dealers",
+"photo": "1558981403-c5f9899a28bc"
 },
 "motordesk-vehicle-feed": {
 "slug": "motordesk-vehicle-feed",

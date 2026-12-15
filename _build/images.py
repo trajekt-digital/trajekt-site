@@ -26,6 +26,7 @@ FEATURE = {
 RESERVED = {v[0] for v in FEATURE.values()} | {"1692406069831-0bb7ea297645", "1452830978618-d6feae7d0ffa", "1441984904996-e0b6ba687e04"}  # + homepage route cards
 
 RULES = [  # first match wins: (pattern on path, pools in order of preference)
+    (r"motorbike|motorcycle", ["moto", "auto"]),
     (r"motorhome|caravan|campervan|leisure", ["leisure", "auto"]),
     (r"vehicle|automotive|dms|dealer|navigator|car-|used-car|motor", ["auto"]),
     (r"fashion", ["retail"]),

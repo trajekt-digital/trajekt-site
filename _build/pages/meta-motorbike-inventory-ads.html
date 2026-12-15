@@ -1,0 +1,187 @@
+<!--META
+{
+ "title": "Meta Inventory Ads for Motorbike Dealers: Feed | Trajekt",
+ "description": "How UK motorbike dealers list bikes in Meta automotive inventory ads: vehicle_type motorcycle, body style, required fields, licence labels and ad rules.",
+ "path": "/meta-motorbike-inventory-ads",
+ "breadcrumb": [["Home", "/"], ["Automotive", "/for-automotive"], ["Motorbike dealers", "/motorbike-dealers"], ["Meta motorbike ads", "/meta-motorbike-inventory-ads"]],
+ "schema": [
+  {"@type": "TechArticle", "@id": "https://www.trajekt.co.uk/meta-motorbike-inventory-ads#article",
+   "headline": "Meta automotive inventory ads for UK motorbike dealers",
+   "description": "How UK motorbike dealers list bikes in Meta automotive inventory ads: vehicle_type motorcycle, body style, required fields, licence labels and ad rules.",
+   "mainEntityOfPage": "https://www.trajekt.co.uk/meta-motorbike-inventory-ads",
+   "inLanguage": "en-GB",
+   "dateModified": "2026-12-15",
+   "author": {"@id": "https://www.trajekt.co.uk/#organization"},
+   "publisher": {"@id": "https://www.trajekt.co.uk/#organization"},
+   "about": ["Meta automotive inventory ads", "Meta vehicle catalogue", "Motorcycle dealer advertising"]},
+  {"@type": "Service", "@id": "https://www.trajekt.co.uk/meta-motorbike-inventory-ads#service", "name": "Managed Meta motorbike inventory feed",
+   "serviceType": "Vehicle inventory feed management", "provider": {"@id": "https://www.trajekt.co.uk/#organization"},
+   "areaServed": {"@type": "Country", "name": "United Kingdom"},
+   "audience": {"@type": "BusinessAudience", "audienceType": "UK motorbike and scooter dealers"},
+   "description": "Meta vehicle catalogue feeds for motorbike stock, built from a dealer DMS or stock file with every bike typed as a motorcycle, licence labels for ad sets, and daily monitoring of rejected vehicles."},
+  {"@type": "FAQPage", "mainEntity": [
+   {"@type": "Question", "name": "Does Meta support motorcycles in automotive inventory ads?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Meta's vehicle catalogue has an optional vehicle_type field whose values are car_truck, boat, commercial, motorcycle, powersport, rv_camper, trailer and other. If you leave it out, Meta treats the vehicle as car_truck, so a bike feed should set motorcycle on every row."}},
+   {"@type": "Question", "name": "Which body style do I use for a motorbike?", "acceptedAnswer": {"@type": "Answer", "text": "OTHER. body_style is required, and the feed values are CONVERTIBLE, COUPE, HATCHBACK, MINIVAN, TRUCK, SUV, SEDAN, VAN, WAGON, CROSSOVER, SMALL_CAR and OTHER. None describes a motorbike, so bikes take OTHER, with vehicle_type set to motorcycle."}},
+   {"@type": "Question", "name": "Do I need a VIN for each bike?", "acceptedAnswer": {"@type": "Answer", "text": "Meta's feed reference lists vin as optional. vehicle_id is required: use your stock number, keep it unique and keep it the same on every refresh. Send the VIN when you have it."}},
+   {"@type": "Question", "name": "Is there a field for engine size?", "acceptedAnswer": {"@type": "Answer", "text": "Not in Meta's vehicle feed reference. Put the engine size in the title or trim, and use a custom label such as custom_label_0 for the licence category, so you can build ad sets for A1, A2 and full-licence bikes."}},
+   {"@type": "Question", "name": "Do vehicle ads in the UK need a Special Ad Category?", "acceptedAnswer": {"@type": "Answer", "text": "Ads about loans, including vehicle finance, need the Financial products and services category when they target the UK. Meta's setup guide for on-Facebook destination vehicle ads also tells advertisers of vehicle inventory to choose it. The category removes lookalike audiences, fixes the age range and sets a minimum location radius."}},
+   {"@type": "Question", "name": "Can bikes and riding gear share one catalogue?", "acceptedAnswer": {"@type": "Answer", "text": "No. Bikes go in a vehicle catalogue, created in Commerce Manager by choosing Auto and then Vehicles. Helmets, clothing and parts go in a separate products catalogue for shopping ads. One stock export can feed both."}}
+  ]}
+ ]
+}
+-->
+<section class="x-hero">
+ <div class="x-wrap">
+  {{BREADCRUMB}}
+  <span class="pill"><span class="d"></span>Meta vehicle feed guide for UK motorbike dealers</span>
+  <h1 class="x-h1">Meta automotive inventory ads for motorbike dealers.</h1>
+  <p class="x-lead">Meta's vehicle catalogue takes motorbikes. Set <code>vehicle_type</code> to <code>motorcycle</code>, use <code>OTHER</code> for the required body style, and send the same fields a car dealer sends: make, model, year, mileage in miles, a GBP price, colour, photos, a page per bike and the dealership address. This guide covers each field, the bike-specific traps and the UK ad rules.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=meta-motorbike-inventory-ads&amp;v=auto" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="/motorbike-dealers">Motorbike dealer feeds</a></div>
+  <div class="x-micro"><span>{{ICON:bike}}vehicle_type: motorcycle</span><span>{{ICON:layers}}body_style: OTHER</span><span>{{ICON:pin}}Mileage in MI, price in GBP</span></div>
+ </div>
+</section>
+
+<section class="x-sec tight">
+ <div class="x-wrap">
+  <div class="x-grid3" style="margin-top:0">
+   <div class="x-card">{{ICON:check}}<h3>Bikes are supported</h3><p>Meta's vehicle feed lists eight vehicle types: <code>car_truck</code>, <code>boat</code>, <code>commercial</code>, <code>motorcycle</code>, <code>powersport</code>, <code>rv_camper</code>, <code>trailer</code> and <code>other</code>.</p></div>
+   <div class="x-card">{{ICON:alert}}<h3>The default is a car</h3><p>The field is optional, and a row without it is read as <code>car_truck</code>. Bike-only sets and filters only work when every bike says <code>motorcycle</code>.</p></div>
+   <div class="x-card">{{ICON:users}}<h3>Same ads as car dealers</h3><p>Once the catalogue is right, bikes run in the same automotive inventory ads on Facebook and Instagram, including retargeting people who viewed a bike on your site.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Field reference</span>
+  <h2 class="x-h2">Every field a motorbike needs.</h2>
+  <p class="x-sub">From Meta's automotive inventory ads feed reference. Required fields are the same for a bike as for a car; the values are where bikes differ.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th>Field</th><th>Status</th><th>What to send for a bike</th><th>Example</th></tr></thead>
+   <tbody>
+    <tr><td><code>vehicle_id</code></td><td><span class="x-tag req">Required</span></td><td>Your stock number. Unique, stable, up to 100 characters.</td><td>BK20417</td></tr>
+    <tr><td><code>title</code></td><td><span class="x-tag req">Required</span></td><td>Year, make, model and trim. Add the engine size where the model name does not carry it.</td><td>2023 Honda CB125F 125cc</td></tr>
+    <tr><td><code>description</code></td><td><span class="x-tag req">Required</span></td><td>Up to 5,000 characters. No promotional text and no links.</td><td>One owner, full service history, two keys.</td></tr>
+    <tr><td><code>url</code></td><td><span class="x-tag req">Required</span></td><td>The page on your site for this exact bike.</td><td>https://mystore.co.uk/used/bk20417</td></tr>
+    <tr><td><code>make</code>, <code>model</code>, <code>year</code></td><td><span class="x-tag req">Required</span></td><td>Manufacturer, model and four-digit year.</td><td>Honda, CB125F, 2023</td></tr>
+    <tr><td><code>mileage.value</code></td><td><span class="x-tag req">Required</span></td><td>Whole number. Use <code>0</code> for new bikes.</td><td>2380</td></tr>
+    <tr><td><code>mileage.unit</code></td><td><span class="x-tag req">Required</span></td><td><code>MI</code> or <code>KM</code>. UK odometers read miles.</td><td>MI</td></tr>
+    <tr><td><code>body_style</code></td><td><span class="x-tag req">Required</span></td><td><code>OTHER</code>. Every other value is a car shape.</td><td>OTHER</td></tr>
+    <tr><td><code>price</code></td><td><span class="x-tag req">Required</span></td><td>The price on the bike's page, then the currency code.</td><td>3295.00 GBP</td></tr>
+    <tr><td><code>exterior_color</code></td><td><span class="x-tag req">Required</span></td><td>The main colour, in words.</td><td>Red</td></tr>
+    <tr><td><code>state_of_vehicle</code></td><td><span class="x-tag req">Required</span></td><td><code>New</code>, <code>Used</code> or <code>CPO</code>.</td><td>Used</td></tr>
+    <tr><td><code>image[0].url</code></td><td><span class="x-tag req">Required</span></td><td>At least one photo, up to 20, each up to 4 MB. Lead with a side-on shot of the bike.</td><td>https://mystore.co.uk/img/bk20417-1.jpg</td></tr>
+    <tr><td><code>address</code></td><td><span class="x-tag req">Required</span></td><td>The dealership address. Use either the full address or city, region and country, not both.</td><td>Leeds, West Yorkshire, United Kingdom</td></tr>
+    <tr><td><code>latitude</code>, <code>longitude</code></td><td><span class="x-tag req">Required</span></td><td>The dealership's coordinates.</td><td>53.7997, -1.5492</td></tr>
+    <tr><td><code>vehicle_type</code></td><td><span class="x-tag">Optional</span></td><td>Optional to Meta, essential for bikes: <code>motorcycle</code>.</td><td>motorcycle</td></tr>
+    <tr><td><code>vin</code></td><td><span class="x-tag">Optional</span></td><td>Send it when you have it.</td><td>JH2JC9...</td></tr>
+    <tr><td><code>fuel_type</code></td><td><span class="x-tag">Optional</span></td><td><code>GASOLINE</code> for petrol bikes, <code>ELECTRIC</code> for electric bikes and scooters.</td><td>GASOLINE</td></tr>
+    <tr><td><code>transmission</code></td><td><span class="x-tag">Optional</span></td><td><code>Manual</code> or <code>Automatic</code>. Most scooters are automatic.</td><td>Manual</td></tr>
+    <tr><td><code>availability</code></td><td><span class="x-tag">Optional</span></td><td><code>available</code> or <code>not_available</code>. Better still, remove sold bikes.</td><td>available</td></tr>
+    <tr><td><code>custom_label_0</code> to <code>custom_label_4</code></td><td><span class="x-tag">Optional</span></td><td>Your own groupings. The licence category is the most useful one for bikes.</td><td>A1 learner legal</td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-note">Checked against Meta's automotive inventory ads feed reference, December 2026. <code>fb_page_id</code> is also required if you use the on-Facebook destination, and <code>dealer_privacy_policy_url</code> if you use the lead form contact method.</p>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap x-split">
+  <div class="x-txt">
+   <span class="x-eyebrow">Licence labels</span>
+   <h2>Group bikes the way riders shop: by licence.</h2>
+   <p>A learner on a CBT certificate shops for a different bike than a rider with a full licence. Meta's feed has no engine size or power field, so a custom label carries the licence category instead, and each label becomes its own vehicle set.</p>
+   <ul class="x-list">
+    <li>{{ICON:key}}<span><strong>A1 and CBT:</strong> bikes up to 125cc and 11kW, ridden on L plates after CBT from age 17.</span></li>
+    <li>{{ICON:key}}<span><strong>A2:</strong> bikes up to 35kW, with a power-to-weight ratio no more than 0.2kW per kg.</span></li>
+    <li>{{ICON:key}}<span><strong>A:</strong> unrestricted bikes.</span></li>
+   </ul>
+   <p class="x-note">Licence categories from GOV.UK's motorcycle licence guidance. Base the label on the manufacturer's power figure for the bike as supplied, and say on the bike's page when a bike has been restricted for A2.</p>
+  </div>
+  <div class="x-vis" aria-label="Example feed rule for licence labels">
+   <div class="vh"><span>Feed rule</span><span>Example</span></div>
+   <div class="dline"><span>IF engine_cc is 125 or less</span><span class="v">custom_label_0 = A1 learner legal</span></div>
+   <div class="dline"><span>ELSE IF power_kw is 35 or less</span><span class="v">custom_label_0 = A2</span></div>
+   <div class="dline"><span>ELSE</span><span class="v">custom_label_0 = Full A licence</span></div>
+   <div class="dline"><span>ALWAYS</span><span class="v ok">vehicle_type = motorcycle</span></div>
+   <div class="dline"><span>ALWAYS</span><span class="v ok">body_style = OTHER</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Setup</span>
+  <h2 class="x-h2">Four steps to bikes in Meta ads.</h2>
+  <div class="x-steps">
+   <div class="x-step"><span class="n">01</span><h3>Create a vehicle catalogue</h3><p>In Commerce Manager, choose Auto as the catalogue type and then Vehicles. A products catalogue cannot hold vehicles, and a vehicle catalogue cannot hold your parts and kit.</p></div>
+   <div class="x-step"><span class="n">02</span><h3>Add the bike feed</h3><p>Give Meta a feed URL to fetch on a schedule, so sold bikes drop out and new arrivals appear without anyone uploading a file.</p></div>
+   <div class="x-step"><span class="n">03</span><h3>Connect your pixel</h3><p>Send Search, ViewContent and AddToWishlist events from your stock pages, with <code>content_ids</code> holding the same values as <code>vehicle_id</code>.</p></div>
+   <div class="x-step"><span class="n">04</span><h3>Build bike sets and ads</h3><p>Filter sets on <code>vehicle_type</code>, make or your licence label, then run a sales campaign on the catalogue to retarget viewers or reach new riders.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Example feed rows</span>
+  <h2 class="x-h2">Two bikes in a Meta CSV feed.</h2>
+  <p class="x-sub">A trimmed example with the bike-specific values in place. Real feeds carry every required field, including the address and coordinates.</p>
+<pre class="x-code"><code>vehicle_id,title,vehicle_type,body_style,make,model,year,mileage.value,mileage.unit,price,state_of_vehicle,exterior_color,custom_label_0
+BK20417,2023 Honda CB125F 125cc,motorcycle,OTHER,Honda,CB125F,2023,2380,MI,3295.00 GBP,Used,Red,A1 learner legal
+BK20431,2025 Yamaha MT-07,motorcycle,OTHER,Yamaha,MT-07,2025,0,MI,7699.00 GBP,New,Blue,A2</code></pre>
+  <p class="x-note">Prices and mileages are illustrative. A2 status depends on the version supplied: check the manufacturer's figures for each bike.</p>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">UK ad rules</span>
+  <h2 class="x-h2">The Special Ad Category question.</h2>
+  <p class="x-sub">Meta treats loans, including vehicle finance, as a special ad category for audiences in the UK. That affects how bike ads can be targeted.</p>
+  <div class="x-grid2">
+   <div class="x-card">{{ICON:pound}}<h3>When it applies</h3><p>Ads about finance, such as PCP or hire purchase offers on a bike, need the Financial products and services category when they target the UK. Meta's setup guide for on-Facebook destination vehicle ads also tells advertisers of vehicle inventory to choose it.</p></div>
+   <div class="x-card">{{ICON:target}}<h3>What it changes</h3><p>Lookalike audiences are unavailable, the age range is fixed and location targeting has a minimum radius. Meta's help centre lists the UK among countries where that radius is 10 miles.</p></div>
+  </div>
+  <div class="x-callout">{{ICON:bulb}}<div><strong>Plan for it, do not fight it.</strong> Broad targeting with a good catalogue is how automotive inventory ads are designed to work. Clean data, correct types and useful labels do more for delivery than narrow audiences.</div></div>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Common problems</span>
+  <h2 class="x-h2">What goes wrong in motorbike catalogues.</h2>
+  <div class="x-grid3">
+   <div class="x-card">{{ICON:bike}}<h3>Bikes read as cars</h3><p>No <code>vehicle_type</code> means Meta reads every bike as <code>car_truck</code>. Sets filtered to motorcycles then come up empty.</p></div>
+   <div class="x-card">{{ICON:layers}}<h3>Car body styles</h3><p>Exports from car-first systems map sports bikes to <code>SPORTSCAR</code> or scooters to <code>SMALL_CAR</code>. Use <code>OTHER</code>.</p></div>
+   <div class="x-card">{{ICON:pin}}<h3>Two address formats</h3><p>Meta's reference says sending a full address and the city, region and country format together causes an error. Pick one.</p></div>
+   <div class="x-card">{{ICON:hash}}<h3>Mileage missing on new bikes</h3><p>New stock still needs <code>mileage.value</code>. Send <code>0</code> rather than leaving it blank.</p></div>
+   <div class="x-card">{{ICON:clock}}<h3>Sold bikes still showing</h3><p>A file uploaded once goes stale. A scheduled feed URL keeps the catalogue in step with what is on your floor.</p></div>
+   <div class="x-card">{{ICON:image}}<h3>Weak first photo</h3><p>The first image is the ad. A clean side-on shot of the bike beats a showroom banner or a close-up of the dash.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Questions</span>
+  <h2 class="x-h2">Meta motorbike ads, answered.</h2>
+  <div class="x-faq">
+   <details open><summary>Does Meta support motorcycles in automotive inventory ads?</summary><div class="a"><p>Yes. Meta's vehicle catalogue has an optional <code>vehicle_type</code> field whose values are <code>car_truck</code>, <code>boat</code>, <code>commercial</code>, <code>motorcycle</code>, <code>powersport</code>, <code>rv_camper</code>, <code>trailer</code> and <code>other</code>. If you leave it out, Meta treats the vehicle as <code>car_truck</code>, so a bike feed should set <code>motorcycle</code> on every row.</p></div></details>
+   <details><summary>Which body style do I use for a motorbike?</summary><div class="a"><p><code>OTHER</code>. <code>body_style</code> is required, and the feed values are CONVERTIBLE, COUPE, HATCHBACK, MINIVAN, TRUCK, SUV, SEDAN, VAN, WAGON, CROSSOVER, SMALL_CAR and OTHER. None describes a motorbike, so bikes take <code>OTHER</code>, with <code>vehicle_type</code> set to <code>motorcycle</code>.</p></div></details>
+   <details><summary>Do I need a VIN for each bike?</summary><div class="a"><p>Meta's feed reference lists <code>vin</code> as optional. <code>vehicle_id</code> is required: use your stock number, keep it unique and keep it the same on every refresh. Send the VIN when you have it.</p></div></details>
+   <details><summary>Is there a field for engine size?</summary><div class="a"><p>Not in Meta's vehicle feed reference. Put the engine size in the title or trim, and use a custom label such as <code>custom_label_0</code> for the licence category, so you can build ad sets for A1, A2 and full-licence bikes.</p></div></details>
+   <details><summary>Do vehicle ads in the UK need a Special Ad Category?</summary><div class="a"><p>Ads about loans, including vehicle finance, need the Financial products and services category when they target the UK. Meta's setup guide for on-Facebook destination vehicle ads also tells advertisers of vehicle inventory to choose it. The category removes lookalike audiences, fixes the age range and sets a minimum location radius.</p></div></details>
+   <details><summary>Can bikes and riding gear share one catalogue?</summary><div class="a"><p>No. Bikes go in a vehicle catalogue, created in Commerce Manager by choosing Auto and then Vehicles. Helmets, clothing and parts go in a separate products catalogue for shopping ads. One stock export can feed both. See <a href="/motorcycle-parts-gear-feed">parts and gear feeds</a>.</p></div></details>
+  </div>
+ </div>
+</section>
+
+<section class="x-band">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Free feed audit</span>
+  <h2>Is your bike stock reaching Meta properly?</h2>
+  <p>We check your feed or stock export against Meta's vehicle requirements and show you which bikes are mistyped, missing fields or not getting through. No charge, no obligation.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=meta-motorbike-inventory-ads&amp;v=auto" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="/meta-vehicle-ads-feed">Meta vehicle feeds for all dealers</a></div>
+ </div>
+</section>

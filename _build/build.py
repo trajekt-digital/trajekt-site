@@ -459,6 +459,8 @@ def og_eyebrow(path):
         return "Trajekt blog"
     if p.startswith("vs/"):
         return "Compare"
+    if re.search(r"motorbike|motorcycle", p):
+        return "Motorbike dealers"
     if re.search(r"motorhome|caravan|campervan|leisure", p):
         return "Leisure vehicles"
     if re.search(r"vehicle|automotive|dms|dealer|navigator", p):

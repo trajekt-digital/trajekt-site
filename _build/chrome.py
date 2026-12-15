@@ -18,6 +18,7 @@ ICONS = {
     "cpu": '<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
     "tool": '<path d="M14.5 4.5a4.5 4.5 0 0 0 5 6l-9.8 9.8a2.1 2.1 0 0 1-3-3L16.5 7.5a4.5 4.5 0 0 0-2-3z"/>',
     "tag": '<path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><circle cx="7.5" cy="7.5" r="1.3"/>',
+    "bike": '<circle cx="5.5" cy="16" r="3.5"/><circle cx="18.5" cy="16" r="3.5"/><path d="M5.5 16 9 10h5l4.5 6"/><path d="M14 10l-1.5-3.5H10M15.5 6.5H18"/>',
     "car": '<path d="M5 16h14v-4l-2-5H7l-2 5z"/><circle cx="8" cy="16.5" r="1.6"/><circle cx="16" cy="16.5" r="1.6"/><path d="M5 12h14"/>',
     "book": '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21a2 2 0 0 1 2-2h13"/>',
     "link": '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
@@ -117,6 +118,7 @@ NAV = [
         ("Microsoft vehicle ads", "/microsoft-vehicle-ads", "Automotive ads on Bing"),
         ("DMS integrations", "/dms-vehicle-feeds", "Keyloop, MotorDesk, Tekion and more"),
         ("Motorhomes and caravans", "/advertise-motorhomes", "Leisure vehicle dealers"),
+        ("Motorbike dealers", "/motorbike-dealers", "Bike stock on Meta, parts and gear on Google"),
         ("Vehicle ads guide", "/vehicle-ads-guide", "Google vs Meta for UK dealers"),
     ]),
     ("Affiliate", [
@@ -196,6 +198,7 @@ FOOTER_COLS = [
     ("Automotive", [("Automotive feed management", "/for-automotive"), ("Meta automotive inventory ads", "/meta-vehicle-ads-feed"),
                     ("Google vehicle ads", "/google-vehicle-ads-feed"), ("Microsoft vehicle ads", "/microsoft-vehicle-ads"),
                     ("DMS integrations", "/dms-vehicle-feeds"), ("Used car dealers", "/used-car-dealer-feed"),
+                    ("Motorbike dealers", "/motorbike-dealers"),
                     ("Motorhomes", "/advertise-motorhomes"), ("Caravans", "/advertise-caravans"),
                     ("Campervans", "/advertise-campervans")]),
     ("Affiliate and retail", [("Awin", "/awin-product-feed"), ("Google Shopping", "/google-shopping-feed"),

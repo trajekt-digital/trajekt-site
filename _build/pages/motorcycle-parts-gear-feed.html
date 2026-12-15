@@ -1,0 +1,153 @@
+<!--META
+{
+ "title": "Motorcycle Parts and Gear Feeds for Google Shopping | Trajekt",
+ "description": "Google Shopping and Meta feeds for motorcycle parts, helmets and riding clothing: the right product categories, attributes for kit and parts, and fixes.",
+ "path": "/motorcycle-parts-gear-feed",
+ "breadcrumb": [["Home", "/"], ["Automotive", "/for-automotive"], ["Motorbike dealers", "/motorbike-dealers"], ["Parts and gear feeds", "/motorcycle-parts-gear-feed"]],
+ "schema": [
+  {"@type": "TechArticle", "@id": "https://www.trajekt.co.uk/motorcycle-parts-gear-feed#article",
+   "headline": "Motorcycle parts and gear feeds for Google Shopping and Meta",
+   "description": "Google Shopping and Meta feeds for motorcycle parts, helmets and riding clothing: the right product categories, attributes for kit and parts, and fixes.",
+   "mainEntityOfPage": "https://www.trajekt.co.uk/motorcycle-parts-gear-feed",
+   "inLanguage": "en-GB",
+   "dateModified": "2026-12-15",
+   "author": {"@id": "https://www.trajekt.co.uk/#organization"},
+   "publisher": {"@id": "https://www.trajekt.co.uk/#organization"},
+   "about": ["Google Shopping feed", "Google product taxonomy", "Motorcycle parts and accessories"]},
+  {"@type": "Service", "@id": "https://www.trajekt.co.uk/motorcycle-parts-gear-feed#service", "name": "Managed motorcycle parts and gear feeds",
+   "serviceType": "Product feed management", "provider": {"@id": "https://www.trajekt.co.uk/#organization"},
+   "areaServed": {"@type": "Country", "name": "United Kingdom"},
+   "audience": {"@type": "BusinessAudience", "audienceType": "UK motorbike dealers and motorcycle parts and gear retailers"},
+   "description": "Google Shopping, Meta and Microsoft product feeds for motorcycle parts, helmets and protective clothing, with motorcycle product categories, identifiers and clothing attributes mapped, and motorbikes kept out of product feeds."},
+  {"@type": "FAQPage", "mainEntity": [
+   {"@type": "Question", "name": "What is the Google product category for motorcycle helmets?", "acceptedAnswer": {"@type": "Answer", "text": "2110: Vehicles and Parts > Vehicle Parts and Accessories > Vehicle Safety and Security > Motorcycle Protective Gear > Motorcycle Helmets. Helmet parts and accessories, such as visors, are 6493."}},
+   {"@type": "Question", "name": "Are motorcycle jackets clothing or vehicle parts in Google Shopping?", "acceptedAnswer": {"@type": "Answer", "text": "Clothing. Motorcycle jackets are 6006, under Clothing and Accessories > Clothing > Activewear > Motorcycle Protective Clothing, with trousers at 7003 and suits at 5463. Gloves, protectors and helmets sit under Motorcycle Protective Gear in Vehicles and Parts instead."}},
+   {"@type": "Question", "name": "Can I list the motorbikes in the same Shopping feed?", "acceptedAnswer": {"@type": "Answer", "text": "No. Google's Shopping policy does not accept road-going motor vehicles, which covers motorcycles and mopeds, and motorcycles are also excluded from Google Vehicle ads. Keep bikes out of the product feed with an exclusion rule, and advertise them through Meta's vehicle catalogue instead."}},
+   {"@type": "Question", "name": "Do motorcycle parts need a GTIN?", "acceptedAnswer": {"@type": "Answer", "text": "Google asks for the GTIN on every product that has one from its manufacturer, which covers most branded helmets, tyres and boxed parts. Parts without a GTIN should carry brand and mpn, the manufacturer part number, so Google can identify them."}},
+   {"@type": "Question", "name": "How do I show which bikes a part fits?", "acceptedAnswer": {"@type": "Answer", "text": "Put the compatible makes, models and years in the title and description, written the way riders search, for example brake pads for a named model and year range. Keep a consistent pattern so the information survives title truncation."}},
+   {"@type": "Question", "name": "Can the same data feed Meta shopping ads?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Parts and kit go in a Meta products catalogue, which is separate from the vehicle catalogue used for bikes. The same source data can produce the Google feed, the Meta products feed and the Meta vehicle feed."}}
+  ]}
+ ]
+}
+-->
+<section class="x-hero">
+ <div class="x-wrap">
+  {{BREADCRUMB}}
+  <span class="pill"><span class="d"></span>Product feeds for motorcycle parts and riding gear</span>
+  <h1 class="x-h1">Motorcycle parts and gear feeds for Google Shopping.</h1>
+  <p class="x-lead">Google will not list motorbikes, but it will list everything a rider buys around one. Helmets, gloves, jackets, tyres, luggage and parts each have their own place in Google's product taxonomy. Get the category, identifiers and clothing attributes right, keep the bikes themselves out, and the kit side of a bike dealer can run in Google Shopping, Performance Max and Meta shopping ads.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=motorcycle-parts-gear-feed&amp;v=auto" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="/motorbike-dealers">Motorbike dealer feeds</a></div>
+  <div class="x-micro"><span>{{ICON:tag}}Motorcycle product categories</span><span>{{ICON:hash}}GTIN, brand and part numbers</span><span>{{ICON:ban}}Bikes excluded automatically</span></div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Category reference</span>
+  <h2 class="x-h2">Google's motorcycle categories, with IDs.</h2>
+  <p class="x-sub">From Google's UK English product taxonomy file. Use the deepest category that fits: <code>2110</code> for a helmet, not the parent <code>5547</code>.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th>Product</th><th>Category path (shortened)</th><th>ID</th></tr></thead>
+   <tbody>
+    <tr><td>Helmets</td><td>Vehicle Safety and Security &gt; Motorcycle Protective Gear &gt; Motorcycle Helmets</td><td><code>2110</code></td></tr>
+    <tr><td>Visors and helmet accessories</td><td>Motorcycle Protective Gear &gt; Motorcycle Helmet Parts and Accessories</td><td><code>6493</code></td></tr>
+    <tr><td>Gloves</td><td>Motorcycle Protective Gear &gt; Motorcycle Gloves</td><td><code>5908</code></td></tr>
+    <tr><td>Goggles</td><td>Motorcycle Protective Gear &gt; Motorcycle Goggles</td><td><code>5106</code></td></tr>
+    <tr><td>Back and chest protectors</td><td>Motorcycle Protective Gear &gt; Motorcycle Chest and Back Protectors</td><td><code>5959</code></td></tr>
+    <tr><td>Knee and shin guards</td><td>Motorcycle Protective Gear &gt; Motorcycle Knee and Shin Guards</td><td><code>5962</code></td></tr>
+    <tr><td>Jackets</td><td>Clothing &gt; Activewear &gt; Motorcycle Protective Clothing &gt; Motorcycle Jackets</td><td><code>6006</code></td></tr>
+    <tr><td>Trousers</td><td>Motorcycle Protective Clothing &gt; Motorcycle Trousers</td><td><code>7003</code></td></tr>
+    <tr><td>One and two-piece suits</td><td>Motorcycle Protective Clothing &gt; Motorcycle Suits</td><td><code>5463</code></td></tr>
+    <tr><td>Tyres</td><td>Motor Vehicle Wheel Systems &gt; Motor Vehicle Tyres &gt; Motorcycle Tyres</td><td><code>6091</code></td></tr>
+    <tr><td>Wheels and rims</td><td>Motor Vehicle Wheel Systems &gt; Auto Rims and Wheels &gt; Motorcycle Rims and Wheels</td><td><code>6088</code></td></tr>
+    <tr><td>Panniers, tank and tail bags</td><td>Vehicle Storage and Cargo &gt; Motorcycle Bags and Panniers</td><td><code>5512</code></td></tr>
+    <tr><td>Disc locks, chains and alarms</td><td>Vehicle Alarms and Locks &gt; Motorcycle Alarms and Locks</td><td><code>6083</code></td></tr>
+    <tr><td>Bike covers</td><td>Vehicle Covers &gt; Vehicle Storage Covers &gt; Motorcycle Storage Covers</td><td><code>8313</code></td></tr>
+    <tr><td>Brake pads and discs</td><td>Motor Vehicle Parts &gt; Motor Vehicle Brake-System Parts</td><td><code>2977</code></td></tr>
+    <tr><td>Engine parts and filters</td><td>Motor Vehicle Parts &gt; Motor Vehicle Engine Parts</td><td><code>2820</code></td></tr>
+    <tr><td>Exhausts</td><td>Motor Vehicle Parts &gt; Motor Vehicle Exhaust-System Parts</td><td><code>908</code></td></tr>
+    <tr><td>Chains and sprockets</td><td>Motor Vehicle Parts &gt; Motor Vehicle Transmission and Drivetrain Parts</td><td><code>2641</code></td></tr>
+    <tr><td>Suspension</td><td>Motor Vehicle Parts &gt; Motor Vehicle Suspension Parts</td><td><code>2935</code></td></tr>
+    <tr><td>Lights and indicators</td><td>Motor Vehicle Parts &gt; Motor Vehicle Lighting</td><td><code>3318</code></td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-note">Google's taxonomy has no separate category for motorcycle boots. Use the closest footwear category and say what the boot is in the title. Search any product type in the <a href="/google-product-category">Google product category finder</a>.</p>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Attributes that matter</span>
+  <h2 class="x-h2">What a good parts and gear feed carries.</h2>
+  <div class="x-grid3">
+   <div class="x-card">{{ICON:hash}}<h3>Identifiers</h3><p>Send the GTIN wherever the manufacturer assigned one, which covers most branded helmets and tyres. Parts without one need <code>brand</code> and <code>mpn</code>. Check codes with the <a href="/gtin-checker">GTIN checker</a>.</p></div>
+   <div class="x-card">{{ICON:user}}<h3>Clothing attributes</h3><p>Jackets, trousers and suits sit in Google's clothing tree, so treat them as apparel: <code>color</code>, <code>size</code>, <code>gender</code> and <code>age_group</code> on every variant, with sizes grouped by <code>item_group_id</code>.</p></div>
+   <div class="x-card">{{ICON:pen}}<h3>Fitment in the title</h3><p>For parts, riders search by bike. Write the compatible make, model and years into the title in a consistent pattern, so it survives truncation.</p></div>
+   <div class="x-card">{{ICON:layers}}<h3>Product type</h3><p>Your own category path, such as Riding Gear &gt; Helmets &gt; Full Face, in <code>product_type</code>. It drives campaign structure and reporting, separate from Google's category.</p></div>
+   <div class="x-card">{{ICON:tag}}<h3>Custom labels</h3><p>Margin bands, clearance lines or a learner kit bundle in <code>custom_label_0</code> to <code>custom_label_4</code>, so bids follow what each product is worth to you.</p></div>
+   <div class="x-card">{{ICON:ban}}<h3>Bikes excluded</h3><p>Motorbikes are unsupported Shopping content. One rule removes them from every product feed so they never trigger a disapproval.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap x-split">
+  <div class="x-txt">
+   <span class="x-eyebrow">One helmet, described for Google</span>
+   <h2>A full-face helmet, ready for Shopping.</h2>
+   <p>Every value comes from your product data or a feed rule, and everything shown has to match the product page: price, stock and the variant the link opens.</p>
+   <ul class="x-list">
+    <li>{{ICON:check}}<span>Deepest category: <code>2110</code>, not the parent protective gear category.</span></li>
+    <li>{{ICON:check}}<span>GTIN from the manufacturer, brand and part number as backup.</span></li>
+    <li>{{ICON:check}}<span>Size and colour on the variant, grouped by <code>item_group_id</code>.</span></li>
+    <li>{{ICON:check}}<span>Title led by brand, model and type, then size and colour.</span></li>
+   </ul>
+  </div>
+  <div class="x-vis" aria-label="Example Google Shopping item for a motorcycle helmet">
+   <div class="vh"><span>Google Shopping item</span><span>Example</span></div>
+   <div class="dline"><span>title</span><span class="v">Mybrand RX-1 Full Face Motorcycle Helmet, Matt Black, M</span></div>
+   <div class="dline"><span>google_product_category</span><span class="v ok">2110</span></div>
+   <div class="dline"><span>product_type</span><span class="v">Riding Gear &gt; Helmets &gt; Full Face</span></div>
+   <div class="dline"><span>brand / mpn</span><span class="v">Mybrand / RX1-MB-M</span></div>
+   <div class="dline"><span>size / color</span><span class="v">M / Matt Black</span></div>
+   <div class="dline"><span>item_group_id</span><span class="v">RX1-MB</span></div>
+   <div class="dline"><span>link</span><span class="v">mystore.co.uk/rx-1-helmet?size=m</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Beyond Google</span>
+  <h2 class="x-h2">The same kit, on every channel that sells it.</h2>
+  <div class="x-grid3">
+   <a class="x-card" href="/meta-shopping-feed">{{ICON:users}}<h3>Meta products catalogue</h3><p>Kit in Facebook and Instagram shopping ads. A products catalogue, kept separate from the vehicle catalogue your bikes live in.</p><span class="more">Meta catalogue feeds</span></a>
+   <a class="x-card" href="/microsoft-shopping-feed">{{ICON:window}}<h3>Microsoft Shopping</h3><p>The same products on Bing, imported from Merchant Center or sent as a feed of their own.</p><span class="more">Microsoft Shopping feeds</span></a>
+   <a class="x-card" href="/meta-motorbike-inventory-ads">{{ICON:bike}}<h3>And the bikes</h3><p>The bike rows of the same stock export become a Meta vehicle feed, typed as motorcycles.</p><span class="more">Meta motorbike ads</span></a>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Questions</span>
+  <h2 class="x-h2">Parts and gear feeds, answered.</h2>
+  <div class="x-faq">
+   <details open><summary>What is the Google product category for motorcycle helmets?</summary><div class="a"><p><code>2110</code>: Vehicles and Parts &gt; Vehicle Parts and Accessories &gt; Vehicle Safety and Security &gt; Motorcycle Protective Gear &gt; Motorcycle Helmets. Helmet parts and accessories, such as visors, are <code>6493</code>.</p></div></details>
+   <details><summary>Are motorcycle jackets clothing or vehicle parts in Google Shopping?</summary><div class="a"><p>Clothing. Motorcycle jackets are <code>6006</code>, under Clothing and Accessories &gt; Clothing &gt; Activewear &gt; Motorcycle Protective Clothing, with trousers at <code>7003</code> and suits at <code>5463</code>. Gloves, protectors and helmets sit under Motorcycle Protective Gear in Vehicles and Parts instead.</p></div></details>
+   <details><summary>Can I list the motorbikes in the same Shopping feed?</summary><div class="a"><p>No. Google's Shopping policy does not accept road-going motor vehicles, which covers motorcycles and mopeds, and motorcycles are also excluded from Google Vehicle ads. Keep bikes out of the product feed with an exclusion rule, and advertise them through <a href="/meta-motorbike-inventory-ads">Meta's vehicle catalogue</a> instead.</p></div></details>
+   <details><summary>Do motorcycle parts need a GTIN?</summary><div class="a"><p>Google asks for the GTIN on every product that has one from its manufacturer, which covers most branded helmets, tyres and boxed parts. Parts without a GTIN should carry <code>brand</code> and <code>mpn</code>, the manufacturer part number, so Google can identify them.</p></div></details>
+   <details><summary>How do I show which bikes a part fits?</summary><div class="a"><p>Put the compatible makes, models and years in the title and description, written the way riders search, for example brake pads for a named model and year range. Keep a consistent pattern so the information survives title truncation.</p></div></details>
+   <details><summary>Can the same data feed Meta shopping ads?</summary><div class="a"><p>Yes. Parts and kit go in a Meta products catalogue, which is separate from the vehicle catalogue used for bikes. The same source data can produce the Google feed, the Meta products feed and the Meta vehicle feed.</p></div></details>
+  </div>
+ </div>
+</section>
+
+<section class="x-band">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Free feed audit</span>
+  <h2>See what is holding your parts and kit back.</h2>
+  <p>We check your product feed against Google and Meta requirements: categories, identifiers, clothing attributes and anything that should not be there. No charge, no obligation.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=motorcycle-parts-gear-feed&amp;v=auto" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="/google-shopping-feed">Google Shopping feed management</a></div>
+ </div>
+</section>

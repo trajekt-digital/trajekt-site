@@ -1,0 +1,189 @@
+<!--META
+{
+ "title": "Motorbike Dealer Feeds: Meta, Google and Parts | Trajekt",
+ "description": "Feeds for UK motorbike dealers: bikes in Meta automotive inventory ads, parts and riding gear in Google Shopping, and what Google Vehicle ads excludes.",
+ "path": "/motorbike-dealers",
+ "breadcrumb": [["Home", "/"], ["Automotive", "/for-automotive"], ["Motorbike dealers", "/motorbike-dealers"]],
+ "schema": [
+  {"@type": "Service", "@id": "https://www.trajekt.co.uk/motorbike-dealers#service", "name": "Managed feeds for motorbike dealers",
+   "serviceType": "Vehicle and product feed management", "provider": {"@id": "https://www.trajekt.co.uk/#organization"},
+   "areaServed": {"@type": "Country", "name": "United Kingdom"},
+   "audience": {"@type": "BusinessAudience", "audienceType": "UK motorbike, scooter and powersport dealers"},
+   "description": "Meta automotive inventory ads feeds for motorbike stock, Google Shopping and Meta product feeds for parts, helmets and riding clothing, built from a dealer's DMS or stock file and kept accurate as bikes arrive, sell and change price."},
+  {"@type": "FAQPage", "mainEntity": [
+   {"@type": "Question", "name": "Can motorbike dealers use Google Vehicle ads?", "acceptedAnswer": {"@type": "Answer", "text": "No. Google's vehicle ads policy lists motorcycles among the vehicle types it excludes, and Google Shopping does not accept road-going motor vehicles such as motorcycles and mopeds either. Bike dealers can still use Google Shopping for parts, helmets and riding clothing, and Search ads that send people to stock pages."}},
+   {"@type": "Question", "name": "Can I advertise motorbikes with Meta automotive inventory ads?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Meta's vehicle catalogue has a vehicle_type field with motorcycle as one of its values, alongside powersport. Bikes use the same required fields as cars, including make, model, year, mileage, price, exterior colour, a body style and the dealership address."}},
+   {"@type": "Question", "name": "What body style should a motorbike have in a Meta feed?", "acceptedAnswer": {"@type": "Answer", "text": "OTHER. body_style is required in Meta's vehicle feed, but its values describe car shapes such as hatchback, saloon and SUV. Set body_style to OTHER and vehicle_type to motorcycle, so Meta knows what the vehicle is."}},
+   {"@type": "Question", "name": "Where does engine size go in a bike feed?", "acceptedAnswer": {"@type": "Answer", "text": "Meta's vehicle feed has no engine size field, so put the engine size in the title or trim, and the licence category in a custom label. That lets you build ad sets for learner-legal 125cc bikes or A2 bikes, which is how many riders shop."}},
+   {"@type": "Question", "name": "Can I sell motorcycle parts and helmets in Google Shopping?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Parts, accessories, helmets and protective clothing are ordinary products in Google Shopping. Google's product taxonomy has motorcycle categories for them, for example 2110 for motorcycle helmets, 6006 for motorcycle jackets and 6091 for motorcycle tyres."}},
+   {"@type": "Question", "name": "Can you run our motorbike feeds for us?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A named feed specialist builds the bike feed for Meta and the parts and gear feed for Google and Meta, from your DMS, website or stock file, monitors approvals and sends a weekly plain-English report. The managed service is priced on scope after a free feed audit."}}
+  ]}
+ ]
+}
+-->
+<section class="x-hero">
+ <div class="x-wrap">
+  {{BREADCRUMB}}
+  <span class="pill"><span class="d"></span>For UK motorbike and scooter dealers</span>
+  <h1 class="x-h1">Motorbike dealer feeds, done for you.</h1>
+  <p class="x-lead">Your bikes in Facebook and Instagram ads through Meta's vehicle catalogue. Your parts, helmets and riding kit in Google Shopping. We build both feeds from your stock system, keep them accurate as bikes arrive and sell, and tell you plainly what each channel will and will not take.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=motorbike-dealers&amp;v=auto" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="https://app.trajekt.co.uk">Or run it yourself</a></div>
+  <div class="x-micro"><span>{{ICON:plug}}Any DMS or stock file</span><span>{{ICON:bike}}Bikes typed as motorcycles for Meta</span><span>{{ICON:tag}}Parts and gear in the right Google categories</span></div>
+ </div>
+</section>
+
+<section class="x-sec tight">
+ <div class="x-wrap">
+  <div class="x-grid3" style="margin-top:0">
+   <a class="x-card" href="/meta-motorbike-inventory-ads">{{ICON:users}}<h3>Meta automotive inventory ads</h3><p>Feed-based ads that accept motorbikes. Meta's vehicle catalogue has a motorcycle vehicle type, so your stock can run in Facebook and Instagram ads.</p><span class="more">Meta motorbike feed</span></a>
+   <a class="x-card" href="/motorcycle-parts-gear-feed">{{ICON:tag}}<h3>Parts, helmets and clothing</h3><p>Google Shopping and Meta product catalogues for everything else you sell, mapped to Google's motorcycle categories so it is approved and found.</p><span class="more">Parts and gear feeds</span></a>
+   <a class="x-card" href="/google-ads-motorbike-dealers">{{ICON:search}}<h3>Google for bike dealers</h3><p>Google Vehicle ads and Shopping both exclude motorcycles. Here is what a bike dealer can still run on Google, and where Microsoft's automotive ads fit in.</p><span class="more">Google options explained</span></a>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Where bikes can go</span>
+  <h2 class="x-h2">What each channel accepts from a motorbike dealer.</h2>
+  <p class="x-sub">Most automotive feed advice is written for car dealers. For bikes the rules are different, and two of the big channels say no to the bikes themselves.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th>Channel</th><th>Bikes for sale</th><th>Parts, helmets and clothing</th></tr></thead>
+   <tbody>
+    <tr><td>Meta automotive inventory ads</td><td><span class="x-tag req">Yes</span> Vehicle catalogue with <code>vehicle_type</code> set to <code>motorcycle</code></td><td>Not here: use a normal products catalogue</td></tr>
+    <tr><td>Meta products catalogue</td><td>No: vehicles belong in a vehicle catalogue</td><td><span class="x-tag req">Yes</span> Facebook and Instagram shopping ads</td></tr>
+    <tr><td>Google Vehicle ads</td><td><span class="x-tag">No</span> Motorcycles are listed among excluded vehicle types</td><td>Not applicable</td></tr>
+    <tr><td>Google Shopping and free listings</td><td><span class="x-tag">No</span> Road-going motor vehicles, including motorcycles and mopeds, are not accepted</td><td><span class="x-tag req">Yes</span> With motorcycle-specific product categories</td></tr>
+    <tr><td>Microsoft automotive ads</td><td><span class="x-tag req">Yes</span> Feed spec lists <code>motorcycle</code> as a vehicle type; Microsoft says these ads are available globally in English</td><td>Separate Microsoft Shopping feed</td></tr>
+    <tr><td>Google Search ads</td><td>Text ads to your stock pages, no feed involved</td><td>Text ads, alongside Shopping</td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-note">Checked against Google's vehicle ads policy and Shopping content policy, Meta's automotive ads reference, Microsoft's automotive ads feed specification and Google's product taxonomy, December 2026. Policies change, so check the current versions before you plan spend.</p>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Why bike feeds need their own handling</span>
+  <h2 class="x-h2">Six things car feed tools get wrong for bikes.</h2>
+  <div class="x-grid3">
+   <div class="x-card">{{ICON:bike}}<h3>No vehicle type</h3><p>Meta assumes car or truck when <code>vehicle_type</code> is left out. A bike feed should say <code>motorcycle</code> on every row, so Meta treats it as one and you can build bike-only sets.</p></div>
+   <div class="x-card">{{ICON:layers}}<h3>A car body style on a bike</h3><p>Meta's <code>body_style</code> is required, but every value except <code>OTHER</code> is a car shape. Mapping a sports bike to <code>SPORTSCAR</code> or a scooter to <code>SMALL_CAR</code> misdescribes it.</p></div>
+   <div class="x-card">{{ICON:key}}<h3>Licence category missing</h3><p>Riders shop by licence. A1 covers bikes up to 125cc and 11kW, A2 bikes up to 35kW. Meta has no engine size field, so cc and licence belong in the title and a custom label.</p></div>
+   <div class="x-card">{{ICON:hash}}<h3>Mileage left blank</h3><p>Meta requires <code>mileage.value</code> and <code>mileage.unit</code> on every vehicle, including new ones, which take <code>0</code>. UK dealers should send <code>MI</code>.</p></div>
+   <div class="x-card">{{ICON:ban}}<h3>Bikes sent to Google</h3><p>Motorbikes sent in a Google Shopping or vehicle ads feed are disapproved under Google's policies. Keep bikes out of Google feeds entirely, so the parts and kit feed stays clean.</p></div>
+   <div class="x-card">{{ICON:folder}}<h3>Bikes and kit in one file</h3><p>A dealer's stock and its parts shop need two different catalogues: a vehicle catalogue for bikes and a products catalogue for kit. One export, split into two clean feeds.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap x-split">
+  <div class="x-txt">
+   <span class="x-eyebrow">One bike, described for Meta</span>
+   <h2>A used naked bike, the way Meta wants it.</h2>
+   <p>The same required fields as a car, with three changes that matter for bikes: the vehicle type, the body style and where the engine size goes. Everything has to match the bike's page on your website.</p>
+   <ul class="x-list">
+    <li>{{ICON:check}}<span><code>vehicle_type</code> is <code>motorcycle</code>, so the bike can be filtered into its own set.</span></li>
+    <li>{{ICON:check}}<span><code>body_style</code> is <code>OTHER</code>, because Meta has no motorcycle body style.</span></li>
+    <li>{{ICON:check}}<span>Engine size in the title, licence category in <code>custom_label_0</code>.</span></li>
+    <li>{{ICON:check}}<span>Price in GBP with the currency code, mileage in miles.</span></li>
+   </ul>
+   <div class="x-cta"><a class="btn btn-outline btn-lg" href="/meta-motorbike-inventory-ads">Full Meta motorbike field guide</a></div>
+  </div>
+  <div class="x-vis" aria-label="Example Meta vehicle feed row for a motorbike">
+   <div class="vh"><span>Meta vehicle feed row</span><span>Example</span></div>
+   <div class="dline"><span>vehicle_id</span><span class="v">BK20417</span></div>
+   <div class="dline"><span>title</span><span class="v">2022 Triumph Trident 660</span></div>
+   <div class="dline"><span>vehicle_type</span><span class="v ok">motorcycle</span></div>
+   <div class="dline"><span>body_style</span><span class="v">OTHER</span></div>
+   <div class="dline"><span>mileage.value / unit</span><span class="v">4120 / MI</span></div>
+   <div class="dline"><span>price</span><span class="v">6495 GBP</span></div>
+   <div class="dline"><span>state_of_vehicle</span><span class="v">Used</span></div>
+   <div class="dline"><span>custom_label_0</span><span class="v">Full A licence</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap">
+  <span class="x-eyebrow">The other half of the business</span>
+  <h2 class="x-h2">Parts, helmets and riding kit in Google Shopping.</h2>
+  <p class="x-sub">Google will not show the bikes, but it will show everything you sell around them. Google's product taxonomy has dedicated motorcycle categories, and using them keeps kit out of the wrong auctions.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th>What you sell</th><th>Google category</th><th>ID</th></tr></thead>
+   <tbody>
+    <tr><td>Helmets</td><td>Motorcycle Protective Gear &gt; Motorcycle Helmets</td><td><code>2110</code></td></tr>
+    <tr><td>Gloves</td><td>Motorcycle Protective Gear &gt; Motorcycle Gloves</td><td><code>5908</code></td></tr>
+    <tr><td>Jackets</td><td>Motorcycle Protective Clothing &gt; Motorcycle Jackets</td><td><code>6006</code></td></tr>
+    <tr><td>Trousers</td><td>Motorcycle Protective Clothing &gt; Motorcycle Trousers</td><td><code>7003</code></td></tr>
+    <tr><td>Tyres</td><td>Motor Vehicle Tyres &gt; Motorcycle Tyres</td><td><code>6091</code></td></tr>
+    <tr><td>Luggage</td><td>Vehicle Storage and Cargo &gt; Motorcycle Bags and Panniers</td><td><code>5512</code></td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-note">From Google's UK English product taxonomy file. Full list, with locks, covers, wheels and protectors: <a href="/motorcycle-parts-gear-feed">motorcycle parts and gear feeds</a>. Not sure of a category? Try the <a href="/google-product-category">Google product category finder</a>.</p>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap x-split rev">
+  <div class="x-txt">
+   <span class="x-eyebrow">Managed for bike dealers</span>
+   <h2>Your bike and kit feeds, run by specialists.</h2>
+   <p>You want bikes sold and kit shipped, not another platform to learn. Our automotive desk owns the feeds, on our own feed engine, and reports back in plain English.</p>
+   <ul class="x-list">
+    <li>{{ICON:check}}<span>Stock system connected and split into a bike feed and a parts and gear feed</span></li>
+    <li>{{ICON:check}}<span>Meta vehicle catalogue set up or migrated, with bikes typed correctly</span></li>
+    <li>{{ICON:check}}<span>Google Shopping feed for parts and kit, mapped to motorcycle categories</span></li>
+    <li>{{ICON:check}}<span>Sold bikes out and price changes in, on every refresh</span></li>
+    <li>{{ICON:check}}<span>Rejections and data errors monitored and fixed</span></li>
+    <li>{{ICON:check}}<span>A weekly report on what is live and what changed</span></li>
+   </ul>
+   <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=motorbike-dealers&amp;v=auto" data-cta="audit">Book a free feed audit</a></div>
+  </div>
+  <div class="x-vis">
+   <div class="vh"><span>Weekly report</span><span>Example</span></div>
+   <div class="dline"><span><span class="live"></span>Bikes live on Meta</span><span class="v ok">All in stock</span></div>
+   <div class="dline"><span>Parts and kit live on Google</span><span class="v ok">Approved</span></div>
+   <div class="dline"><span>Fixed this week</span><span class="v">Mileage added to 3 new arrivals</span></div>
+   <div class="dline"><span>Improved</span><span class="v">Licence labels on 125cc stock</span></div>
+   <div class="dline"><span>Recommended next</span><span class="v">A2 bike set for retargeting</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Stock sources</span>
+  <h2 class="x-h2">Whatever your bikes live in.</h2>
+  <p class="x-sub">A DMS export, your website's stock feed, an API or a scheduled CSV. Several UK dealer systems already serve motorbike dealers. If your data holds make, model, year, price, mileage, photos and a page per bike, we can build the feeds from it.</p>
+  <div class="x-chips">
+   <a href="/motordesk-vehicle-feed">MotorDesk</a><a href="/vehiso-vehicle-feed">Vehiso</a><a href="/reynolds-power-vehicle-feed">Reynolds POWER</a><a href="/titan-dms-vehicle-feed">Titan DMS</a><a href="/dms-vehicle-feeds">All DMS integrations</a>
+  </div>
+  <p class="x-note">Selling cars, vans or leisure vehicles too? See <a href="/for-automotive">automotive feed management</a>.</p>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Questions</span>
+  <h2 class="x-h2">What bike dealers ask us.</h2>
+  <div class="x-faq">
+   <details open><summary>Can motorbike dealers use Google Vehicle ads?</summary><div class="a"><p>No. Google's vehicle ads policy lists motorcycles among the vehicle types it excludes, and Google Shopping does not accept road-going motor vehicles such as motorcycles and mopeds either. Bike dealers can still use Google Shopping for parts, helmets and riding clothing, and Search ads that send people to stock pages.</p></div></details>
+   <details><summary>Can I advertise motorbikes with Meta automotive inventory ads?</summary><div class="a"><p>Yes. Meta's vehicle catalogue has a <code>vehicle_type</code> field with <code>motorcycle</code> as one of its values, alongside <code>powersport</code>. Bikes use the same required fields as cars, including make, model, year, mileage, price, exterior colour, a body style and the dealership address.</p></div></details>
+   <details><summary>What body style should a motorbike have in a Meta feed?</summary><div class="a"><p><code>OTHER</code>. <code>body_style</code> is required in Meta's vehicle feed, but its values describe car shapes such as hatchback, saloon and SUV. Set <code>body_style</code> to <code>OTHER</code> and <code>vehicle_type</code> to <code>motorcycle</code>, so Meta knows what the vehicle is.</p></div></details>
+   <details><summary>Where does engine size go in a bike feed?</summary><div class="a"><p>Meta's vehicle feed has no engine size field, so put the engine size in the title or trim, and the licence category in a custom label. That lets you build ad sets for learner-legal 125cc bikes or A2 bikes, which is how many riders shop.</p></div></details>
+   <details><summary>Can I sell motorcycle parts and helmets in Google Shopping?</summary><div class="a"><p>Yes. Parts, accessories, helmets and protective clothing are ordinary products in Google Shopping. Google's product taxonomy has motorcycle categories for them, for example <code>2110</code> for motorcycle helmets, <code>6006</code> for motorcycle jackets and <code>6091</code> for motorcycle tyres.</p></div></details>
+   <details><summary>Can you run our motorbike feeds for us?</summary><div class="a"><p>Yes. A named feed specialist builds the bike feed for Meta and the parts and gear feed for Google and Meta, from your DMS, website or stock file, monitors approvals and sends a weekly plain-English report. The managed service is priced on scope after a free feed audit.</p></div></details>
+  </div>
+ </div>
+</section>
+
+<section class="x-band">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Free feed audit</span>
+  <h2>Find out what your bike and kit feeds are missing.</h2>
+  <p>We review your stock and product data against Meta and Google requirements and show you what is holding bikes and kit back. No charge, no obligation.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=motorbike-dealers&amp;v=auto" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="/managed-feed-management">How the managed service works</a></div>
+ </div>
+</section>
