@@ -468,7 +468,7 @@
    "Specialist portals and marketplaces: what they still do better",
    "Costs per channel, side by side"
   ],
-  "words": 5356,
+  "words": 5353,
   "kw": "advertise caravans & motorhomes online (uk)",
   "kw_title_front": true,
   "kw_h1": false,
@@ -818,7 +818,7 @@
    "Common Awin feed mistakes, and why they happen",
    "The Awin feed checklist"
   ],
-  "words": 5876,
+  "words": 5880,
   "kw": "awin product feed guide",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1068,7 +1068,7 @@
    "Where to next",
    "Sources"
   ],
-  "words": 5429,
+  "words": 5415,
   "kw": "google custom labels",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1218,7 +1218,7 @@
    "Area 9: landing pages",
    "Area 10: the other channels"
   ],
-  "words": 5564,
+  "words": 5601,
   "kw": "product feed audit checklist for uk merchants",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1227,7 +1227,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.13,
+  "density": 0.12,
   "schema_types": {
    "BlogPosting": 1,
    "BreadcrumbList": 1,
@@ -1568,7 +1568,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5831,
+  "words": 5820,
   "kw": "gtin, mpn or ean",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1606,6 +1606,7 @@
   "n_h1": 1,
   "h2": [
    "Google Vehicle Ads UK: the complete dealer setup guide (2026)",
+   "Meta Automotive Inventory Ads in the UK: Setup, Vehicle Feed and Campaign Guide",
    "Demand Gen Product Feeds: What Your Merchant Center Data Needs (UK Guide)",
    "Google Shopping Keyword Research: Find Feed Gaps in Your Search Terms Data",
    "AI Shopping Feed Optimisation: Which Fields ChatGPT, Google and Copilot Use",
@@ -1615,10 +1616,9 @@
    "10 Product Feed Rules That Improve Shopping ROAS, and Why Each Works",
    "Bid by Margin in Google Shopping: Custom Labels, Target ROAS and COGS",
    "Vehicle Ad Feeds: Why They Should Come From Your DMS, Not Your Website",
-   "What Trajekt Does for UK Car, Caravan and Motorhome Dealers, Stage by Stage",
-   "Google Vehicle Ads UK: the complete dealer setup guide (2026)"
+   "What Trajekt Does for UK Car, Caravan and Motorhome Dealers, Stage by Stage"
   ],
-  "words": 3053,
+  "words": 3110,
   "kw": "product feed blog",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1718,7 +1718,7 @@
    "Performance on large catalogues",
    "A Magento feed checklist"
   ],
-  "words": 5339,
+  "words": 5343,
   "kw": "magento product feed pitfalls and how to fix them",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1728,6 +1728,56 @@
   "kw_url": false,
   "kw_count": 0,
   "density": 0.0,
+  "schema_types": {
+   "BlogPosting": 1,
+   "BreadcrumbList": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 8,
+  "faq_schema": 8,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
+  "path": "blog/meta-automotive-inventory-ads-uk-setup.html",
+  "url": "/blog/meta-automotive-inventory-ads-uk-setup",
+  "title": "Meta Automotive Inventory Ads: UK Setup Guide | Trajekt",
+  "tlen": 55,
+  "desc": "How to set up Meta Automotive Inventory Ads in the UK: business portfolio, vehicles catalogue, required feed fields, pixel events, campaign and UK rules.",
+  "dlen": 153,
+  "h1": [
+   "Meta Automotive Inventory Ads in the UK: Setup, Vehicle Feed and Campaign Guide"
+  ],
+  "n_h1": 1,
+  "h2": [
+   "What Automotive Inventory Ads are, and what they are not",
+   "Is it available in the UK?",
+   "Before you start: accounts and access",
+   "Step 1: create a vehicles catalogue",
+   "Step 2: build the vehicle feed",
+   "Step 3: load the feed and set a schedule",
+   "Step 4: pixel events and the catalogue connection",
+   "Step 5: build vehicle sets",
+   "Step 6: create the campaign",
+   "UK rules that shape the feed and the ads",
+   "Common problems, in the order they appear",
+   "A launch checklist"
+  ],
+  "words": 5573,
+  "kw": "meta automotive inventory ads",
+  "kw_title_front": true,
+  "kw_h1": true,
+  "kw_desc": true,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": true,
+  "kw_count": 8,
+  "density": 0.57,
   "schema_types": {
    "BlogPosting": 1,
    "BreadcrumbList": 1,
@@ -1768,7 +1818,7 @@
    "Vehicle dealers: a different product",
    "Who Microsoft Shopping suits, and who should wait"
   ],
-  "words": 5575,
+  "words": 5576,
   "kw": "microsoft shopping uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1818,7 +1868,7 @@
    "Launch checklist",
    "Related reading"
   ],
-  "words": 5172,
+  "words": 5169,
   "kw": "onbuy for uk sellers",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1868,7 +1918,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5484,
+  "words": 5479,
   "kw": "chatgpt ads (openai ads) explained for uk merchants",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1968,7 +2018,7 @@
    "Measurement: the tag, the Conversions API and verified status",
    "Getting products in: app, plugin or feed tool"
   ],
-  "words": 5914,
+  "words": 5913,
   "kw": "pinterest shopping uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2518,7 +2568,7 @@
    "Which to run first: recommendation by dealer type",
    "A launch checklist for both channels"
   ],
-  "words": 5564,
+  "words": 5568,
   "kw": "google vs meta vehicle ads",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2618,7 +2668,7 @@
    "Dealer groups and the split match rate",
    "Common issues, what they mean, and the fix"
   ],
-  "words": 5264,
+  "words": 5261,
   "kw": "meta vehicle ads not matching? fix the vehicle id",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2718,7 +2768,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5147,
+  "words": 5148,
   "kw": "why a chatgpt product feed matters for uk stores",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2958,7 +3008,7 @@
    "Prefer a specialist to run your feeds?",
    "Start getting your products into ChatGPT Shopping today"
   ],
-  "words": 3285,
+  "words": 3293,
   "kw": "chatgpt shopping feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -3093,48 +3143,6 @@
   "kw_url": false,
   "kw_count": 0,
   "density": 0.0,
-  "schema_types": {
-   "BreadcrumbList": 1,
-   "WebPage": 1,
-   "FAQPage": 1
-  },
-  "schema_bad": [],
-  "schema_missing": [],
-  "faq_visible": 13,
-  "faq_schema": 13,
-  "faq_only_schema": [],
-  "faq_only_visible": [],
-  "desc_has_cta": false,
-  "desc_has_number": false,
-  "title_has_number": false
- },
- {
-  "path": "custom-labels-guide.html",
-  "url": "/custom-labels-guide",
-  "title": "Custom Labels for Google Shopping: Complete UK | Trajekt",
-  "tlen": 56,
-  "desc": "Use Google Shopping custom labels to bid smarter, segment by margin, season and bestsellers. Five label fields, proven strategies, set automatically by rules.",
-  "dlen": 158,
-  "h1": [
-   "Custom labels: the smart way to segment Google Shopping"
-  ],
-  "n_h1": 1,
-  "h2": [
-   "Custom Labels for Google Shopping",
-   "Frequently asked questions",
-   "Prefer a specialist to run your feeds?",
-   "Start using custom labels to improve your Google Shopping bids"
-  ],
-  "words": 1200,
-  "kw": "custom labels for google shopping",
-  "kw_title_front": true,
-  "kw_h1": true,
-  "kw_desc": true,
-  "kw_first100": true,
-  "kw_h2": true,
-  "kw_url": false,
-  "kw_count": 1,
-  "density": 0.42,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -3373,23 +3381,24 @@
   "url": "/feed-audit",
   "title": "Free Product Feed Audit: Google, Meta and Awin | Trajekt",
   "tlen": 56,
-  "desc": "Get a free specialist audit of your product or vehicle feed. We review disapprovals, missing attributes, titles and mapping across Google, Meta and Awin.",
-  "dlen": 153,
+  "desc": "Check your product feed free in seconds, or get a specialist audit. Scores titles, identifiers, pricing, images and required fields for Google, Meta and Awin.",
+  "dlen": 158,
   "h1": [
-   "Get a specialist to look at your feed."
+   "Audit your product feed, free."
   ],
   "n_h1": 1,
   "h2": [
+   "Prefer a specialist to go through it?",
    "The issues that quietly cost you sales.",
    "Four steps, no sales script.",
-   "Before you send it."
+   "Before you run it."
   ],
-  "words": 658,
+  "words": 770,
   "kw": "free product feed audit",
   "kw_title_front": true,
-  "kw_h1": false,
+  "kw_h1": true,
   "kw_desc": true,
-  "kw_first100": false,
+  "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 0,
@@ -3398,12 +3407,13 @@
    "Organization": 1,
    "BreadcrumbList": 1,
    "Service": 1,
+   "WebApplication": 1,
    "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 6,
-  "faq_schema": 6,
+  "faq_visible": 7,
+  "faq_schema": 7,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -3469,7 +3479,7 @@
    "Where to copy the error from.",
    "Too many errors to fix one by one?"
   ],
-  "words": 275,
+  "words": 293,
   "kw": "feed error decoder",
   "kw_title_front": true,
   "kw_h1": true,
@@ -3478,7 +3488,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 1.09,
+  "density": 1.02,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -3827,7 +3837,7 @@
    "Look up the exact error you are seeing.",
    "Ready to automate your Merchant Center feed?"
   ],
-  "words": 1862,
+  "words": 1859,
   "kw": "google merchant center setup uk (2026 guide)",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3859,14 +3869,15 @@
   "url": "/google-product-category",
   "title": "Google Product Category Mapping Guide for UK Stores | Trajekt",
   "tlen": 61,
-  "desc": "Map google_product_category correctly and stop showing for the wrong searches. Numeric IDs, text paths and common UK categories, with rules to do it at scale.",
-  "dlen": 158,
+  "desc": "Search all 5,595 Google product categories in UK English and copy the ID. Plus how to map google_product_category correctly, with checked UK examples.",
+  "dlen": 150,
   "h1": [
    "Google Product Category: mapping guide for UK merchants"
   ],
   "n_h1": 1,
   "h2": [
    "Why category mapping matters more than most merchants realise",
+   "Find your Google product category",
    "How to find the right category",
    "Common UK GPC values: quick reference",
    "Automating GPC mapping with Trajekt",
@@ -3874,7 +3885,7 @@
    "Prefer a specialist to run your feeds?",
    "Automate your Google product category mapping"
   ],
-  "words": 1311,
+  "words": 1418,
   "kw": "google product category mapping guide for uk stores",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3888,16 +3899,19 @@
    "WebPage": 1,
    "BreadcrumbList": 1,
    "SoftwareApplication": 1,
-   "FAQPage": 1
+   "FAQPage": 1,
+   "WebApplication": 1
   },
   "schema_bad": [],
-  "schema_missing": [],
+  "schema_missing": [
+   "WebApplication.offers"
+  ],
   "faq_visible": 8,
   "faq_schema": 8,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
-  "desc_has_number": false,
+  "desc_has_number": true,
   "title_has_number": false
  },
  {
@@ -3919,7 +3933,7 @@
    "Look up the exact error you are seeing.",
    "Better Google Shopping performance starts with a better feed"
   ],
-  "words": 1781,
+  "words": 1840,
   "kw": "google shopping feed management for uk stores",
   "kw_title_front": true,
   "kw_h1": false,
@@ -4075,49 +4089,6 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
-  "desc_has_number": false,
-  "title_has_number": false
- },
- {
-  "path": "gtin-mpn-ean-guide.html",
-  "url": "/gtin-mpn-ean-guide",
-  "title": "GTIN, MPN & EAN: Product Identifier Guide for UK | Trajekt",
-  "tlen": 58,
-  "desc": "GTINs, EANs and MPNs made simple for UK feeds, when you need them, what format they take, and how to handle products without one. Avoid disapprovals.",
-  "dlen": 149,
-  "h1": [
-   "GTINs, EANs, MPNs: the complete UK guide"
-  ],
-  "n_h1": 1,
-  "h2": [
-   "GTIN, MPN & EAN",
-   "Frequently asked questions",
-   "Prefer a specialist to run your feeds?",
-   "Look up the exact error you are seeing.",
-   "Stop GTIN errors costing you Google Shopping performance"
-  ],
-  "words": 1378,
-  "kw": "gtin, mpn & ean",
-  "kw_title_front": true,
-  "kw_h1": true,
-  "kw_desc": true,
-  "kw_first100": true,
-  "kw_h2": true,
-  "kw_url": true,
-  "kw_count": 1,
-  "density": 0.29,
-  "schema_types": {
-   "BreadcrumbList": 1,
-   "WebPage": 1,
-   "FAQPage": 1
-  },
-  "schema_bad": [],
-  "schema_missing": [],
-  "faq_visible": 14,
-  "faq_schema": 14,
-  "faq_only_schema": [],
-  "faq_only_visible": [],
-  "desc_has_cta": false,
   "desc_has_number": false,
   "title_has_number": false
  },
@@ -7141,7 +7112,7 @@
    "Frequently asked questions",
    "Tired of chasing feed errors?"
   ],
-  "words": 547,
+  "words": 555,
   "kw": "invalid product category",
   "kw_title_front": true,
   "kw_h1": true,
@@ -7150,7 +7121,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 5,
-  "density": 2.74,
+  "density": 2.7,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -8423,7 +8394,7 @@
    "Frequently asked questions",
    "Tired of chasing feed errors?"
   ],
-  "words": 633,
+  "words": 642,
   "kw": "meta invalid product category",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9205,7 +9176,7 @@
    "Prefer a specialist to run your feeds?",
    "Capture the Bing audience your Google ads are missing"
   ],
-  "words": 1124,
+  "words": 1140,
   "kw": "bing shopping feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -9758,52 +9729,6 @@
   "title_has_number": false
  },
  {
-  "path": "product-feed-errors.html",
-  "url": "/product-feed-errors",
-  "title": "Product Feed Errors: Diagnosis & Fixes | Trajekt",
-  "tlen": 48,
-  "desc": "The 8 most common Google Shopping feed errors, price mismatches, missing GTINs, image issues, with the exact fix for each. Stop losing impressions.",
-  "dlen": 147,
-  "h1": [
-   "Product feed errors: diagnosis and fixes"
-  ],
-  "n_h1": 1,
-  "h2": [
-   "The 8 most common product feed errors",
-   "My products disappeared from Google Shopping",
-   "Frequently asked questions",
-   "Related guides",
-   "Prefer a specialist to run your feeds?",
-   "Look up the exact error you are seeing.",
-   "Stop finding errors after they cost you"
-  ],
-  "words": 1443,
-  "kw": "product feed errors",
-  "kw_title_front": true,
-  "kw_h1": true,
-  "kw_desc": false,
-  "kw_first100": true,
-  "kw_h2": true,
-  "kw_url": true,
-  "kw_count": 3,
-  "density": 0.62,
-  "schema_types": {
-   "WebPage": 1,
-   "BreadcrumbList": 1,
-   "SoftwareApplication": 1,
-   "FAQPage": 1
-  },
-  "schema_bad": [],
-  "schema_missing": [],
-  "faq_visible": 8,
-  "faq_schema": 8,
-  "faq_only_schema": [],
-  "faq_only_visible": [],
-  "desc_has_cta": true,
-  "desc_has_number": true,
-  "title_has_number": false
- },
- {
   "path": "product-feed-fields.html",
   "url": "/product-feed-fields",
   "title": "Google Shopping Feed Fields: Complete Attribute | Trajekt",
@@ -9820,7 +9745,7 @@
    "Prefer a specialist to run your feeds?",
    "Get every field right, automatically"
   ],
-  "words": 1283,
+  "words": 1300,
   "kw": "google shopping feed fields",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9915,7 +9840,7 @@
    "Prefer a specialist to run your feeds?",
    "The product feed management software built for UK merchants"
   ],
-  "words": 889,
+  "words": 890,
   "kw": "product feed management software uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -10010,7 +9935,7 @@
    "Prefer a specialist to run your feeds?",
    "Start optimising your product feeds today"
   ],
-  "words": 1295,
+  "words": 1292,
   "kw": "product feed optimisation",
   "kw_title_front": true,
   "kw_h1": true,
@@ -10432,8 +10357,8 @@
   "url": "/tools",
   "title": "Free Product Feed Tools: Checkers and Error Guides | Trajekt",
   "tlen": 60,
-  "desc": "Free tools for product feeds: decode Merchant Center and Meta errors, validate GTINs in bulk, check Shopping titles, and look up any feed term. No signup.",
-  "dlen": 154,
+  "desc": "Free tools for product feeds: score your feed in seconds, decode Merchant Center and Meta errors, validate GTINs in bulk and check Shopping titles.",
+  "dlen": 147,
   "h1": [
    "Free tools for product feeds."
   ],
@@ -10445,7 +10370,7 @@
    "Related reading",
    "Rather we fixed it for you?"
   ],
-  "words": 296,
+  "words": 350,
   "kw": "free product feed tools",
   "kw_title_front": true,
   "kw_h1": true,

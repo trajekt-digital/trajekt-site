@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GT-M3KMQZWH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'GT-M3KMQZWH');
+</script>
+<meta charset="UTF-8">
+<link rel="dns-prefetch" href="https://app.trajekt.co.uk">
+
+<link rel="icon" type="image/svg+xml" href="/images/trajekt-icon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<meta name="google-site-verification" content="mYo0kZVYjmc0syCSaVZJQ_J5CDAWYcdjkKAEsZ6JhR0"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meta Automotive Inventory Ads: UK Setup Guide | Trajekt</title>
+<meta name="description" content="How to set up Meta Automotive Inventory Ads in the UK: business portfolio, vehicles catalogue, required feed fields, pixel events, campaign and UK rules.">
+<meta name="keywords" content="product feed audit UK, feed audit checklist, ecommerce feed review, Shopping feed quality check">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.trajekt.co.uk/blog/meta-automotive-inventory-ads-uk-setup">
+<meta property="og:title" content="Meta Automotive Inventory Ads in the UK: Setup, Vehicle Feed and Campaign Guide"><meta property="og:description" content="How to set up Meta Automotive Inventory Ads in the UK: business portfolio, vehicles catalogue, required feed fields, pixel events, campaign and UK rules."><meta property="og:url" content="https://www.trajekt.co.uk/blog/meta-automotive-inventory-ads-uk-setup"><meta property="og:type" content="article">
+<meta property="og:image" content="https://www.trajekt.co.uk/images/og/blog-meta-automotive-inventory-ads-uk-setup.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://www.trajekt.co.uk/images/og/blog-meta-automotive-inventory-ads-uk-setup.jpg"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Meta Automotive Inventory Ads in the UK: Setup, Vehicle Feed and Campaign Guide","description":"How to set up Meta Automotive Inventory Ads in the UK: business portfolio, vehicles catalogue, required feed fields, pixel events, campaign and UK rules.","datePublished":"2026-12-15T09:00:00+00:00","dateModified":"2026-12-15T09:00:00+00:00","author":{"@type":"Person","@id":"https://www.trajekt.co.uk/about#gav","name":"Gav Lowther","url":"https://www.trajekt.co.uk/about#gav","jobTitle":"Founder","worksFor":{"@id":"https://www.trajekt.co.uk/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.trajekt.co.uk/#organization","name":"Trajekt","url":"https://www.trajekt.co.uk/","logo":{"@type":"ImageObject","url":"https://www.trajekt.co.uk/images/trajekt-logo-512.png","width":512,"height":512}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.trajekt.co.uk/blog/meta-automotive-inventory-ads-uk-setup"},"wordCount":4872,"image":["https://www.trajekt.co.uk/images/og/blog-meta-automotive-inventory-ads-uk-setup.jpg"],"inLanguage":"en-GB"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WCT2PCQT');</script>
+<!-- End Google Tag Manager -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.trajekt.co.uk"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.trajekt.co.uk/blog"},{"@type":"ListItem","position":3,"name":"Meta Automotive Inventory Ads in the UK","item":"https://www.trajekt.co.uk/blog/meta-automotive-inventory-ads-uk-setup"}]}</script>
+
+<link rel="stylesheet" href="/assets/trajekt-fe0579de08.css">
+<meta name="theme-color" content="#08080a">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are Meta Automotive Inventory Ads available in the UK?","acceptedAnswer":{"@type":"Answer","text":"Meta does not publish a country list for Automotive Inventory Ads, and none of its documentation limits the format to the US. The catalogue accepts GBP prices, miles and UK addresses, and the website destination is self-serve. The on-Facebook destination needs Meta to allow-list your catalogue and Page, and its UK availability is not confirmed."}},{"@type":"Question","name":"What campaign objective do automotive inventory ads use?","acceptedAnswer":{"@type":"Answer","text":"In Ads Manager you choose the Sales objective, switch on Advantage+ catalogue ads and select a vehicles catalogue. In the Marketing API the equivalent objective is PRODUCT_CATALOG_SALES. There is no separate automotive objective."}},{"@type":"Question","name":"What fields does a Meta vehicle catalogue require?","acceptedAnswer":{"@type":"Answer","text":"Meta's reference lists 14 required vehicle fields: vehicle_id, title, description, url, make, model, year, mileage.value, mileage.unit, image[0].url, body_style, price, exterior_color and state_of_vehicle. Each vehicle also needs the dealership address plus latitude and longitude. VIN is optional, but must be exactly 17 characters if sent."}},{"@type":"Question","name":"Which pixel events do automotive inventory ads need?","acceptedAnswer":{"@type":"Answer","text":"Meta names three required events: Search, ViewContent and AddToWishlist. ViewContent and AddToWishlist must carry content_ids matching the catalogue's vehicle_id, and content_type should be set to vehicle. Make, model, year, price with currency and similar parameters are recommended."}},{"@type":"Question","name":"How often does Meta update a vehicle catalogue?","acceptedAnswer":{"@type":"Answer","text":"A scheduled feed can be fetched hourly, daily or weekly. A replace schedule removes vehicles missing from the new file, while an update schedule ignores removals unless you send a delete field. For dealer stock, a replace schedule timed just after your source file refreshes keeps sold vehicles out of ads."}},{"@type":"Question","name":"Can I show monthly finance payments in Meta vehicle ads?","acceptedAnswer":{"@type":"Answer","text":"Doing so makes the ad a financial promotion under FCA rules, and Meta requires advertisers promoting financial products to UK audiences to be FCA authorised and may ask them to confirm it. Credit ads must also target people aged 18 or over. The simpler route is to keep the catalogue to cash prices and run finance offers as a separate, approved campaign."}},{"@type":"Question","name":"Do I need a VIN for every vehicle?","acceptedAnswer":{"@type":"Answer","text":"No. Meta's current reference makes vin optional and vehicle_id required, and your DMS stock number works as vehicle_id. If you do send a VIN it must be exactly 17 characters, so leave it out rather than send a partial or placeholder value."}},{"@type":"Question","name":"What image sizes work for automotive inventory ads?","acceptedAnswer":{"@type":"Answer","text":"The catalogue accepts up to 20 images per vehicle at up to 4 MB each. Meta's creative specifications recommend 1200 x 628 pixels for 1.9:1 images and 1080 x 1350 pixels for 4:5. The first image should be a clean exterior shot of the vehicle, because it becomes the ad."}}]}</script>
+</head>
+<body>
+<a id="skip-to-content" href="#main-content">Skip to main content</a>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WCT2PCQT"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<nav class="nav" aria-label="Main"><div class="nav-inner"><a href="/" class="nav-logo" aria-label="Trajekt home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="4.5" cy="19.5" r="1.7" fill="#ab9fff" fill-opacity=".45"/><circle cx="9.6" cy="11.4" r="2.3" fill="#ab9fff" fill-opacity=".7"/><circle cx="18" cy="5.8" r="3.3" fill="#6f63ff"/></svg></span>trajekt</a><div class="nav-links"><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Services<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/managed-feed-management"><span class="nm-t">Managed feed management</span><span class="nm-d">We build, run and optimise your feeds</span></a><a href="/feed-audit"><span class="nm-t">Free feed audit</span><span class="nm-d">A specialist review of your live feed</span></a><a href="/for-agencies"><span class="nm-t">For agencies</span><span class="nm-d">White-label feed management for clients</span></a><a href="/custom-product-feed"><span class="nm-t">Custom feeds</span><span class="nm-d">A feed for any platform, built for you</span></a><a href="/how-it-works"><span class="nm-t">Self-serve platform</span><span class="nm-d">Run your own feeds on Trajekt</span></a><a href="/ai-product-feed-rules"><span class="nm-t">Rules and AI</span><span class="nm-d">What the feed engine can do</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Automotive<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/for-automotive"><span class="nm-t">Automotive feed management</span><span class="nm-d">Managed vehicle feeds for UK dealers</span></a><a href="/meta-vehicle-ads-feed"><span class="nm-t">Meta automotive inventory ads</span><span class="nm-d">Facebook and Instagram vehicle ads</span></a><a href="/google-vehicle-ads-feed"><span class="nm-t">Google vehicle ads</span><span class="nm-d">Vehicle listings in Google Search</span></a><a href="/microsoft-vehicle-ads"><span class="nm-t">Microsoft vehicle ads</span><span class="nm-d">Automotive ads on Bing</span></a><a href="/dms-vehicle-feeds"><span class="nm-t">DMS integrations</span><span class="nm-d">Keyloop, MotorDesk, Tekion and more</span></a><a href="/advertise-motorhomes"><span class="nm-t">Motorhomes and caravans</span><span class="nm-d">Leisure vehicle dealers</span></a><a href="/vehicle-ads-guide"><span class="nm-t">Vehicle ads guide</span><span class="nm-d">Google vs Meta for UK dealers</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Affiliate<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/awin-product-feed"><span class="nm-t">Awin product feeds</span><span class="nm-d">Feed setup, mapping and optimisation</span></a><a href="/blog/awin-affiliate-feed-guide"><span class="nm-t">Awin feed guide</span><span class="nm-d">How Awin feeds work, field by field</span></a><a href="/idealo-feed"><span class="nm-t">Idealo</span><span class="nm-d">UK price comparison feed</span></a><a href="/kelkoo-feed"><span class="nm-t">Kelkoo</span><span class="nm-d">Kelkoo offers and feed spec</span></a><a href="/criteo-product-feed"><span class="nm-t">Criteo</span><span class="nm-d">Retargeting product feed</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Channels<span class="chev" aria-hidden="true"></span></button><div class="nav-menu wide"><a href="/google-shopping-feed"><span class="nm-t">Google Shopping</span></a><a href="/google-merchant-center"><span class="nm-t">Google Merchant Center</span></a><a href="/meta-shopping-feed"><span class="nm-t">Meta catalogue</span></a><a href="/microsoft-shopping-feed"><span class="nm-t">Microsoft Shopping</span></a><a href="/tiktok-shopping-feed"><span class="nm-t">TikTok Shop</span></a><a href="/pinterest-product-feed"><span class="nm-t">Pinterest</span></a><a href="/amazon-product-feed"><span class="nm-t">Amazon</span></a><a href="/chatgpt-product-feed"><span class="nm-t">ChatGPT shopping</span></a><a href="/perplexity-product-feed"><span class="nm-t">Perplexity</span></a><a href="/google-ai-mode-feed"><span class="nm-t">Google AI Mode</span></a><a href="/custom-product-feed"><span class="nm-t">Custom feed for any platform</span></a><a href="/integrations"><span class="nm-t">All integrations</span></a></div></div><div class="nav-item"><button class="nav-top" type="button" aria-expanded="false">Resources<span class="chev" aria-hidden="true"></span></button><div class="nav-menu"><a href="/blog"><span class="nm-t">Blog</span><span class="nm-d">Guides and analysis</span></a><a href="/help"><span class="nm-t">Help centre</span><span class="nm-d">Setup and troubleshooting</span></a><a href="/merchant-center-errors"><span class="nm-t">Merchant Center errors</span><span class="nm-d">Every Google issue, explained and fixed</span></a><a href="/meta-catalogue-errors"><span class="nm-t">Meta catalogue errors</span><span class="nm-d">Product and vehicle catalogue issues</span></a><a href="/tools"><span class="nm-t">Free tools</span><span class="nm-d">Feed checker, error decoder, GTIN and title checkers</span></a><a href="/product-feed-glossary"><span class="nm-t">Glossary</span><span class="nm-d">Feed terms explained A to Z</span></a><a href="/feed-audit#check"><span class="nm-t">Free feed health check</span><span class="nm-d">Score your feed in seconds</span></a><a href="/vs"><span class="nm-t">Compare Trajekt</span><span class="nm-d">Against Feedonomics, Channable and others</span></a></div></div><a class="nav-top" href="/pricing">Pricing</a></div><div class="nav-right"><a class="nav-signin" href="https://app.trajekt.co.uk">Sign in</a><a href="https://app.trajekt.co.uk" class="nav-cta">Start for free</a></div><button class="nav-burger" id="nav-burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-drawer"><span></span><span></span><span></span></button></div></nav><div class="nav-drawer" id="nav-drawer" role="dialog" aria-label="Mobile navigation"><details><summary>Services</summary><a href="/managed-feed-management">Managed feed management</a><a href="/feed-audit">Free feed audit</a><a href="/for-agencies">For agencies</a><a href="/custom-product-feed">Custom feeds</a><a href="/how-it-works">Self-serve platform</a><a href="/ai-product-feed-rules">Rules and AI</a></details><details><summary>Automotive</summary><a href="/for-automotive">Automotive feed management</a><a href="/meta-vehicle-ads-feed">Meta automotive inventory ads</a><a href="/google-vehicle-ads-feed">Google vehicle ads</a><a href="/microsoft-vehicle-ads">Microsoft vehicle ads</a><a href="/dms-vehicle-feeds">DMS integrations</a><a href="/advertise-motorhomes">Motorhomes and caravans</a><a href="/vehicle-ads-guide">Vehicle ads guide</a></details><details><summary>Affiliate</summary><a href="/awin-product-feed">Awin product feeds</a><a href="/blog/awin-affiliate-feed-guide">Awin feed guide</a><a href="/idealo-feed">Idealo</a><a href="/kelkoo-feed">Kelkoo</a><a href="/criteo-product-feed">Criteo</a></details><details><summary>Channels</summary><a href="/google-shopping-feed">Google Shopping</a><a href="/google-merchant-center">Google Merchant Center</a><a href="/meta-shopping-feed">Meta catalogue</a><a href="/microsoft-shopping-feed">Microsoft Shopping</a><a href="/tiktok-shopping-feed">TikTok Shop</a><a href="/pinterest-product-feed">Pinterest</a><a href="/amazon-product-feed">Amazon</a><a href="/chatgpt-product-feed">ChatGPT shopping</a><a href="/perplexity-product-feed">Perplexity</a><a href="/google-ai-mode-feed">Google AI Mode</a><a href="/custom-product-feed">Custom feed for any platform</a><a href="/integrations">All integrations</a></details><details><summary>Resources</summary><a href="/blog">Blog</a><a href="/help">Help centre</a><a href="/merchant-center-errors">Merchant Center errors</a><a href="/meta-catalogue-errors">Meta catalogue errors</a><a href="/tools">Free tools</a><a href="/product-feed-glossary">Glossary</a><a href="/feed-audit#check">Free feed health check</a><a href="/vs">Compare Trajekt</a></details><a class="nd-solo" href="/pricing">Pricing</a><a class="nd-solo" href="https://app.trajekt.co.uk">Sign in</a><a class="nd-solo" href="/feed-audit">Book a free feed audit</a><a href="https://app.trajekt.co.uk" class="nav-cta">Start for free</a></div>
+<article class="post">
+<header style="background:var(--card);border-bottom:1px solid var(--border);padding:56px 24px 48px" class="has-ph has-ph"><div class="x-ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1623346483743-b968a27ed34c?auto=format&fit=crop&w=1600&q=62" srcset="https://images.unsplash.com/photo-1623346483743-b968a27ed34c?auto=format&fit=crop&w=768&q=62 768w, https://images.unsplash.com/photo-1623346483743-b968a27ed34c?auto=format&fit=crop&w=1280&q=62 1280w, https://images.unsplash.com/photo-1623346483743-b968a27ed34c?auto=format&fit=crop&w=1600&q=62 1600w, https://images.unsplash.com/photo-1623346483743-b968a27ed34c?auto=format&fit=crop&w=2200&q=62 2200w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high" decoding="async"><span class="x-ph-veil"></span></div><div style="max-width:760px;margin:0 auto"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sl" aria-hidden="true">/</span><a href="/blog">Blog</a><span class="sl" aria-hidden="true">/</span><span aria-current="page">Meta Automotive Inventory Ads in the UK</span></nav><div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><span style="display:inline-flex;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;background:var(--blue-lt);color:var(--blue)">Automotive</span></div><h1>Meta Automotive Inventory Ads in the UK: Setup, Vehicle Feed and Campaign Guide</h1><p class="post-lede">A step-by-step UK setup for Meta Automotive Inventory Ads: accounts, the vehicles catalogue and its required fields, pixel events, vehicle sets, the campaign build, and the UK pricing and finance rules that shape the feed.</p><div class="post-meta"><span>By <a href="/about#gav" rel="author">Gav Lowther</a> &nbsp;&#183;&nbsp; Published 15 December 2026 &nbsp;&#183;&nbsp; Updated 15 December 2026 &nbsp;&#183;&nbsp; 21 min read</span></div></div></header>
+<div class="post-wrap"><div class="article-body post-body"><p>Meta Automotive Inventory Ads work in the UK, and a dealer can set them up without a Meta representative. You need four things in place: a business portfolio with a Page, ad account and pixel; a vehicles catalogue fed from live stock; pixel events that send the same vehicle ID as the catalogue; and a Sales campaign with Advantage+ catalogue ads switched on. Meta publishes no country list for the format, so treat the website destination as the UK route and check anything else in your own account. The feed is where most UK setups fail, because DMS and website exports use British terms and formats that Meta does not accept.</p>
+<p class="post-updated"><em>Updated 15 December 2026. Checked against Meta for Developers Automotive Ads documentation, the Meta Business Help Centre, the CAP Code and FCA guidance current at that date.</em></p>
+<div class="post-keyfacts">
+<div><b>14</b><span>required vehicle fields, plus dealership address and coordinates</span></div>
+<div><b>20</b><span>images per vehicle, up to 4 MB each</span></div>
+<div><b>Hourly</b><span>most frequent scheduled catalogue fetch</span></div>
+<div><b>50</b><span>optimised results per ad set per week before Meta advises conversion optimisation</span></div>
+</div>
+<aside class="post-callout"><strong>How this guide was put together.</strong> Every step and field below comes from Meta for Developers (the Automotive Ads overview, catalogue, events, audience, ads management and reference pages) and the Meta Business Help Centre articles on automotive inventory ads, catalogues, scheduled feeds, special ad categories and financial services authorisation. UK rules come from the CAP Code and the FCA. Market figures come from SMMT. Where Meta does not say whether something is available in the UK, this guide says so rather than guessing.</aside>
+
+<h2>What Automotive Inventory Ads are, and what they are not</h2>
+<p>Automotive Inventory Ads (AIA) are Meta's catalogue ads for vehicle stock. Meta's Business Help Centre describes them as a catalogue-based solution that combines your vehicle catalogue, the Meta pixel on your website and people's activity on Meta to decide which vehicles to show to whom. You build one campaign and Meta generates a creative for each vehicle from the feed.</p>
+<p>They sit inside a wider product Meta calls Automotive Ads, which has two parts. Inventory ads promote individual vehicles a dealer has in stock. Automotive model ads promote models and offers, such as a lease or finance deal on a new model, from a separate "vehicle models and offers" catalogue. Model ads suit manufacturers and franchised groups running national or regional offers. This guide is about inventory ads, because that is what a UK dealer with a forecourt of used or new stock needs.</p>
+<p>In Ads Manager, AIA is not a separate objective. You choose the Sales objective and switch on Advantage+ catalogue ads, then pick a vehicles catalogue. Meta's help article on creating the ad lists exactly that sequence. If you have run catalogue ads for an ecommerce shop, the campaign build will feel familiar. The catalogue and the pixel are what differ.</p>
+<p>The UK market is large enough to justify the work. SMMT reports 2,030,619 used car transactions in the third quarter of 2026, and 36,676,185 cars in use across the UK in 2025. AIA puts specific vehicles from your stock in front of people on Facebook and Instagram who have shown interest in them or in similar vehicles.</p>
+<p>If you are still deciding between Meta and Google, read <a href="/blog/vehicle-ads-google-vs-meta">our comparison of Google Vehicle Ads and Meta Automotive Inventory Ads</a> first. This guide assumes you have chosen Meta and want to build it properly.</p>
+
+<figure class="x-photo x-photo-article"><img src="https://images.unsplash.com/photo-1618418721668-0d1f72aa4bab?auto=format&fit=crop&w=1400&q=62" srcset="https://images.unsplash.com/photo-1618418721668-0d1f72aa4bab?auto=format&fit=crop&w=640&q=62 640w, https://images.unsplash.com/photo-1618418721668-0d1f72aa4bab?auto=format&fit=crop&w=1024&q=62 1024w, https://images.unsplash.com/photo-1618418721668-0d1f72aa4bab?auto=format&fit=crop&w=1400&q=62 1400w, https://images.unsplash.com/photo-1618418721668-0d1f72aa4bab?auto=format&fit=crop&w=2000&q=62 2000w" sizes="(max-width: 1200px) 100vw, 1200px" alt="A car grille at night" width="1400" height="600" loading="lazy" decoding="async"></figure><h2>Is it available in the UK?</h2>
+<p>The honest answer is that Meta does not publish a country list for Automotive Inventory Ads. None of the developer pages or Business Help Centre articles checked for this guide restrict the format to the United States. The catalogue reference accepts mileage in miles, prices with any ISO currency code such as GBP, and dealership addresses with a country field.</p>
+<p>Two parts of the product are less clear for UK dealers:</p>
+<ul>
+<li><strong>The on-Facebook destination.</strong> Meta lets inventory ads open a vehicle details page on Facebook instead of your website. The reference says the catalogue must be added to an allow list by a Meta representative before Page IDs can be sent, and the Page must also be allow-listed. Whether Meta offers this to UK dealers is not confirmed in its documentation.</li>
+<li><strong>Automotive model ads with offers.</strong> The offers catalogue uses market codes for regional offers, and nothing in the documentation confirms UK availability. Check in your own Ads Manager before planning around it.</li>
+</ul>
+<p>The website destination needs no allow list. It uses your catalogue, your pixel and your own vehicle pages, and that is the setup this guide walks through.</p>
+
+<h2>Before you start: accounts and access</h2>
+<p>Meta's developer guide lists only two prerequisites: a Facebook Page and an ad account. In practice a UK dealer needs a little more, all held in one business portfolio (what Meta used to call Business Manager).</p>
+<ol>
+<li><strong>A business portfolio.</strong> Create it at business.facebook.com from the drop-down under Home. Meta says the name should match the public name of your business and cannot contain special characters. Each person can create up to two portfolios.</li>
+<li><strong>Your Facebook Page and Instagram account</strong>, added to the portfolio. A business asset can belong to only one portfolio, so if an old agency owns your Page or pixel, sort that out first.</li>
+<li><strong>An ad account</strong> with a payment method, in GBP if you want reporting in pounds.</li>
+<li><strong>A Meta pixel</strong> on every page of your website. If your website provider installed one years ago, find out which portfolio owns it before building anything on top.</li>
+<li><strong>Commerce Manager access</strong>, which is where the vehicles catalogue lives.</li>
+</ol>
+<p>Dealer groups should decide now whether each site gets its own catalogue or whether one catalogue holds every site with dealer fields to separate them. One catalogue is easier to run and lets Meta pick the best vehicle across the group. Separate catalogues suit groups where each site has its own budget owner. Meta supports both: the catalogue guide says you can use a single feed for all vehicles or one feed per dealership or region.</p>
+
+<h2>Step 1: create a vehicles catalogue</h2>
+<p>In Commerce Manager, add a catalogue and choose <strong>Auto</strong> as the catalogue type, then <strong>Vehicles</strong>. Meta's help article on catalogues for automotive inventory ads names those two options. Do not use a standard products (ecommerce) catalogue. It uses different field names, such as <code>brand</code> and <code>availability</code> in place of <code>make</code> and <code>state_of_vehicle</code>, and vehicles loaded into it will not run as inventory ads.</p>
+<p>Once the catalogue exists, Meta creates a default set containing every vehicle. You will add your own sets in step 5.</p>
+
+<h2>Step 2: build the vehicle feed</h2>
+<p>This is the step that decides whether the campaign works. Meta's reference accepts CSV, TSV or XML for vehicle feeds and offers sample files in all three. Each row is one vehicle. Field names must match exactly, including the dots and brackets in names such as <code>mileage.value</code> and <code>image[0].url</code>.</p>
+<h3>The required fields</h3>
+<p>Meta's current reference lists 14 required vehicle fields, plus the dealership location. Older spec sheets, including many still circulating among website providers, list <code>vin</code> as required and miss <code>title</code> and <code>description</code>. Build to the table below, which follows Meta's reference as at the date of this guide. The full field list with every optional field is on our <a href="/meta-vehicle-ads-feed">Meta vehicle feed reference page</a>.</p>
+<table>
+<thead><tr><th>Field</th><th>Meta's rule</th><th>UK example</th><th>Typical UK source problem</th></tr></thead>
+<tbody>
+<tr><th><code>vehicle_id</code></th><td>Unique, up to 100 characters</td><td><code>STK48213</code></td><td>Registration used as ID, then changed by a private plate</td></tr>
+<tr><th><code>title</code></th><td>Up to 500 characters</td><td><code>2021 Ford Focus 1.0 EcoBoost ST-Line 5dr</code></td><td>Missing entirely in older exports</td></tr>
+<tr><th><code>description</code></th><td>Up to 5,000 characters</td><td><code>One owner, full service history, two keys.</code></td><td>Website HTML or finance small print pasted in</td></tr>
+<tr><th><code>url</code></th><td>The page for this vehicle</td><td><code>https://www.example-dealer.co.uk/used/stk48213</code></td><td>Links to a search results page</td></tr>
+<tr><th><code>make</code></th><td>Manufacturer</td><td><code>Ford</code></td><td>Upper case or abbreviations such as VW</td></tr>
+<tr><th><code>model</code></th><td>Model name</td><td><code>Focus</code></td><td>Model and trim merged into one field</td></tr>
+<tr><th><code>year</code></th><td>Four digits, yyyy</td><td><code>2021</code></td><td>Registration plate year such as 71 sent instead</td></tr>
+<tr><th><code>mileage.value</code></th><td>Whole number</td><td><code>28450</code></td><td>Commas or "miles" in the value</td></tr>
+<tr><th><code>mileage.unit</code></th><td><code>MI</code> or <code>KM</code></td><td><code>MI</code></td><td>Left blank</td></tr>
+<tr><th><code>image[0].url</code></th><td>At least one, up to 20 images, 4 MB each</td><td><code>https://cdn.example-dealer.co.uk/stk48213-1.jpg</code></td><td>Forecourt banner or "photos coming soon" placeholder first</td></tr>
+<tr><th><code>body_style</code></th><td>One of Meta's enum values</td><td><code>HATCHBACK</code></td><td>Estate, Saloon and MPV are not accepted values</td></tr>
+<tr><th><code>price</code></th><td>Number, space, ISO currency code</td><td><code>18995 GBP</code></td><td>Pound sign, commas or no currency</td></tr>
+<tr><th><code>exterior_color</code></th><td>The vehicle's colour</td><td><code>Grey</code></td><td>Manufacturer paint names only, such as Magnetic</td></tr>
+<tr><th><code>state_of_vehicle</code></th><td><code>New</code>, <code>Used</code> or <code>CPO</code></td><td><code>Used</code></td><td>Ex-demo and pre-registered stock with no mapping</td></tr>
+<tr><th><code>address</code>, <code>latitude</code>, <code>longitude</code></th><td>Required dealership location. Composite address or split fields, never both</td><td><code>53.7997</code>, <code>-1.5492</code></td><td>Coordinates missing, or the minus sign dropped from western longitudes</td></tr>
+</tbody>
+</table>
+<p>Three of those deserve more detail for UK stock.</p>
+<p><strong>Body style.</strong> Meta's list is <code>CONVERTIBLE</code>, <code>COUPE</code>, <code>HATCHBACK</code>, <code>MINIVAN</code>, <code>TRUCK</code>, <code>SUV</code>, <code>SEDAN</code>, <code>VAN</code>, <code>WAGON</code>, <code>CROSSOVER</code>, <code>SMALL_CAR</code> and <code>OTHER</code>. A UK estate is <code>WAGON</code>, a saloon is <code>SEDAN</code>, an MPV is <code>MINIVAN</code> and a pick-up is <code>TRUCK</code>. Motorhomes and caravans have no value of their own, so they go in as <code>OTHER</code> with <code>vehicle_type</code> set to <code>rv_camper</code> or <code>trailer</code>. Our guide to <a href="/advertise-motorhomes">advertising motorhomes online</a> covers the leisure detail.</p>
+<p><strong>State of vehicle.</strong> <code>CPO</code> means certified pre-owned. In the UK the nearest equivalent is a manufacturer approved used scheme. Meta has no value for ex-demonstrators or pre-registered cars, so pick one rule for them (most dealers will choose <code>Used</code>), apply it consistently and say what the car is in the title and description.</p>
+<p><strong>Price.</strong> Meta's format is the number, a space and the currency code. The figure has to be the price a buyer actually pays, which in the UK has legal weight: see the section on UK rules below. If you show a reduced price, send it in <code>sale_price</code> in the same format and keep <code>price</code> as the original.</p>
+<h3>The optional fields worth sending</h3>
+<p>Optional does not mean unimportant. These fields feed vehicle sets, ad template tags and Meta's matching:</p>
+<ul>
+<li><code>vin</code>: exactly 17 characters if sent. Leave it out rather than send a partial value. Our <a href="/meta-catalogue-errors/vehicle-invalid-vin">VIN error guide</a> covers what Meta does with bad values.</li>
+<li><code>fuel_type</code>: <code>DIESEL</code>, <code>ELECTRIC</code>, <code>FLEX</code>, <code>GASOLINE</code>, <code>HYBRID</code> or <code>OTHER</code>. Petrol is <code>GASOLINE</code>, and plug-in hybrids go in as <code>HYBRID</code>.</li>
+<li><code>transmission</code>, <code>drivetrain</code> and <code>trim</code>: useful for sets and for the ad text.</li>
+<li><code>availability</code> and <code>status</code>: <code>not_available</code> or <code>archived</code> keep a vehicle out of ads without deleting the row.</li>
+<li><code>date_first_on_lot</code>: in <code>yyyy-mm-dd</code> format, which lets you build sets for aged stock.</li>
+<li><code>dealer_id</code>, <code>dealer_name</code> and <code>dealer_phone</code>: essential for groups. The phone number must include the country code, so <code>+44 113 496 0000</code>, not <code>0113 496 0000</code>.</li>
+<li><code>custom_label_0</code> to <code>custom_label_2</code>: your own groupings, such as a price band or a "reduced this week" flag.</li>
+</ul>
+<h3>A feed row, worked through</h3>
+<p>Here is one used car as a DMS typically exports it, and the same car as Meta needs it.</p>
+<pre><code>DMS export
+StockNo: 48213 | Reg: AB71 CDE | Make: FORD | Model: Focus ST-Line
+Body: Estate | Fuel: Petrol | Miles: 28,450 | Price: £18,995
+Colour: Magnetic | Site: Leeds
+
+Meta feed (CSV columns shown as name: value)
+vehicle_id: STK48213
+title: 2021 Ford Focus Estate 1.0 EcoBoost ST-Line
+description: One owner, full Ford service history, two keys, 12 months MOT.
+url: https://www.example-dealer.co.uk/used/stk48213
+make: Ford
+model: Focus
+trim: ST-Line
+year: 2021
+mileage.value: 28450
+mileage.unit: MI
+body_style: WAGON
+fuel_type: GASOLINE
+price: 18995 GBP
+exterior_color: Grey
+state_of_vehicle: Used
+image[0].url: https://cdn.example-dealer.co.uk/stk48213-1.jpg
+dealer_id: LEEDS01
+address.city: Leeds
+address.region: West Yorkshire
+address.country: United Kingdom
+latitude: 53.7997
+longitude: -1.5492</code></pre>
+<p>Every change in that example is a mapping rule, not a one-off edit. Written as rules, the important ones are:</p>
+<pre><code>IF Body = "Estate"   THEN body_style = "WAGON"
+IF Body = "Saloon"   THEN body_style = "SEDAN"
+IF Body = "MPV"      THEN body_style = "MINIVAN"
+IF Fuel = "Petrol"   THEN fuel_type = "GASOLINE"
+IF Fuel contains "Hybrid" THEN fuel_type = "HYBRID"
+mileage.value = Miles with commas removed
+price = Price with "£" and commas removed, then append " GBP"
+year = first registration year (from the date, not the plate)
+IF Site = "Leeds" THEN latitude = 53.7997, longitude = -1.5492</code></pre>
+<p>The paint colour shows a judgement call. Meta asks for the vehicle's colour, and buyers filter by plain colours. Send the plain colour in <code>exterior_color</code> and keep the manufacturer paint name in the description if you want it.</p>
+<p>Where the stock comes from matters as much as the mapping. A DMS export is usually the most reliable source for price, mileage and sold status. A website feed already has the vehicle URLs and images, but may refresh less often. <a href="/dms-vehicle-feeds">Our DMS vehicle feeds page</a> lists the UK systems with known export routes.</p>
+
+<h2>Step 3: load the feed and set a schedule</h2>
+<p>Meta lets you upload a file once or give it a URL to fetch on a schedule: hourly, daily or weekly. For live stock, a one-off upload is no use. Meta's help article on scheduled feeds sets out the limits:</p>
+<ul>
+<li>The URL can start with http, https, ftp or sftp, and must point at the file itself.</li>
+<li>Supported formats for scheduled feeds include CSV, TSV, XLSX, XML and Google Sheets.</li>
+<li>The maximum file size is 4 GB. No UK dealer stock file comes close.</li>
+<li>Password-protected files are allowed: put the username and password in the feed settings.</li>
+</ul>
+<p>The choice that matters for vehicles is <strong>replace</strong> or <strong>update</strong>. A replace schedule deletes anything missing from the new file, so sold vehicles disappear on the next fetch. An update schedule only adds and changes rows and ignores removals, so sold cars stay in the catalogue unless you send a <code>delete</code> field set to <code>true</code>. Meta's own suggestion for large catalogues is an hourly update plus a weekly replace, with the two at least 10 minutes apart.</p>
+<p>For a dealer, sold stock is the costly failure. A car that sold this morning and still appears in tonight's ads wastes the click and annoys the buyer. Our view: use a replace schedule if your file is small enough to process quickly, and time each fetch about 15 minutes after your DMS or website regenerates the file. Meta gives that same timing tip for any feed. The <a href="/blog/feed-scheduling-guide">feed scheduling guide</a> goes into refresh frequency by channel.</p>
+<p>After the first fetch, check the catalogue diagnostics before going further. The errors you will see most often on a first UK upload are covered in our library: <a href="/meta-catalogue-errors/vehicle-missing-required-fields">missing required vehicle fields</a>, <a href="/meta-catalogue-errors/vehicle-price-format">price format errors</a>, <a href="/meta-catalogue-errors/vehicle-invalid-body-style">invalid body_style values</a> and <a href="/meta-catalogue-errors/vehicle-missing-mileage">missing mileage</a>.</p>
+
+<h2>Step 4: pixel events and the catalogue connection</h2>
+<p>For the website destination, Meta treats the pixel as a requirement, not an extra. Its delivery best-practice article says so plainly. The pixel tells Meta which vehicles each person searched for, viewed or saved, and the catalogue connection lets it show them those vehicles later.</p>
+<h3>The three required events</h3>
+<p>Meta's automotive events guide names three required events: <code>Search</code>, <code>ViewContent</code> and <code>AddToWishlist</code>.</p>
+<table>
+<thead><tr><th>Event</th><th>Where it fires</th><th><code>content_ids</code></th><th>Notes</th></tr></thead>
+<tbody>
+<tr><th><code>Search</code></th><td>Stock search results pages</td><td>Recommended: the IDs of vehicles shown</td><td>Add search filters as parameters where you can</td></tr>
+<tr><th><code>ViewContent</code></th><td>Each vehicle details page</td><td>Required: the vehicle's <code>vehicle_id</code></td><td>The event that drives retargeting</td></tr>
+<tr><th><code>AddToWishlist</code></th><td>Save, shortlist or compare actions</td><td>Required: the vehicle's <code>vehicle_id</code></td><td>Map it to your strongest action short of an enquiry</td></tr>
+</tbody>
+</table>
+<p>Each event should carry <code>content_type</code> set to <code>vehicle</code>. Meta's parameter table lists the supported value as "value", which contradicts its own code samples. Follow the samples and send <code>vehicle</code>.</p>
+<p>Meta also recommends vehicle parameters on each event: <code>make</code>, <code>model</code>, <code>year</code>, <code>state_of_vehicle</code>, <code>body_style</code>, <code>fuel_type</code>, <code>price</code> with <code>currency</code>, <code>postal_code</code> and <code>country</code>, among others. Two UK details are easy to miss. The <code>country</code> parameter takes the full country name, so send <code>United Kingdom</code>, not <code>GB</code>. And <code>currency</code> is required whenever you send a price, so send <code>GBP</code>.</p>
+<p>The event enums do not always match the feed enums. In the catalogue reference, four-wheel drive is <code>4X4</code>. In the events guide, it is <code>FOUR_WD</code>. Use each document's own values in its own place.</p>
+<pre><code>fbq('track', 'ViewContent', {
+  content_type: 'vehicle',
+  content_ids: ['STK48213'],
+  make: 'Ford',
+  model: 'Focus',
+  year: 2021,
+  state_of_vehicle: 'Used',
+  body_style: 'Wagon',
+  fuel_type: 'Gasoline',
+  price: 18995,
+  currency: 'GBP',
+  postal_code: 'LS1',
+  country: 'United Kingdom'
+});</code></pre>
+<p>The single most important line in that snippet is <code>content_ids</code>. It must hold exactly the same string as <code>vehicle_id</code> in the catalogue. If the website sends <code>48213</code> and the feed says <code>STK48213</code>, Meta cannot link the view to the vehicle and the retargeting never works. Our guide to <a href="/blog/vehicle-id-url-matching-meta">fixing vehicle_id, URL and pixel matching</a> covers diagnosis and repair in depth, and the <a href="/meta-catalogue-errors/low-catalogue-match-rate">low catalogue match rate guide</a> explains the diagnostic Meta shows when IDs do not line up.</p>
+<h3>Connect the pixel to the catalogue</h3>
+<p>Meta's audience guide gives the path: in the catalogue settings, use Associate Sources and select your pixel. Without this connection the events still arrive, but the catalogue cannot use them. Meta's catalogue help article lists this as a required step for automotive inventory ads.</p>
+
+<h2>Step 5: build vehicle sets</h2>
+<p>A vehicle set is a filtered slice of the catalogue. Meta's catalogue guide lists the filter operators: contains and not contains (with case-insensitive versions), equals, not equals, and greater or less than for numbers. Sets are how you control what each ad set promotes.</p>
+<p>Useful sets for a UK dealer:</p>
+<ul>
+<li><strong>All available stock</strong>, for broad prospecting.</li>
+<li><strong>Price bands</strong>, built from <code>custom_label_0</code>, because buyers searching at £8,000 rarely want a £40,000 car.</li>
+<li><strong>Body style or fuel type</strong>, for example all <code>ELECTRIC</code> stock for a campaign aimed at EV shoppers.</li>
+<li><strong>Per site</strong>, using <code>dealer_id</code>, for groups with site-level budgets.</li>
+<li><strong>Aged stock</strong>, from <code>date_first_on_lot</code>, so slower sellers get extra exposure.</li>
+</ul>
+
+<h2>Step 6: create the campaign</h2>
+<p>Meta's help article on creating an automotive inventory ad sets out the sequence in Ads Manager:</p>
+<ol>
+<li>Choose <strong>Sales</strong> as the objective.</li>
+<li>Switch on <strong>Advantage+ catalogue ads</strong> and select your vehicles catalogue.</li>
+<li>Under <strong>Destination</strong>, choose your website (or the on-Facebook destination, if your account has it).</li>
+<li>Under <strong>Promoted vehicles</strong>, choose the vehicle set.</li>
+<li>Under <strong>Audience</strong>, choose retargeting (people who searched or viewed vehicles on your site) or a broad audience, and add exclusions such as recent enquirers.</li>
+<li>Set placements, budget and schedule.</li>
+<li>Under <strong>Ad setup</strong>, choose carousel, single image or video, or collection, then write the template text.</li>
+</ol>
+<h3>Retargeting versus broad audiences</h3>
+<p>Retargeting shows people the vehicles they looked at, or similar ones, within a window. Meta's API examples use a 30-day window across <code>ViewContent</code>, <code>Search</code> and <code>AddToWishlist</code>, with <code>Lead</code> as an exclusion. That suits car buying, which rarely happens in a day.</p>
+<p>Broad audiences ask Meta to find people showing interest in vehicles who have never visited your site, and to pick the most relevant stock for each. Meta's help article mentions this option directly. For a dealer with a small site audience, broad is often the only way to get enough volume. For a group with large site traffic, retargeting is the cheaper starting point.</p>
+<h3>Optimisation and bidding</h3>
+<p>Meta's optimisation guidance for AIA says to optimise for a valuable action on the landing page, such as a lead form, a contact with the dealer or a brochure download, rather than a page view. It advises optimising for conversions once you reach at least 50 optimised results per ad set per week. Below that, many dealers will be choosing between a higher-funnel event and fewer, larger ad sets.</p>
+<p>Meta also says delivery improves the longer a campaign runs without changes, and advises building campaigns ahead of a sale and leaving them paused until launch day. For a retention window of 30 days, it suggests setting up ad sets a month before an important event.</p>
+<h3>Template text and creative</h3>
+<p>Ad text pulls from the feed through template tags in double curly brackets. Meta's ads management guide lists tags including <code>{{vehicle.make}}</code>, <code>{{vehicle.model}}</code>, <code>{{vehicle.year}}</code>, <code>{{vehicle.price}}</code>, <code>{{vehicle.mileage}}</code>, <code>{{vehicle.trim}}</code>, <code>{{vehicle.dealer_name}}</code> and <code>{{vehicle.city}}</code>. A typical headline template reads:</p>
+<pre><code>{{vehicle.year}} {{vehicle.make}} {{vehicle.model}} {{vehicle.trim}}
+{{vehicle.price}} | {{vehicle.mileage}} | {{vehicle.dealer_name}}, {{vehicle.city}}</code></pre>
+<p>Each vehicle fills those slots from its own feed row, which is why every one of those fields needs to be right. An empty <code>trim</code> leaves a gap, and a wrong price appears in the ad exactly as sent.</p>
+<p>Meta's creative specifications for automotive ads recommend 1200 x 628 pixels for 1.9:1 images, 1080 x 1350 pixels for 4:5, and short videos of 15 seconds or less for any hero video. Your vehicle photos are the creative, so the first image in each row should be a clean exterior shot. The <a href="/meta-catalogue-errors/vehicle-image-issues">vehicle image errors guide</a> covers what happens when it is not.</p>
+<h3>Placements</h3>
+<p>Meta lists the placements available to inventory ads: Facebook Feed, right column, Marketplace, Stories and search results; Instagram Feed, Stories and Explore; WhatsApp status; and Audience Network. Advantage+ placements let Meta choose, which is the sensible default until you have data.</p>
+
+<h2>UK rules that shape the feed and the ads</h2>
+<h3>Prices must be the price a buyer pays</h3>
+<p>The CAP Code governs non-broadcast advertising in the UK, including social ads. Rule 3.18 says quoted prices must include non-optional taxes, duties, fees and charges that apply to all or most buyers. A compulsory admin fee or preparation charge therefore belongs in the price you send, not in the small print on the vehicle page. VAT-exclusive prices are only acceptable where everyone the ad is aimed at can recover VAT or pays none. That suits commercial vehicles sold to businesses, but almost never cars sold to the public.</p>
+<p>The same rules apply to <code>sale_price</code>. Rule 3.17 says price statements must not mislead by omission, undue emphasis or distortion. A strike-through price in a catalogue overlay is a savings claim, so the original price must be a real one.</p>
+<h3>Finance in the ad text brings FCA rules and Meta verification</h3>
+<p>Many dealers want to show a monthly payment. Doing so turns the ad into a financial promotion. The FCA lists car finance among the products its financial promotion rules cover, and its social media guidance (FG24/1) says those rules apply across all channels and that promotions should give a balanced view of benefits and risks. A monthly figure squeezed into a catalogue headline rarely leaves room for that balance.</p>
+<p>Meta adds its own layer. Its help pages say any advertiser running ads for financial products or services aimed at UK audiences needs FCA authorisation, and may be asked to confirm it in Ads Manager before an ad will publish. Its financial services policy also requires credit ads to target people aged 18 or over.</p>
+<p>The practical advice: keep finance out of the feed fields and the catalogue template. Keep <code>price</code> as the cash price. If you want to promote finance, do it in a separate, properly approved campaign with the representative example the rules require. This is general information, not legal advice; check with your compliance adviser.</p>
+<p>A separate point that worries some dealers: Meta's "Financial products and services" special ad category, which restricts age, gender and postcode targeting, is mandatory for advertisers in or targeting the United States. Meta's help article says certain audience limits also apply to ads reaching Canada and some European countries. It does not list the UK. A stock campaign showing cash prices is a vehicle sale, not a financial product, so the category should not apply. Finance offers are where the question arises.</p>
+
+<h2>Common problems, in the order they appear</h2>
+<table>
+<thead><tr><th>Stage</th><th>Symptom</th><th>Likely cause</th><th>Fix</th></tr></thead>
+<tbody>
+<tr><th>Catalogue upload</th><td>Vehicles rejected for a missing required field</td><td>Feed built to an old spec without <code>title</code>, <code>description</code> or coordinates</td><td>Rebuild to Meta's current reference</td></tr>
+<tr><th>Catalogue upload</th><td>Price errors on every row</td><td><code>£18,995</code> or a bare number</td><td>Send <code>18995 GBP</code></td></tr>
+<tr><th>Catalogue upload</th><td>Some vehicles missing with no error</td><td>Duplicate <code>vehicle_id</code> values; Meta ignores every copy</td><td>Deduplicate before publishing</td></tr>
+<tr><th>Catalogue upload</th><td>Body style errors</td><td>Estate, Saloon or MPV sent as text</td><td>Map to <code>WAGON</code>, <code>SEDAN</code>, <code>MINIVAN</code></td></tr>
+<tr><th>Pixel</th><td>Low match rate in catalogue diagnostics</td><td><code>content_ids</code> differ from <code>vehicle_id</code></td><td>One ID everywhere</td></tr>
+<tr><th>Pixel</th><td>No retargeting audience builds</td><td>Pixel not associated with the catalogue</td><td>Associate Sources in catalogue settings</td></tr>
+<tr><th>Live ads</th><td>Sold cars still advertised</td><td>Update schedule without delete, or a daily source file</td><td>Replace schedule, faster source refresh</td></tr>
+<tr><th>Live ads</th><td>Ad rejected for financial services</td><td>Monthly payment in title, description or template</td><td>Remove finance, or verify FCA authorisation and run a separate campaign</td></tr>
+<tr><th>Live ads</th><td>Wrong site shown in ads</td><td>One address for the whole group</td><td>Per-site address, coordinates and <code>dealer_id</code></td></tr>
+</tbody>
+</table>
+
+<h2>A launch checklist</h2>
+<ol>
+<li>Business portfolio owns the Page, Instagram account, ad account and pixel.</li>
+<li>Vehicles catalogue created as Auto, then Vehicles.</li>
+<li>Feed contains all 14 required fields plus address and coordinates for every vehicle.</li>
+<li>Body style, fuel type and state of vehicle mapped to Meta's values.</li>
+<li>Prices include all compulsory fees and use the <code>18995 GBP</code> format.</li>
+<li>No finance wording in title, description or custom labels.</li>
+<li>Scheduled fetch set, timed after the source file refreshes, with sold stock removed.</li>
+<li>Catalogue diagnostics clear of errors on the first fetch.</li>
+<li><code>Search</code>, <code>ViewContent</code> and <code>AddToWishlist</code> firing with <code>content_type</code> set to <code>vehicle</code>.</li>
+<li><code>content_ids</code> match <code>vehicle_id</code> exactly on a sample of pages.</li>
+<li>Pixel associated with the catalogue.</li>
+<li>Vehicle sets built, kept few.</li>
+<li>Sales campaign with Advantage+ catalogue ads, optimised for a lead action, built ahead of launch.</li>
+</ol>
+<p>Trajekt's <a href="/help/vehicle-ads-setup">vehicle ads setup help</a> covers building the feed in the self-serve platform. If you would rather hand the whole job over, our <a href="/managed-feed-management">managed feed service</a> connects your DMS or stock file, builds the Meta vehicles catalogue, checks pixel matching and monitors errors, with a named specialist and pricing set on scope. The detail of what that includes for Meta is on the <a href="/meta-vehicle-ads-feed">Meta Automotive Inventory Ads feed page</a>.</p>
+
+<div class="post-verdict"><h3>The Trajekt verdict</h3><p><strong>UK dealers should run Meta Automotive Inventory Ads on the website destination now, and treat the vehicle feed and the shared vehicle ID as the project rather than the campaign settings.</strong> Meta's documentation makes the campaign build a short sequence in Ads Manager, but every ad is assembled from feed fields, so a wrong price, body style or ID reaches buyers directly. The strongest counter-argument is that Meta publishes no UK country list, and parts of the product, such as the on-Facebook destination and model offers, are unconfirmed here. That is a reason to avoid planning around those parts, not to wait: the website route uses only documented, self-serve features.</p></div>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="/blog/vehicle-ads-google-vs-meta">Meta vs Google Vehicle Ads: the feed data you need</a></li>
+<li><a href="/blog/vehicle-id-url-matching-meta">Meta Vehicle Ads not matching? Fix the vehicle ID</a></li>
+<li><a href="/blog/dms-google-meta-vehicle-ads">UK dealer management systems for vehicle ads</a></li>
+<li><a href="/blog/google-vehicle-ads-uk-guide">Google Vehicle Ads UK: complete setup guide</a></li>
+<li><a href="/blog/advertise-leisure-vehicles-online">Advertise caravans, motorhomes and campervans</a></li>
+</ul>
+
+<h2>Where to next</h2>
+<ul>
+<li><a href="/meta-vehicle-ads-feed">Meta Automotive Inventory Ads: UK feed setup</a></li>
+<li><a href="/feed-audit">Book a free feed audit</a></li>
+<li><a href="/for-automotive">Automotive feed management for UK dealers</a></li>
+</ul>
+
+<h2>Sources</h2>
+<ol class="post-sources">
+<li>Meta for Developers, "Automotive ads", https://developers.facebook.com/docs/marketing-api/auto-ads, accessed 15 December 2026</li>
+<li>Meta for Developers, "Get started with Automotive Ads", https://developers.facebook.com/docs/marketing-api/auto-ads/get-started, accessed 15 December 2026</li>
+<li>Meta for Developers, "Automotive ads: create a catalog", https://developers.facebook.com/docs/marketing-api/auto-ads/guides/catalog, accessed 15 December 2026</li>
+<li>Meta for Developers, "Automotive Ads: Events", https://developers.facebook.com/docs/marketing-api/auto-ads/guides/events, accessed 15 December 2026</li>
+<li>Meta for Developers, "Automotive Ads: Ads Management", https://developers.facebook.com/docs/marketing-api/auto-ads/guides/ads-mgmt, accessed 15 December 2026</li>
+<li>Meta for Developers, "Automotive Ads: Audience Management", https://developers.facebook.com/docs/marketing-api/auto-ads/guides/audience-mgmt, accessed 15 December 2026</li>
+<li>Meta for Developers, "Automotive Ads: Marketing API reference", https://developers.facebook.com/docs/marketing-api/auto-ads/reference, accessed 15 December 2026</li>
+<li>Meta Business Help Centre, "Set up automotive inventory ads", https://www.facebook.com/business/help/1930396467200635, accessed 15 December 2026</li>
+<li>Meta Business Help Centre, "About automotive inventory ads", https://www.facebook.com/business/help/1510143265745613, accessed 15 December 2026</li>
+<li>Meta Business Help Centre, "Set up a catalogue for automotive inventory ads", https://www.facebook.com/business/help/143781049600895, accessed 15 December 2026</li>
+<li>Meta Business Help Centre, "Create an ad for automotive inventory ads in Meta Ads Manager", https://www.facebook.com/business/help/887605908064816, accessed 15 December 2026</li>
+<li>Meta Business Help Centre, "Supported placements and formats for automotive ads", https://www.facebook.com/business/help/257096552614729, accessed 15 December 2026</li>
+<li>Meta Business Help Centre, "Creative specifications for automotive ads", https://www.facebook.com/business/help/1550501328386973, accessed 15 December 2026</li>
+<li>Meta Business Help Centre, "Best practices for automotive inventory ads: delivery", https://www.facebook.com/business/help/294486537937301, accessed 15 December 2026</li>
+<li>Meta Business Help Centre, "Best practices for automotive inventory ads: optimisation", https://www.facebook.com/business/help/236707300556340, accessed 15 December 2026</li>
+<li>Meta Business Help Centre, "How to set up a Meta pixel for automotive ads", https://www.facebook.com/business/help/207429093215167, accessed 15 December 2026</li>
+<li>Meta Business Help Centre, "About scheduled data feed uploads for catalogues", https://www.facebook.com/business/help/2284463181837648, accessed 15 December 2026</li>
+<li>Meta Business Help Centre, "How to create a business portfolio in Meta Business Suite", https://www.facebook.com/business/help/1710077379203657, accessed 15 December 2026</li>
+<li>Meta Business Help Centre, "How to choose a Special Ad Category", https://www.facebook.com/business/help/298000447747885, accessed 15 December 2026</li>
+<li>Meta Transparency Centre, "Financial and insurance products and services", https://transparency.meta.com/policies/ad-standards/restricted-goods-services/financial-services/, accessed 15 December 2026</li>
+<li>Instagram Help Centre, "Authorisation requirements that may affect financial services advertisers on Instagram", https://help.instagram.com/1277459436206293, accessed 15 December 2026</li>
+<li>ASA and CAP, "CAP Code Section 03: Misleading advertising", https://www.asa.org.uk/type/non_broadcast/code_section/03.html, accessed 15 December 2026</li>
+<li>Financial Conduct Authority, "Financial promotions and adverts", https://www.fca.org.uk/firms/financial-promotions-adverts, accessed 15 December 2026</li>
+<li>Financial Conduct Authority, "FG24/1: Finalised guidance on financial promotions on social media", https://www.fca.org.uk/publications/finalised-guidance/fg24-1-finalised-guidance-financial-promotions-social-media, accessed 15 December 2026</li>
+<li>SMMT, "Used car sales data UK", https://www.smmt.co.uk/vehicle-data/used-car-sales/, accessed 15 December 2026</li>
+<li>SMMT, "UK registered vehicles in use (motorparc)", https://www.smmt.co.uk/vehicle-data/motorparc-vehicles-in-use-uk/, accessed 15 December 2026</li>
+</ol>
+</div></div>
+<div class="post-author"><div class="av">GL</div><div><b><a href="/about#gav" rel="author" style="color:inherit;text-decoration:none">Gav Lowther</a></b><span>Founder, Trajekt</span><p>Gav founded Trajekt and leads its managed feed service. He works on product feeds and paid search for UK retailers, vehicle dealers and affiliate brands.</p></div></div>
+</article>
+<section class="section section-alt x-related"><div class="container"><div class="related-box"><h2>Related reading</h2><div class="related-links"><a href="/blog/pinterest-shopping-uk-guide">Pinterest Shopping UK</a><a href="/meta-shopping-feed">Facebook Product Feed</a><a href="/product-feed-glossary">Product Feed Glossary</a><a href="/blog">All articles</a></div></div></div></section>
+<section class="managed-panel" data-panel="auto"><div class="container"><div class="mp-head"><span class="eyebrow">Managed for dealers</span><h2>Rather we ran your vehicle feeds for you?</h2><p>Most dealers do not want another tool to learn. Our automotive desk connects your DMS, builds a compliant feed for every channel you advertise on, and watches it every day so stock, prices and images stay right.</p></div><div class="mp-grid"><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2v5M15 2v5M6 7h12v4a6 6 0 0 1-12 0z"/><path d="M12 17v5"/></svg><div><h3>DMS connected for you</h3><p>Keyloop, MotorDesk, Tekion, DragonDMS and more, or a direct stock file.</p></div></div><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg><div><h3>Kept approved</h3><p>We monitor disapprovals and fix them before they cost you leads.</p></div></div><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16h14v-4l-2-5H7l-2 5z"/><circle cx="8" cy="16.5" r="1.6"/><circle cx="16" cy="16.5" r="1.6"/><path d="M5 12h14"/></svg><div><h3>Built for vehicles</h3><p>Mileage, registration year, VAT-inclusive pricing and image order handled properly.</p></div></div><div class="mp-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/></svg><div><h3>Reported in plain English</h3><p>What is live, what changed and what we fixed, every week.</p></div></div></div><div class="mp-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=blog/meta-automotive-inventory-ads-uk-setup" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="/managed-feed-management">How the managed service works</a></div></div></section>
+<section class="x-sec" data-block="faq"><div class="x-wrap x-narrow"><span class="x-eyebrow">Questions</span><h2 class="x-h2">Frequently asked questions</h2><div class="x-faq"><details><summary>Are Meta Automotive Inventory Ads available in the UK?</summary><div class="a"><p>Meta does not publish a country list for Automotive Inventory Ads, and none of its documentation limits the format to the US. The catalogue accepts GBP prices, miles and UK addresses, and the website destination is self-serve. The on-Facebook destination needs Meta to allow-list your catalogue and Page, and its UK availability is not confirmed.</p></div></details><details><summary>What campaign objective do automotive inventory ads use?</summary><div class="a"><p>In Ads Manager you choose the Sales objective, switch on Advantage+ catalogue ads and select a vehicles catalogue. In the Marketing API the equivalent objective is PRODUCT_CATALOG_SALES. There is no separate automotive objective.</p></div></details><details><summary>What fields does a Meta vehicle catalogue require?</summary><div class="a"><p>Meta&#x27;s reference lists 14 required vehicle fields: vehicle_id, title, description, url, make, model, year, mileage.value, mileage.unit, image[0].url, body_style, price, exterior_color and state_of_vehicle. Each vehicle also needs the dealership address plus latitude and longitude. VIN is optional, but must be exactly 17 characters if sent.</p></div></details><details><summary>Which pixel events do automotive inventory ads need?</summary><div class="a"><p>Meta names three required events: Search, ViewContent and AddToWishlist. ViewContent and AddToWishlist must carry content_ids matching the catalogue&#x27;s vehicle_id, and content_type should be set to vehicle. Make, model, year, price with currency and similar parameters are recommended.</p></div></details><details><summary>How often does Meta update a vehicle catalogue?</summary><div class="a"><p>A scheduled feed can be fetched hourly, daily or weekly. A replace schedule removes vehicles missing from the new file, while an update schedule ignores removals unless you send a delete field. For dealer stock, a replace schedule timed just after your source file refreshes keeps sold vehicles out of ads.</p></div></details><details><summary>Can I show monthly finance payments in Meta vehicle ads?</summary><div class="a"><p>Doing so makes the ad a financial promotion under FCA rules, and Meta requires advertisers promoting financial products to UK audiences to be FCA authorised and may ask them to confirm it. Credit ads must also target people aged 18 or over. The simpler route is to keep the catalogue to cash prices and run finance offers as a separate, approved campaign.</p></div></details><details><summary>Do I need a VIN for every vehicle?</summary><div class="a"><p>No. Meta&#x27;s current reference makes vin optional and vehicle_id required, and your DMS stock number works as vehicle_id. If you do send a VIN it must be exactly 17 characters, so leave it out rather than send a partial or placeholder value.</p></div></details><details><summary>What image sizes work for automotive inventory ads?</summary><div class="a"><p>The catalogue accepts up to 20 images per vehicle at up to 4 MB each. Meta&#x27;s creative specifications recommend 1200 x 628 pixels for 1.9:1 images and 1080 x 1350 pixels for 4:5. The first image should be a clean exterior shot of the vehicle, because it becomes the ad.</p></div></details></div></div></section>
+<section id="main-content" style="padding:0 24px 80px"><div style="max-width:760px;margin:0 auto">
+ <div class="cta-banner">
+ <h2>Ready to automate your product feeds?</h2>
+ <p>Trajekt connects your store to every channel, Google Shopping, ChatGPT, Meta, TikTok, and more. Start free in minutes.</p>
+ <div class="cta-actions"><a href="/feed-audit?ref=blog/meta-automotive-inventory-ads-uk-setup" class="btn btn-primary btn-lg" data-cta="audit">Book a free feed audit</a><a href="https://app.trajekt.co.uk" class="btn btn-outline btn-lg">Start free on the platform</a></div>
+ </div>
+</div></section>
+<footer class="footer"><div class="footer-top"><div class="footer-brand"><a href="/" class="footer-logo" aria-label="Trajekt home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="4.5" cy="19.5" r="1.7" fill="#ab9fff" fill-opacity=".45"/><circle cx="9.6" cy="11.4" r="2.3" fill="#ab9fff" fill-opacity=".7"/><circle cx="18" cy="5.8" r="3.3" fill="#6f63ff"/></svg></span>trajekt</a><p>Specialist product feed management for UK automotive, affiliate and ecommerce brands. Run by people, powered by our own feed engine.</p><a class="btn btn-primary" href="/feed-audit">Book a free feed audit</a><a class="footer-mail" href="mailto:hello@trajekt.co.uk">hello@trajekt.co.uk</a></div><div class="footer-grid"><div class="footer-col"><h4>Services</h4><a href="/managed-feed-management">Managed feed management</a><a href="/feed-audit">Free feed audit</a><a href="/for-agencies">For agencies</a><a href="/how-it-works">Self-serve platform</a><a href="/ai-product-feed-rules">Rules and AI</a><a href="/product-feed-optimisation">Feed optimisation</a><a href="/pricing">Pricing</a></div><div class="footer-col"><h4>Automotive</h4><a href="/for-automotive">Automotive feed management</a><a href="/meta-vehicle-ads-feed">Meta automotive inventory ads</a><a href="/google-vehicle-ads-feed">Google vehicle ads</a><a href="/microsoft-vehicle-ads">Microsoft vehicle ads</a><a href="/dms-vehicle-feeds">DMS integrations</a><a href="/used-car-dealer-feed">Used car dealers</a><a href="/advertise-motorhomes">Motorhomes</a><a href="/advertise-caravans">Caravans</a><a href="/advertise-campervans">Campervans</a></div><div class="footer-col"><h4>Affiliate and retail</h4><a href="/awin-product-feed">Awin</a><a href="/google-shopping-feed">Google Shopping</a><a href="/meta-shopping-feed">Meta catalogue</a><a href="/microsoft-shopping-feed">Microsoft Shopping</a><a href="/tiktok-shopping-feed">TikTok Shop</a><a href="/pinterest-product-feed">Pinterest</a><a href="/amazon-product-feed">Amazon</a><a href="/ebay-product-feed">eBay</a><a href="/idealo-feed">Idealo</a><a href="/kelkoo-feed">Kelkoo</a></div><div class="footer-col"><h4>AI shopping</h4><a href="/chatgpt-product-feed">ChatGPT shopping</a><a href="/perplexity-product-feed">Perplexity</a><a href="/google-ai-mode-feed">Google AI Mode</a><a href="/openai-ads">OpenAI Ads</a><a href="/ai-product-feed-rules">AI feed rules</a></div><div class="footer-col"><h4>Compare</h4><a href="/vs/feedonomics">vs Feedonomics</a><a href="/vs/channable">vs Channable</a><a href="/vs/datafeedwatch">vs DataFeedWatch</a><a href="/vs/shoptimised">vs Shoptimised</a><a href="/vs/channeladvisor">vs ChannelAdvisor</a><a href="/vs/feedoptimise">vs Feedoptimise</a><a href="/vs/simprosys">vs Simprosys</a><a href="/vs/feedseo">vs FeedSEO</a></div><div class="footer-col"><h4>Company</h4><a href="/about">About</a><a href="/how-it-works">How it works</a><a href="/integrations">Integrations</a><a href="/help">Help centre</a><a href="/blog">Blog</a><a href="/contact">Contact</a><a href="https://app.trajekt.co.uk">Sign in</a></div></div></div><div class="footer-bottom"><span>&#169; 2026 Trajekt. Built in the UK for UK businesses.</span><div class="fb-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/sitemap.xml">Sitemap</a><a href="/llms.txt">llms.txt</a></div></div></footer>
+
+
+
+
+<script src="/assets/trajekt-c88e13c190.js" defer></script>
+</body></html>
