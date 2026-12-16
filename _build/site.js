@@ -490,3 +490,46 @@
     track('tool_use', { tool: 'gpc_finder_copy' });
   });
 })();
+
+/* ── Visitor counter (first-party, cookieless; Dec 2026) ──
+   GA4 counts Meta's crawlers and misses everyone who declines cookies, so the site also counts
+   real people itself: one beacon per page view to the Trajekt app (/api/site-hit, Admin → Site visitors).
+   Sent only once the page has been on screen ~2.5s or the visitor really interacts, so bots that load
+   and leave are never counted; the server drops crawlers and data-centre traffic too.
+   No cookie, no identifier and nothing stored on the device. Not counted: Trajekt admins (tj_admin flag
+   cookie set by the app on admin sign-in), anyone who opts out with ?notrack=1 (remembered in this
+   browser at their request; ?notrack=0 undoes it), automated browsers. */
+(function () {
+  var ENDPOINT = 'https://app.trajekt.co.uk/api/site-hit';
+  var DWELL_MS = 2500;
+  if (!/(^|\.)trajekt\.co\.uk$/.test(location.hostname) || !navigator.sendBeacon || navigator.webdriver) return;
+  try {
+    var ls = window.localStorage;
+    if (/[?&]notrack=1\b/.test(location.search)) ls.setItem('tj_notrack', '1');
+    else if (/[?&]notrack=0\b/.test(location.search)) ls.removeItem('tj_notrack');
+    if (ls.getItem('tj_notrack') === '1') return;
+  } catch (e) {}
+  if (/(?:^|; )tj_admin=1(?:;|$)/.test(document.cookie)) return;
+
+  function param(k) { var m = new RegExp('[?&]' + k + '=([^&#]*)').exec(location.search); try { return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')).slice(0, 100) : ''; } catch (e) { return ''; } }
+  /* Only the referrer's origin is sent (the server only needs the site name). A referrer on our own
+     site means a page within the same visit, which the server does not count as a new visit. */
+  var ref = (/^https?:\/\/[^\/?#]+/i.exec(document.referrer || '') || [''])[0];
+
+  var sent = false, shown = 0, timer = null;
+  var EVENTS = ['pointerdown', 'keydown', 'touchstart', 'wheel'];
+  function send() {
+    if (sent) return;
+    sent = true;
+    clearInterval(timer);
+    EVENTS.forEach(function (t) { removeEventListener(t, onInteract, true); });
+    var body = JSON.stringify({ p: location.pathname, r: ref, us: param('utm_source'), um: param('utm_medium'), uc: param('utm_campaign'), g: param('gclid') ? 1 : 0, f: param('fbclid') ? 1 : 0 });
+    try { navigator.sendBeacon(ENDPOINT, body); } catch (e) {}
+  }
+  function onInteract(e) { if (e.isTrusted && !document.prerendering) send(); }
+  EVENTS.forEach(function (t) { addEventListener(t, onInteract, { capture: true, passive: true }); });
+  timer = setInterval(function () {
+    if (document.visibilityState === 'visible' && !document.prerendering) shown += 250;
+    if (shown >= DWELL_MS) send();
+  }, 250);
+})();
