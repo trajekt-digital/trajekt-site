@@ -239,6 +239,33 @@ def btn(href, text, primary, extra=""):
     return f'<a href="{href}" class="{cls}"{extra}>{text}</a>'
 
 
+# ══ Hero: both ways to work with us, side by side (Gav, 16 Dec 2026) ═══════════════
+# Every commercial hero shows the managed service and the self-serve platform together,
+# so a visitor never has to guess which one the page is selling.
+MANAGED_FROM = "From £300 a month"
+TWO_WAYS_SKIP = {"for-agencies.html"}
+
+
+def two_ways(path, managed_first=True):
+    ref = path.replace(".html", "").replace("/index", "") or "home"
+    if ref == "index":
+        ref = "home"
+    v = {"auto": "&amp;v=auto", "awin": "&amp;v=awin"}.get(cluster(path), "")
+    arrow = chrome.icon("arrow")
+    managed = (f'<a class="x-way x-way-m" href="{chrome.AUDIT_URL}?ref={ref}{v}" data-cta="audit">'
+               '<span class="x-way-k">Fully managed</span>'
+               f'<span class="x-way-p">{MANAGED_FROM}</span>'
+               '<span class="x-way-d">Our specialists build, run and fix your feeds. Quoted after a free audit.</span>'
+               f'<span class="x-way-b">Book a free feed audit{arrow}</span></a>')
+    self_serve = (f'<a class="x-way" href="{chrome.APP_URL}" data-cta="selfserve">'
+                  '<span class="x-way-k">Do it yourself</span>'
+                  '<span class="x-way-p">Free for 90 days</span>'
+                  '<span class="x-way-d">Run your own feeds on the platform. Then from £19 a month, no card needed.</span>'
+                  f'<span class="x-way-b">Start free{arrow}</span></a>')
+    pair = managed + self_serve if managed_first else self_serve + managed
+    return f'<div class="x-ways" data-block="two-ways">{pair}</div>'
+
+
 def rework_ctas(h, path):
     ref = path.replace(".html", "").replace("/index", "")
     audit_href = f"{chrome.AUDIT_URL}?ref={ref}"
@@ -248,6 +275,8 @@ def rework_ctas(h, path):
         apps = [a for a in re.findall(r"<a [^>]*>.*?</a>", inner, re.S) if "app.trajekt.co.uk" in a]
         if not apps:
             return m.group(0)
+        if kind == "hero-actions" and path not in TWO_WAYS_SKIP:
+            return two_ways(path, audit_first(path))
         if kind == "cta-actions" or audit_first(path):
             new = btn(audit_href, "Book a free feed audit", True, ' data-cta="audit"') + \
                 btn(chrome.APP_URL, "Start free on the platform", False)
@@ -588,7 +617,7 @@ def apply_offer(h, path):
 
 # ══ Pricing page: managed service first, platform plans second ══════════════════
 MANAGED_PRICING_Q = "How much does managed feed management cost?"
-MANAGED_PRICING_A = ("Managed feed management is priced on scope: how many products or vehicles you have, how many channels "
+MANAGED_PRICING_A = ("Managed feed management starts from £300 a month. The exact fee is priced on scope: how many products or vehicles you have, how many channels "
                      "you run, where your data comes from and how much optimisation you want. We quote a monthly fee after a "
                      "free feed audit, so the number reflects your real feed rather than a tier you have to fit into. If you "
                      "would rather run the feeds yourself, the platform plans below start free.")
@@ -606,14 +635,14 @@ def apply_managed_pricing(h, path):
     # Hero: lead with the managed service, offer the platform as the alternative.
     h = h.replace(">Every plan free for 90 days.</h1>", ">Managed or self-serve. Pick how you want your feeds run.</h1>", 1)
     h = h.replace("No card needed. Then from £19 a month, or stay on the free plan.</p>",
-                  "Have our specialists run your feeds, priced on the scope of your catalogue. Or run them yourself on "
+                  "Have our specialists run your feeds, from £300 a month. Or run them yourself on "
                   "the platform: every plan free for 90 days, no card needed, then from £19 a month.</p>", 1)
     items = "".join(f'<div class="mp-item">{chrome.icon(i)}<div><h3>{t}</h3><p>{d}</p></div></div>' for i, t, d in MANAGED_ITEMS)
     managed = (
         '<section class="managed-panel" data-block="managed-pricing" id="managed"><div class="container">'
-        '<div class="mp-head"><span class="eyebrow">Managed service</span><h2>We run your feeds. Priced on scope.</h2>'
+        '<div class="mp-head"><span class="eyebrow">Managed service</span><h2>We run your feeds. From £300 a month.</h2>'
         '<p>A specialist team builds, watches and improves your product and vehicle feeds across Google, Meta, Microsoft, '
-        'Awin and AI shopping. The monthly fee depends on your catalogue size, channels, data sources and how much '
+        'Awin and AI shopping. Fully managed starts from £300 a month. The exact fee depends on your catalogue size, channels, data sources and how much '
         'optimisation you want, and we quote it after a free audit of your current feed.</p></div>'
         f'<div class="mp-grid">{items}</div>'
         f'<div class="mp-cta"><a class="btn btn-primary btn-lg" href="{chrome.AUDIT_URL}?ref=pricing" data-cta="audit">Book a free feed audit</a>'
@@ -1037,6 +1066,7 @@ def build_page(path):
             src = base_file(path)
     src = re.sub(r"\{\{ICON:([a-z]+)\}\}", lambda m: chrome.icon(m.group(1)), src)
     src = expand_photo_tokens(src)
+    src = src.replace("{{TWO_WAYS}}", two_ways(path, True)).replace("{{TWO_WAYS:self}}", two_ways(path, False))
     if '{{ERROR_' in src:
         src = src.replace('{{ERROR_INDEX}}', errors.decoder_index()).replace('{{ERROR_LIBS}}', errors.libs_cards())
     h = src
