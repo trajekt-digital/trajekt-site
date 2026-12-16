@@ -220,7 +220,7 @@ def cluster(path):
     p = path.lower()
     if p.startswith("help/"):
         return None
-    if re.search(r"vehicle|automotive|dms|dealer|motorhome|caravan|campervan|leisure", p):
+    if re.search(r"vehicle|automotive|autotrader|dms|dealer|motorhome|caravan|campervan|leisure", p):
         return "auto"
     if "awin" in p:
         return "awin"
@@ -433,10 +433,23 @@ META_ERRLIB_PICK = ["vehicle-missing-required-fields", "vehicle-invalid-vin", "v
                     "missing-or-invalid-price", "duplicate-ids", "low-catalogue-match-rate", "policy-violation", "feed-file-cannot-be-accessed"]
 
 
+GVA_ERRLIB_PAGES = {"google-vehicle-ads-feed.html", "used-car-dealer-feed.html", "dms-vehicle-feeds.html", "for-automotive.html",
+                    "advertise-caravans.html", "advertise-motorhomes.html", "autotrader-alternatives.html"}
+GVA_ERRLIB_PICK = ["vehicle-price-mismatch", "vehicle-mileage-mismatch", "vehicle-availability-mismatch", "vehicle-mismatch",
+                   "vehicle-description-page-errors", "vehicle-image-issues", "vehicle-store-code-issues",
+                   "vehicle-missing-required-attribute", "vehicle-pending-data-quality-review"]
+
+
+def errors_group(pick, by):
+    return next((by[s].get("group") for s in pick if s in by), None)
+
+
 def insert_error_library(h, path):
     if 'data-panel="errlib"' in h:
         return h
-    if path in ERRLIB_PAGES:
+    if path in GVA_ERRLIB_PAGES:
+        base, pick, name, src = errors.BASE, GVA_ERRLIB_PICK, "Google Vehicle ads", "Google's own help pages"
+    elif path in ERRLIB_PAGES:
         base, pick, name, src = errors.BASE, ERRLIB_PICK, "Merchant Center", "Google's own help pages"
     elif path in META_ERRLIB_PAGES:
         base, pick, name, src = "meta-catalogue-errors", META_ERRLIB_PICK, "Meta catalogue", "Meta's own documentation"
@@ -452,7 +465,9 @@ def insert_error_library(h, path):
              f'<h2 class="x-h2">Look up the exact error you are seeing.</h2>'
              f'<p class="x-lead" style="max-width:680px">Each one explained with causes, a step-by-step fix and a feed example, based on {src}.</p>'
              f'<div class="x-grid3" style="margin-top:28px">{links}</div>'
-             f'<p style="margin-top:26px"><a class="x-more" href="/{base}">See all {len(by)} {name} errors</a></p></div></section>\n')
+             + (f'<p style="margin-top:26px"><a class="x-more" href="/{base}#google-vehicle-ads-issues">See all {sum(1 for e in by.values() if e.get("group") == errors_group(pick, by))} Google Vehicle ads issues</a></p></div></section>\n'
+                if name == "Google Vehicle ads" else
+                f'<p style="margin-top:26px"><a class="x-more" href="/{base}">See all {len(by)} {name} errors</a></p></div></section>\n'))
     for marker in ('class="cta-banner"', '<section class="x-band"'):
         i = h.find(marker)
         if i > -1:
@@ -496,9 +511,9 @@ def og_eyebrow(path):
         return "Motorbike dealers"
     if re.search(r"motorhome|caravan|campervan|leisure", p):
         return "Leisure vehicles"
-    if re.search(r"vehicle|automotive|dms|dealer|navigator", p):
+    if re.search(r"vehicle|automotive|autotrader|dms|dealer|navigator", p):
         return "Automotive"
-    if "awin" in p:
+    if "awin" in p or "affiliate" in p:
         return "Affiliate"
     if p.startswith("merchant-center-errors"):
         return "Merchant Center errors"
@@ -744,6 +759,12 @@ MERGED = {
     "gtin-mpn-ean-guide": "blog/gtin-mpn-ean-which-identifiers",
     "custom-labels-guide": "blog/custom-labels-advanced-guide",
     "product-feed-errors": "feed-error-decoder",
+    # 16 Dec 2026 Awin/automotive review: each blog guide competed with its money page for the same head query
+    # (GSC query-by-page: /google-vehicle-ads-feed at 55 behind three other pages for "google vehicle ads").
+    # The guide's content was folded into the page, so one URL carries the topic.
+    "blog/google-vehicle-ads-uk-guide": "google-vehicle-ads-feed",
+    "blog/awin-affiliate-feed-guide": "awin-product-feed",
+    "blog/meta-automotive-inventory-ads-uk-setup": "meta-vehicle-ads-feed",
 }
 
 
@@ -929,6 +950,8 @@ def apply_blog_index(h, path):
     out = []
     for m in cards:
         slug, card = m.group(1), m.group(0).strip()
+        if f"blog/{slug}" in MERGED:
+            continue
         d = data(slug)
         if d:
             card = re.sub(r'(<h2[^>]*>).*?(</h2>)', lambda x: x.group(1) + htmllib.escape(d["title"]) + x.group(2), card, count=1, flags=re.S)
@@ -940,18 +963,44 @@ def apply_blog_index(h, path):
         out.append((PUBLISHED.get(slug, ""), card))
     out.sort(key=lambda x: x[0], reverse=True)
     h = h[:g1] + "\n" + "\n".join(c for _, c in out) + "\n" + h[end:]
-    # Featured card
-    fs = 'google-vehicle-ads-uk-guide'
-    fd = data(fs)
+    # ItemList schema: drop posts merged into commercial pages, renumber the rest
+    def _itemlist(m):
+        try:
+            j = json.loads(m.group(1))
+        except Exception:
+            return m.group(0)
+        def walk(o):
+            if isinstance(o, dict):
+                if o.get("@type") == "ItemList" and isinstance(o.get("itemListElement"), list):
+                    keep = [e for e in o["itemListElement"] if not any(
+                        str(e.get("url", "")).rstrip("/").endswith("/" + k) for k in MERGED if k.startswith("blog/"))]
+                    for i, e in enumerate(keep, 1):
+                        e["position"] = i
+                    o["itemListElement"] = keep
+                    if "numberOfItems" in o:
+                        o["numberOfItems"] = len(keep)
+                for v in o.values():
+                    walk(v)
+            elif isinstance(o, list):
+                for v in o:
+                    walk(v)
+        walk(j)
+        return '<script type="application/ld+json">' + json.dumps(j, ensure_ascii=False) + '</script>'
+    h = re.sub(r'<script type="application/ld\+json">(.*?)</script>',
+               lambda m: _itemlist(m) if '"ItemList"' in m.group(1) else m.group(0), h, flags=re.S)
+    # Featured card: the Google Vehicle Ads guide, merged into its commercial page on 16 Dec 2026
+    fd = {"title": "Google Vehicle Ads UK: the complete dealer guide to access, feeds and approval",
+          "summary": "Who qualifies for the UK open beta, the setup order, every attribute Google lists for UK stock, "
+                     "the feed-versus-page checks, finance and VAT rules, and the disapprovals you will see by name."}
     f0 = h.find('<a href="/blog/why-chatgpt-product-feed-matters" style="text-decoration:none;display:grid')
-    if fd and f0 > -1:
+    if f0 > -1:
         f1 = h.find("</a>", f0) + 4
-        feat = (f'<a href="/blog/{fs}" style="text-decoration:none;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:var(--r-lg);padding:36px;margin-bottom:40px">\n'
+        feat = (f'<a href="/google-vehicle-ads-feed" style="text-decoration:none;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:var(--r-lg);padding:36px;margin-bottom:40px">\n'
                 '<div>\n<span class="article-cat cat-purple">Automotive, Featured</span>\n'
                 f'<h2 style="color:var(--t1);margin-bottom:12px;font-size:clamp(18px,2.5vw,26px)">{htmllib.escape(fd["title"])}</h2>\n'
                 f'<p style="margin-bottom:20px">{htmllib.escape(fd["summary"])}</p>\n'
                 '<div style="display:flex;gap:12px;align-items:center"><span class="btn btn-blue" style="font-size:13px;padding:8px 16px">Read article</span>'
-                f'<span style="font-size:12px;color:var(--t3)">Updated 14 Dec 2026 &#183; {mins_of(fd)} min read</span></div>\n</div>\n'
+                f'<span style="font-size:12px;color:var(--t3)">Updated 16 Dec 2026</span></div>\n</div>\n'
                 '<div style="background:var(--card2);border-radius:var(--r-lg);padding:28px;display:flex;flex-direction:column;gap:12px">'
                 '<div style="background:var(--ink-bg);border-radius:8px;padding:16px;font-family:monospace;font-size:11px;color:#a79dff;line-height:1.8">'
                 '<div style="color:rgba(255,255,255,.4);margin-bottom:6px">vehicles.xml, Google vehicle ads</div>'
@@ -959,7 +1008,7 @@ def apply_blog_index(h, path):
                 '<div>&lt;g:model&gt;Puma&lt;/g:model&gt;</div><div>&lt;g:mileage&gt;18450 miles&lt;/g:mileage&gt;</div>'
                 '<div>&lt;g:price&gt;17995.00 GBP&lt;/g:price&gt;</div></div>'
                 '<div style="background:var(--blue-lt);border-radius:8px;padding:14px;font-size:13px;color:var(--blue)">'
-                'Since April 2026 Google checks every vehicle in the feed against its page. Price or mileage that disagree mean disapproval.</div>'
+                'Since April 2026 Google checks every vehicle in the feed against its page. Price or mileage that disagree bring an account warning, then disapproval.</div>'
                 '</div>\n</a>')
         h = h[:f0] + feat + h[f1:]
     return h
@@ -1109,7 +1158,64 @@ def build_page(path):
             CORR_MISS.append((path, 'claim: ' + _old[:60]))
     # Merged pages (MERGED): runs last so links added by blog rewrites and claims are caught too.
     h = rewrite_merged(h, path)
+    h = autolink(h, path)
     return h, (n1, n2)
+
+
+# ══ Contextual links to the money pages (16 Dec 2026 Awin/automotive review) ═════
+# Search Console showed /google-vehicle-ads-feed losing "google vehicle ads" to weaker pages: vehicle pages
+# mention Google Vehicle ads up to ten times each but link it only from the nav. On automotive and affiliate
+# pages, the first unlinked mention in body copy (inside a <p> or <li>, outside nav/footer, not in a heading)
+# becomes a link, unless the page already links the target in its body.
+AUTOLINK = [
+    ("auto", r"Google Vehicle [Aa]ds", "/google-vehicle-ads-feed"),
+    ("auto", r"Meta Automotive Inventory Ads", "/meta-vehicle-ads-feed"),
+    ("auto", r"Microsoft (?:Advertising )?(?:vehicle|automotive) ads", "/microsoft-vehicle-ads"),
+    ("any", r"Awin product (?:data )?feeds?", "/awin-product-feed"),
+    ("any", r"affiliate (?:product )?feeds", "/affiliate-product-feeds"),
+]
+
+
+PAGES_BUILDING = set()  # filled by main() from page_list()
+
+
+def autolink(h, path):
+    c = cluster(path)
+    a, b = h.find('<main'), h.rfind('</main>')
+    if a < 0 or b < 0:  # older template pages have no <main>: use the content between the h1 and the footer
+        a, b = h.find('<h1'), h.rfind('<footer')
+    if a < 0 or b <= a:
+        return h
+    body = h[a:b]
+    for scope, pat, target in AUTOLINK:
+        if scope == "auto" and c != "auto":
+            continue
+        tgt = target.lstrip("/") + ".html"
+        if path == tgt or tgt not in PAGES_BUILDING:
+            continue
+        if re.search(r'href="(?:https://www\.trajekt\.co\.uk)?' + re.escape(target) + r'(?=["#?])', body):
+            continue
+        done = False
+
+        def para(m):
+            nonlocal done
+            if done:
+                return m.group(0)
+            # split the paragraph into tags and text; only link text that is not already inside an <a>
+            toks, depth = re.split(r"(<[^>]+>)", m.group(0)), 0
+            for i, t in enumerate(toks):
+                if t.startswith("<a ") or t.startswith("<a>"):
+                    depth += 1
+                elif t.startswith("</a"):
+                    depth -= 1
+                elif not t.startswith("<") and depth == 0 and not done:
+                    mm = re.search(r"\b" + pat + r"\b", t)
+                    if mm:
+                        toks[i] = t[:mm.start()] + f'<a href="{target}">{mm.group(0)}</a>' + t[mm.end():]
+                        done = True
+            return "".join(toks)
+        body = re.sub(r"<(p|li)\b[^>]*>.*?</\1>", para, body, flags=re.S)
+    return h[:a] + body + h[b:]
 
 
 # ══ Sitemap ═════════════════════════════════════════════════════════════════════
@@ -1201,6 +1307,7 @@ def main():
     (ROOT / CSS_PATH.lstrip("/")).write_text(css)
     (ROOT / JS_PATH.lstrip("/")).write_text(js)
     pages = page_list()
+    PAGES_BUILDING.update(pages)
     for r in list(REMOVED) + list(MERGED):
         (ROOT / (r + ".html")).unlink(missing_ok=True)
     miss = []

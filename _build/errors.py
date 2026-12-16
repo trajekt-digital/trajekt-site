@@ -18,7 +18,7 @@ LIBS = {
         hub_title="Google Merchant Center Errors: Fix Guide Library | Trajekt",
         hub_desc="Every common Google Merchant Center product issue explained: what each error means, why it happens and step-by-step fixes, with feed examples. UK focused.",
         hub_h1="Google Merchant Center errors, explained and fixed.",
-        hub_lead="Look up the exact issue Merchant Center is showing you. Each page explains what it means, why it happens, how to fix it step by step and how to stop it coming back, based on Google's own help documentation.",
+        hub_lead="Look up the exact issue Merchant Center is showing you. Each page explains what it means, why it happens, how to fix it step by step and how to stop it coming back, based on Google's own help documentation. UK car dealers will find the <a href=\"#google-vehicle-ads-issues\">Google Vehicle ads issues</a> in their own section.",
         hub_where="in Merchant Center, open <strong>Products</strong> and filter to <strong>Needs attention</strong>. Each issue names the attribute involved in square brackets, for example <code>[gtin]</code> or <code>[price]</code>. Match that text to the list below.",
         guide=("/product-feed-errors", "Product feed errors guide"),
         titles={
@@ -27,6 +27,17 @@ LIBS = {
             "missing-variant-attribute": "Missing Variant Attribute Value: How to Fix It | Trajekt",
             "automatic-updates-mismatched-price": "Automatic Item Updates Mismatched Price: Fix | Trajekt",
             "account-suspended": "Merchant Center Account Suspended? UK Fix Checklist | Trajekt",
+            "vehicle-price-mismatch": "Vehicle Price Mismatch: Google Vehicle Ads Fix | Trajekt",
+            "vehicle-mileage-mismatch": "Vehicle Mileage Mismatch: Google Vehicle Ads Fix | Trajekt",
+            "vehicle-mismatch": "Vehicle Mismatch (VIN, Brand, Model): How to Fix | Trajekt",
+            "vehicle-availability-mismatch": "Vehicle Availability Mismatch: How to Fix | Trajekt",
+            "vehicle-condition-mismatch": "Vehicle Condition Mismatch: New or Used Fix | Trajekt",
+            "vehicle-description-page-errors": "Vehicle Description Page Errors: Google Fix | Trajekt",
+            "vehicle-missing-required-attribute": "Vehicle Ads Missing Required Attribute: Fix | Trajekt",
+            "vehicle-image-issues": "Invalid Vehicle Image or Overlay: How to Fix | Trajekt",
+            "vehicle-store-code-issues": "Vehicle Ads Store Code Issues: How to Fix | Trajekt",
+            "vehicle-pending-data-quality-review": "Pending Initial Data Quality Review: Vehicle Ads | Trajekt",
+            "vehicle-duplicate-vin": "Duplicate Offer With Same VIN: How to Fix | Trajekt",
         }),
     "meta-catalogue-errors": dict(
         data="meta-errors.json", platform="Meta Commerce Manager", short="Meta catalogue",
@@ -163,7 +174,8 @@ def page(e, by_slug, BASE):
         ],
     }
     facts = [("Status", sev or "Issue"), ("Attribute", attr or "Account or page level"),
-             ("Where it shows", L["where"]), ("Affects", L["affects"])]
+             ("Where it shows", e.get("where", L["where"])), ("Affects", e.get("affects", L["affects"]))]
+    guide = tuple(e["guide"]) if e.get("guide") else L["guide"]
     ex = e.get("feed_example") or None
     ex_html = ""
     if ex and (ex.get("bad") or ex.get("good")):
@@ -214,6 +226,7 @@ def page(e, by_slug, BASE):
   <ul class="x-list" style="margin-top:22px">{_li(e["prevent"])}</ul>
   {uk}
   <div class="x-callout">{{{{ICON:shield}}}}<div><strong>How we handle it:</strong> {E(e.get("trajekt_help", ""))} <a href="/managed-feed-management">See the managed service</a>.</div></div>
+  {f'<p style="margin-top:22px">Full guide: <a href="{guide[0]}">{E(guide[1])}</a>.</p>' if e.get("guide") else ""}
   <p class="x-micro" style="margin-top:26px">Based on {L["help"]}: {src}</p>
  </div>
 </section>
@@ -228,7 +241,7 @@ def page(e, by_slug, BASE):
  <div class="x-wrap">
   <h2 class="x-h2">Tired of chasing feed errors?</h2>
   <p class="x-lead">A specialist reviews your {L["short"]} diagnostics and feed, line by line, and tells you exactly what to fix. Free, with no obligation.</p>
-  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref={BASE}/{slug}" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="{L["guide"][0]}">{L["guide"][1]}</a></div>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref={BASE}/{slug}" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="{guide[0]}">{guide[1]}</a></div>
  </div>
 </section>
 """
@@ -238,8 +251,22 @@ def page(e, by_slug, BASE):
 def hub(errs, BASE):
     L = LIBS[BASE]
     groups = []
-    for sev in SEV_ORDER + sorted({e.get("severity", "") for e in errs} - set(SEV_ORDER)):
-        items = [e for e in errs if e.get("severity", "") == sev]
+    card = lambda e: (f'<a class="x-card" href="/{BASE}/{e["slug"]}"><span class="x-tag">{E(e.get("attribute") or "page / account")}</span>'
+                      f'<h3><span class="x-errname x-errname-sm">{E(e["error"])}</span></h3><p>{E(_clip(e["summary"], 130))}</p></a>')
+    named = []
+    for e in errs:
+        if e.get("group") and e["group"] not in named:
+            named.append(e["group"])
+    for g in named:
+        items = [e for e in errs if e.get("group") == g]
+        gid = g.lower().replace(" ", "-")
+        lead = next((e["group_lead"] for e in items if e.get("group_lead")), "")
+        groups.append(f'<h2 class="x-h2" id="{E(gid)}" style="margin-top:56px">{E(g)}</h2>'
+                      + (f'<p class="x-sub" style="margin-top:12px">{lead}</p>' if lead else "")
+                      + f'<div class="x-grid3" style="margin-top:24px">{"".join(card(e) for e in items)}</div>')
+    rest = [e for e in errs if not e.get("group")]
+    for sev in SEV_ORDER + sorted({e.get("severity", "") for e in rest} - set(SEV_ORDER)):
+        items = [e for e in rest if e.get("severity", "") == sev]
         if not items:
             continue
         cards = "".join(

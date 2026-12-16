@@ -847,7 +847,14 @@
         "https://developers.facebook.com/docs/marketing-api/auto-ads/reference",
         "https://www.facebook.com/business/help/143781049600895",
         "https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/product-catalog/vehicles"
-      ]
+      ],
+      "group": "Vehicle catalogue issues (Automotive Inventory Ads)",
+      "group_lead": "Issues specific to vehicle catalogues used by Meta Automotive Inventory Ads. Meta does not publish names for these, so each is named by what goes wrong.",
+      "guide": [
+        "/meta-vehicle-ads-feed",
+        "Meta Automotive Inventory Ads: the UK dealer guide"
+      ],
+      "affects": "Automotive Inventory Ads"
     },
     {
       "slug": "vehicle-invalid-vin",
@@ -890,7 +897,14 @@
         "https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/product-catalog/vehicles",
         "https://www.facebook.com/business/help/207429093215167",
         "https://developers.facebook.com/documentation/ads-commerce/marketing-api/auto-ads/guides/events"
-      ]
+      ],
+      "group": "Vehicle catalogue issues (Automotive Inventory Ads)",
+      "group_lead": "Issues specific to vehicle catalogues used by Meta Automotive Inventory Ads. Meta does not publish names for these, so each is named by what goes wrong.",
+      "guide": [
+        "/meta-vehicle-ads-feed",
+        "Meta Automotive Inventory Ads: the UK dealer guide"
+      ],
+      "affects": "Automotive Inventory Ads"
     },
     {
       "slug": "vehicle-missing-mileage",
@@ -930,7 +944,14 @@
       "sources": [
         "https://developers.facebook.com/docs/marketing-api/auto-ads/reference",
         "https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/product-catalog/vehicles"
-      ]
+      ],
+      "group": "Vehicle catalogue issues (Automotive Inventory Ads)",
+      "group_lead": "Issues specific to vehicle catalogues used by Meta Automotive Inventory Ads. Meta does not publish names for these, so each is named by what goes wrong.",
+      "guide": [
+        "/meta-vehicle-ads-feed",
+        "Meta Automotive Inventory Ads: the UK dealer guide"
+      ],
+      "affects": "Automotive Inventory Ads"
     },
     {
       "slug": "vehicle-invalid-body-style",
@@ -969,7 +990,14 @@
       "sources": [
         "https://developers.facebook.com/docs/marketing-api/auto-ads/reference",
         "https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/product-catalog/vehicles"
-      ]
+      ],
+      "group": "Vehicle catalogue issues (Automotive Inventory Ads)",
+      "group_lead": "Issues specific to vehicle catalogues used by Meta Automotive Inventory Ads. Meta does not publish names for these, so each is named by what goes wrong.",
+      "guide": [
+        "/meta-vehicle-ads-feed",
+        "Meta Automotive Inventory Ads: the UK dealer guide"
+      ],
+      "affects": "Automotive Inventory Ads"
     },
     {
       "slug": "vehicle-invalid-state-of-vehicle",
@@ -1008,7 +1036,14 @@
       "sources": [
         "https://developers.facebook.com/docs/marketing-api/auto-ads/reference",
         "https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/product-catalog/vehicles"
-      ]
+      ],
+      "group": "Vehicle catalogue issues (Automotive Inventory Ads)",
+      "group_lead": "Issues specific to vehicle catalogues used by Meta Automotive Inventory Ads. Meta does not publish names for these, so each is named by what goes wrong.",
+      "guide": [
+        "/meta-vehicle-ads-feed",
+        "Meta Automotive Inventory Ads: the UK dealer guide"
+      ],
+      "affects": "Automotive Inventory Ads"
     },
     {
       "slug": "vehicle-price-format",
@@ -1052,7 +1087,14 @@
         "https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/product-catalog/vehicles",
         "https://www.facebook.com/business/help/2041876302542944",
         "https://www.facebook.com/business/help/1168881033546362"
-      ]
+      ],
+      "group": "Vehicle catalogue issues (Automotive Inventory Ads)",
+      "group_lead": "Issues specific to vehicle catalogues used by Meta Automotive Inventory Ads. Meta does not publish names for these, so each is named by what goes wrong.",
+      "guide": [
+        "/meta-vehicle-ads-feed",
+        "Meta Automotive Inventory Ads: the UK dealer guide"
+      ],
+      "affects": "Automotive Inventory Ads"
     },
     {
       "slug": "vehicle-image-issues",
@@ -1098,7 +1140,14 @@
         "https://developers.facebook.com/docs/marketing-api/auto-ads/reference",
         "https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/product-catalog/vehicles",
         "https://www.facebook.com/business/help/5203151363141674"
-      ]
+      ],
+      "group": "Vehicle catalogue issues (Automotive Inventory Ads)",
+      "group_lead": "Issues specific to vehicle catalogues used by Meta Automotive Inventory Ads. Meta does not publish names for these, so each is named by what goes wrong.",
+      "guide": [
+        "/meta-vehicle-ads-feed",
+        "Meta Automotive Inventory Ads: the UK dealer guide"
+      ],
+      "affects": "Automotive Inventory Ads"
     }
   ]
 }

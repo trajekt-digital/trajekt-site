@@ -21,6 +21,10 @@
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
+    <loc>https://www.trajekt.co.uk/affiliate-product-feeds</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://www.trajekt.co.uk/ai-product-feed-rules</loc>
     <lastmod>2026-08-12</lastmod>
   </url>
@@ -30,6 +34,10 @@
   </url>
   <url>
     <loc>https://www.trajekt.co.uk/autopromotor-vehicle-feed</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/autotrader-alternatives</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
@@ -74,10 +82,6 @@
   </url>
   <url>
     <loc>https://www.trajekt.co.uk/blog/ai-product-description-optimisation</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://www.trajekt.co.uk/blog/awin-affiliate-feed-guide</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
@@ -133,10 +137,6 @@
     <lastmod>2026-08-12</lastmod>
   </url>
   <url>
-    <loc>https://www.trajekt.co.uk/blog/google-vehicle-ads-uk-guide</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
     <loc>https://www.trajekt.co.uk/blog/gtin-mpn-ean-which-identifiers</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
@@ -147,10 +147,6 @@
   <url>
     <loc>https://www.trajekt.co.uk/blog/magento-product-feed-pitfalls</loc>
     <lastmod>2026-08-12</lastmod>
-  </url>
-  <url>
-    <loc>https://www.trajekt.co.uk/blog/meta-automotive-inventory-ads-uk-setup</loc>
-    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://www.trajekt.co.uk/blog/microsoft-shopping-overlooked</loc>
@@ -694,6 +690,50 @@
   </url>
   <url>
     <loc>https://www.trajekt.co.uk/merchant-center-errors/unsupported-gtin</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/merchant-center-errors/vehicle-availability-mismatch</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/merchant-center-errors/vehicle-condition-mismatch</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/merchant-center-errors/vehicle-description-page-errors</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/merchant-center-errors/vehicle-duplicate-vin</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/merchant-center-errors/vehicle-image-issues</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/merchant-center-errors/vehicle-mileage-mismatch</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/merchant-center-errors/vehicle-mismatch</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/merchant-center-errors/vehicle-missing-required-attribute</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/merchant-center-errors/vehicle-pending-data-quality-review</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/merchant-center-errors/vehicle-price-mismatch</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.trajekt.co.uk/merchant-center-errors/vehicle-store-code-issues</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>

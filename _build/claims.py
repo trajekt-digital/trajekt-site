@@ -1331,3 +1331,25 @@ CLAIMS.setdefault('product-feed-fields.html', []).extend([('Numeric IDs are pref
 CLAIMS.setdefault('google-shopping-feed.html', []).extend([("<td>Google's product taxonomy category ID or path.</td>", '<td>Google\'s product taxonomy category ID or path. Find yours with our <a href="/google-product-category#finder">category finder</a>.</td>'), ('improving visibility in category-based Shopping searches.</p></div>', 'improving visibility in category-based Shopping searches. Our free <a href="/google-product-category#finder">category finder</a> looks up any ID.</p></div>')])
 
 CLAIMS["google-product-category.html"].append(("</head>", '<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","@id":"https://www.trajekt.co.uk/google-product-category#finder-app","name":"Google product category finder","url":"https://www.trajekt.co.uk/google-product-category#finder","applicationCategory":"BusinessApplication","operatingSystem":"Any","isAccessibleForFree":true,"description":"Searches all 5,595 categories in Google\'s UK English product taxonomy and returns the numeric google_product_category ID to copy into a product feed.","provider":{"@id":"https://www.trajekt.co.uk/#organization"}}</script>\n</head>'))
+
+# 16 Dec 2026: the app has no Microsoft vehicle output (outputs: Google Shopping, Google vehicles, Meta, Meta vehicles,
+# Awin, ChatGPT, promotions, local, master). Microsoft automotive feeds are built by the managed service as a custom feed.
+CLAIMS.setdefault("microsoft-vehicle-ads.html", []).extend([
+    ("Can Trajekt generate both Google and Microsoft vehicle feeds?", "Can Trajekt run both Google and Microsoft vehicle feeds?"),
+    ("Yes. Trajekt connects to your inventory source once and generates Google Vehicle Ads XML and Microsoft-compatible vehicle feed format simultaneously. Run both platforms from one Trajekt configuration.",
+     "Yes, as a managed service. We connect to your stock source once: the Trajekt app produces the Google Vehicle Ads feed, and we build and maintain the Microsoft automotive feed as a custom feed from the same data, so both stay in step."),
+    ("Yes. Trajekt generates Microsoft Automotive Ads feeds from the same vehicle inventory used for Google Vehicle Ads. UK-specific formatting: miles, GBP, and the attributes Microsoft",
+     "Yes, through the managed service: we build the Microsoft automotive feed as a custom feed from the same stock data as your Google Vehicle Ads feed (the self-serve app has no Microsoft vehicle output). UK-specific formatting: miles, GBP, and the attributes Microsoft"),
+    ("Trajekt handles both formats from the same source data, so you don", "On the managed service we build both from the same source data, so you don"),
+    ("Trajekt generates Microsoft-compatible vehicle feeds from your existing inventory source.", "We build Microsoft-compatible vehicle feeds from your existing inventory source, as part of the managed service."),
+    ("Trajekt generates your Microsoft vehicle feed from the same source as your Google Vehicle Ads", "We build your Microsoft vehicle feed from the same source as your Google Vehicle Ads"),
+])
+
+# 16 Dec 2026: /vehicle-ads-guide is now a bespoke page (_build/pages/vehicle-ads-guide.html) written from sourced research,
+# so the corrections for the old template no longer apply.
+CLAIMS.pop("vehicle-ads-guide.html", None)
+
+# 16 Dec 2026: contextual links to the Auto Trader alternatives guide.
+CLAIMS.setdefault("used-car-dealer-feed.html", []).append((
+    "The dominant car portals keep raising subscription costs, and every listing sits next to a dozen competitors.",
+    'The dominant car portals keep raising subscription costs, and every listing sits next to a dozen competitors (our guide to <a href="/autotrader-alternatives">Auto Trader alternatives</a> sets out what dealers pay and the options).'))

@@ -75,21 +75,9 @@
   "title": "Vehiso Vehicle Feed for Google and Meta Ads | Trajekt",
   "description": "Get your Vehiso stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
  },
- "meta-vehicle-ads-feed.html": {
-  "title": "Meta Automotive Inventory Ads: UK Feed Setup | Trajekt",
-  "description": "Meta (Facebook) Automotive Inventory Ads for UK dealers: every vehicle catalogue field with examples, pixel events, rejections and fixes. Free feed audit."
- },
  "product-feed-management.html": {
   "title": "Product Feed Management Software and Service | Trajekt",
   "description": "Product feed management for UK brands: software you run yourself, or specialists who build, monitor and fix your Google, Meta, Awin and AI feeds. Free audit."
- },
- "google-vehicle-ads-feed.html": {
-  "title": "Google Vehicle Ads UK: Feed Setup for Dealers | Trajekt",
-  "description": "How UK dealers set up a Google Vehicle ads feed: the open beta and allowlist, required attributes, price and mileage matching, and fixing disapprovals."
- },
- "vehicle-ads-guide.html": {
-  "title": "Vehicle Ads UK: Google, Meta and Bing for Dealers | Trajekt",
-  "description": "Vehicle ads for UK dealers compared: Google Vehicle ads, Meta Automotive Inventory Ads and Microsoft, with feed formats, required fields and where to start."
  },
  "blog/dms-google-meta-vehicle-ads.html": {
   "title": "UK Dealer Management Systems for Vehicle Ads (2026) | Trajekt",
@@ -234,10 +222,6 @@
  "free-product-feed-tool.html": {
   "title": "Free Product Feed Tool: A Free Plan, Not a Trial | Trajekt",
   "description": "A genuinely free product feed tool: 50 products, 1 store and 2 feeds on any channel, with no expiry and no card. Every paid plan is also free for 90 days."
- },
- "awin-product-feed.html": {
-  "title": "Awin Product Data Feeds: Optimise, API and Setup | Trajekt",
-  "description": "How to optimise an Awin product data feed: the columns that matter, the advertiser and publisher feed API, and Feed Health fixes. Or we run it for you."
  },
  "google-shopping-feed.html": {
   "title": "Google Shopping Feed Management for UK Stores | Trajekt",

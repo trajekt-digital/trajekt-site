@@ -24,6 +24,12 @@
   "photo": "1511533910568-be3ffdc229bb"
  },
  {
+  "slug": "affiliate-product-feeds",
+  "title": "Affiliate Product Feeds: Every UK Network's Spec",
+  "eyebrow": "Affiliate",
+  "photo": "1441986300917-64674bd600d8"
+ },
+ {
   "slug": "ai-product-feed-rules",
   "title": "AI Product Feed Rules: Enrich Your Feed with AI",
   "eyebrow": "Product feed management",
@@ -42,8 +48,14 @@
   "photo": "1626621394541-b9a48e35a95d"
  },
  {
+  "slug": "autotrader-alternatives",
+  "title": "Auto Trader Alternatives for Dealers: Costs Compared",
+  "eyebrow": "Automotive",
+  "photo": "1565043666747-69f6646db940"
+ },
+ {
   "slug": "awin-product-feed",
-  "title": "Awin Product Data Feeds: Set Up, Optimise, Fix",
+  "title": "Awin Product Data Feeds: Setup, API and Fixes",
   "eyebrow": "Affiliate",
   "photo": "1563013544-824ae1b704d3"
  },
@@ -100,12 +112,6 @@
   "title": "Product Descriptions for Google Shopping and AI Assistants: A UK Guide",
   "eyebrow": "Trajekt blog",
   "photo": "1558494949-ef010cbdcc31"
- },
- {
-  "slug": "blog-awin-affiliate-feed-guide",
-  "title": "Awin Product Feed Guide: Every Field Explained",
-  "eyebrow": "Trajekt blog",
-  "photo": "1513884923967-4b182ef167ab"
  },
  {
   "slug": "blog-bid-by-margin-google-shopping-custom-labels",
@@ -186,12 +192,6 @@
   "photo": "1772214832215-5597cc76876e"
  },
  {
-  "slug": "blog-google-vehicle-ads-uk-guide",
-  "title": "Google Vehicle Ads UK: How Dealers Get Approved",
-  "eyebrow": "Trajekt blog",
-  "photo": "1782229060602-4b75e781d149"
- },
- {
   "slug": "blog-gtin-mpn-ean-which-identifiers",
   "title": "GTIN, MPN or EAN? Which Identifiers You Need",
   "eyebrow": "Trajekt blog",
@@ -213,13 +213,7 @@
   "slug": "blog-magento-product-feed-pitfalls",
   "title": "Magento Product Feed Pitfalls: Fixing Adobe Commerce Feeds for Google and Meta",
   "eyebrow": "Trajekt blog",
-  "photo": "1612817159576-986a0b7a4165"
- },
- {
-  "slug": "blog-meta-automotive-inventory-ads-uk-setup",
-  "title": "Meta Automotive Inventory Ads in the UK: Setup, Vehicle Feed and Campaign Guide",
-  "eyebrow": "Trajekt blog",
-  "photo": "1623346483743-b968a27ed34c"
+  "photo": "1513884923967-4b182ef167ab"
  },
  {
   "slug": "blog-microsoft-shopping-overlooked",
@@ -231,7 +225,7 @@
   "slug": "blog-onbuy-uk-marketplace-guide",
   "title": "OnBuy for UK sellers in 2026: catalogue matching, feeds, fees and how it compares",
   "eyebrow": "Trajekt blog",
-  "photo": "1764795850238-7a024db5e3ee"
+  "photo": "1612817159576-986a0b7a4165"
  },
  {
   "slug": "blog-openai-ads-explained",
@@ -249,7 +243,7 @@
   "slug": "blog-pinterest-shopping-uk-guide",
   "title": "Pinterest Shopping in the UK: Catalogue Specs, Ad Formats, Costs and Who It Suits",
   "eyebrow": "Trajekt blog",
-  "photo": "1631856955350-77f4023dff2b"
+  "photo": "1764795850238-7a024db5e3ee"
  },
  {
   "slug": "blog-product-feed-keyword-research-google-shopping",
@@ -351,7 +345,7 @@
   "slug": "blog-woocommerce-google-shopping-guide",
   "title": "WooCommerce to Google Shopping: Plugin Limits, GTINs, VAT and Variants (2026)",
   "eyebrow": "Trajekt blog",
-  "photo": "1770226415002-dbbd40327ec7"
+  "photo": "1631856955350-77f4023dff2b"
  },
  {
   "slug": "blog-zero-impression-products-google-shopping",
@@ -387,7 +381,7 @@
   "slug": "criteo-product-feed",
   "title": "Criteo Product Feed: Set Up Dynamic Retargeting",
   "eyebrow": "Product feed management",
-  "photo": "1441986300917-64674bd600d8"
+  "photo": "1644079446600-219068676743"
  },
  {
   "slug": "custom-product-feed",
@@ -453,7 +447,7 @@
   "slug": "for-ecommerce",
   "title": "Trajekt for Ecommerce Teams: Feed Management for UK Online Retailers",
   "eyebrow": "Product feed management",
-  "photo": "1644079446600-219068676743"
+  "photo": "1770226415002-dbbd40327ec7"
  },
  {
   "slug": "for-fashion",
@@ -471,7 +465,7 @@
   "slug": "gemini-evolution-vehicle-feed",
   "title": "Gemini Evolution Feed for Google and Meta Vehicle Ads",
   "eyebrow": "Automotive",
-  "photo": "1781246804736-d9713ba6f803"
+  "photo": "1623346483743-b968a27ed34c"
  },
  {
   "slug": "google-ads-motorbike-dealers",
@@ -511,9 +505,9 @@
  },
  {
   "slug": "google-vehicle-ads-feed",
-  "title": "Google Vehicle Ads UK: Feed Setup for Dealers",
+  "title": "Google Vehicle Ads UK: The Complete Dealer Guide",
   "eyebrow": "Automotive",
-  "photo": "1565043666747-69f6646db940"
+  "photo": "1551464484-74a2f25d01a0"
  },
  {
   "slug": "gtin-checker",
@@ -813,7 +807,7 @@
   "slug": "incadea-vehicle-feed",
   "title": "Incadea Vehicle Feed for Google and Meta Ads",
   "eyebrow": "Automotive",
-  "photo": "1611099711902-1228419f7113"
+  "photo": "1781246804736-d9713ba6f803"
  },
  {
   "slug": "home",
@@ -1044,6 +1038,72 @@
   "photo": "1516321318423-f06f85e504b3"
  },
  {
+  "slug": "merchant-center-errors-vehicle-availability-mismatch",
+  "title": "Vehicle Availability Mismatch: How to Fix",
+  "eyebrow": "Automotive",
+  "photo": "1556448851-9359658faa54"
+ },
+ {
+  "slug": "merchant-center-errors-vehicle-condition-mismatch",
+  "title": "Vehicle Condition Mismatch: New or Used Fix",
+  "eyebrow": "Automotive",
+  "photo": "1710083521061-c1b1701c5d95"
+ },
+ {
+  "slug": "merchant-center-errors-vehicle-description-page-errors",
+  "title": "Vehicle Description Page Errors: Google Fix",
+  "eyebrow": "Automotive",
+  "photo": "1782229060602-4b75e781d149"
+ },
+ {
+  "slug": "merchant-center-errors-vehicle-duplicate-vin",
+  "title": "Duplicate Offer With Same VIN: How to Fix",
+  "eyebrow": "Automotive",
+  "photo": "1613713568305-8da2fc04f168"
+ },
+ {
+  "slug": "merchant-center-errors-vehicle-image-issues",
+  "title": "Invalid Vehicle Image or Overlay: How to Fix",
+  "eyebrow": "Automotive",
+  "photo": "1621808752171-531c30903889"
+ },
+ {
+  "slug": "merchant-center-errors-vehicle-mileage-mismatch",
+  "title": "Vehicle Mileage Mismatch: Google Vehicle Ads Fix",
+  "eyebrow": "Automotive",
+  "photo": "1549207107-2704df6b92ab"
+ },
+ {
+  "slug": "merchant-center-errors-vehicle-mismatch",
+  "title": "Vehicle Mismatch (VIN, Brand, Model): How to Fix",
+  "eyebrow": "Automotive",
+  "photo": "1777175013302-eaf4b3ef785a"
+ },
+ {
+  "slug": "merchant-center-errors-vehicle-missing-required-attribute",
+  "title": "Vehicle Ads Missing Required Attribute: Fix",
+  "eyebrow": "Automotive",
+  "photo": "1758411897888-3ca658535fdf"
+ },
+ {
+  "slug": "merchant-center-errors-vehicle-pending-data-quality-review",
+  "title": "Pending Initial Data Quality Review: Vehicle Ads",
+  "eyebrow": "Automotive",
+  "photo": "1773072318828-1bb64ad83758"
+ },
+ {
+  "slug": "merchant-center-errors-vehicle-price-mismatch",
+  "title": "Vehicle Price Mismatch: Google Vehicle Ads Fix",
+  "eyebrow": "Automotive",
+  "photo": "1739161763677-5bd1c510cd68"
+ },
+ {
+  "slug": "merchant-center-errors-vehicle-store-code-issues",
+  "title": "Vehicle Ads Store Code Issues: How to Fix",
+  "eyebrow": "Automotive",
+  "photo": "1611099711902-1228419f7113"
+ },
+ {
   "slug": "meta-catalogue-errors-advertising-restriction",
   "title": "Meta Commerce Account Disabled or Restricted",
   "eyebrow": "Meta catalogue errors",
@@ -1161,31 +1221,31 @@
   "slug": "meta-catalogue-errors-vehicle-image-issues",
   "title": "Meta Vehicle Catalogue Image Errors: Fix",
   "eyebrow": "Automotive",
-  "photo": "1777175013302-eaf4b3ef785a"
+  "photo": "1658285226355-7490109e090f"
  },
  {
   "slug": "meta-catalogue-errors-vehicle-invalid-body-style",
   "title": "Meta Vehicle Feed Invalid body_style: Fix",
   "eyebrow": "Automotive",
-  "photo": "1710083521061-c1b1701c5d95"
+  "photo": "1666919643134-d97687c1826c"
  },
  {
   "slug": "meta-catalogue-errors-vehicle-invalid-state-of-vehicle",
   "title": "Meta Invalid state_of_vehicle Value: Fix",
   "eyebrow": "Automotive",
-  "photo": "1739161763677-5bd1c510cd68"
+  "photo": "1618418721668-0d1f72aa4bab"
  },
  {
   "slug": "meta-catalogue-errors-vehicle-invalid-vin",
   "title": "Meta Vehicle Ads VIN Missing or Invalid: Fix",
   "eyebrow": "Automotive",
-  "photo": "1618418721668-0d1f72aa4bab"
+  "photo": "1697179162923-9ea45f98092c"
  },
  {
   "slug": "meta-catalogue-errors-vehicle-missing-mileage",
   "title": "Meta Vehicle Feed Missing Mileage: How to Fix",
   "eyebrow": "Automotive",
-  "photo": "1758411897888-3ca658535fdf"
+  "photo": "1574023278969-abb7ab49945c"
  },
  {
   "slug": "meta-catalogue-errors-vehicle-missing-required-fields",
@@ -1215,7 +1275,7 @@
   "slug": "meta-vehicle-ads-feed",
   "title": "Meta Automotive Inventory Ads UK: Setup and Fixes",
   "eyebrow": "Automotive",
-  "photo": "1574023278969-abb7ab49945c"
+  "photo": "1485291571150-772bcfc10da5"
  },
  {
   "slug": "microsoft-shopping-feed",
@@ -1245,19 +1305,19 @@
   "slug": "motordesk-vehicle-feed",
   "title": "MotorDesk Vehicle Feed for Google and Meta Ads",
   "eyebrow": "Automotive",
-  "photo": "1621808752171-531c30903889"
+  "photo": "1564890379653-0eb3a6b4eaad"
  },
  {
   "slug": "mydealershipview-vehicle-feed",
   "title": "MyDealershipView Feed for Google and Meta Vehicle Ads",
   "eyebrow": "Automotive",
-  "photo": "1564890379653-0eb3a6b4eaad"
+  "photo": "1574023240744-64c47c8c0676"
  },
  {
   "slug": "navigator-feed",
   "title": "Navigator DMS Vehicle Feeds for Google and Meta",
   "eyebrow": "Automotive",
-  "photo": "1773072318828-1bb64ad83758"
+  "photo": "1736277660719-fa2a2bb16b8d"
  },
  {
   "slug": "onbuy-product-feed",
@@ -1353,7 +1413,7 @@
   "slug": "reynolds-power-vehicle-feed",
   "title": "Reynolds POWER Vehicle Feed for Google and Meta Ads",
   "eyebrow": "Automotive",
-  "photo": "1549207107-2704df6b92ab"
+  "photo": "1594467426116-d6736feaff3b"
  },
  {
   "slug": "shopify-google-shopping",
@@ -1383,7 +1443,7 @@
   "slug": "tekion-vehicle-feed",
   "title": "Tekion ARC Vehicle Feed for Google and Meta Ads",
   "eyebrow": "Automotive",
-  "photo": "1485291571150-772bcfc10da5"
+  "photo": "1593941707874-ef25b8b4a92b"
  },
  {
   "slug": "terms",
@@ -1401,7 +1461,7 @@
   "slug": "titan-dms-vehicle-feed",
   "title": "Titan DMS Vehicle Feed for Google and Meta Ads",
   "eyebrow": "Automotive",
-  "photo": "1736277660719-fa2a2bb16b8d"
+  "photo": "1606590526453-9b8ee4569a70"
  },
  {
   "slug": "tools",
@@ -1417,15 +1477,15 @@
  },
  {
   "slug": "vehicle-ads-guide",
-  "title": "Vehicle Ads UK: Google vs Meta vs Bing for Dealers",
+  "title": "Vehicle Ads UK: Google, Meta and Microsoft Compared",
   "eyebrow": "Automotive",
-  "photo": "1593941707874-ef25b8b4a92b"
+  "photo": "1692863211226-cbba732754c9"
  },
  {
   "slug": "vehiso-vehicle-feed",
   "title": "Vehiso Vehicle Feed for Google and Meta Ads",
   "eyebrow": "Automotive",
-  "photo": "1551464484-74a2f25d01a0"
+  "photo": "1647200527435-cc6b0e91e120"
  },
  {
   "slug": "vs-channable",

@@ -18,7 +18,7 @@ Every factual claim on the Awin / automotive pages should trace to a line here. 
 
 ## Meta Automotive Inventory Ads
 - Required: vehicle_id, title, description, url, make, model, year, mileage.value, mileage.unit (MI/KM), image[0].url (up to 20), body_style, price ("18000 GBP"), exterior_color, state_of_vehicle (New/Used/CPO); dealership address + latitude/longitude.
-- Optional: vin, transmission, drivetrain, fuel_type, trim, interior_color, condition, sale_price, availability, date_first_on_lot, status, dealer_name, dealer_phone, custom_label_0-2.
+- Optional: vin, transmission, drivetrain, fuel_type, trim, interior_color, condition, sale_price, availability, date_first_on_lot, status, dealer_name, dealer_phone, custom_label_0-4 (range re-checked against the feed reference in motorbike-research.md, 15 Dec 2026).
 - CSV/TSV/XML; scheduled URL feed or upload; Commerce Manager vehicles catalogue; needs Page, ad account, pixel/app events.
 - UK availability NOT confirmed in Meta docs: do not assert it as a fact.
 - Source: developers.facebook.com/docs/marketing-api/auto-ads/reference and /guides/catalog

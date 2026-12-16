@@ -28,7 +28,7 @@ RESERVED = {v[0] for v in FEATURE.values()} | {"1692406069831-0bb7ea297645", "14
 RULES = [  # first match wins: (pattern on path, pools in order of preference)
     (r"motorbike|motorcycle", ["moto", "auto"]),
     (r"motorhome|caravan|campervan|leisure", ["leisure", "auto"]),
-    (r"vehicle|automotive|dms|dealer|navigator|car-|used-car|motor", ["auto"]),
+    (r"vehicle|automotive|autotrader|dms|dealer|navigator|car-|used-car|motor", ["auto"]),
     (r"fashion", ["retail"]),
     (r"chatgpt|openai|perplexity|gemini|agentic|ai-|google-ai|conversational", ["tech"]),
     (r"^vs/|agenc|about|contact|managed|how-it-works|feed-audit|pricing", ["people", "tech"]),

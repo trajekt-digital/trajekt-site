@@ -87,6 +87,21 @@
       "source": "/product-feed-errors",
       "destination": "/feed-error-decoder",
       "permanent": true
+    },
+    {
+      "source": "/blog/google-vehicle-ads-uk-guide",
+      "destination": "/google-vehicle-ads-feed",
+      "permanent": true
+    },
+    {
+      "source": "/blog/awin-affiliate-feed-guide",
+      "destination": "/awin-product-feed",
+      "permanent": true
+    },
+    {
+      "source": "/blog/meta-automotive-inventory-ads-uk-setup",
+      "destination": "/meta-vehicle-ads-feed",
+      "permanent": true
     }
   ]
 }

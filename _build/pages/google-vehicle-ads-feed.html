@@ -1,73 +1,285 @@
 <!--META
 {
- "title": "Google Vehicle Ads UK: Feed Setup for Dealers | Trajekt",
- "description": "How UK dealers set up a Google Vehicle ads feed: the open beta and allowlist, required attributes, price and mileage matching, and fixing disapprovals.",
+ "title": "Google Vehicle Ads UK: The Complete Dealer Guide | Trajekt",
+ "description": "Google Vehicle Ads in the UK for dealers: open beta access, every feed attribute, the April 2026 page checks, disapprovals, costs and Google's provider list.",
  "path": "/google-vehicle-ads-feed",
- "breadcrumb": [["Home", "/"], ["Automotive", "/for-automotive"], ["Google Vehicle ads", "/google-vehicle-ads-feed"]],
+ "breadcrumb": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Automotive",
+   "/for-automotive"
+  ],
+  [
+   "Google Vehicle Ads",
+   "/google-vehicle-ads-feed"
+  ]
+ ],
  "schema": [
-  {"@type": "TechArticle", "@id": "https://www.trajekt.co.uk/google-vehicle-ads-feed#article",
-   "headline": "Google Vehicle ads in the UK: feed setup for dealers",
-   "description": "How UK dealers set up a Google Vehicle ads feed: the open beta and allowlist, required attributes, price and mileage matching, and fixing disapprovals.",
+  {
+   "@type": "TechArticle",
+   "@id": "https://www.trajekt.co.uk/google-vehicle-ads-feed#article",
+   "headline": "Google Vehicle Ads UK: the complete dealer guide to access, feeds and approval",
+   "description": "Google Vehicle Ads in the UK for dealers: open beta access, every feed attribute, the April 2026 page checks, disapprovals, costs and Google's provider list.",
    "mainEntityOfPage": "https://www.trajekt.co.uk/google-vehicle-ads-feed",
    "inLanguage": "en-GB",
-   "dateModified": "2026-12-14",
-   "author": {"@id": "https://www.trajekt.co.uk/#organization"},
-   "publisher": {"@id": "https://www.trajekt.co.uk/#organization"},
-   "about": ["Google Vehicle ads", "Vehicle listing ads", "Google Merchant Center vehicle data source"]},
-  {"@type": "Service", "@id": "https://www.trajekt.co.uk/google-vehicle-ads-feed#service", "name": "Managed Google Vehicle ads feed",
-   "serviceType": "Vehicle inventory feed management", "provider": {"@id": "https://www.trajekt.co.uk/#organization"},
-   "areaServed": {"@type": "Country", "name": "United Kingdom"},
-   "audience": {"@type": "BusinessAudience", "audienceType": "UK car, van and leisure vehicle dealers"},
-   "description": "Google Vehicle ads feeds built from a dealer DMS or stock file, with support through the UK open beta allowlist, Merchant Center setup, daily monitoring of landing page matching and disapprovals, and a weekly plain-English report."},
-  {"@type": "FAQPage", "mainEntity": [
-   {"@type": "Question", "name": "Are Google Vehicle ads available in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, as an open beta. UK dealers check the prerequisites, apply through Google's vehicle ads contact form and must be allowlisted before the vehicle ads add-on can be enabled in Merchant Center. The account used must be a dedicated Merchant Center account with a UK business address."}},
-   {"@type": "Question", "name": "What does a Google Vehicle ads feed need?", "acceptedAnswer": {"@type": "Answer", "text": "Every vehicle needs an id, google_product_category (916 for cars, trucks and vans), vehicle_fulfillment, price including all taxes and non-optional charges, condition, brand, model, year, mileage with its unit, color and a main image. In-store offers also need a store_code that matches your Business Profile and a link_template; online offers need a link."}},
-   {"@type": "Question", "name": "Do I need a VIN for Google Vehicle ads in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "No. In the UK and EEA you submit your own id, such as your stock number, as the alternative identifier. That id should also appear on the vehicle's landing page."}},
-   {"@type": "Question", "name": "Can I use my existing Merchant Center account?", "acceptedAnswer": {"@type": "Answer", "text": "No. UK vehicle ads need a dedicated Merchant Center account. During allowlisting it must have no data sources, no Shopping ads or free listings and no Google Ads link. Once the account is allowlisted for UK vehicle ads this cannot be undone, and other marketing methods are permanently disabled on it, so keep your retail Shopping account separate."}},
-   {"@type": "Question", "name": "Should the vehicle price in the feed include VAT?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. For the UK, Google requires the price to include all taxes and non-optional charges, in a format such as 18995.00 GBP. It must also match the price on the vehicle's landing page, so any compulsory admin or preparation fee belongs in both."}},
-   {"@type": "Question", "name": "Why are my vehicles disapproved for a landing page mismatch?", "acceptedAnswer": {"@type": "Answer", "text": "Google compares the feed with each vehicle's page. Since mid-April 2026 vehicles are disapproved when availability, condition, price, mileage, VIN, brand or model differ, or when the link, link_template or ads_redirect does not lead to the right page. The fix is to correct the source data so the feed and the page say the same thing."}},
-   {"@type": "Question", "name": "Can I advertise caravans and motorhomes with Google Vehicle ads?", "acceptedAnswer": {"@type": "Answer", "text": "Google's specification includes categories for camper vans (920) and travelling trailers (4243), and its policies allow campers and non-motorised trailers. Motorcycles, boats and vehicles needing a commercial licence are excluded. Confirm which categories are enabled for your account when you apply, as the UK is still in open beta."}},
-   {"@type": "Question", "name": "Can you set up and run Google Vehicle ads for us?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A named vehicle feed specialist helps you prepare the account and the allowlist application, builds the feed from your DMS or stock file, monitors approvals daily, gets sold stock out fast and sends a weekly plain-English report. The managed service is priced on scope after a free audit."}}
-  ]}
+   "dateModified": "2026-12-16",
+   "author": {
+    "@id": "https://www.trajekt.co.uk/#organization"
+   },
+   "publisher": {
+    "@id": "https://www.trajekt.co.uk/#organization"
+   },
+   "about": [
+    "Google Vehicle Ads",
+    "Vehicle listing ads",
+    "Google Merchant Center vehicle data source",
+    "Vehicle Feed Service Provider programme",
+    "Performance Max vehicle feeds"
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://www.trajekt.co.uk/google-vehicle-ads-feed#service",
+   "name": "Managed Google Vehicle Ads feed",
+   "serviceType": "Vehicle inventory feed management",
+   "provider": {
+    "@id": "https://www.trajekt.co.uk/#organization"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "United Kingdom"
+   },
+   "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "UK car, van and leisure vehicle dealers"
+   },
+   "description": "Google Vehicle Ads feeds built from a dealer DMS or stock file, with support through the UK open beta allowlist, Merchant Center setup, daily monitoring of feed and vehicle page mismatches and disapprovals, and a weekly plain-English report. From £300 a month, priced on scope after a free feed audit."
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Are Google Vehicle Ads available in the UK?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, as an open beta. Google's current help pages list the UK alongside France, Germany, Italy, Spain and the Netherlands as open beta countries, so you check the prerequisites, apply through Google's vehicle ads contact form and wait to be allowlisted before the vehicle ads add-on can be enabled in Merchant Center. A September 2024 Google announcement said vehicle ads would be available to all UK advertisers from October 2024, but the live pages still describe allowlisting, so plan for it. The account must be a dedicated Merchant Center account with a UK business address."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does a Google Vehicle Ads feed need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Every vehicle needs an id, google_product_category (916 for cars, vans and lorries), vehicle_fulfillment, a price including all taxes and non-optional charges, condition, brand, model, year, mileage with its unit, color and a main image. In-store offers also need a store_code that matches your Business Profile and a link_template containing the {store_code} placeholder; online offers need a link."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need a VIN for Google Vehicle Ads in the UK?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. VIN is optional in the UK. You submit your own id, such as your stock number, as the identifier, and in the UK that id must also appear on the vehicle's page. If you do send a VIN it must be 17 characters and unique to one offer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use my existing Merchant Center account?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. UK vehicle ads need a dedicated Merchant Center account. When it is allowlisted it must have no data sources, no Shopping ads or free listings and no Google Ads link. Allowlisting cannot be undone, and other marketing methods stay disabled on that account for good, so keep your retail Shopping account separate."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should the vehicle price in the feed include VAT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. For the UK, Google requires the price to include all taxes and non-optional charges the buyer actually pays, in a format such as 18995.00 GBP. It must also match the most prominent price on the vehicle's page, so any compulsory admin or preparation fee belongs in both. Vans priced plus VAT on the page need the VAT-inclusive figure in the feed and on the page."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why are my vehicles disapproved for a landing page mismatch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Since mid-April 2026 Google checks each vehicle in the feed against its page and reports mismatches in price, mileage, VIN, brand, model, availability or condition under Account issues. Mismatches carry an account warning with a deadline, and if they are not corrected Google can disapprove the vehicles or suspend the account. Pages that cannot be reached, or that are not specific to the vehicle, are disapproved. The fix is to correct the source data so the feed and the page say the same thing, then request a re-review."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I advertise caravans and motorhomes with Google Vehicle Ads?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On paper, yes. Google's policies allow campers, RVs and non-motorised trailers, and its specification lists camper vans (920) and travel trailers (4243) for every vehicle ads country. But a separate Google notice expanding vehicle ads to non-motorised vehicles is labelled for the US, so UK serving for touring caravans is not confirmed. Ask Google which categories are enabled for your account when you apply."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you set up and run Google Vehicle Ads for us?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A named vehicle feed specialist helps you prepare the dedicated account and the allowlist application, builds the feed from your DMS or stock file, monitors approvals and mismatches daily, gets sold stock out fast and sends a weekly plain-English report. Trajekt is not on Google's Vehicle Feed Service Provider list, so your account goes through Google's standard allowlist and review. The managed service runs from £300 a month, priced on scope after a free audit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does it take to get Google Vehicle Ads live?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google does not publish a timescale for the allowlist decision. After that, the initial policy review needs at least 10 eligible vehicles and typically takes up to 5 business days, and the initial data quality review of your vehicle pages takes 3 to 5 working days from upload. Once campaigns start, Google says ads can take up to 48 hours to serve, about two weeks to ramp up and four to six weeks before results are worth comparing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much do Google Vehicle Ads cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no listing or programme fee. Spend runs through your Google Ads campaign budget and bid strategy. Google does not publish UK cost-per-click or cost-per-lead figures for vehicle ads, and its Performance Max vehicle pages do not describe billing. UK vendors have published their own results, such as Spidersnet reporting about 17p per click and about £9 per enquiry across its independent dealers in August 2026, but these are vendor-reported figures, not Google's."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a Google Vehicle Feed Service Provider?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is a Google programme for third parties that create and manage Merchant Center accounts and vehicle feeds for dealers and handle Google's data quality approval for them. Providers need an advanced account, must get at least five sub-accounts through the standard data quality review and must refresh feeds daily. In return they get automated allowlisting of sub-accounts and dedicated support. Google lists 11 providers for the UK. The provider sets its own price."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can motorbike dealers use Google Vehicle Ads?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google's vehicle ads policies exclude motorcycles and motorised bikes, along with boats, farm vehicles, race cars and vehicles that need a commercial licence. Motorbike dealers usually list bikes in Meta automotive inventory ads instead, and use Google Shopping for parts, helmets and riding gear."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do Google Vehicle Ads show anywhere other than Google Search in the UK?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not at the moment. Google says a vehicle data source without other assets shows ads on Google Search only. Vehicle ads on the Display Network are limited to Australia, Canada and the United States, and vehicle feeds inside Search text ads are United States only."
+     }
+    }
+   ]
+  }
  ]
 }
 -->
 <section class="x-hero">
  <div class="x-wrap">
   {{BREADCRUMB}}
-  <span class="pill"><span class="d"></span>Google Vehicle ads feed guide for UK dealers</span>
-  <h1 class="x-h1">Google Vehicle ads in the UK: the feed, the allowlist and the rules.</h1>
-  <p class="x-lead">Yes, UK dealers can run Google Vehicle ads, but only through an open beta: you apply to Google and your Merchant Center account must be allowlisted first. The feed then needs, for every vehicle, an id that also appears on its page, a VAT-inclusive GBP price, mileage in miles, brand, model, year, condition, colour, a real photo and either a store code or a direct vehicle link.</p>
+  <span class="pill"><span class="d"></span>Google Vehicle Ads guide for UK dealers</span>
+  <h1 class="x-h1">Google Vehicle Ads UK: the complete dealer guide to access, feeds and approval.</h1>
+  <p class="x-lead">Yes, UK dealers can run Google Vehicle Ads, but only through an open beta: you apply, Google allowlists a dedicated Merchant Center account, and only then can you switch the vehicle ads add-on on. This guide covers who qualifies, the setup order, every attribute Google lists for UK stock, the feed-versus-page checks Google has run since April 2026, UK pricing and finance rules, the disapprovals you will see by name, what dealers report it costs, and who can run it for you.</p>
+  <p class="post-updated" style="margin-top:18px">By <a href="/about#gav" rel="author">Gav Lowther</a> &nbsp;&#183;&nbsp; Updated 16 December 2026 &nbsp;&#183;&nbsp; 45 min read</p>
   {{TWO_WAYS}}
   <div class="x-micro"><span>{{ICON:shield}}Allowlist application support</span><span>{{ICON:pound}}Prices and mileage matched to your pages</span><span>{{ICON:refresh}}Sold stock out fast</span></div>
  </div>
 </section>
 
 <section class="x-sec tight">
- <div class="x-wrap">
-  <div class="x-callout" style="margin-top:0">{{ICON:alert}}<div><strong>UK status, December 2026: open beta.</strong> Google Vehicle ads, which some of Google's help pages call vehicle listing ads, are not yet fully released here. Google lists the UK alongside France, Germany, Italy, Spain and the Netherlands as open beta countries for vehicle ads. You cannot switch the add-on on yourself. You meet the prerequisites, submit Google's vehicle ads contact form and wait to be allowlisted. The account must be a dedicated Merchant Center account, and once it is allowlisted for UK vehicle ads that cannot be undone: Shopping ads and free listings are permanently disabled on it. In practice, never apply with the account that runs your parts or accessories Shopping campaigns.</div></div>
-  <div class="x-facts" style="margin-top:40px">
-   <div class="x-fact"><div class="n">916</div><div class="l">The google_product_category for cars, trucks and vans</div></div>
-   <div class="x-fact"><div class="n">10</div><div class="l">Eligible vehicles needed in the feed before Google's vehicle review</div></div>
-   <div class="x-fact"><div class="n">5</div><div class="l">Working days a standard policy review typically takes</div></div>
-   <div class="x-fact"><div class="n">10</div><div class="l">Additional images allowed per vehicle, on top of the main image</div></div>
+ <div class="x-wrap x-narrow">
+  <div class="x-callout" style="margin-top:0">{{ICON:alert}}<div><strong>UK status, December 2026: open beta.</strong> Google Vehicle Ads, which some of Google's help pages call vehicle listing ads, are not fully released in the UK. You apply through Google's contact form and wait for a dedicated Merchant Center account to be allowlisted. Allowlisting cannot be undone: Shopping ads and free listings stay off on that account for good, so never apply with the account that runs your parts or accessories Shopping campaigns.</div></div>
+  <div class="post-keyfacts">
+   <div><b>10</b><span>eligible vehicles Google needs before its initial policy review</span></div>
+   <div><b>3 to 5</b><span>working days for Google's data quality review of your vehicle pages</span></div>
+   <div><b>3%</b><span>mileage gap between feed and page that triggers a mismatch</span></div>
+   <div><b>11</b><span>UK providers on Google's Vehicle Feed Service Provider list</span></div>
   </div>
-  <p class="x-note">Source: Google Merchant Center Help, vehicle ads setup, EEA and UK requirements, data specification and account review articles, checked December 2026.</p>
+  <aside class="post-callout"><strong>How we built this guide.</strong> Every requirement here comes from Google's own Merchant Center Help, Google Ads Help and Business Profile Help articles on vehicle ads, re-read on 16 December 2026: the data source specification, the EEA and UK prerequisites, the activation and policy pages, and the issue articles in Google's library of 39 vehicle ads fixes. UK pricing and finance rules come from CAP AdviceOnline, the CMA's price transparency guidance and law firm commentary on the FCA's November 2026 policy statement. Market size comes from SMMT. Performance figures come from UK vendors who published their own results, and each is labelled with who published it and when. Where Google's pages contradict each other, use US wording, or say nothing about the UK, we say so rather than guess. The biggest contradiction: a September 2024 Google announcement said vehicle ads were open to all UK advertisers from October 2024, while Google's current pages still describe an allowlisted open beta.</aside>
+  <nav class="post-callout" aria-label="Contents"><strong>On this page</strong>
+   <ol>
+    <li><a href="#what-they-are">What Google Vehicle Ads are, and where they show</a></li>
+    <li><a href="#uk-status">UK availability: the open beta and the allowlist</a></li>
+    <li><a href="#eligibility">Eligibility: dealers, vehicles and grey areas</a></li>
+    <li><a href="#setup">Setup, from application to live ads</a></li>
+    <li><a href="#spec">The feed specification for UK stock</a></li>
+    <li><a href="#locations">Store codes, link templates and multi-site groups</a></li>
+    <li><a href="#matching">The feed and page checks since April 2026</a></li>
+    <li><a href="#pricing">UK pricing, VAT, fees and finance</a></li>
+    <li><a href="#images">Image rules</a></li>
+    <li><a href="#disapprovals">Disapprovals by name, and the fix</a></li>
+    <li><a href="#campaigns">Performance Max or Standard Shopping</a></li>
+    <li><a href="#costs">Costs and published UK results</a></li>
+    <li><a href="#providers">Google's Vehicle Feed Service Provider programme</a></li>
+    <li><a href="#drawbacks">Where it falls short</a></li>
+    <li><a href="#channels">Google, Meta and Microsoft compared</a></li>
+    <li><a href="#who">Who it suits</a></li>
+    <li><a href="#checklist">Pre-launch checklist and verdict</a></li>
+    <li><a href="#faq">Questions</a></li>
+   </ol>
+  </nav>
  </div>
 </section>
 
-<section class="x-sec">
+<section class="x-sec" id="what-they-are">
+ <div class="x-wrap x-narrow">
+  <span class="x-eyebrow">The format</span>
+  <h2 class="x-h2">What Google Vehicle Ads are, and where they show in the UK.</h2>
+  <div class="x-prose">
+   <p>Google describes vehicle ads as a lower-funnel format for dealers, agencies and marketplaces. Each ad shows one vehicle: a photo, the make and model, the price, the mileage and the dealer's name. A click goes to that vehicle's own page on the dealer's website, which Google calls the vehicle description page, or VDP. The lead happens there, through a call, an enquiry form or a visit to the forecourt. There is no checkout and no portal in the middle.</p>
+   <p>The ads run from a vehicle data source in Merchant Center, not from keywords. You do not bid on "used Ford Puma Leeds". You send Google a Ford Puma with a Leeds store code, a price and a mileage, and Google decides which searches it matches. That makes the feed the whole campaign: if a value is missing or wrong, the vehicle either does not show or shows to the wrong people.</p>
+   <p>You will see three names for the same thing. Google's current pages say "vehicle ads". Older Google pages and most UK agencies say "vehicle listing ads". Dealers often just say Google car ads. They all mean this format.</p>
+   <h3>Where the ads appear</h3>
+   <ul>
+    <li><strong>Google Search, by default.</strong> Google's Performance Max guidance says that if you attach a vehicle data source without adding other assets, the ads show only on Google Search.</li>
+    <li><strong>Not the Display Network, yet.</strong> Display serving for vehicle ads is limited to Australia, Canada and the United States.</li>
+    <li><strong>Not inside text ads.</strong> Google's "vehicle feeds on Search ads" feature, which adds vehicle listings to ordinary text ads, lists the United States as its only market.</li>
+    <li><strong>Build-to-order ads are a separate test.</strong> Google is trialling configurator-style ads for new cars built to order, and lists the UK among countries where they reach "a small percentage of traffic" (Google Ads Help). That beta is for manufacturers, not forecourt stock.</li>
+   </ul>
+   <h3>Why UK dealers care</h3>
+   <p>SMMT recorded 7,807,872 used car transactions in the UK in 2025, up 2.2% and a third straight year of growth. Used battery electric car sales rose 45.7% to 274,815, a 3.5% share. Those buyers search by make, model, price and fuel type, which is exactly the data a vehicle feed carries. The format puts a specific car, with its price and mileage, in front of someone who has just typed what they want.</p>
+   <p>It also changes who owns the enquiry. A classified portal charges for a listing package and keeps the buyer on its own site. A vehicle ad sends the buyer to your page, so the enquiry, the data and the follow-up are yours, and spend runs through your own Google Ads budget. That is why vehicle ads come up whenever dealers look at <a href="/autotrader-alternatives">Auto Trader alternatives</a>, although it can sit alongside portal listings rather than replace them.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="uk-status">
+ <div class="x-wrap x-narrow">
+  <span class="x-eyebrow">UK availability</span>
+  <h2 class="x-h2">Open beta, the allowlist, and what has changed since 2024.</h2>
+  <div class="x-prose">
+   <p>Google's vehicle ads overview splits countries three ways. Australia, Canada, Japan and the United States are fully released. The UK sits in the open beta group with France, Germany, Italy, Spain and the Netherlands. Every other market is a closed beta, which goes through a Google sales representative.</p>
+   <p>Open beta is not self-serve. Google says UK advertisers cannot turn the vehicle ads add-on on until the account has been allowlisted. In practice that means anyone who meets the prerequisites can apply, but nobody can enable it on their own.</p>
+  </div>
+  <div class="x-tablewrap" style="margin-top:28px"><table class="x-table">
+   <thead><tr><th>When</th><th>What happened</th><th>Who says so</th></tr></thead>
+   <tbody>
+    <tr><td>March 2024</td><td>The UK beta launched.</td><td>Keyloop, vendor blog, August 2025</td></tr>
+    <tr><td>25 September 2024</td><td>The trade press dates the UK rollout to this day.</td><td>PPC Land</td></tr>
+    <tr><td>September 2024</td><td>Google says vehicle ads will be available to all UK advertisers from October 2024.</td><td>Google Merchant Center announcement</td></tr>
+    <tr><td>Mid-April 2026</td><td>Merchant Center starts checking feeds against vehicle pages and reporting mismatches as account issues.</td><td>Google Merchant Center Help</td></tr>
+    <tr><td>May 2026</td><td>Vehicle feeds can be selected in Standard Shopping campaigns, not only Performance Max.</td><td>PPC Land</td></tr>
+    <tr><td>December 2026</td><td>Google's overview and activation pages still list the UK as open beta, with allowlisting through the contact form.</td><td>Google Merchant Center Help</td></tr>
+   </tbody>
+  </table></div>
+  <div class="x-prose">
+   <p>The September 2024 announcement and the current help pages contradict each other. We treat the live help pages as current, because they are what Google's support team works from. Plan for the contact form and the allowlist, and treat anything faster as a bonus.</p>
+   <h3>The decision you cannot undo</h3>
+   <p>Google's EEA and UK prerequisites page says that once an account is allowlisted for vehicle ads, this cannot be reversed: Shopping ads, free listings and the other marketing methods stay disabled on it permanently. Google switches them off if they are running. Vehicle ads also sit outside the Comparison Shopping Service (CSS) programme. If a parts, accessories or merchandise Shopping campaign runs from your current Merchant Center account, leave that account alone and create a new one for vehicles.</p>
+   <h3>Merchant Center Next or Classic?</h3>
+   <p>A 2024 Search Engine Land report said vehicle ads were only available in the older Classic Merchant Center. Google's current activation steps use the Merchant Center Next menu path (Settings, then Add-ons, then Discover). We could only see the 2024 report as a search snippet, so we follow Google's current page. If your account still shows the Classic interface, the menus will look different from the steps below.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec" id="eligibility">
  <div class="x-wrap x-split">
   <div class="x-txt">
    <span class="x-eyebrow">Eligibility</span>
    <h2>Check these before you apply.</h2>
    <p>Missing any of them can delay allowlisting, and Google warns it may mean starting again with a new Merchant Center account.</p>
    <ul class="x-list">
-    <li>{{ICON:building}}<span><strong>You are a dealer, not a broker.</strong> Dealers, retailers, aggregators and manufacturers can take part. Brokers, private sellers and individuals cannot.</span></li>
+    <li>{{ICON:building}}<span><strong>You are a dealer, not a broker.</strong> Dealers, retailers, aggregators and manufacturers can list new and used stock. Brokers, private sellers and individuals cannot.</span></li>
     <li>{{ICON:pin}}<span><strong>A real location in the UK.</strong> The business country must be the UK, with a valid UK address and a forecourt or showroom customers can visit.</span></li>
-    <li>{{ICON:store}}<span><strong>A dedicated Merchant Center account.</strong> No data sources, no Shopping ads or free listings and no Google Ads link while allowlisting is under way.</span></li>
-    <li>{{ICON:car}}<span><strong>Eligible stock.</strong> Non-commercial passenger vehicles. Motorcycles, boats, auction stock, subscription vehicles and vehicles needing a commercial licence are excluded.</span></li>
-    <li>{{ICON:link}}<span><strong>A page for every vehicle.</strong> Each vehicle needs its own vehicle description page showing its price, mileage, id and availability.</span></li>
+    <li>{{ICON:store}}<span><strong>A dedicated Merchant Center account.</strong> No data sources, no Shopping ads or free listings and no Google Ads link at the point Google allowlists it.</span></li>
+    <li>{{ICON:car}}<span><strong>Eligible stock.</strong> Non-commercial passenger vehicles. Motorcycles, boats, auction and subscription vehicles, and vehicles needing a commercial licence are excluded.</span></li>
+    <li>{{ICON:link}}<span><strong>A page for every vehicle.</strong> A website with a vehicle description page for each car is mandatory. Google will not build the feed by crawling your site.</span></li>
     <li>{{ICON:users}}<span><strong>Business Profile access.</strong> Store codes come from your Google Business Profile. If you do not manage it, Google accepts a shop data source instead.</span></li>
    </ul>
   </div>
@@ -81,74 +293,230 @@
    <div class="dline"><span>Store codes match Business Profile</span><span class="v ok">2 of 2 sites</span></div>
   </div>
  </div>
+ <div class="x-wrap x-narrow" style="margin-top:56px">
+  <div class="x-prose">
+   <p>Google's vehicle ad policies apply on top of its standard Shopping ads policies, with some Shopping rules waived: online checkout, direct-purchase pages and delivery information. The UK rules are spread across the policy page, the EEA and UK prerequisites page and the data specification, so the table reads all three together.</p>
+  </div>
+  <div class="x-tablewrap" style="margin-top:24px"><table class="x-table">
+   <thead><tr><th>Requirement</th><th>What Google says</th><th>What it means for a UK dealer</th></tr></thead>
+   <tbody>
+    <tr><td>Seller type</td><td>Direct sellers only. Dealers, retailers, aggregators and manufacturers, new and used. Aggregators may only list licensed dealers' stock. No brokers, private sellers or individuals.</td><td>Franchise and independent dealers qualify. Brokers do not.</td></tr>
+    <tr><td>Location</td><td>A physical location in the region where vehicles are listed. Business address in the target country.</td><td>A UK address and a forecourt or showroom.</td></tr>
+    <tr><td>Account</td><td>At allowlisting: no data sources, no Google Ads link, no Shopping ads or free listings. For a sub-account, the parent advanced account and every other sub-account must meet the same rules.</td><td>Create a new account. Groups with an advanced account must check every sub-account, not just the new one.</td></tr>
+    <tr><td>Website</td><td>A vehicle description page for every vehicle. Feeds by file, Google Sheet or the Merchant API. Website-crawl data sources and vehicles added by hand in Merchant Center are not supported.</td><td>No VDPs, no vehicle ads. The ads need vehicle pages on your own website to land on.</td></tr>
+    <tr><td>Eligible vehicles</td><td>Non-commercial passenger vehicles, including RVs, campers, non-motorised trailers and ATVs or UTVs.</td><td>Cars and motorhomes are clearly in. Vans and touring caravans: see below.</td></tr>
+    <tr><td>Excluded</td><td>Motorcycles, motorised bikes, boats, farm vehicles, race cars, vehicles needing a commercial licence, subscription and auction vehicles, and parts.</td><td>Motorbike dealers cannot use the format.</td></tr>
+    <tr><td>Title status</td><td>Salvage titles and titles with a lien are ineligible.</td><td>Written in US terms. Check with Google before including repaired write-off stock.</td></tr>
+    <tr><td>Dealer licence</td><td>A valid dealership licence "where required by local jurisdiction" (Google's policy page).</td><td>The page is written around US state licences. Google names no UK equivalent document.</td></tr>
+   </tbody>
+  </table></div>
+  <div class="x-prose">
+   <h3>Vans: a grey area Google has not settled</h3>
+   <p>Category 916 covers cars, vans and lorries, and at least one UK agency publishes results for van dealers. But Google's policy limits vehicle ads to non-commercial passenger vehicles and excludes vehicles that need a commercial licence. Google does not say whether an ordinary panel van, which needs no special licence, counts as a passenger vehicle. If vans are a large part of your stock, ask the question in your application, and give vans their own custom label so you can switch them off without touching the cars.</p>
+   <h3>Caravans, motorhomes and campervans: in policy, not confirmed in practice</h3>
+   <p>The policy allows campers, RVs and non-motorised trailers, and the specification lists camper vans (920) and travel trailers (4243) as categories in every vehicle ads country. The catch is a separate Google notice expanding vehicle ads to ATVs and non-motorised vehicles, which is labelled for the US. That notice concerns non-motorised stock, so it bears on touring caravans more than on motorhomes and campervans, but UK serving for caravans is not confirmed either way. Leisure dealers should apply, ask Google which categories are enabled for the account, and read our guides to <a href="/advertise-caravans">advertising caravans</a>, <a href="/advertise-motorhomes">advertising motorhomes</a> and <a href="/advertise-campervans">advertising campervans</a> for the rest of the channel mix.</p>
+   <h3>Motorbikes: excluded</h3>
+   <p>Motorcycles and motorised bikes are excluded outright, from vehicle ads and from Shopping. Bike dealers need a different route, usually Meta for the bikes and Google Shopping for parts and riding gear: see <a href="/motorbike-dealers">feeds for motorbike dealers</a>.</p>
+  </div>
+ </div>
 </section>
 
-<section class="x-sec alt">
+<section class="x-sec alt" id="setup">
  <div class="x-wrap">
   <span class="x-eyebrow">Setup, step by step</span>
   <h2 class="x-h2">From application to live vehicle ads.</h2>
-  <p class="x-sub">The order matters. Linking Google Ads or adding a feed too early is the most common way to stall an application.</p>
+  <p class="x-sub">The order matters. Linking Google Ads or adding a feed before Google confirms the allowlist is the most common way to stall an application.</p>
   <div class="x-steps">
-   <div class="x-step"><span class="n">01</span><h3>Prepare and apply</h3><p>Create the dedicated Merchant Center account with UK business details, claim and verify your website, add a customer service phone number, then submit Google's vehicle ads contact form.</p></div>
-   <div class="x-step"><span class="n">02</span><h3>Get allowlisted</h3><p>Google checks the account against the EEA and UK prerequisites. Keep it empty and unlinked until Google confirms the allowlist, then enable the vehicle ads add-on.</p></div>
-   <div class="x-step"><span class="n">03</span><h3>Connect and upload</h3><p>Link your Business Profile, or add a shop data source, and add the vehicle feed as a primary data source. Then link Google Ads to Merchant Center.</p></div>
-   <div class="x-step"><span class="n">04</span><h3>Pass review, then launch</h3><p>Google reviews the account once at least 10 vehicles are eligible. When approved, run vehicle ads in Performance Max, Standard Shopping, or both.</p></div>
+   <div class="x-step"><span class="n">01</span><h3>Prepare and apply</h3><p>Create the dedicated Merchant Center account with a UK business address and a customer service phone number, claim and verify your website, then submit Google's vehicle ads contact form.</p></div>
+   <div class="x-step"><span class="n">02</span><h3>Get allowlisted</h3><p>Google checks the account against the EEA and UK prerequisites. Keep it empty and unlinked until Google confirms the allowlist. Missing criteria can delay it or force a new account.</p></div>
+   <div class="x-step"><span class="n">03</span><h3>Connect and upload</h3><p>Link Google Ads and your Business Profile, enable the vehicle ads add-on, add your shops, then upload the vehicle feed as the primary data source.</p></div>
+   <div class="x-step"><span class="n">04</span><h3>Pass review, then launch</h3><p>Google runs an initial policy review once at least 10 vehicles are eligible, and a data quality review of your vehicle pages. When both pass, run Performance Max, Standard Shopping or both.</p></div>
   </div>
+ </div>
+ <div class="x-wrap x-narrow" style="margin-top:48px">
+  <div class="x-prose">
+   <h3>The full sequence, with the detail Google spreads across five articles</h3>
+   <p>Google's activation article lists linking Google Ads as an early step, while the EEA and UK prerequisites say the account must not be linked to Google Ads when it is allowlisted. They fit together once you read them as a sequence: keep the account empty until Google confirms the allowlist, then connect everything in Google's activation order.</p>
+   <p><strong>Before you apply</strong></p>
+   <ol>
+    <li><strong>Create a dedicated Merchant Center account</strong> with UK business details, a UK business address and a customer service phone number.</li>
+    <li><strong>Claim and verify your website.</strong> This does not break any prerequisite and saves a step later.</li>
+    <li><strong>Keep it clean.</strong> No feeds or data sources, no Shopping ads or free listings, and no Google Ads link. If the account sits under an advanced account, check the parent and every other sub-account meet the same rules.</li>
+    <li><strong>Submit the vehicle ads contact form</strong>, then wait for Google to confirm the allowlist. We have not found a published timescale for this decision.</li>
+   </ol>
+   <p><strong>After Google confirms the allowlist</strong></p>
+   <ol start="5">
+    <li><strong>Link Google Ads and your Google Business Profile</strong>, and complete the business details.</li>
+    <li><strong>Enable the add-on.</strong> In Merchant Center, go to Settings, then Add-ons, then the Discover tab, and add the Vehicle ads card for your country. If the card is missing, Google says existing data sources or other active programmes are the usual blockers.</li>
+    <li><strong>Add your shops.</strong> They come from the linked Business Profile, or from a shop data source under Settings, Data sources, Point of sale sources, Add shop data if you do not manage the profiles.</li>
+    <li><strong>Add the vehicle data source</strong> as a file, a Google Sheet or through the Merchant API. Website-crawl data sources and vehicles added by hand are not supported for vehicle ads.</li>
+    <li><strong>Pass the two reviews</strong> described below.</li>
+    <li><strong>Build the campaign</strong> in Performance Max, Standard Shopping or both.</li>
+   </ol>
+   <h3>The two reviews, and how long they take</h3>
+   <p>Two separate checks stand between an uploaded feed and a live ad. They are easy to confuse because both show as "pending" in Merchant Center.</p>
+  </div>
+  <div class="x-tablewrap" style="margin-top:24px"><table class="x-table">
+   <thead><tr><th>Review</th><th>What it needs or checks</th><th>How long</th><th>If it stalls</th></tr></thead>
+   <tbody>
+    <tr><td>Initial policy review for vehicle ads</td><td>At least 10 eligible vehicles in the primary data source, a business address, a customer service phone number and a claimed, verified website.</td><td>Typically up to 5 business days.</td><td>Vehicles with attribute-level disapprovals do not count towards the 10 and can block the review. Clear them first.</td></tr>
+    <tr><td>Initial data quality review</td><td>Compares the values in your feed with what each vehicle page shows. Ads do not serve until it passes.</td><td>3 to 5 working days from upload.</td><td>Google asks you to wait 5 working days before contacting support, and to avoid large changes to the feed or site while it runs.</td></tr>
+   </tbody>
+  </table></div>
+  <div class="x-prose">
+   <p>Both reviews are covered in more depth in our guide to <a href="/merchant-center-errors/vehicle-pending-data-quality-review">"Pending initial data quality review"</a>. If your stock data is messy, the <a href="/help/vehicle-ads-setup">vehicle ads setup help article</a> shows how a feed can be generated in the right shape, and the <a href="/blog/feed-audit-checklist">feed audit checklist</a> is a good pre-flight before you upload anything.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec" id="spec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Attribute reference</span>
+  <h2 class="x-h2">Every Google Vehicle Ads attribute a UK dealer needs.</h2>
+  <p class="x-sub">Vehicle ads use their own specification, separate from the retail product feed. Google requires its exact attribute names, and anything else is ignored. These are the rules that apply to UK stock.</p>
+  <h3 style="margin-top:32px">Required for every vehicle</h3>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th>Attribute</th><th>Status</th><th>Format and UK rules</th><th>UK example</th></tr></thead>
+   <tbody>
+    <tr><td><code>id</code></td><td><span class="x-tag req">Required</span></td><td>Unique. Your stock number or the VIN. In the UK and EEA it must also appear on the vehicle's page.</td><td><code>STK24817</code></td></tr>
+    <tr><td><code>VIN</code></td><td><span class="x-tag">Optional in UK</span></td><td>17 characters, unique to one offer. Optional in the UK, so the <code>id</code> does the identifying.</td><td>Leave out, or send if shown on the page</td></tr>
+    <tr><td><code>google_product_category</code></td><td><span class="x-tag req">Required</span></td><td>916 cars, vans and lorries. 920 camper vans. 4243 travel trailers (caravans). 3018 (ATVs and UTVs) is US only.</td><td><code>916</code></td></tr>
+    <tr><td><code>vehicle_fulfillment</code></td><td><span class="x-tag req">Required</span></td><td>Group attribute: option <code>in_store</code> (with a <code>store_code</code>) or <code>online</code>. Up to three per vehicle.</td><td><code>in_store</code> with store code <code>LEEDS01</code></td></tr>
+    <tr><td><code>store_code</code></td><td><span class="x-tag req">In-store</span></td><td>Case-sensitive. Must match the code on your Business Profile exactly.</td><td><code>LEEDS01</code></td></tr>
+    <tr><td><code>link_template</code></td><td><span class="x-tag req">In-store</span></td><td>The vehicle page URL with the literal <code>{store_code}</code> placeholder, as <code>?store={store_code}</code>.</td><td><code>https://www.mystore.co.uk/used/stk24817?store={store_code}</code></td></tr>
+    <tr><td><code>link</code></td><td><span class="x-tag req">Online</span></td><td>The vehicle page URL, for vehicles sold online.</td><td><code>https://www.mystore.co.uk/used/stk24817</code></td></tr>
+    <tr><td><code>price</code></td><td><span class="x-tag req">Required</span></td><td>Number plus ISO 4217 code. UK: every tax and non-optional charge the buyer pays. Lease-only offers use 0.</td><td><code>18995.00 GBP</code></td></tr>
+    <tr><td><code>condition</code></td><td><span class="x-tag req">Required</span></td><td><code>New</code> or <code>Used</code>. New means under 200 miles.</td><td><code>Used</code></td></tr>
+    <tr><td><code>brand</code></td><td><span class="x-tag req">Required</span></td><td>The make. There is no <code>make</code> attribute.</td><td><code>Ford</code></td></tr>
+    <tr><td><code>model</code></td><td><span class="x-tag req">Required</span></td><td>Base model name only, no trim words.</td><td><code>Puma</code></td></tr>
+    <tr><td><code>year</code></td><td><span class="x-tag req">Required</span></td><td>Four digits. Google says it is optional "in some countries" without naming them.</td><td><code>2022</code></td></tr>
+    <tr><td><code>mileage</code></td><td><span class="x-tag req">Required</span></td><td>Integer plus unit, even for new vehicles. Build-to-order offers use <code>0 Miles</code>.</td><td><code>24533 Miles</code></td></tr>
+    <tr><td><code>color</code></td><td><span class="x-tag req">Required</span></td><td>The manufacturer's exterior colour. Up to three, separated by <code>/</code>.</td><td><code>Grey</code></td></tr>
+    <tr><td><code>image_link</code></td><td><span class="x-tag req">Required</span></td><td>Main image of the specific vehicle. Rules in the image section.</td><td>HTTPS URL of a front three-quarter photo</td></tr>
+   </tbody>
+  </table></div>
+  <h3 style="margin-top:40px">Optional, conditional and do-not-send</h3>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th>Attribute</th><th>Status</th><th>Format and UK rules</th><th>UK example</th></tr></thead>
+   <tbody>
+    <tr><td><code>additional_image_link</code></td><td><span class="x-tag">Optional</span></td><td>Up to 10 further images.</td><td>Interior, rear, dashboard</td></tr>
+    <tr><td><code>trim</code></td><td><span class="x-tag">Optional</span></td><td>Trim level, kept out of <code>model</code>.</td><td><code>ST-Line</code></td></tr>
+    <tr><td><code>body_style</code></td><td><span class="x-tag">Optional</span></td><td>Google's fixed list, such as <code>hatchback</code>, <code>SUV</code>, <code>crossover</code>, <code>coupe</code>, <code>convertible</code>, <code>station_wagon</code>, plus camper values.</td><td><code>SUV</code></td></tr>
+    <tr><td><code>engine</code></td><td><span class="x-tag">Optional</span></td><td><code>petrol</code>, <code>gasoline</code>, <code>diesel</code>, <code>electric</code>, <code>hybrid</code>, <code>plug-in_hybrid</code>, <code>lpg</code>, <code>methane</code>, <code>natural_gas</code>, <code>other</code>. Required "in some countries"; the UK is not named.</td><td><code>hybrid</code></td></tr>
+    <tr><td><code>date_first_registered</code></td><td><span class="x-tag">Optional</span></td><td><code>YYYY-MM</code>. Required for used cars only in France, Italy, Spain and Germany.</td><td><code>2022-03</code></td></tr>
+    <tr><td><code>vehicle_option</code></td><td><span class="x-tag">Optional</span></td><td>Installed options. Up to 200 values of up to 256 characters.</td><td><code>heated seats, rear camera</code></td></tr>
+    <tr><td><code>installment</code></td><td><span class="x-tag">Optional</span></td><td>Finance or lease group. UK: <code>months</code> and <code>amount</code> required, APR optional.</td><td>See the finance section</td></tr>
+    <tr><td><code>certified_pre-owned</code></td><td><span class="x-tag">Optional</span></td><td><code>yes</code> or <code>no</code>, for manufacturer-approved used cars.</td><td><code>yes</code></td></tr>
+    <tr><td><code>description</code></td><td><span class="x-tag">Optional</span></td><td>Free text: seller notes, history, equipment.</td><td>Full service history, two keys</td></tr>
+    <tr><td><code>product_type</code></td><td><span class="x-tag">Optional</span></td><td>Your own categorisation.</td><td><code>Used &gt; SUV</code></td></tr>
+    <tr><td><code>custom_label_0</code> to <code>custom_label_4</code></td><td><span class="x-tag">Optional</span></td><td>For splitting campaigns. Never shown to buyers.</td><td><code>aged-60-plus</code></td></tr>
+    <tr><td><code>ads_redirect</code></td><td><span class="x-tag">Optional</span></td><td>Like <code>link_template</code>, but may carry tracking parameters.</td><td>Template plus UTM tags</td></tr>
+    <tr><td><code>mobile_link_template</code>, <code>mobile_link</code></td><td><span class="x-tag">Optional</span></td><td>Mobile vehicle page URLs, if different from desktop.</td><td>Usually not needed</td></tr>
+    <tr><td><code>included_destination</code>, <code>excluded_destination</code></td><td><span class="x-tag">Optional</span></td><td>Value <code>vehicle_ads</code>.</td><td>Usually not needed</td></tr>
+    <tr><td><code>vehicle_price_type</code></td><td><span class="x-tag">Optional</span></td><td>Optional in the UK according to Google's country price table.</td><td>Usually leave out</td></tr>
+    <tr><td><code>vehicle_msrp</code>, <code>vehicle_all_in_price</code></td><td><span class="x-tag">Not applicable</span></td><td>The UK row of Google's price table appears to read "Not applicable". See the note below.</td><td>Leave out</td></tr>
+    <tr><td><code>fuel_consumption</code>, <code>co2_emissions</code>, <code>energy_consumption</code>, <code>electric_range</code></td><td><span class="x-tag">Optional</span></td><td>Required in some EU countries for new cars. <code>co2_emissions</code> is required in Germany, Italy, Spain and the Netherlands; the UK is not named.</td><td>Send for new stock if you hold it</td></tr>
+    <tr><td><code>title</code></td><td><span class="x-tag">Not used</span></td><td>Google ignores a submitted title and builds its own from other attributes.</td><td>Spend the effort on brand, model, trim</td></tr>
+    <tr><td><code>availability</code></td><td><span class="x-tag x-tag-bad">Do not send</span></td><td>Only for build-to-order offers, as <code>build_to_order</code>. Google warns it causes errors on other offers.</td><td>Omit</td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-note">Source: Google Merchant Center Help, vehicle ads primary data source specification, VIN, date first registered, CO2 emissions and condition articles, checked 16 December 2026. Google's price applicability table was hard to read cleanly: it appears to mark <code>vehicle_msrp</code> and <code>vehicle_all_in_price</code> as not applicable in the UK, while Google's activation page still asks new-car pages to show the manufacturer's list price. We leave both attributes out and show the list price on new-car pages.</p>
+ </div>
+ <div class="x-wrap x-narrow" style="margin-top:48px">
+  <div class="x-prose">
+   <h3>The attribute names that trip up feed builders</h3>
+   <p>Many broken vehicle feeds start from another channel's template. Meta's vehicle catalogue uses <code>make</code>, <code>exterior_color</code> and <code>state_of_vehicle</code>. Google uses <code>brand</code>, <code>color</code> and <code>condition</code>. The <a href="/blog/vehicle-ads-google-vs-meta">Google versus Meta feed comparison</a> maps the two side by side.</p>
+   <p>Google's vehicle spec has no separate fuel type or transmission attribute. Fuel goes in <code>engine</code>. Google's list accepts both <code>gasoline</code> and <code>petrol</code>; we send <code>petrol</code> for UK stock because it matches the wording on UK vehicle pages. Transmission and equipment go in <code>vehicle_option</code> or <code>description</code>. Do not invent columns such as <code>fuel_type</code> or <code>dealer_name</code>: the dealership details come from your Business Profile through the store code.</p>
+   <h3>Model, trim and the vehicle mismatch check</h3>
+   <p>The commonest structural mistake is a model field that holds the whole derivative, such as "Puma 1.0 EcoBoost Hybrid mHEV ST-Line". Google wants the base model in <code>model</code> and the rest in <code>trim</code>. Trim words in <code>model</code> are one of the causes Google lists for the "Vehicle mismatch" issue, along with a make missing from <code>brand</code> and a VIN that is not 17 characters or not unique. Our guide to <a href="/merchant-center-errors/vehicle-mismatch">"Vehicle mismatch" (VIN, brand or model)</a> shows the fix. If a value is simply blank, Merchant Center raises <a href="/merchant-center-errors/vehicle-missing-required-attribute">"Item missing required attribute"</a> and the vehicle is disapproved.</p>
+   <h3>A worked example</h3>
+   <p>One used car for a single-site dealer, as an XML item. The values are illustrative. Check Google's example file for the exact layout your chosen format needs.</p>
+  </div>
+<pre class="x-code"><code>&lt;item&gt;
+  &lt;g:id&gt;STK24817&lt;/g:id&gt;
+  &lt;g:google_product_category&gt;916&lt;/g:google_product_category&gt;
+  &lt;g:vehicle_fulfillment&gt;
+    &lt;g:option&gt;in_store&lt;/g:option&gt;
+    &lt;g:store_code&gt;LEEDS01&lt;/g:store_code&gt;
+  &lt;/g:vehicle_fulfillment&gt;
+  &lt;g:link_template&gt;https://www.mystore.co.uk/used/stk24817?store={store_code}&lt;/g:link_template&gt;
+  &lt;g:price&gt;18995.00 GBP&lt;/g:price&gt;
+  &lt;g:condition&gt;Used&lt;/g:condition&gt;
+  &lt;g:brand&gt;Ford&lt;/g:brand&gt;
+  &lt;g:model&gt;Puma&lt;/g:model&gt;
+  &lt;g:trim&gt;ST-Line&lt;/g:trim&gt;
+  &lt;g:year&gt;2022&lt;/g:year&gt;
+  &lt;g:mileage&gt;24533 Miles&lt;/g:mileage&gt;
+  &lt;g:color&gt;Grey&lt;/g:color&gt;
+  &lt;g:body_style&gt;SUV&lt;/g:body_style&gt;
+  &lt;g:engine&gt;hybrid&lt;/g:engine&gt;
+  &lt;g:date_first_registered&gt;2022-03&lt;/g:date_first_registered&gt;
+  &lt;g:image_link&gt;https://www.mystore.co.uk/img/stk24817-1.jpg&lt;/g:image_link&gt;
+  &lt;g:custom_label_0&gt;aged-0-30&lt;/g:custom_label_0&gt;
+&lt;/item&gt;</code></pre>
+  <div class="x-prose">
+   <p>Note what is not there: no <code>title</code>, no <code>availability</code>, no <code>VIN</code> and no dealer name or address. Each of those either gets ignored, causes errors, or comes from somewhere else.</p>
+   <h3>Leisure vehicles in the feed</h3>
+   <p>For motorhomes and campervans, use category 920. For touring caravans, 4243. The <code>body_style</code> list includes <code>class_a_motorhome</code>, <code>class_b_motorhome</code>, <code>class_c_motorhome</code>, <code>travel_trailer</code>, <code>fifth_wheel</code>, <code>pop_up_camper</code> and <code>truck_camper</code>, which are US terms that UK stock has to be mapped onto. Google notes that mileage is still required in these categories, which is awkward for a caravan with no odometer, so confirm how to treat non-motorised stock when you apply.</p>
+   <h3>Fuel, emissions and electric attributes</h3>
+   <p>The spec lists <code>fuel_consumption</code>, <code>co2_emissions</code>, <code>energy_consumption</code> and <code>electric_range</code> as required in some countries for new cars. None of the country lists we found names the UK. For new stock, send them where your data holds them; for used stock they are optional. Electric and plug-in hybrid stock benefits most from <code>engine</code> being right, because it is the attribute that tells Google the car is electric.</p>
+   <h3>Build-to-order offers</h3>
+   <p>Manufacturers in the build-to-order beta send <code>availability</code> as <code>build_to_order</code>, <code>mileage</code> as <code>0 Miles</code>, and can leave out <code>VIN</code> and <code>color</code>. Forecourt dealers should never send these values: a car on the forecourt is not build-to-order.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="locations">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Dealership locations</span>
+  <h2 class="x-h2">Store codes, link templates and multi-site groups.</h2>
+  <p class="x-sub">For a forecourt dealer, every vehicle is normally an in-store offer. Three things must line up: the <code>store_code</code> in the feed, the code on the matching Business Profile, and a <code>link_template</code> that resolves to the right vehicle page.</p>
   <div class="x-grid2">
    <div class="x-card">{{ICON:store}}<h3>In-store offers: store_code and link_template</h3><p>Most UK dealers sell from a forecourt, so vehicles are in-store offers. Set <code>vehicle_fulfillment</code> to <code>in_store</code> with the vehicle's <code>store_code</code>, which is case-sensitive and must match your Business Profile exactly. The <code>link_template</code> must contain the literal <code>{store_code}</code> placeholder, never a real code.</p></div>
    <div class="x-card">{{ICON:window}}<h3>Online offers: link</h3><p>If a vehicle can be bought online, use <code>vehicle_fulfillment</code> <code>online</code> and a direct <code>link</code> to its page. No store code is needed. <code>vehicle_fulfillment</code> can be repeated up to three times, so one vehicle can carry both options.</p></div>
   </div>
  </div>
-</section>
-
-<section class="x-sec">
- <div class="x-wrap">
-  <span class="x-eyebrow">Attribute reference</span>
-  <h2 class="x-h2">Every Google Vehicle ads attribute a UK dealer needs.</h2>
-  <p class="x-sub">From Google's vehicle ads data specification, with UK formats. Requirements differ by country; these are the ones that apply to UK stock.</p>
-  <div class="x-tablewrap"><table class="x-table">
-   <thead><tr><th>Attribute</th><th>Status</th><th>Format</th><th>UK example</th></tr></thead>
-   <tbody>
-    <tr><td><code>id</code></td><td><span class="x-tag req">Required</span></td><td>Unique string. In the UK it stands in for the VIN and should appear on the vehicle's page.</td><td><code>STK24817</code></td></tr>
-    <tr><td><code>VIN</code></td><td><span class="x-tag">Not needed in UK</span></td><td>17 characters. In the UK and EEA, submit <code>id</code> as the alternative identifier.</td><td>Leave out, or include if shown on the page</td></tr>
-    <tr><td><code>google_product_category</code></td><td><span class="x-tag req">Required</span></td><td>916 cars, trucks and vans. 920 camper vans. 4243 travelling trailers.</td><td><code>916</code></td></tr>
-    <tr><td><code>vehicle_fulfillment</code></td><td><span class="x-tag req">Required</span></td><td><code>in_store</code> (with <code>store_code</code>) or <code>online</code>. Up to three per vehicle.</td><td><code>in_store</code> with store code <code>LEEDS01</code></td></tr>
-    <tr><td><code>store_code</code></td><td><span class="x-tag req">In-store</span></td><td>Case-sensitive, matching your Business Profile.</td><td><code>LEEDS01</code></td></tr>
-    <tr><td><code>link_template</code></td><td><span class="x-tag req">In-store</span></td><td>Vehicle page URL containing the literal <code>{store_code}</code> placeholder.</td><td><code>https://www.yourdealer.co.uk/used/stk24817?store={store_code}</code></td></tr>
-    <tr><td><code>link</code></td><td><span class="x-tag req">Online</span></td><td>The vehicle description page URL.</td><td><code>https://www.yourdealer.co.uk/used/stk24817</code></td></tr>
-    <tr><td><code>price</code></td><td><span class="x-tag req">Required</span></td><td>Number and ISO 4217 currency, including all taxes and non-optional charges.</td><td><code>18995.00 GBP</code></td></tr>
-    <tr><td><code>condition</code></td><td><span class="x-tag req">Required</span></td><td><code>New</code> or <code>Used</code>, matching the page.</td><td><code>Used</code></td></tr>
-    <tr><td><code>brand</code></td><td><span class="x-tag req">Required</span></td><td>Manufacturer name.</td><td><code>Ford</code></td></tr>
-    <tr><td><code>model</code></td><td><span class="x-tag req">Required</span></td><td>Model without the trim.</td><td><code>Puma</code></td></tr>
-    <tr><td><code>year</code></td><td><span class="x-tag req">Required</span></td><td>Four digits.</td><td><code>2022</code></td></tr>
-    <tr><td><code>mileage</code></td><td><span class="x-tag req">Required</span></td><td>Integer plus unit. Required even for new vehicles.</td><td><code>24533 Miles</code></td></tr>
-    <tr><td><code>color</code></td><td><span class="x-tag req">Required</span></td><td>Exterior colour. Up to three, separated by <code>/</code>.</td><td><code>Grey</code></td></tr>
-    <tr><td><code>image_link</code></td><td><span class="x-tag req">Required</span></td><td>Main image of the specific vehicle.</td><td>HTTPS URL of an exterior photo</td></tr>
-    <tr><td><code>additional_image_link</code></td><td><span class="x-tag">Optional</span></td><td>Up to 10 further images.</td><td>Interior, rear, dashboard</td></tr>
-    <tr><td><code>trim</code></td><td><span class="x-tag">Optional</span></td><td>Trim level, kept out of <code>model</code>.</td><td><code>ST-Line</code></td></tr>
-    <tr><td><code>body_style</code></td><td><span class="x-tag">Optional</span></td><td>From Google's list, such as <code>hatchback</code>, <code>SUV</code>, <code>coupe</code>.</td><td><code>SUV</code></td></tr>
-    <tr><td><code>engine</code></td><td><span class="x-tag">Optional</span></td><td><code>petrol</code>, <code>diesel</code>, <code>electric</code>, <code>hybrid</code>, <code>plug-in_hybrid</code> and others.</td><td><code>petrol</code></td></tr>
-    <tr><td><code>date_first_registered</code></td><td><span class="x-tag">Optional</span></td><td><code>YYYY-MM</code>.</td><td><code>2022-03</code></td></tr>
-    <tr><td><code>description</code></td><td><span class="x-tag">Optional</span></td><td>Free text: seller notes and options.</td><td>Service history, equipment, warranty</td></tr>
-    <tr><td><code>title</code></td><td><span class="x-tag">Not used</span></td><td>Google generates the title from other attributes; a submitted title is ignored.</td><td>Spend the effort on brand, model and trim</td></tr>
-   </tbody>
-  </table></div>
-  <p class="x-note">Source: Google Merchant Center Help, vehicle ads data source attributes, checked December 2026. Electric and fuel economy fields are required for new cars in some countries; we add them where your data has them.</p>
+ <div class="x-wrap x-narrow" style="margin-top:48px">
+  <div class="x-prose">
+   <h3>Setting store codes</h3>
+   <p>In Business Profile, open the profile settings, then Advanced settings, and edit the Store code field. Each location needs a unique code that never changes. Google warns that changing the code of an existing location through a bulk spreadsheet creates a duplicate location rather than renaming it, so pick codes you can live with, such as <code>LEEDS01</code> and <code>YORK01</code>.</p>
+   <p>Each location also needs a valid physical address, accurate opening hours and a category in Google's "Shop and Shopping" group. If you do not control the profiles, for example because a manufacturer or marketing agency manages them, Google accepts a shop data source instead with the same details. Google's "Matching error" article says adding <code>phone_number</code> and <code>website_url</code> to the shop data helps it match the right profile. Google's en-GB pages say "shop" where the US pages say "store", so the same setting can appear under either word.</p>
+   <h3>Link templates</h3>
+   <p>Google's policy page says link templates must include <code>?store={store_code}</code> and resolve to the specific vehicle's page. Type <code>{store_code}</code> literally: Google substitutes the code for whichever location the ad is serving. A real code typed into the template breaks it. If you need tracking parameters, put them in <code>ads_redirect</code> rather than the template.</p>
+   <h3>Different prices at different sites</h3>
+   <p>Google expects the vehicle page to support pricing and availability per location, keyed by the store code in the URL. If one car is priced differently at two sites, the page must show the right price for the site in the link. Google allows a "Check today's price" button on the page. Most groups avoid the problem by pricing each vehicle once, group-wide.</p>
+   <h3>Multi-site rules</h3>
+   <ul>
+    <li><strong>One offer per vehicle.</strong> Submit each VIN or stock number once per country and language. To show a car at several sites, repeat the store codes on the one offer. Adding a row per site triggers <a href="/merchant-center-errors/vehicle-duplicate-vin">"Duplicate offer with same VIN"</a>, which Google says causes serving problems and lost impressions.</li>
+    <li><strong>Case matters.</strong> <code>leeds01</code> and <code>LEEDS01</code> are different codes.</li>
+    <li><strong>Targeting follows the code.</strong> Performance Max targets the area around the location tied to each vehicle's store code automatically, according to Google. You can refine it with location targeting.</li>
+    <li><strong>Shop visit goals need scale.</strong> Shop visits only work if the Google Ads account is already eligible for store visit measurement, and Google recommends 10 or more locations for store-goal campaigns. Most independents should optimise for calls and enquiry forms instead.</li>
+   </ul>
+   <h3>The store issues you will see</h3>
+   <p>When the three pieces do not line up, Merchant Center reports one of these:</p>
+   <ul>
+    <li><strong>"Missing valid in-store store code"</strong> (shown as "Missing valid in-store shop code" in en-GB): <code>vehicle_fulfillment</code> or <code>store_code</code> is missing or invalid, so the in-store option is ignored.</li>
+    <li><strong>"Store not under linked Business Profile"</strong>: the code exists, but in a different location group from the one linked to Merchant Center. The offer is ineligible.</li>
+    <li><strong>"Unverified store"</strong>: the Business Profile location is not verified. The offer is ineligible.</li>
+    <li><strong>"Duplicate store"</strong> and <strong>"Ineligible for in-store vehicle fulfilment"</strong> also sit in Google's library, and both trace back to how the shops are set up.</li>
+   </ul>
+   <p>Our guide to <a href="/merchant-center-errors/vehicle-store-code-issues">vehicle store code issues</a> walks through each one. For groups, the <a href="/dms-vehicle-feeds">DMS vehicle feed integrations</a> page covers carrying each vehicle's location out of the dealer system, which is where store codes should come from.</p>
+  </div>
  </div>
 </section>
 
-<section class="x-sec alt">
+<section class="x-sec" id="matching">
  <div class="x-wrap x-split">
   <div class="x-txt">
    <span class="x-eyebrow">Landing page matching</span>
    <h2>Your feed and your vehicle pages must say the same thing.</h2>
-   <p>Google evaluates the vehicle data you submit and the content of each vehicle's page. Since mid-April 2026, Merchant Center has shown vehicle data quality problems in account issues, and vehicles are disapproved when the two do not match. These are the checks.</p>
+   <p>From mid-April 2026, Google checks the vehicle data you submit against each vehicle's page and reports mismatches under Account issues in Merchant Center. Mismatches that are not corrected can lead to disapproval or account suspension. These are the checks.</p>
    <ul class="x-list">
-    <li>{{ICON:pound}}<span><strong>Price:</strong> the same cash price, including VAT and any compulsory fees, on the page and in the feed.</span></li>
-    <li>{{ICON:signal}}<span><strong>Mileage:</strong> the same figure, with the unit, in both places.</span></li>
+    <li>{{ICON:pound}}<span><strong>Price:</strong> the same cash price, including VAT and any compulsory fees, on the page, in its structured data and in the feed.</span></li>
+    <li>{{ICON:signal}}<span><strong>Mileage:</strong> the same figure and unit in both places. A gap of more than 3% on several vehicles raises an issue.</span></li>
     <li>{{ICON:check}}<span><strong>Availability and condition:</strong> the page shows the vehicle as available, and new or used as the feed says.</span></li>
     <li>{{ICON:hash}}<span><strong>Identity:</strong> VIN where given, brand and model consistent with the page, and in the UK your id visible on it.</span></li>
-    <li>{{ICON:link}}<span><strong>URLs:</strong> <code>link</code>, <code>link_template</code> and <code>ads_redirect</code> lead to that vehicle's page, not a search results or homepage.</span></li>
+    <li>{{ICON:link}}<span><strong>URLs:</strong> <code>link</code>, <code>link_template</code> and <code>ads_redirect</code> lead to that vehicle's page, not search results or the homepage.</span></li>
    </ul>
   </div>
   <div class="x-vis" aria-label="Example feed versus landing page check">
@@ -161,77 +529,364 @@
    <div class="dline"><span>Sold, still in feed</span><span class="v warn">1, removing</span></div>
   </div>
  </div>
-</section>
-
-<section class="x-sec">
- <div class="x-wrap">
-  <span class="x-eyebrow">Disapprovals</span>
-  <h2 class="x-h2">Common Google Vehicle ads disapprovals, and the fix.</h2>
-  <p class="x-sub">Most come down to the feed and the website drifting apart. Fix the source data, not just the feed, or the problem returns on the next refresh.</p>
-  <div class="x-grid3">
-   <div class="x-card">{{ICON:pound}}<h3>Price mismatch</h3><p>The page shows a price plus an admin fee, an ex-VAT figure, or a finance price beside the cash price. Send the full consumer price the page shows as the main price, including VAT and non-optional charges.</p></div>
-   <div class="x-card">{{ICON:signal}}<h3>Mileage mismatch</h3><p>The DMS holds an updated odometer reading the website has not picked up, or the feed sends a number without a unit. Pull mileage from the same source as the page and always add <code>Miles</code>.</p></div>
-   <div class="x-card">{{ICON:clock}}<h3>Sold or reserved still live</h3><p>A once-a-day export keeps sold vehicles in the feed while the page says sold. Refresh on a schedule that matches how fast your stock moves and drop sold vehicles immediately.</p></div>
-   <div class="x-card">{{ICON:hash}}<h3>Id not on the page</h3><p>In the UK the id replaces the VIN, so it has to be findable on the vehicle page. Show the stock number on the page, and use the same value in the feed.</p></div>
-   <div class="x-card">{{ICON:link}}<h3>Broken links and store codes</h3><p>A <code>link_template</code> with a real store code typed in instead of <code>{store_code}</code>, a URL that redirects to search results, or a store code in the wrong case. Each one stops the vehicle reaching its page.</p></div>
-   <div class="x-card">{{ICON:image}}<h3>Placeholder images</h3><p>Google wants an image of the specific vehicle. A "photos coming soon" graphic or a manufacturer stock shot on a used car fails that. Hold new arrivals back until real photos exist.</p></div>
+ <div class="x-wrap x-narrow" style="margin-top:56px">
+  <div class="x-prose">
+   <h3>What every vehicle page must show, on load</h3>
+   <p>Google's activation page lists what a vehicle page must show without any extra clicks. Behind a "More details" button or a specification tab does not count.</p>
+   <ul>
+    <li>The dealership name and location. The name and city are enough if the full address is one click away.</li>
+    <li>The price.</li>
+    <li>The VIN, or in the UK the <code>id</code> you submitted, which for most dealers is the stock number.</li>
+    <li>Availability.</li>
+    <li>The manufacturer's list price for new cars, or the mileage for used cars.</li>
+   </ul>
+   <p>Availability has to read as available. A vehicle labelled sold, out of stock, reserved, unavailable or incoming is not allowed, so it has to leave the feed. Google also recommends, without requiring, home delivery options, phone number, directions and opening hours, related vehicles and current promotions on the page.</p>
+   <h3>The six checks, side by side</h3>
   </div>
-  <div class="x-callout">{{ICON:bulb}}<div><strong>Review stuck at pending?</strong> Google's account review needs at least 10 eligible vehicles, and vehicles with attribute-level disapprovals do not count and can block it. Check Products, Needs attention, filtered to the vehicle ads marketing method, and clear those first. Google also asks for a business address, a customer service phone number and a claimed, verified website.</div></div>
+  <div class="x-tablewrap" style="margin-top:20px"><table class="x-table">
+   <thead><tr><th>Issue in Merchant Center</th><th>What Google compares</th><th>Detail Google gives</th><th>What happens</th></tr></thead>
+   <tbody>
+    <tr><td><a href="/merchant-center-errors/vehicle-price-mismatch">Vehicle price mismatch</a></td><td>Feed <code>price</code> against the most prominent or final price on the page for that location</td><td>Causes include no price on the page, a sale starting or ending, and feed and site updating at different times</td><td>Account warning, then possible suspension</td></tr>
+    <tr><td><a href="/merchant-center-errors/vehicle-mileage-mismatch">Vehicle mileage mismatch</a></td><td>Feed <code>mileage</code> against the page</td><td>More than 3% different on several offers</td><td>Warning or suspension</td></tr>
+    <tr><td><a href="/merchant-center-errors/vehicle-mismatch">Vehicle mismatch</a></td><td>VIN, brand and model against the page</td><td>Trim words in <code>model</code>, make missing from <code>brand</code>, VIN not 17 characters or not unique</td><td>Warning or suspension</td></tr>
+    <tr><td><a href="/merchant-center-errors/vehicle-availability-mismatch">Vehicle availability mismatch</a></td><td>Availability shown on the page</td><td>Status not clearly shown, or the car has sold but is still in the feed</td><td>Warning or suspension</td></tr>
+    <tr><td><a href="/merchant-center-errors/vehicle-condition-mismatch">Vehicle condition mismatch</a></td><td>New or used against the page</td><td>A related issue, "New vehicle's mileage is too high", fires when a New car has 200 miles or more</td><td>Warning or suspension</td></tr>
+    <tr><td><a href="/merchant-center-errors/vehicle-description-page-errors">Vehicle description page errors</a></td><td>Whether the page loads and is about that vehicle</td><td>404s, more than two redirects, 5xx errors, blocked AdsBot, DNS problems, cross-domain redirects, required details not visible on load</td><td>Disapproved</td></tr>
+   </tbody>
+  </table></div>
+  <div class="x-prose">
+   <p>The severity column uses Google's own wording. Most of Google's issue pages give no "limited" or "disapproved" label at all, and we have not added one where Google gives none. The pattern is clear enough: the mismatch family starts as an account warning with a deadline and can end in suspension, while broken or generic pages are disapproved straight away. Google's announcement of the April 2026 checks calls the VIN, brand and model issue "Mismatched vehicle information"; the issue itself shows as "Vehicle mismatch".</p>
+   <p>Every mismatch has the same three-step fix: correct the page and the feed together, resubmit the feed, then request a re-review from the issue in Merchant Center.</p>
+   <h3>Keeping the page reachable</h3>
+   <p>Google's crawler, AdsBot, has to load every vehicle page. The commonest blockers are a robots.txt rule or a bot-protection service such as Cloudflare that treats AdsBot as a threat, chains of more than two redirects, and redirects that jump to another domain. In Merchant Center these show as "Destination not working" or "Destination not accessible" against the vehicle. After a fix, Google re-checks automatically within about 72 hours; a manual appeal takes up to 48 hours. A URL that leads to search results or a category page rather than one vehicle raises a separate issue, "Generic landing page".</p>
+   <h3>Why feeds and pages drift apart</h3>
+   <p>Almost every mismatch has the same root cause: the feed and the website are built from different copies of the stock data, refreshed at different times. The DMS updates the price at 9am, the website picks it up at 10am, the feed runs at midnight. For fifteen hours the two disagree. The cure is to build the feed from the same source as the website, refreshed at least as often, which is the argument in <a href="/blog/vehicle-feed-direct-vs-website">why your vehicle feed should not go through your website</a>.</p>
+  </div>
  </div>
 </section>
 
-<section class="x-sec alt">
+<section class="x-sec alt" id="pricing">
+ <div class="x-wrap x-narrow">
+  <span class="x-eyebrow">UK pricing and finance</span>
+  <h2 class="x-h2">The price in the feed: VAT, fees and monthly finance.</h2>
+  <div class="x-prose">
+   <h3>The cash price</h3>
+   <p>Google's specification is explicit for the UK: <code>price</code> must include all taxes and non-optional charges the consumer actually pays, in local currency. The price mismatch article adds that the feed value must match the most prominent or final price on the page for the selected dealership, and the policy page says the structured data on the page must match too. Auction pricing is not supported. Google publishes no UK-specific list of which fees count; its only itemised fee guidance is for new cars in Canada.</p>
+   <p>UK advertising rules point the same way. CAP Code rule 3.18 says quoted prices must include non-optional taxes, duties, fees and charges that apply to all or most buyers. CAP's guidance adds that if you claim a fee is optional, you must be able to show the ASA that it genuinely was. The CMA's price transparency guidance under the Digital Markets, Competition and Consumers Act 2024 makes drip pricing illegal, treats an advert or web page as an invitation to purchase, and puts fines at up to 10% of turnover or £300,000, whichever is greater.</p>
+   <p>In practice, a compulsory admin or preparation fee belongs inside both the page price and the feed price. The same logic covers VAT on vans. CAP allows VAT-exclusive prices only where every person the ad reaches can recover VAT, and Google's UK rule says taxes are included, so feed the VAT-inclusive figure and show it on the page.</p>
+  </div>
+<pre class="x-code"><code>IF admin_fee is charged to every buyer
+THEN price = cash_price + admin_fee, and the page shows the same total
+
+IF vehicle is a commercial van priced "plus VAT" on the page
+THEN feed price = price including VAT, and the page shows it too
+
+IF a sale price starts or ends today
+THEN update the page and the feed in the same run, not the next night
+
+IF the vehicle is lease-only with no cash price
+THEN price = 0.00 GBP and describe the lease in installment</code></pre>
+  <div class="x-prose">
+   <p>When a price mismatch is raised, the fix is to update the page and the feed together, resubmit, and request a re-review. Our guide to <a href="/merchant-center-errors/vehicle-price-mismatch">"Vehicle price mismatch"</a> covers the causes Google lists, one by one.</p>
+   <h3>Monthly finance in the ad</h3>
+   <p>Google's "Vehicle ads installments" page lists the UK as a supported market. For the UK, <code>months</code> and <code>amount</code> are required, APR is optional and the total amount does not apply. <code>credit_type</code> takes <code>finance</code> or <code>lease</code>, and the attribute must be submitted in English. If finance is an alternative to buying outright, the full cash price stays in <code>price</code>.</p>
+  </div>
+<pre class="x-code"><code>&lt;g:installment&gt;
+  &lt;g:months&gt;48&lt;/g:months&gt;
+  &lt;g:amount&gt;329.00 GBP&lt;/g:amount&gt;
+  &lt;g:downpayment&gt;2000.00 GBP&lt;/g:downpayment&gt;
+  &lt;g:credit_type&gt;finance&lt;/g:credit_type&gt;
+&lt;/g:installment&gt;</code></pre>
+  <div class="x-prose">
+   <p>Two conditions bite. First, the feed values for amount, months and deposit must match the default values the page shows on load, and the figures in the ad rest on a representative example shown on that page, so the page must carry the full finance details. Second, Google treats finance offers as credit offers, which restricts personalised targeting by demographics, life events and postcode.</p>
+   <p>The page carries the regulatory weight. Finance promotions are governed by the FCA's consumer credit sourcebook, CONC 3.5, which sets out the representative example and representative APR. In November 2026 the FCA's policy statement PS26/24 streamlined those rules; law firm Lewis Silkin reports that firms offering a single APR may now drop the word "representative". CAP's motoring finance advice gives a worked case: a "£199 a month" headline was likely to mislead because a £3,000 deposit was required, and small print did not cure it. Mandatory payments belong next to the monthly figure.</p>
+   <p>One more check. Google's UK financial services verification page lists automotive advertisers promoting car finance as an example of non-financial-services advertisers, but that exemption depends on a warranty not to promote financial services. If your ads lead with finance, confirm with Google which route applies to you before launch.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec" id="images">
+ <div class="x-wrap x-narrow">
+  <span class="x-eyebrow">Photography</span>
+  <h2 class="x-h2">Image rules that cause warnings and disapprovals.</h2>
+  <div class="x-prose">
+   <p>Google's vehicle ads image guidelines are stricter than retail Shopping, and the photo is the biggest part of the ad.</p>
+   <ul>
+    <li><strong>Size:</strong> minimum 500 x 500 pixels, recommended 1500 x 1500 or larger, maximum 64 megapixels and 16 MB. Recommended aspect ratio 4:3.</li>
+    <li><strong>Main image:</strong> a front three-quarter view at roughly 45 degrees. Rear shots belong in <code>additional_image_link</code>.</li>
+    <li><strong>Disapproved:</strong> overlaid watermarks, superimposed logos or text, logo-only images, truncated vehicles, and placeholders such as "No image" or "Coming soon".</li>
+    <li><strong>Stock images:</strong> not allowed, except for new cars, which may use a stock image of the same make, model and colour.</li>
+    <li><strong>Discouraged but not disapproved:</strong> cluttered backgrounds and modified number plates.</li>
+    <li><strong>AI labels:</strong> permitted on AI-edited images.</li>
+    <li><strong>No automatic fixes:</strong> Merchant Center's automatic image improvements are not supported for vehicle ads, so Google will not clean an overlay off for you.</li>
+   </ul>
+   <p>Two issues come up by name. "Invalid vehicle image" means the link points to something that is not a vehicle, or to the wrong car, and the vehicle is disapproved. "Promotional overlay on Vehicle image: image link [image_link]" means a price banner, finance sticker, dealer logo, call to action or watermark sits on the photo; the vehicle carries warnings until it is fixed. Google advises submitting a new image URL rather than overwriting the old file, which forces a faster re-fetch. Our guide to <a href="/merchant-center-errors/vehicle-image-issues">vehicle image issues</a> covers both.</p>
+   <p>Many dealer photo set-ups add a branded frame or a finance banner. If yours does, ask for a clean set for Google, and keep the branded set for portals and social. A simple rule keeps new arrivals out until real photography exists:</p>
+  </div>
+<pre class="x-code"><code>IF image_link is empty OR image_link contains "coming-soon"
+THEN exclude the vehicle from the Google vehicle feed</code></pre>
+ </div>
+</section>
+
+<section class="x-sec alt" id="disapprovals">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Disapprovals</span>
+  <h2 class="x-h2">Common Google Vehicle Ads disapprovals, and the fix.</h2>
+  <p class="x-sub">Most come down to the feed and the website drifting apart. Fix the source data, not just the feed, or the problem returns on the next refresh.</p>
+  <div class="x-grid3">
+   <div class="x-card">{{ICON:pound}}<h3>Price mismatch</h3><p>The page shows a price plus an admin fee, an ex-VAT figure, or a finance price beside the cash price. Send the full consumer price the page shows as the main price, including VAT and non-optional charges.</p><a class="more" href="/merchant-center-errors/vehicle-price-mismatch">Fix a price mismatch</a></div>
+   <div class="x-card">{{ICON:signal}}<h3>Mileage mismatch</h3><p>The DMS holds an updated odometer reading the website has not picked up, or the feed sends a number without a unit. Pull mileage from the same source as the page and always add <code>Miles</code>.</p><a class="more" href="/merchant-center-errors/vehicle-mileage-mismatch">Fix a mileage mismatch</a></div>
+   <div class="x-card">{{ICON:clock}}<h3>Sold or reserved still live</h3><p>A once-a-day export keeps sold vehicles in the feed while the page says sold. Refresh on a schedule that matches how fast your stock moves, and drop sold and reserved vehicles at every run.</p><a class="more" href="/merchant-center-errors/vehicle-availability-mismatch">Fix an availability mismatch</a></div>
+   <div class="x-card">{{ICON:hash}}<h3>Id, make or model not matching</h3><p>In the UK the id stands in for the VIN, so it has to be findable on the vehicle page. Show the stock number on the page, use the same value in the feed, and keep trim out of <code>model</code>.</p><a class="more" href="/merchant-center-errors/vehicle-mismatch">Fix a vehicle mismatch</a></div>
+   <div class="x-card">{{ICON:link}}<h3>Broken links and store codes</h3><p>A <code>link_template</code> with a real store code typed in instead of <code>{store_code}</code>, a URL that redirects to search results, or a store code in the wrong case. Each one stops the vehicle reaching its page.</p><a class="more" href="/merchant-center-errors/vehicle-store-code-issues">Fix store code issues</a></div>
+   <div class="x-card">{{ICON:image}}<h3>Placeholder and banner images</h3><p>Google wants a photo of the specific vehicle with nothing on top. A "photos coming soon" graphic, a stock shot on a used car or a finance banner all fail. Hold new arrivals back until real photos exist.</p><a class="more" href="/merchant-center-errors/vehicle-image-issues">Fix image issues</a></div>
+  </div>
+ </div>
+ <div class="x-wrap x-narrow" style="margin-top:48px">
+  <div class="x-prose">
+   <h3>The other issues, by name</h3>
+   <p>Google's "How to fix vehicle ads issues" library holds 39 articles. The six page-matching checks are in the table in the previous section. These are the others a UK dealer is most likely to meet.</p>
+  </div>
+  <div class="x-tablewrap" style="margin-top:20px"><table class="x-table">
+   <thead><tr><th>Issue</th><th>What triggers it</th><th>Fix</th></tr></thead>
+   <tbody>
+    <tr><td><a href="/merchant-center-errors/vehicle-missing-required-attribute">Item missing required attribute</a></td><td>A required vehicle attribute is blank or invalid. The vehicle is disapproved.</td><td>Fill the value at source. Check units and Google's exact attribute names.</td></tr>
+    <tr><td>New vehicle's mileage is too high</td><td><code>condition</code> is New with 200 miles or more.</td><td>Set it to Used, or remove it if it really is new and the mileage is wrong.</td></tr>
+    <tr><td><a href="/merchant-center-errors/vehicle-description-page-errors">Generic landing page</a></td><td>The URL leads to a list or search page, not one vehicle.</td><td>Point <code>link</code> or <code>link_template</code> at the vehicle's own page.</td></tr>
+    <tr><td><a href="/merchant-center-errors/vehicle-duplicate-vin">Duplicate offer with same VIN</a></td><td>More than one offer shares a VIN in the same country and language.</td><td>One offer per vehicle, with every store code on it.</td></tr>
+    <tr><td><a href="/merchant-center-errors/vehicle-store-code-issues">Missing valid in-store store code</a></td><td>No fulfilment value, or a code that is not on the linked Business Profile.</td><td>Add <code>in_store</code> with a code that exists on the profile, in the same case.</td></tr>
+    <tr><td><a href="/merchant-center-errors/vehicle-store-code-issues">Store not under linked Business Profile; Unverified store</a></td><td>The location is in a different group, or not verified. The offer is ineligible.</td><td>Link the right location group, or verify the location.</td></tr>
+    <tr><td><a href="/merchant-center-errors/vehicle-image-issues">Invalid vehicle image; Promotional overlay on Vehicle image</a></td><td>Wrong or non-vehicle image (disapproved), or text and logos on the photo (warnings).</td><td>Submit a clean photo of the right vehicle at a new URL.</td></tr>
+    <tr><td>Pending initial policy review for vehicle ads</td><td>Fewer than 10 eligible offers, missing business details, unclaimed website.</td><td>Clear attribute errors, add address and phone, wait up to 5 business days.</td></tr>
+    <tr><td><a href="/merchant-center-errors/vehicle-pending-data-quality-review">Pending initial data quality review</a></td><td>Google has not finished comparing your feed with your pages. Ads do not serve until it passes.</td><td>Wait 3 to 5 working days, avoid large changes, contact support after 5.</td></tr>
+   </tbody>
+  </table></div>
+  <div class="x-callout">{{ICON:bulb}}<div><strong>Review stuck at pending?</strong> The initial policy review needs at least 10 eligible vehicles, and vehicles with attribute-level disapprovals do not count and can block it. In Merchant Center, open Products, then Needs attention, filter to the vehicle ads marketing method and clear those first. Google also wants a business address, a customer service phone number and a claimed, verified website. If the data quality review is the one pending, give it 5 working days before you contact support. Every vehicle issue has its own page in our <a href="/merchant-center-errors#google-vehicle-ads-issues">Google Vehicle Ads error library</a>.</div></div>
+ </div>
+</section>
+
+<section class="x-sec" id="campaigns">
+ <div class="x-wrap x-narrow">
+  <span class="x-eyebrow">Campaigns</span>
+  <h2 class="x-h2">Performance Max or Standard Shopping.</h2>
+  <div class="x-prose">
+   <p>Vehicle ads moved into Performance Max in 2023, when Google upgraded the old Smart Shopping vehicle campaigns. In May 2026, PPC Land reported that vehicle feeds could also be selected in Standard Shopping campaigns, and Google's vehicle ads overview now lists both. Google says the two can run side by side.</p>
+   <h3>Performance Max</h3>
+   <ul>
+    <li><strong>Objectives:</strong> Sales, Leads, Website traffic, or no goal guidance.</li>
+    <li><strong>Goals:</strong> Google names Purchases, Contacts, Qualified leads, Shop visits and Submit lead forms. For a dealer, Contacts (calls) and Submit lead forms are the ones that matter.</li>
+    <li><strong>Bidding:</strong> Google recommends Maximise conversion value with an optional target ROAS, or Maximise conversions with an optional target CPA.</li>
+    <li><strong>Placements:</strong> with a vehicle feed and no other assets, Search only.</li>
+    <li><strong>Timing:</strong> up to 48 hours to start serving, about two weeks to ramp up, and four to six weeks before results are worth comparing.</li>
+   </ul>
+   <p>Google also recommends Final URL expansion. Think twice: the point of the format is that each click lands on one specific vehicle page, and expansion lets Google send traffic elsewhere on your site. The <a href="/blog/performance-max-feed-guide">Performance Max feed guide</a> covers how feed data shapes these campaigns.</p>
+   <h3>Standard Shopping</h3>
+   <p>Standard Shopping suits advertisers who want direct control of budgets, which vehicles get spend, and assets. Ad group bids apply only with manual CPC. The link between the campaign and the Merchant Center account is permanent once the campaign exists, which is one more reason the vehicle account must be the right one from the start.</p>
+   <h3>Measuring leads</h3>
+   <p>A click on a vehicle ad goes to your vehicle page, and the lead happens there: a call, an enquiry form or a visit. Google can only optimise towards what you measure, so set up conversion tracking for enquiry forms and calls from vehicle pages before launch. Without it, Performance Max has nothing to learn from but clicks.</p>
+   <h3>Segmenting stock with custom labels</h3>
+   <p>The spec allows five custom labels, which buyers never see. They let you split budget by what matters to the business rather than by make. Typical rules, if your DMS holds the data:</p>
+  </div>
+<pre class="x-code"><code>IF days_in_stock &gt; 60 THEN custom_label_0 = "aged-60-plus"
+IF price &lt; 10000 THEN custom_label_1 = "under-10k"
+IF retail_price - stand_in_value &gt; 2500 THEN custom_label_2 = "high-margin"
+IF engine IN (electric, plug-in_hybrid) THEN custom_label_3 = "ev-phev"
+IF dms_vehicle_type = "van" THEN custom_label_4 = "van"</code></pre>
+  <div class="x-prose">
+   <p>The <a href="/blog/custom-labels-advanced-guide">advanced custom labels guide</a> and <a href="/blog/bid-by-margin-google-shopping-custom-labels">bidding by margin</a> explain how to build campaigns around labels like these. Margin and days-in-stock usually live only in the dealer system, which is one reason the <a href="/blog/dms-google-meta-vehicle-ads">UK DMS guide for vehicle ads</a> is worth reading before choosing a feed source.</p>
+   <h3>Refresh frequency</h3>
+   <p>Google's spec advises increasing data source frequency because price and availability change often, and points to the Merchant API for faster updates. A once-daily file is the commonest cause of availability mismatches: the car sells at 10am and stays in the feed until midnight. The <a href="/blog/feed-scheduling-guide">feed scheduling guide</a> sets out refresh options by channel.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="costs">
+ <div class="x-wrap x-narrow">
+  <span class="x-eyebrow">Costs and results</span>
+  <h2 class="x-h2">What Google Vehicle Ads cost, and what UK dealers report.</h2>
+  <div class="x-prose">
+   <h3>What Google publishes</h3>
+   <p>Very little. None of Google's vehicle ads articles describes a listing or programme fee. Spend runs through your Google Ads campaign budget and the bid strategy you choose. Beyond that:</p>
+   <ul>
+    <li><strong>Billing is not described</strong> on any of Google's Performance Max vehicle ads pages we read.</li>
+    <li><strong>The only explicit click-pricing statement</strong> covers vehicle feeds inside Search text ads: a click on a vehicle costs the same as a click on the headline, with at most two billed clicks per impression. That feature is US only, so it does not apply to UK dealers.</li>
+    <li><strong>No minimum budget</strong> is published.</li>
+    <li><strong>No UK benchmarks.</strong> Google publishes no UK cost-per-click or cost-per-lead figures for vehicle ads that we could find.</li>
+   </ul>
+   <h3>Published UK results, all vendor-reported</h3>
+   <p>The only UK numbers in public come from businesses that sell vehicle ads services. They are not Google's figures and not Trajekt's. Each is reported here as published, with the caveats that matter.</p>
+  </div>
+  <div class="x-tablewrap" style="margin-top:20px"><table class="x-table">
+   <thead><tr><th>Published by</th><th>When</th><th>What they report</th><th>Caveats</th></tr></thead>
+   <tbody>
+    <tr><td>Spidersnet</td><td>10 August 2026</td><td>Its independent dealers averaged more than 200 enquiries each over 12 months, at about £9 per enquiry and about 17p per click. One Sussex dealer: more than 750 enquiries from about £5,650 of spend (about £7.52 each), and nearly 20,000 clicks at about 29p.</td><td>The vendor's own clients. How dealers were selected is not stated.</td></tr>
+    <tr><td>Keyloop</td><td>6 August 2025</td><td>Cost per click on used-car searches below £0.20, against £0.50 to £1.00 for text ads. Two unnamed accounts: 74% lower CPC and 70% lower cost per lead; 72% lower CPC and 52% lower cost per lead.</td><td>No period and no dealers named.</td></tr>
+    <tr><td>Localise</td><td>28 August 2024</td><td>One client's cost per lead was £44, against £120 on "traditional platforms like Autotrader". The same client took 7 deposits and 4 outright purchases.</td><td>No period given. Localise is on Google's provider list.</td></tr>
+    <tr><td>CME Automotive</td><td>Undated</td><td>An Essex van dealer: 79 conversions in one quarter at an average £18 per lead. A Glasgow van dealer: £17 per lead. Average CPC of £0.15 across its accounts.</td><td>The page is undated, and the CPC has no period or geography.</td></tr>
+   </tbody>
+  </table></div>
+  <div class="x-prose">
+   <p>Read these as direction, not forecasts. Every one is a vendor's own best case, published to win business. Two things still stand out. Every UK report that gives a cost per click puts it under 30p, and every vendor comparison we found reports lower costs than the alternative it was measured against. MotorK has also published gains of 27% more leads at a 21% lower cost per lead over three months, but it names no country, so we leave it out of the UK picture. Car Dealer Magazine appears to have covered the UK launch, but its pages would not load for us, so we have not used them.</p>
+   <h3>How to set a budget</h3>
+   <p>Work backwards from a cost per lead you can afford. Gross profit per sale, multiplied by the share of enquiries that turn into sales, gives the most you can pay for an enquiry. As an illustration only: £1,500 of gross profit and one sale in every ten enquiries means an enquiry is worth up to £150 before you lose money, which is a long way above any of the vendor figures above. Set the budget, then hold the campaign through Google's four to six week window before you change anything.</p>
+   <h3>The costs that are not on Google's invoice</h3>
+   <ul>
+    <li><strong>A second Merchant Center account</strong> that can never run Shopping or free listings once allowlisted.</li>
+    <li><strong>Website changes:</strong> stock numbers on every vehicle page, availability shown on load, fee-inclusive prices, clean photos, and AdsBot allowed through any bot protection.</li>
+    <li><strong>Feed production:</strong> a vehicle feed that refreshes often enough to drop sold stock the same day. Trajekt's <a href="/pricing">self-serve plans</a> are free for 90 days with no card; vehicle ads output starts on the £19 a month Starter plan, and twice-daily refresh on the £49 Growth plan. Dealers who want the whole job handled use the <a href="/managed-feed-management">managed feed service</a>, from £300 a month.</li>
+    <li><strong>Someone's time:</strong> reading Merchant Center issues, answering Google's re-review requests and keeping store codes clean as sites open and close.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec" id="providers">
+ <div class="x-wrap x-narrow">
+  <span class="x-eyebrow">Vehicle Feed Service Providers</span>
+  <h2 class="x-h2">Google's provider programme, and whether you need one.</h2>
+  <div class="x-prose">
+   <p>Google runs a Vehicle Feed Service Provider (VFSP) programme for third parties that create and manage Merchant Center accounts and vehicle feeds for dealers, and handle Google's data quality approval on their behalf. Google says using a provider has a cost, and the provider sets it.</p>
+   <h3>What a provider has to do to join</h3>
+   <ol>
+    <li>Hold a Merchant Center advanced account, the multi-client account type.</li>
+    <li>Email Google's vehicle ads provider team to register interest.</li>
+    <li>Follow Google's vehicle ads implementation guide.</li>
+    <li>Get at least five sub-accounts through the standard data quality review. Google says passing five in a row at the first attempt can lead to approval.</li>
+   </ol>
+   <p>Providers must refresh feeds daily. In return they get automated allowlisting of their dealers' sub-accounts, a simpler data approval process and dedicated Google support. That is the real advantage: a provider's dealers are allowlisted automatically rather than through the contact form.</p>
+   <h3>The UK providers Google lists</h3>
+   <p>Google's provider list, as we read it on 16 December 2026, names 11 providers against the UK or GB:</p>
+   <ul>
+    <li>AdFeeder</li>
+    <li>67 Degrees</li>
+    <li>ATG</li>
+    <li>Auto Social Ltd</li>
+    <li>Autoweb</li>
+    <li>Bluesky Interactive</li>
+    <li>Haswent</li>
+    <li>We Advertise Any Car</li>
+    <li>Localise (also listed for France)</li>
+    <li>ClickDealer</li>
+    <li>D2C Media Inc</li>
+   </ul>
+   <p>We read the list from Google Ads Help and could not check every provider-to-country pairing cleanly, so confirm on Google's live page before you rely on it. Providers join and leave.</p>
+   <h3>Where Trajekt fits</h3>
+   <p>Trajekt is not on Google's provider list. A dealer working with us goes through Google's standard route: the contact form, the allowlist and the standard data quality review, on a dedicated Merchant Center account. What we do is the work around that route: preparing the account so it meets the prerequisites first time, building a feed from your own stock data that passes the page checks, and monitoring it daily once live.</p>
+   <h3>Provider or direct?</h3>
+   <p>A provider makes sense if you want allowlisting handled automatically and one supplier for the account, the feed and Google's approval. Going direct makes sense if your vehicle pages and stock data are already clean, you want the Merchant Center account to sit in your own name, and you want the feed to come from your DMS rather than a provider's platform. Whichever you choose, ask who owns the Merchant Center account and what happens to it if you leave, because an allowlisted account cannot simply be recreated.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="drawbacks">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Where it falls short</span>
+  <h2 class="x-h2">The honest drawbacks.</h2>
+  <p class="x-sub">Vehicle ads are the most direct way to put forecourt stock in front of UK searchers. They are also a beta with real limits.</p>
+  <div class="x-grid3">
+   <div class="x-card"><span class="x-tag x-tag-bad">Access</span><h3>Still a beta, and allowlisting is permanent</h3><p>You cannot self-enable, there is no published timescale for the allowlist, and the account you allowlist can never run Shopping again. Beta terms can change without much notice.</p></div>
+   <div class="x-card"><span class="x-tag x-tag-bad">Reach</span><h3>Search only in the UK</h3><p>Display placements for vehicle ads are limited to Australia, Canada and the US, and vehicle listings in text ads are US only. UK reach is Google Search.</p></div>
+   <div class="x-card"><span class="x-tag x-tag-bad">Transparency</span><h3>No published billing or benchmarks</h3><p>Google publishes no UK click or lead costs and does not describe how vehicle ads in Performance Max are billed. Every UK figure in public comes from a vendor.</p></div>
+   <div class="x-card"><span class="x-tag x-tag-bad">Strictness</span><h3>Unforgiving matching rules</h3><p>A 3% mileage gap, an unlisted admin fee or a sold car left in the feed can bring an account warning, and repeated mismatches can end in suspension.</p></div>
+   <div class="x-card"><span class="x-tag x-tag-bad">Fit</span><h3>Rules written for the US</h3><p>Dealer licences, title status and the body style list are written in US terms. UK dealers have to interpret them, and Google names no UK equivalents.</p></div>
+   <div class="x-card"><span class="x-tag x-tag-bad">Scope</span><h3>Vans and caravans unsettled</h3><p>Motorbikes are out. Whether ordinary panel vans count as passenger vehicles is not stated, and UK serving for touring caravans is not confirmed.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec" id="channels">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Google, Meta and Microsoft</span>
+  <h2 class="x-h2">One stock list, three different vehicle feeds.</h2>
+  <p class="x-sub">The same vehicles power Google Vehicle Ads, Meta Automotive Inventory Ads and Microsoft automotive ads, but each channel names and formats the data differently, and each reaches a different moment in the buyer's search.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th>Data</th><th>Google Vehicle Ads</th><th>Meta Automotive Inventory Ads</th></tr></thead>
+   <tbody>
+    <tr><td>UK access</td><td>Open beta: apply and be allowlisted</td><td>Vehicles catalogue in Commerce Manager</td></tr>
+    <tr><td>Where ads show</td><td>Google Search</td><td>Facebook and Instagram</td></tr>
+    <tr><td>Identifier</td><td><code>id</code>, shown on the vehicle page</td><td><code>vehicle_id</code>, your stock number is fine</td></tr>
+    <tr><td>Make</td><td><code>brand</code></td><td><code>make</code></td></tr>
+    <tr><td>Mileage</td><td><code>mileage</code>, such as 24533 Miles</td><td><code>mileage.value</code> plus <code>mileage.unit</code></td></tr>
+    <tr><td>Colour</td><td><code>color</code></td><td><code>exterior_color</code></td></tr>
+    <tr><td>New or used</td><td><code>condition</code>: New or Used</td><td><code>state_of_vehicle</code>: New, Used or CPO</td></tr>
+    <tr><td>Images</td><td>1 main plus up to 10 more</td><td>Up to 20</td></tr>
+    <tr><td>Location</td><td><code>store_code</code> from your Business Profile</td><td>Dealership address plus latitude and longitude</td></tr>
+    <tr><td>Title</td><td>Ignored; Google builds its own</td><td><code>title</code> required</td></tr>
+   </tbody>
+  </table></div>
+  <div class="x-prose" style="margin-top:28px">
+   <p>Google catches buyers who already know what they want and are searching for it. Meta reaches people browsing who have shown interest, which suits stock that sells on looks or price. Many dealers run both, from one stock list with two outputs: see the full <a href="/meta-vehicle-ads-feed">Meta Automotive Inventory Ads</a> specification and our <a href="/blog/vehicle-ads-google-vs-meta">vehicle ads on Google versus Meta</a> comparison.</p>
+   <p>Microsoft Advertising runs feed-based automotive ads across Bing without a Merchant Center account. They launched in 2021 as an open beta in the US and the UK, and Microsoft's own pages do not confirm the current UK status: see <a href="/microsoft-vehicle-ads">Microsoft vehicle ads</a>. For all three side by side, read <a href="/vehicle-ads-guide">vehicle ads compared</a>. If you are weighing vehicle ads against portal listings, our guide to <a href="/autotrader-alternatives">Auto Trader alternatives</a> sets out the costs and trade-offs.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="who">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Who it suits</span>
+  <h2 class="x-h2">Which dealers should apply now, and which should wait.</h2>
+  <div class="x-grid2">
+   <div class="x-card"><span class="x-tag x-tag-good">Apply now</span><h3>Franchise and independent car dealers with their own vehicle pages</h3><p>If every car has its own page on your website, with the stock number, price and mileage visible, and your stock comes from a DMS or a website stock feed, you are the dealer the format was built for. Start with <a href="/used-car-dealer-feed">a used car dealer feed</a> and add Meta from the same data.</p></div>
+   <div class="x-card"><span class="x-tag x-tag-good">Apply now</span><h3>Multi-site groups</h3><p>Store codes and per-site targeting make vehicle ads a natural fit for groups, as long as each site has a verified Business Profile with a permanent code, and each vehicle is submitted once with its site codes.</p></div>
+   <div class="x-card"><span class="x-tag">Apply, and ask</span><h3>Motorhome, campervan, caravan and van specialists</h3><p>Motorhomes and campervans are in policy. Touring caravans and ordinary vans are less certain. Apply, ask Google which categories are enabled, and keep the uncertain stock on its own custom label.</p></div>
+   <div class="x-card"><span class="x-tag x-tag-bad">Not eligible or not ready</span><h3>Brokers, motorbike dealers and portal-only dealers</h3><p>Brokers and private sellers are excluded, and so are motorcycles. A dealer whose only online stock is on portals has no vehicle pages for the ads to land on. Fix the website first, then apply.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec">
  <div class="x-wrap">
   <span class="x-eyebrow">Data sources</span>
   <h2 class="x-h2">Building the feed from what you already have.</h2>
   <p class="x-sub">You rarely need a new system. The feed can come from a DMS export, your website provider's stock feed, an API or a scheduled CSV. The best source is whichever one your vehicle pages are built from, because that keeps price and mileage matching by default.</p>
   <div class="x-grid3">
-   <div class="x-card">{{ICON:cpu}}<h3>DMS export</h3><p>The most complete data, including stock numbers, registration dates and trim. We map it to Google's attribute names and units.</p><a class="more" href="/dms-vehicle-feeds">DMS vehicle feeds</a></div>
-   <div class="x-card">{{ICON:globe}}<h3>Website stock feed</h3><p>Your website provider's XML or CSV. Usually closest to what buyers see, which makes landing page matching easier.</p><a class="more" href="/used-car-dealer-feed">Used car dealer feeds</a></div>
+   <div class="x-card">{{ICON:cpu}}<h3>DMS export</h3><p>The most complete data, including stock numbers, registration dates, trim and often margin and days in stock. We map it to Google's attribute names and units.</p><a class="more" href="/dms-vehicle-feeds">DMS vehicle feeds</a></div>
+   <div class="x-card">{{ICON:globe}}<h3>Website stock feed</h3><p>Your website provider's XML or CSV. Usually closest to what buyers see, which makes page matching easier.</p><a class="more" href="/used-car-dealer-feed">Used car dealer feeds</a></div>
    <div class="x-card">{{ICON:folder}}<h3>Scheduled CSV</h3><p>A file your team or provider drops on a schedule. Fine as a start, as long as it refreshes often enough to remove sold stock.</p><a class="more" href="/google-merchant-center">Merchant Center data sources</a></div>
   </div>
+  <p class="x-note">Running it yourself? The Trajekt app reads your stock from a feed or file link and outputs a Google Vehicle Ads XML feed and a Meta vehicle CSV from the same data, with a rules engine to fix values such as prices and custom labels. Vehicle outputs are included from the Starter plan.</p>
   <div class="x-chips" style="margin-top:32px">
    <a href="/keyloop-vehicle-feed">Keyloop</a><a href="/motordesk-vehicle-feed">MotorDesk</a><a href="/tekion-vehicle-feed">Tekion</a><a href="/dragondms-vehicle-feed">DragonDMS</a><a href="/navigator-feed">Navigator</a><a href="/dms-vehicle-feeds">All DMS integrations</a>
   </div>
  </div>
 </section>
 
-<section class="x-sec">
- <div class="x-wrap">
-  <span class="x-eyebrow">Google, Meta and Microsoft</span>
-  <h2 class="x-h2">One stock list, three different vehicle feeds.</h2>
-  <p class="x-sub">The same vehicles power Google Vehicle ads, Meta Automotive Inventory Ads and Microsoft automotive ads, but each channel names and formats the data differently.</p>
-  <div class="x-tablewrap"><table class="x-table">
-   <thead><tr><th>Data</th><th>Google Vehicle ads</th><th>Meta Automotive Inventory Ads</th></tr></thead>
-   <tbody>
-    <tr><td>UK access</td><td>Open beta: apply and be allowlisted</td><td>Vehicles catalogue in Commerce Manager</td></tr>
-    <tr><td>Identifier</td><td><code>id</code>, shown on the vehicle page</td><td><code>vehicle_id</code>, your stock number is fine</td></tr>
-    <tr><td>Make</td><td><code>brand</code></td><td><code>make</code></td></tr>
-    <tr><td>Mileage</td><td><code>mileage</code>, such as 24533 Miles</td><td><code>mileage.value</code> plus <code>mileage.unit</code></td></tr>
-    <tr><td>Colour</td><td><code>color</code></td><td><code>exterior_color</code></td></tr>
-    <tr><td>New or used</td><td><code>condition</code>: New or Used</td><td><code>state_of_vehicle</code>: New, Used or CPO</td></tr>
-    <tr><td>Location</td><td><code>store_code</code> from your Business Profile</td><td>Dealership address plus latitude and longitude</td></tr>
-   </tbody>
-  </table></div>
-  <p class="x-note">Microsoft runs feed-based automotive ads across Bing without a Merchant Center account: see <a href="/microsoft-vehicle-ads">Microsoft vehicle ads</a>. Full Meta specification: <a href="/meta-vehicle-ads-feed">Meta vehicle ads feed</a>. For strategy, read <a href="/blog/vehicle-ads-google-vs-meta">vehicle ads on Google versus Meta</a>, our <a href="/blog/google-vehicle-ads-uk-guide">Google Vehicle ads UK guide</a> and the wider <a href="/vehicle-ads-guide">vehicle ads guide</a>.</p>
+<section class="x-sec alt" id="checklist">
+ <div class="x-wrap x-narrow">
+  <span class="x-eyebrow">Before you apply</span>
+  <h2 class="x-h2">The pre-launch checklist.</h2>
+  <ol class="x-ol">
+   <li>A new Merchant Center account with a UK address, a customer service phone number and a claimed website, and nothing else on it until Google confirms the allowlist.</li>
+   <li>Every other sub-account under the same advanced account checked against the prerequisites.</li>
+   <li>A unique, permanent store code on every Business Profile, or a shop data source, with verified locations.</li>
+   <li>Stock number, price, mileage, availability and the dealership name and town visible on every vehicle page on load.</li>
+   <li>Feed price includes VAT and every compulsory fee, and matches the page and its structured data.</li>
+   <li>Google's names and values for <code>brand</code>, <code>model</code>, <code>color</code>, <code>engine</code> and <code>condition</code>; trim in <code>trim</code>; no <code>availability</code> or <code>title</code> columns.</li>
+   <li>Link templates with <code>?store={store_code}</code> that resolve to the vehicle's own page, with AdsBot allowed through robots.txt and any bot protection.</li>
+   <li>Real photography, front three-quarter first, with no banners, logos or watermarks.</li>
+   <li>Finance figures in <code>installment</code> that match the page's default representative example, if you use them.</li>
+   <li>Sold and reserved stock removed at every refresh, and at least 10 clean vehicles before review.</li>
+   <li>Conversion tracking on enquiry forms and calls from vehicle pages.</li>
+  </ol>
+  <div class="post-verdict"><h3>The Trajekt verdict</h3><p><strong>UK dealers should apply for Google Vehicle Ads, but only from a dedicated account, and only once the feed and the vehicle pages are built from the same stock data.</strong> Since April 2026 Google checks every vehicle against its page, so data consistency now decides whether ads run, not campaign settings. The strongest case against is that this is still a beta: allowlisting is permanent, UK reach is Search only, and Google publishes no billing detail or UK benchmarks. The vendor figures that exist all point the same way, at clicks in pence and leads cheaper than portals, but they are vendors' figures. For most dealers that argues for applying carefully rather than waiting, because the setup work (stock numbers on pages, fee-inclusive prices, clean photos, clean store codes) also fixes your Meta and Microsoft feeds.</p></div>
  </div>
 </section>
 
-<section class="x-sec alt">
+<section class="x-sec">
  <div class="x-wrap x-split rev">
   <div class="x-txt">
    <span class="x-eyebrow">We run it for you</span>
-   <h2>Google Vehicle ads, handled by a specialist.</h2>
-   <p>The beta process is unforgiving and the matching rules leave little room for drift. Our managed service puts a named vehicle feed specialist on your account, working on our own feed engine, so you do not have to learn Merchant Center to get vehicles live.</p>
+   <h2>Google Vehicle Ads, handled by a specialist.</h2>
+   <p>The beta process is unforgiving and the matching rules leave little room for drift. Our managed service puts a named vehicle feed specialist on your account, working on our own feed engine, so you do not have to learn Merchant Center to get vehicles live. We are not a Google Vehicle Feed Service Provider, so you apply on your own dedicated account through Google's standard allowlist.</p>
    <ul class="x-list">
     <li>{{ICON:user}}<span>A named specialist who knows your stock and your sites</span></li>
     <li>{{ICON:clipboard}}<span>Help preparing the dedicated account and the allowlist application</span></li>
     <li>{{ICON:plug}}<span>Feed built from your DMS or stock file, with store codes for every site</span></li>
-    <li>{{ICON:eye}}<span>Daily monitoring of disapprovals and landing page mismatches</span></li>
+    <li>{{ICON:eye}}<span>Daily monitoring of disapprovals and feed-versus-page mismatches</span></li>
     <li>{{ICON:refresh}}<span>Sold stock out fast, new arrivals and price changes in</span></li>
     <li>{{ICON:mail}}<span>A weekly report in plain English: what is live, what was fixed, what is next</span></li>
    </ul>
-   <p>Managed feeds are priced on scope, after a free audit of your current stock data. <a href="/managed-feed-management">How the managed service works</a>.</p>
+   <p>Managed feeds run from £300 a month, priced on scope after a free audit of your current stock data. <a href="/managed-feed-management">How the managed service works</a>.</p>
    <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=google-vehicle-ads-feed&amp;v=auto" data-cta="audit">Book a free vehicle feed audit</a></div>
   </div>
   <div class="x-vis" aria-label="Example weekly report">
@@ -245,21 +900,105 @@
  </div>
 </section>
 
-<section class="x-sec">
+<section class="x-sec alt" id="faq">
  <div class="x-wrap">
   <span class="x-eyebrow">Questions</span>
-  <h2 class="x-h2">Google Vehicle ads questions, answered.</h2>
+  <h2 class="x-h2">Google Vehicle Ads questions, answered.</h2>
   <div class="x-faq">
-   <details open><summary>Are Google Vehicle ads available in the UK?</summary><div class="a"><p>Yes, as an open beta. UK dealers check the prerequisites, apply through Google's vehicle ads contact form and must be allowlisted before the vehicle ads add-on can be enabled in Merchant Center. The account used must be a dedicated Merchant Center account with a UK business address.</p></div></details>
-   <details><summary>What does a Google Vehicle ads feed need?</summary><div class="a"><p>Every vehicle needs an id, google_product_category (916 for cars, trucks and vans), vehicle_fulfillment, price including all taxes and non-optional charges, condition, brand, model, year, mileage with its unit, color and a main image. In-store offers also need a store_code that matches your Business Profile and a link_template; online offers need a link.</p></div></details>
-   <details><summary>Do I need a VIN for Google Vehicle ads in the UK?</summary><div class="a"><p>No. In the UK and EEA you submit your own id, such as your stock number, as the alternative identifier. That id should also appear on the vehicle's landing page.</p></div></details>
-   <details><summary>Can I use my existing Merchant Center account?</summary><div class="a"><p>No. UK vehicle ads need a dedicated Merchant Center account. During allowlisting it must have no data sources, no Shopping ads or free listings and no Google Ads link. Once the account is allowlisted for UK vehicle ads this cannot be undone, and other marketing methods are permanently disabled on it, so keep your retail Shopping account separate.</p></div></details>
-   <details><summary>Should the vehicle price in the feed include VAT?</summary><div class="a"><p>Yes. For the UK, Google requires the price to include all taxes and non-optional charges, in a format such as 18995.00 GBP. It must also match the price on the vehicle's landing page, so any compulsory admin or preparation fee belongs in both.</p></div></details>
-   <details><summary>Why are my vehicles disapproved for a landing page mismatch?</summary><div class="a"><p>Google compares the feed with each vehicle's page. Since mid-April 2026 vehicles are disapproved when availability, condition, price, mileage, VIN, brand or model differ, or when the link, link_template or ads_redirect does not lead to the right page. The fix is to correct the source data so the feed and the page say the same thing.</p></div></details>
-   <details><summary>Can I advertise caravans and motorhomes with Google Vehicle ads?</summary><div class="a"><p>Google's specification includes categories for camper vans (920) and travelling trailers (4243), and its policies allow campers and non-motorised trailers. Motorcycles, boats and vehicles needing a commercial licence are excluded. Confirm which categories are enabled for your account when you apply, as the UK is still in open beta.</p></div></details>
-   <details><summary>Can you set up and run Google Vehicle ads for us?</summary><div class="a"><p>Yes. A named vehicle feed specialist helps you prepare the account and the allowlist application, builds the feed from your DMS or stock file, monitors approvals daily, gets sold stock out fast and sends a weekly plain-English report. The managed service is priced on scope after a free audit.</p></div></details>
+   <details open><summary>Are Google Vehicle Ads available in the UK?</summary><div class="a"><p>Yes, as an open beta. Google's current help pages list the UK alongside France, Germany, Italy, Spain and the Netherlands as open beta countries, so you check the prerequisites, apply through Google's vehicle ads contact form and wait to be allowlisted before the vehicle ads add-on can be enabled in Merchant Center. A September 2024 Google announcement said vehicle ads would be available to all UK advertisers from October 2024, but the live pages still describe allowlisting, so plan for it. The account must be a dedicated Merchant Center account with a UK business address.</p></div></details>
+   <details><summary>What does a Google Vehicle Ads feed need?</summary><div class="a"><p>Every vehicle needs an id, google_product_category (916 for cars, vans and lorries), vehicle_fulfillment, a price including all taxes and non-optional charges, condition, brand, model, year, mileage with its unit, color and a main image. In-store offers also need a store_code that matches your Business Profile and a link_template containing the {store_code} placeholder; online offers need a link.</p></div></details>
+   <details><summary>Do I need a VIN for Google Vehicle Ads in the UK?</summary><div class="a"><p>No. VIN is optional in the UK. You submit your own id, such as your stock number, as the identifier, and in the UK that id must also appear on the vehicle's page. If you do send a VIN it must be 17 characters and unique to one offer.</p></div></details>
+   <details><summary>Can I use my existing Merchant Center account?</summary><div class="a"><p>No. UK vehicle ads need a dedicated Merchant Center account. When it is allowlisted it must have no data sources, no Shopping ads or free listings and no Google Ads link. Allowlisting cannot be undone, and other marketing methods stay disabled on that account for good, so keep your retail Shopping account separate.</p></div></details>
+   <details><summary>Should the vehicle price in the feed include VAT?</summary><div class="a"><p>Yes. For the UK, Google requires the price to include all taxes and non-optional charges the buyer actually pays, in a format such as 18995.00 GBP. It must also match the most prominent price on the vehicle's page, so any compulsory admin or preparation fee belongs in both. Vans priced plus VAT on the page need the VAT-inclusive figure in the feed and on the page.</p></div></details>
+   <details><summary>Why are my vehicles disapproved for a landing page mismatch?</summary><div class="a"><p>Since mid-April 2026 Google checks each vehicle in the feed against its page and reports mismatches in price, mileage, VIN, brand, model, availability or condition under Account issues. Mismatches carry an account warning with a deadline, and if they are not corrected Google can disapprove the vehicles or suspend the account. Pages that cannot be reached, or that are not specific to the vehicle, are disapproved. The fix is to correct the source data so the feed and the page say the same thing, then request a re-review.</p></div></details>
+   <details><summary>Can I advertise caravans and motorhomes with Google Vehicle Ads?</summary><div class="a"><p>On paper, yes. Google's policies allow campers, RVs and non-motorised trailers, and its specification lists camper vans (920) and travel trailers (4243) for every vehicle ads country. But a separate Google notice expanding vehicle ads to non-motorised vehicles is labelled for the US, so UK serving for touring caravans is not confirmed. Ask Google which categories are enabled for your account when you apply.</p></div></details>
+   <details><summary>Can you set up and run Google Vehicle Ads for us?</summary><div class="a"><p>Yes. A named vehicle feed specialist helps you prepare the dedicated account and the allowlist application, builds the feed from your DMS or stock file, monitors approvals and mismatches daily, gets sold stock out fast and sends a weekly plain-English report. Trajekt is not on Google's Vehicle Feed Service Provider list, so your account goes through Google's standard allowlist and review. The managed service runs from £300 a month, priced on scope after a free audit.</p></div></details>
+   <details><summary>How long does it take to get Google Vehicle Ads live?</summary><div class="a"><p>Google does not publish a timescale for the allowlist decision. After that, the initial policy review needs at least 10 eligible vehicles and typically takes up to 5 business days, and the initial data quality review of your vehicle pages takes 3 to 5 working days from upload. Once campaigns start, Google says ads can take up to 48 hours to serve, about two weeks to ramp up and four to six weeks before results are worth comparing.</p></div></details>
+   <details><summary>How much do Google Vehicle Ads cost?</summary><div class="a"><p>There is no listing or programme fee. Spend runs through your Google Ads campaign budget and bid strategy. Google does not publish UK cost-per-click or cost-per-lead figures for vehicle ads, and its Performance Max vehicle pages do not describe billing. UK vendors have published their own results, such as Spidersnet reporting about 17p per click and about £9 per enquiry across its independent dealers in August 2026, but these are vendor-reported figures, not Google's.</p></div></details>
+   <details><summary>What is a Google Vehicle Feed Service Provider?</summary><div class="a"><p>It is a Google programme for third parties that create and manage Merchant Center accounts and vehicle feeds for dealers and handle Google's data quality approval for them. Providers need an advanced account, must get at least five sub-accounts through the standard data quality review and must refresh feeds daily. In return they get automated allowlisting of sub-accounts and dedicated support. Google lists 11 providers for the UK. The provider sets its own price.</p></div></details>
+   <details><summary>Can motorbike dealers use Google Vehicle Ads?</summary><div class="a"><p>No. Google's vehicle ads policies exclude motorcycles and motorised bikes, along with boats, farm vehicles, race cars and vehicles that need a commercial licence. Motorbike dealers usually list bikes in Meta automotive inventory ads instead, and use Google Shopping for parts, helmets and riding gear.</p></div></details>
+   <details><summary>Do Google Vehicle Ads show anywhere other than Google Search in the UK?</summary><div class="a"><p>Not at the moment. Google says a vehicle data source without other assets shows ads on Google Search only. Vehicle ads on the Display Network are limited to Australia, Canada and the United States, and vehicle feeds inside Search text ads are United States only.</p></div></details>
   </div>
-  <p class="x-note">Leisure dealers: see <a href="/advertise-caravans">caravans</a>, <a href="/advertise-motorhomes">motorhomes</a> and <a href="/advertise-campervans">campervans</a>. All channels for dealers: <a href="/for-automotive">automotive feed management</a>.</p>
+  <p class="x-note">Leisure dealers: see <a href="/advertise-caravans">caravans</a>, <a href="/advertise-motorhomes">motorhomes</a> and <a href="/advertise-campervans">campervans</a>. Motorbike dealers: see <a href="/google-ads-motorbike-dealers">what bike dealers can run on Google</a>. All channels for dealers: <a href="/for-automotive">automotive feed management</a>.</p>
+ </div>
+</section>
+
+<section class="x-sec" id="sources">
+ <div class="x-wrap x-narrow">
+  <span class="x-eyebrow">Sources</span>
+  <h2 class="x-h2">Related reading and sources.</h2>
+  <div class="x-prose">
+   <h3>Related reading</h3>
+   <ul>
+    <li><a href="/vehicle-ads-guide">Vehicle ads compared: Google, Meta and Microsoft for UK dealers</a></li>
+    <li><a href="/blog/vehicle-ads-google-vs-meta">Meta vs Google Vehicle Ads: the feed data you need</a></li>
+    <li><a href="/blog/vehicle-feed-direct-vs-website">Your vehicle feed should not go through your website</a></li>
+    <li><a href="/blog/dms-google-meta-vehicle-ads">UK dealer management systems for vehicle ads</a></li>
+    <li><a href="/blog/advertise-leisure-vehicles-online">Advertise caravans, motorhomes and campervans</a></li>
+    <li><a href="/merchant-center-errors#google-vehicle-ads-issues">Every Google Vehicle Ads issue, explained</a></li>
+   </ul>
+   <h3>Sources</h3>
+  </div>
+  <ol class="post-sources">
+   <li><a href="https://support.google.com/google-ads/answer/11189169?hl=en-GB" rel="nofollow noopener" target="_blank">Vehicle ads overview</a>, Google Ads Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/11189169?hl=en-GB" rel="nofollow noopener" target="_blank">About vehicle ads (country availability)</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/15560833?hl=en-GB" rel="nofollow noopener" target="_blank">Prerequisites for vehicle ads in the EEA and the UK</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/contact/vehicle_listing_ads" rel="nofollow noopener" target="_blank">Vehicle ads onboarding contact form</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/14933131" rel="nofollow noopener" target="_blank">Vehicle ads available to all UK advertisers (announcement, September 2024)</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/15312145?hl=en-GB" rel="nofollow noopener" target="_blank">Vehicle ads activation</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/11192663?hl=en-GB" rel="nofollow noopener" target="_blank">Vehicle ads primary data source specification</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/11544533?hl=en-GB" rel="nofollow noopener" target="_blank">Vehicle ad policies</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/14154510?hl=en-GB" rel="nofollow noopener" target="_blank">VIN [VIN]</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/14546138?hl=en-GB" rel="nofollow noopener" target="_blank">Date first registered [date_first_registered]</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/14546146" rel="nofollow noopener" target="_blank">CO2 emissions [co2_emissions]</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/16911068" rel="nofollow noopener" target="_blank">Vehicle ads data quality will show in account issues</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/topic/15493373?hl=en" rel="nofollow noopener" target="_blank">How to fix vehicle ads issues (topic index)</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/16635961?hl=en-GB" rel="nofollow noopener" target="_blank">How to fix: Vehicle price mismatch</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/16635591?hl=en-GB" rel="nofollow noopener" target="_blank">How to fix: Vehicle mileage mismatch</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/16635968?hl=en-GB" rel="nofollow noopener" target="_blank">How to fix: Vehicle mismatch</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/16636260?hl=en-GB" rel="nofollow noopener" target="_blank">How to fix: Vehicle availability mismatch</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/16635742?hl=en-GB" rel="nofollow noopener" target="_blank">How to fix: Vehicle condition mismatch</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/15175676?hl=en-GB" rel="nofollow noopener" target="_blank">How to fix: New vehicle's mileage is too high</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/13807603?hl=en-GB" rel="nofollow noopener" target="_blank">How to fix: Vehicle description page errors</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/15201422?hl=en-GB" rel="nofollow noopener" target="_blank">How to fix: Generic landing page</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/15201211?hl=en-GB" rel="nofollow noopener" target="_blank">How to fix: Item missing required attribute</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/15141850?hl=en-GB" rel="nofollow noopener" target="_blank">How to fix: Invalid vehicle image</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/15174398?hl=en-GB" rel="nofollow noopener" target="_blank">How to fix: Promotional overlay on Vehicle image</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/11354841?hl=en-GB" rel="nofollow noopener" target="_blank">How to fix: Missing valid in-store store code</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/11488924?hl=en-GB" rel="nofollow noopener" target="_blank">How to fix: Store not under linked Business Profile</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/11490667?hl=en-GB" rel="nofollow noopener" target="_blank">How to fix: Unverified store</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/15176154" rel="nofollow noopener" target="_blank">How to fix: Ineligible for in-store vehicle fulfilment</a>, Google Merchant Center Help, checked 14 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/16593304" rel="nofollow noopener" target="_blank">How to fix: Matching error</a>, Google Merchant Center Help, checked 14 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/15142357?hl=en-GB" rel="nofollow noopener" target="_blank">How to fix: Duplicate offer with same VIN</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/11276085" rel="nofollow noopener" target="_blank">How to fix: Pending initial policy review for vehicle ads</a>, Google Merchant Center Help, checked 14 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/15779838?hl=en-GB" rel="nofollow noopener" target="_blank">How to fix: Pending initial data quality review</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/17091241" rel="nofollow noopener" target="_blank">Vehicle ads expansion to ATVs and non-motorised vehicles (US)</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/15175290?hl=en-GB" rel="nofollow noopener" target="_blank">How to fix: Dealership license cannot be verified</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/google-ads/answer/11190670?hl=en-GB" rel="nofollow noopener" target="_blank">Vehicle ads image guidelines</a>, Google Ads Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/google-ads/answer/17035779" rel="nofollow noopener" target="_blank">Vehicle ads installments [installment]</a>, Google Ads Help, checked 14 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/13778993?hl=en-GB" rel="nofollow noopener" target="_blank">Enable vehicle ads in your Performance Max campaigns</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/google-ads/answer/16857388" rel="nofollow noopener" target="_blank">Enable vehicle ads in your Standard Shopping campaigns</a>, Google Ads Help, checked 14 December 2026</li>
+   <li><a href="https://support.google.com/google-ads/answer/13837303" rel="nofollow noopener" target="_blank">Vehicle ads will be upgraded to Performance Max with vehicle feeds</a>, Google Ads Help, checked 14 December 2026</li>
+   <li><a href="https://support.google.com/google-ads/answer/16920255" rel="nofollow noopener" target="_blank">About vehicle feeds on Search ads</a>, Google Ads Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/google-ads/answer/13717300" rel="nofollow noopener" target="_blank">About store goals in Performance Max</a>, Google Ads Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/google-ads/answer/17231734?hl=en-GB" rel="nofollow noopener" target="_blank">Build-to-order vehicle ads (beta)</a>, Google Ads Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/google-ads/answer/15531232" rel="nofollow noopener" target="_blank">Vehicle Feed Service Providers (provider list)</a>, Google Ads Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/merchants/answer/15534850" rel="nofollow noopener" target="_blank">Vehicle Feed Service Provider programme requirements</a>, Google Merchant Center Help, checked 16 December 2026</li>
+   <li><a href="https://support.google.com/business/answer/4542487" rel="nofollow noopener" target="_blank">Add and manage Business Profile store codes for bulk uploads</a>, Google Business Profile Help, checked 14 December 2026</li>
+   <li><a href="https://support.google.com/adspolicy/answer/10770884" rel="nofollow noopener" target="_blank">Financial services verification: United Kingdom</a>, Google Advertising Policies Help, checked 14 December 2026</li>
+   <li><a href="https://www.asa.org.uk/advice-online/compulsory-costs-and-charges-general.html" rel="nofollow noopener" target="_blank">Compulsory costs and charges: General</a>, CAP AdviceOnline, checked 14 December 2026</li>
+   <li><a href="https://www.asa.org.uk/advice-online/motoring-finance-and-leasing.html" rel="nofollow noopener" target="_blank">Motoring: Finance and leasing</a>, CAP AdviceOnline, checked 14 December 2026</li>
+   <li><a href="https://www.gov.uk/government/publications/price-transparency-cma209/providing-clear-and-accurate-information-about-prices-summary" rel="nofollow noopener" target="_blank">Providing clear and accurate information about prices: summary</a>, Competition and Markets Authority, checked 14 December 2026</li>
+   <li><a href="https://www.lewissilkin.com/insights/2026/11/24/fca-issues-revised-financial-promotions-rules-for-consumer-credit-102oas7" rel="nofollow noopener" target="_blank">FCA issues revised financial promotions rules for consumer credit</a>, Lewis Silkin, checked 14 December 2026</li>
+   <li><a href="https://www.smmt.co.uk/evs-power-up-used-car-market-in-three-year-growth-run/" rel="nofollow noopener" target="_blank">EVs power up used car market in three-year growth run</a>, SMMT, checked 14 December 2026</li>
+   <li><a href="https://ppc.land/vehicle-ads-break-free-from-performance-max-now-run-in-standard-shopping/" rel="nofollow noopener" target="_blank">Vehicle ads break free from Performance Max, now run in Standard Shopping</a>, PPC Land, checked 14 December 2026</li>
+   <li><a href="https://spidersnet.co.uk/blog/google-vehicle-ads-what-uk-dealers-are-actually-getting-back/" rel="nofollow noopener" target="_blank">Google Vehicle Ads: what UK dealers are actually getting back</a>, Spidersnet, 10 August 2026, checked 16 December 2026</li>
+   <li><a href="https://keyloop.com/blog/industry-insights/vehicle-listings-advertising-opportunity-automotive" rel="nofollow noopener" target="_blank">Vehicle listings advertising opportunity</a>, Keyloop, 6 August 2025, checked 16 December 2026</li>
+   <li><a href="https://localise.co.uk/localise-at-google-amsterdam-hq-leading-the-way-in-google-vehicle-ads/" rel="nofollow noopener" target="_blank">Localise at Google Amsterdam HQ: leading the way in Google Vehicle Ads</a>, Localise, 28 August 2024, checked 16 December 2026</li>
+   <li><a href="https://cmeautomotive.com/google-vehicle-ads/" rel="nofollow noopener" target="_blank">Google Vehicle Ads</a>, CME Automotive, undated, checked 16 December 2026</li>
+   <li><a href="https://www.motork.ai/blog/more-leads-less-cpl-motork-partnership-google-vehicle-ads" rel="nofollow noopener" target="_blank">More leads, less CPL: MotorK partnership with Google Vehicle Ads</a>, MotorK, 12 September 2025, checked 16 December 2026</li>
+   <li><a href="https://searchengineland.com/google-vehicle-listing-ads-uk-denmark-france-438899" rel="nofollow noopener" target="_blank">Report on vehicle listing ads in the UK, Denmark and France</a>, Search Engine Land, 2024, seen as a search snippet only, 16 December 2026</li>
+  </ol>
  </div>
 </section>
 

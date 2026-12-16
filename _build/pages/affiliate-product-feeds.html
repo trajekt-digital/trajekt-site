@@ -1,0 +1,729 @@
+<!--META
+{
+ "title": "Affiliate Product Feeds: Every UK Network's Spec | Trajekt",
+ "description": "Affiliate product feed specs for every UK network: Awin, CJ, Rakuten, Webgains, impact.com, Tradedoubler and more, with formats, fields and Google support.",
+ "path": "/affiliate-product-feeds",
+ "breadcrumb": [["Home", "/"], ["Affiliate product feeds", "/affiliate-product-feeds"]],
+ "schema": [
+  {"@type": "TechArticle", "@id": "https://www.trajekt.co.uk/affiliate-product-feeds#article",
+   "headline": "Affiliate product feeds: how to supply every UK network",
+   "description": "A UK retailer's guide to affiliate product feeds: how Awin, CJ, Rakuten Advertising, Webgains, Partnerize, impact.com, Tradedoubler, TradeTracker, Admitad, Adtraction, Daisycon, Optimise Media and Paid On Results take an advertiser feed, which formats and fields each documents, which accept Google Shopping format, field mapping across networks, common problems and which networks to feed first.",
+   "mainEntityOfPage": "https://www.trajekt.co.uk/affiliate-product-feeds",
+   "inLanguage": "en-GB",
+   "dateModified": "2026-12-16",
+   "author": {"@id": "https://www.trajekt.co.uk/#organization"},
+   "publisher": {"@id": "https://www.trajekt.co.uk/#organization"},
+   "about": [{"@type": "Thing", "name": "Affiliate product feed"}, {"@type": "Thing", "name": "Affiliate marketing networks"}, {"@type": "Thing", "name": "Awin"}, {"@type": "Thing", "name": "CJ"}, {"@type": "Thing", "name": "Rakuten Advertising"}, {"@type": "Thing", "name": "Webgains"}, {"@type": "Thing", "name": "impact.com"}, {"@type": "Thing", "name": "Tradedoubler"}]},
+  {"@type": "FAQPage", "mainEntity": [
+   {"@type": "Question", "name": "What is an affiliate product feed?", "acceptedAnswer": {"@type": "Answer", "text": "An affiliate product feed is a file, or an API upload, of every product you sell, with its price, link, image and stock, that you supply to an affiliate network. The network hosts it and adds tracking, and its publishers, such as comparison, cashback, voucher and content sites, download it or query it through an API to promote your products. Each network documents its own format and required fields."}},
+   {"@type": "Question", "name": "Can I use my Google Shopping feed for affiliate networks?", "acceptedAnswer": {"@type": "Answer", "text": "For some of them. CJ, Webgains, impact.com, Admitad and Adtraction say in their own documentation that they take a Google Shopping or Google Merchant Center format feed, and Awin now asks for Google format on new Retail feeds. Each adds its own rules: Webgains requires google_product_category and shipping, CJ requires brand and a gtin or mpn for new products, and Adtraction requires gtin, brand and extra UK fields. Tradedoubler, Optimise Media and Daisycon publish their own schemas, and Rakuten, Partnerize, TradeTracker and Paid On Results do not publish a current advertiser field list."}},
+   {"@type": "Question", "name": "What does a CJ product feed need?", "acceptedAnswer": {"@type": "Answer", "text": "CJ's Shopping spec follows Google Merchant Center. Every product needs id, title, description, link, availability, price and condition. brand is required when condition is new, and new products need a gtin or mpn. image_link is optional, and google_product_category is optional but needed for product reporting in CJ Insights. Files can be CSV, pipe-delimited, tab-delimited or XML, posted to CJ's SFTP or fetched by CJ from your server once a day."}},
+   {"@type": "Question", "name": "Does Tradedoubler accept a Google Shopping feed?", "acceptedAnswer": {"@type": "Answer", "text": "Tradedoubler's public developer documentation does not say so. It documents a REST Products API that takes JSON or XML in UTF-8, with its own field names: sourceProductId, name, description, price, productUrl, productImage and categories are required. Ask your Tradedoubler contact, who also supplies the feed ID, whether any other route is available for your programme."}},
+   {"@type": "Question", "name": "Which UK affiliate networks accept Google Shopping format?", "acceptedAnswer": {"@type": "Answer", "text": "Six networks say so in their own documentation: Awin, which requires Google format for new Retail feeds; CJ, whose Shopping spec follows Google Merchant Center; Webgains, which takes only Google format; impact.com, which accepts Google Merchant Center files alongside its own columns; Admitad, which takes Google Merchant XML; and Adtraction, which says a Google Shopping feed will in most cases work. The others either publish their own schema or no public spec at all."}},
+   {"@type": "Question", "name": "How often should an affiliate feed update?", "acceptedAnswer": {"@type": "Answer", "text": "At least daily, and the network sets the ceiling. Awin processes scheduled feeds daily, up to four times a day, or weekly, and recommends at least every 24 hours. CJ fetches once a day but accepts posted files as often as you like. Admitad updates every six hours, Optimise Media imports daily and Webgains fetches at a frequency you set. If your prices change during the day, choose a route that refreshes more than once."}},
+   {"@type": "Question", "name": "What happened to ShareASale and Affiliate Future feeds?", "acceptedAnswer": {"@type": "Answer", "text": "ShareASale closed on 6 October 2025 after its upgrade to Awin. Awin pulled former ShareASale feeds temporarily and translated them, but advertisers now need to host a feed Awin can fetch or use Awin's Shopify, WooCommerce or Shoplazza plugin. Adtraction bought Affiliate Future in November 2025, and in June 2026 said the migration was close to done, after which the Affiliate Future platform closes. Former Affiliate Future advertisers supply feeds to Adtraction's spec."}},
+   {"@type": "Question", "name": "Do Skimlinks and Sovrn Commerce need a product feed from me?", "acceptedAnswer": {"@type": "Answer", "text": "Not directly, on the evidence we found. Skimlinks says merchants start working with it through an affiliate network, and offers uploaded to Awin, CJ or Rakuten are synced to it. Sovrn Commerce builds its product data from merchant feeds and APIs, but whether merchants can send it a feed directly is not documented publicly. For both, the feed you give your network is the one that matters."}}
+  ]}
+ ]
+}
+-->
+<section class="x-hero">
+ <div class="x-wrap">
+  {{BREADCRUMB}}
+  <span class="pill"><span class="d"></span>Affiliate feed guide for UK retailers</span>
+  <h1 class="x-h1">Affiliate product feeds: how to supply every UK network.</h1>
+  <p class="x-lead">An affiliate product feed is the file of your products that a network hosts for its publishers: the comparison, cashback, voucher and content sites that sell for you on commission. Every UK network wants it differently. This guide sets out, network by network, how Awin, CJ, Rakuten Advertising, Webgains, Partnerize, impact.com, Tradedoubler, TradeTracker, Admitad, Adtraction, Daisycon, Optimise Media and Paid On Results take a feed, the formats and fields each one documents, which accept a Google Shopping feed, and where their documentation stops.</p>
+  <p class="post-updated" style="margin-top:18px">By <a href="/about#gav" rel="author">Gav Lowther</a> &nbsp;&#183;&nbsp; Updated 16 December 2026 &nbsp;&#183;&nbsp; 35 min read</p>
+  {{TWO_WAYS}}
+ </div>
+</section>
+
+<section class="x-sec tight">
+ <div class="x-wrap x-narrow">
+  <div class="x-callout" style="margin-top:0">{{ICON:book}}<div><strong>In short:</strong> six of the 13 active networks in this guide say in their own documentation that they take a Google Shopping format feed: Awin (now required for new Retail feeds), CJ, Webgains, impact.com, Admitad and Adtraction. Awin also keeps its own CSV format. Tradedoubler, Daisycon and Optimise Media publish their own schemas. Rakuten Advertising, Partnerize, TradeTracker and Paid On Results publish no current advertiser field list, so get the spec from your account manager before you build anything.</div></div>
+  <div class="post-keyfacts">
+   <div><b>13</b><span>active networks profiled, plus two that have closed or merged</span></div>
+   <div><b>6</b><span>accept a Google Shopping format feed, per their own documentation</span></div>
+   <div><b>4</b><span>publish no current advertiser field list</span></div>
+   <div><b>8</b><span>different column names for the same product ID</span></div>
+  </div>
+  <aside class="post-callout"><strong>How we built this guide.</strong> Every format, field name and limit below comes from the networks' own help centres and developer documentation, read on 16 December 2026: Awin's help centre, CJ's developer portal, Webgains' knowledge hub, the Partnerize API reference, impact.com's help centre, Tradedoubler's developer documentation, Admitad's knowledge base, Adtraction's feed page, Daisycon's advertiser FAQ and Optimise Media's documentation. Ownership and UK presence come from the networks' own pages, Companies House and trade press. Field names are copied exactly as each network writes them. Where documentation sits behind a login, we say so and do not guess. Where sources disagree, we say that too: Awin's own pages give three different answers on accepted file formats, Awin's FAQ lists more mandatory columns than its hosting guide, and TradeTracker's only public description of its feeds dates from 2012.</aside>
+  <nav class="post-callout" aria-label="Contents"><strong>On this page</strong>
+   <ol>
+    <li><a href="#what">What an affiliate product feed is, and who uses it</a></li>
+    <li><a href="#compare">Every UK network compared</a></li>
+    <li><a href="#awin">Awin</a>, <a href="#cj">CJ</a>, <a href="#rakuten">Rakuten Advertising</a>, <a href="#webgains">Webgains</a>, <a href="#partnerize">Partnerize</a>, <a href="#impact">impact.com</a>, <a href="#tradedoubler">Tradedoubler</a>, <a href="#tradetracker">TradeTracker</a>, <a href="#admitad">Admitad</a>, <a href="#adtraction">Adtraction</a>, <a href="#daisycon">Daisycon</a>, <a href="#optimise">Optimise Media</a>, <a href="#paid-on-results">Paid On Results</a></li>
+    <li><a href="#closed">Closed, merged and publisher-side networks</a></li>
+    <li><a href="#mapping">One catalogue, many networks: field mapping</a></li>
+    <li><a href="#problems">Common affiliate feed problems and fixes</a></li>
+    <li><a href="#falls-short">Where affiliate feeds fall short</a></li>
+    <li><a href="#choose">Which networks to feed, and in what order</a></li>
+    <li><a href="#ai">Affiliate feeds, Google Shopping and AI shopping</a></li>
+    <li><a href="#verdict">The verdict</a></li>
+    <li><a href="#trajekt">How Trajekt helps</a></li>
+    <li><a href="#faq">Questions</a></li>
+    <li><a href="#sources">Sources</a></li>
+   </ol>
+  </nav>
+ </div>
+</section>
+
+<section class="x-sec" id="what">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">The basics</p>
+  <h2 class="x-h2">What an affiliate product feed is, and who uses it.</h2>
+  <p class="x-sub">One file, three parties. You supply it, the network hosts it, and publishers turn it into listings that send you sales.</p>
+  <div class="x-prose">
+   <p>An affiliate product feed is a structured list of everything you sell: one row per product, with an ID, a name, a price, a product page link, an image and usually stock, brand and identifiers. You give it to the affiliate network you run your programme on. The network stores it, adds its own tracking to every link, and makes it available to the publishers who have joined your programme. Those publishers use it to build price comparison tables, cashback listings, deal pages, gift guides and product widgets, and they earn commission on the sales they send.</p>
+   <p>Without a feed, a publisher has to copy your products by hand, and most will not bother. With a good one, a comparison site can list your whole range automatically and keep its prices in step with yours. That is why networks ask for feeds, and why a broken one quietly costs sales.</p>
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>Party</th><th>What it does with the feed</th><th>Examples from the networks' documentation</th></tr></thead>
+    <tbody>
+     <tr><td>Advertiser (you)</td><td>Builds the file from your store and keeps it current, either at a URL the network fetches or by uploading or posting it.</td><td>Awin fetches over HTTP, HTTPS, FTP or SFTP. CJ accepts files posted to its SFTP. Tradedoubler takes products through a REST API.</td></tr>
+     <tr><td>Network</td><td>Fetches or receives the file, maps your columns to its own, flags errors and adds tracking to each link.</td><td>Awin has you map your columns and categories, then grades the feed green, amber or red. Partnerize inserts each partner's tracking into every link in the file.</td></tr>
+     <tr><td>Publishers</td><td>Download the feed, or query it through an API, after joining your programme.</td><td>Awin publishers use Create-a-Feed or an API. Webgains publishers export CSV, XML or TSV. impact.com lets you limit access to the partners or groups you choose.</td></tr>
+    </tbody>
+   </table></div>
+   <p>Two consequences follow. First, you send clean product URLs and the network adds the tracking. Awin, for example, generates publisher-only columns such as <code>aw_deep_link</code> and <code>aw_product_id</code> itself, so advertisers should not supply them. Second, the feed is read by many publishers, each with its own use for it. Awin says as much: its own format suits content, voucher, cashback and comparison partners, while its Google format suits Google Shopping CSS and price-comparison partners.</p>
+   <h3>How it differs from a Google Shopping feed</h3>
+   <p>A <a href="/google-shopping-feed">Google Shopping feed</a> goes to one platform, Google Merchant Center, which checks it against your website and turns it into ads and free listings under rules Google enforces. An affiliate feed goes to a network that passes it on to many independent sites. The network checks the file's structure, but each publisher decides how to present your data. So the same rule applies with more force: the price, stock and link in the file have to be right, because every publisher repeats them.</p>
+   <p>The two have also converged. Several networks now ask for Google's format outright, so a well-built Google Shopping feed is often most of the work. The rest of this guide shows where that holds and where it does not.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="compare">
+ <div class="x-wrap">
+  <p class="x-eyebrow">Comparison</p>
+  <h2 class="x-h2">Every UK affiliate network compared.</h2>
+  <p class="x-sub">What each network documents publicly, as of 16 December 2026. "Not documented publicly" means we looked and found no public specification, not that the network has none.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th>Network</th><th>Parent</th><th>UK status</th><th>How you supply the feed</th><th>Formats</th><th>Accepts Google Shopping format?</th><th>Required fields (summary)</th><th>Docs</th></tr></thead>
+   <tbody>
+    <tr><td><a href="#awin">Awin</a></td><td>Axel Springer group</td><td>Active; trading entity Awin Ltd. ShareASale closed into Awin on 6 Oct 2025.</td><td>Hosted URL (HTTP, HTTPS, FTP, SFTP), manual upload, Advertiser API (pilot), Shopify or WooCommerce plugin</td><td>CSV (UTF-8, comma, semicolon, pipe or tab), Awin XML; no XLS</td><td>Yes. Required for new Retail feeds.</td><td>Awin format: <code>product_id</code>, <code>product_name</code>, <code>price</code>, <code>deep_link</code>, <code>image_url</code>. Google format: <code>id</code>, <code>title</code>, <code>description</code>, <code>link</code>, <code>image_link</code>, <code>availability</code>, <code>price</code>.</td><td><a href="https://help.awin.com/developers/docs/managing-your-feed" rel="nofollow noopener" target="_blank">Awin help</a></td></tr>
+    <tr><td><a href="#cj">CJ</a></td><td>Publicis Groupe, via Epsilon</td><td>Active; London office at White City</td><td>Post to CJ's SFTP, or CJ fetches from your FTP, SFTP or HTTP(S) once a day</td><td>CSV, pipe-delimited, tab-delimited, XML</td><td>Yes. The Shopping spec follows Google Merchant Center.</td><td><code>id</code>, <code>title</code>, <code>description</code>, <code>link</code>, <code>availability</code>, <code>price</code>, <code>condition</code>; <code>brand</code> and <code>gtin</code> or <code>mpn</code> for new items</td><td><a href="https://developers.cj.com/docs/data-imports/product-feeds" rel="nofollow noopener" target="_blank">CJ developers</a></td></tr>
+    <tr><td><a href="#rakuten">Rakuten Advertising</a></td><td>Rakuten</td><td>Active; London hub, Upper Thames Street</td><td>Not documented publicly</td><td>Not documented publicly</td><td>Not documented publicly for affiliate feeds</td><td>Not documented publicly; the advertiser guide is behind a login</td><td><a href="https://advhelp.rakutenmarketing.com/hc/en-us/articles/203940359-Product-Catalog-Implementation-Guidelines" rel="nofollow noopener" target="_blank">Advertiser help (login)</a></td></tr>
+    <tr><td><a href="#webgains">Webgains</a></td><td>ad pepper media group</td><td>Active; teams in Manchester, London and Bristol</td><td>Webgains fetches from your URL at a frequency you set</td><td>XML (RSS 2.0 or Atom 1.0) or CSV (comma, semicolon or tab)</td><td>Yes. Google format only.</td><td>9 fields, including <code>google_product_category</code> and <code>shipping</code></td><td><a href="https://knowledgehub.webgains.com/home/product-feed" rel="nofollow noopener" target="_blank">Webgains hub</a></td></tr>
+    <tr><td><a href="#partnerize">Partnerize</a></td><td>Backed by Accel-KKR (2020 round)</td><td>Active; Newcastle upon Tyne address</td><td>Hosted feed URL registered against a campaign; Partnerize downloads it periodically</td><td>Any text-based file</td><td>Not documented publicly</td><td>Not documented publicly</td><td><a href="https://api-docs.partnerize.com/brand/" rel="nofollow noopener" target="_blank">Partnerize API</a></td></tr>
+    <tr><td><a href="#impact">impact.com</a></td><td>Not verified</td><td>Active; London office, Rathbone Place</td><td>Pull from URL, shopping cart import, Impact FTP or SFTP, direct upload</td><td>TXT/TSV, CSV, PSV, XML; plus Google Merchant Center, CJ, eBay and Connexity formats</td><td>Yes</td><td>9 fields: <code>CatalogItemId</code>, <code>Name</code>, <code>Description</code>, <code>Product Url</code>, <code>Image Url</code>, <code>Stock Availability</code>, <code>Original Price</code>, <code>Current Price</code>, <code>Currency</code></td><td><a href="https://help.impact.com/brand/what-would-you-like-to-learn-about/platform-features/product-catalogs/product-catalog-field-requirements" rel="nofollow noopener" target="_blank">impact.com help</a></td></tr>
+    <tr><td><a href="#tradedoubler">Tradedoubler</a></td><td>Not verified</td><td>Active (developer documentation live); UK presence not verified</td><td>POST to the REST Products API</td><td>JSON or XML, UTF-8 only</td><td>Not documented publicly</td><td>7 fields: <code>sourceProductId</code>, <code>name</code>, <code>description</code>, <code>price</code>, <code>productUrl</code>, <code>productImage</code>, <code>categories</code></td><td><a href="https://dev.tradedoubler.com/products/advertiser" rel="nofollow noopener" target="_blank">Tradedoubler dev</a></td></tr>
+    <tr><td><a href="#tradetracker">TradeTracker</a></td><td>Not verified</td><td>Active; TradeTracker UK Limited registered in London</td><td>Not documented publicly; a 2012 article says TradeTracker downloads the feed every 24 hours</td><td>Not documented publicly</td><td>Not documented publicly</td><td>2012 article: ID, name, price, product URL, image URL</td><td><a href="https://tradetracker.com/benl/wat-zijn-productfeeds-en-hoe-gebruik-je-ze/" rel="nofollow noopener" target="_blank">TradeTracker (2012)</a></td></tr>
+    <tr><td><a href="#admitad">Admitad</a></td><td>Mitgo</td><td>Active; no UK office found</td><td>Give Admitad staff a feed link; they configure it. Updates every 6 hours.</td><td>Google Merchant XML or CSV</td><td>Yes. Google Merchant XML.</td><td>XML: <code>title</code>, <code>link</code>, <code>g:id</code>, <code>g:image_link</code>, <code>g:price</code>, <code>google_product_category</code></td><td><a href="https://admitad.useresponse.com/knowledge-base/article/product-feed-what-it-is-and-how-to-upload-it-to-affiliate-program_3" rel="nofollow noopener" target="_blank">Admitad KB</a></td></tr>
+    <tr><td><a href="#adtraction">Adtraction</a></td><td>Adtraction</td><td>Active; bought London network Affiliate Future in Nov 2025</td><td>Static FTP or HTTPS address</td><td>XML, CSV or TXT; not XLS</td><td>Yes, "in most cases"</td><td>11 fields, including <code>brand</code>, <code>gtin</code>, <code>product_type</code> and <code>shipping</code>; extra UK and fashion fields</td><td><a href="https://adtraction.com/feed.htm" rel="nofollow noopener" target="_blank">Adtraction feed spec</a></td></tr>
+    <tr><td><a href="#daisycon">Daisycon</a></td><td>Linehub</td><td>Active; runs UK campaigns, no UK office</td><td>Not documented publicly</td><td>Not documented publicly</td><td>Not documented publicly</td><td>General standard: <code>title</code>, <code>description</code>, <code>link</code>, <code>price</code>, <code>sku</code>, default image</td><td><a href="https://faq-advertiser.daisycon.com/hc/en-us/articles/115001431109-Productfeed-standard-General" rel="nofollow noopener" target="_blank">Daisycon FAQ</a></td></tr>
+    <tr><td><a href="#optimise">Optimise Media</a></td><td>Not verified</td><td>Active; Norwich headquarters</td><td>Remote URL imported daily, or one-off manual upload</td><td>XML preferred (RSS 2.0, <code>omg</code> namespace); CSV (comma, pipe or tab)</td><td>Not documented publicly</td><td>10 fields, from <code>ProductSKU</code> to <code>CategoryPathAsString</code></td><td><a href="https://docs.optimisemedia.com/docs/advertisers/getting-started/publisher-content/advertiserproductfeeds" rel="nofollow noopener" target="_blank">Optimise docs</a></td></tr>
+    <tr><td><a href="#paid-on-results">Paid On Results</a></td><td>Paid On Results Ltd</td><td>Active UK network</td><td>Not documented publicly</td><td>Not documented publicly</td><td>Not documented publicly</td><td>Not documented publicly</td><td><a href="https://www.paidonresults.com/merchants/" rel="nofollow noopener" target="_blank">Merchant pages</a></td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-note">"Parent: not verified" means our research did not confirm the owner; it does not mean the network is independent. Skimlinks and Sovrn Commerce are left out of the table because they take no advertiser feeds on the evidence we found; see <a href="#closed">closed, merged and publisher-side networks</a>. Commission Factory (Sydney, Asia Pacific focus) and FlexOffers (no UK office or UK advertiser feed documentation found) are excluded.</p>
+  <div class="x-grid3">
+   <div class="x-card"><span class="x-tag x-tag-good">Group 1</span><h3>Google format accepted</h3><p>Awin (Retail), CJ, Webgains, impact.com, Admitad and Adtraction. A clean Google Shopping feed is most of the work, plus each network's extra required fields.</p></div>
+   <div class="x-card"><span class="x-tag">Group 2</span><h3>Own published schema</h3><p>Awin's CSV, impact.com's native columns, Tradedoubler's API, Daisycon's 22 standards and Optimise Media's XML. Each needs a feed built to its own column names.</p></div>
+   <div class="x-card"><span class="x-tag x-tag-bad">Group 3</span><h3>No public spec</h3><p>Rakuten Advertising, Partnerize, TradeTracker and Paid On Results. Ask your account manager for the current specification before you build a single column.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec" id="awin">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">Network 1</p>
+  <h2 class="x-h2">Awin product feed: the Awin CSV or Google format.</h2>
+  <div class="x-prose">
+   <p>Awin is the biggest network in this guide by its own count. It is part of the Axel Springer group and claims 30,000 advertisers, 1 million publishers and 17 locations. It is also the only network here running two advertiser feed formats side by side. The Awin feed uses Awin's own column names. The Google feed uses Google Shopping format. In Awin Classic they appear under Toolbox, My Product Feeds, as "My Awin Feeds" and "My Google Feed".</p>
+   <p>Which one you use now depends on your vertical. Awin's help centre states that advertisers adding a new datafeed for the Retail vertical submit it in Google Shopping format, a change dated 2 April 2026. Other verticals carry on with the Awin format, and existing feeds keep running.</p>
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>Item</th><th>What Awin documents</th></tr></thead>
+    <tbody>
+     <tr><td>How you supply it</td><td>A hosted file over HTTP, HTTPS, FTP or SFTP, or a manual upload. Your server must respond within 10 minutes. Google-format feeds can also go through the Advertiser API, which Awin labels a pilot. Awin's Shopify plugin builds one Google feed per programme and refreshes it every four hours; its WooCommerce plugin builds a CSV that Awin fetches daily over HTTPS.</td></tr>
+     <tr><td>Formats</td><td>CSV is preferred: comma, semicolon, pipe or tab delimited, UTF-8, optionally ZIP or GZIP, never XLS. Awin XML (DTD 1.4) is supported. The Advertiser API takes JSON Lines, one product per line.</td></tr>
+     <tr><td>Required, Awin CSV</td><td><code>deep_link</code>, <code>product_id</code>, <code>product_name</code> and <code>price</code>, with <code>image_url</code> present and non-empty. Awin's FAQ also lists description and merchant category.</td></tr>
+     <tr><td>Required, Awin XML</td><td><code>pid</code>, <code>name</code>, <code>price</code>, <code>desc</code>, <code>purl</code> and <code>imgurl</code>.</td></tr>
+     <tr><td>Required, Google format</td><td><code>id</code>, <code>title</code>, <code>description</code>, <code>link</code>, <code>image_link</code>, <code>availability</code> and <code>price</code>. Recommended: <code>sale_price</code>, <code>sale_price_effective_date</code> and <code>google_product_category</code> (English categories only).</td></tr>
+     <tr><td>Commonly used</td><td><code>brand_name</code>, <code>colour</code>, <code>condition</code>, <code>currency</code>, <code>delivery_cost</code>, <code>delivery_time</code>, <code>ean</code>, <code>in_stock</code>, <code>mpn</code>, <code>rrp_price</code>, <code>stock_quantity</code>, <code>product_GTIN</code>, <code>product_price_old</code>, <code>custom1</code> to <code>custom9</code>.</td></tr>
+     <tr><td>Refresh</td><td>Daily (up to four times a day) or weekly. Awin recommends at least every 24 hours.</td></tr>
+     <tr><td>Limits</td><td>10 feeds per programme, 1 million products per feed. The API takes files of up to about 2 million products and asks for no more than 5 requests a minute.</td></tr>
+     <tr><td>Feed health</td><td>Green, amber (usable, with failed products, missing descriptions or unmapped categories) or red (unusable: mapping incomplete, bad URL or FTP path, wrong file format, XML errors). A red scheduled feed is unscheduled and the last working feed stays live.</td></tr>
+     <tr><td>How publishers get it</td><td>Create-a-Feed downloads (CSV), a feed list download, the Enhanced Feed API (JSON Lines with tracked links added) and, since 14 December 2026, a Public API product search.</td></tr>
+    </tbody>
+   </table></div>
+   <h3>Where Awin's documents disagree</h3>
+   <p>Awin's own pages give three answers on formats. One says CSV only. A second lists CSV, TSV and XML, noting that XML skips column mapping. A third prefers CSV, supports Awin XML, and says Google-format XML needs a feed import script adjustment unless you use the Awin feed API. Our reading: CSV is the safe default for the Awin format, and Google-format data goes in through the API or a plugin unless Awin agrees another route with you. The mandatory list differs too, so treat all seven columns, including <code>description</code> and <code>merchant_category</code>, as required.</p>
+   <h3>Why identifiers now matter more on Awin</h3>
+   <p>Awin's new Public API, published on 14 December 2026, lets a publisher search products across advertisers, in Awin's words "whether or not the publisher already has a partnership". It filters by <code>gtin</code>, <code>mpn</code> and Google categories, and it consolidates the same physical item across every advertiser that sells it. Each result returns a tracking link or a join link. For a retailer, that turns a GTIN from a nice-to-have into the thing that puts your offer next to your competitors' when a publisher searches. Check yours with our <a href="/gtin-checker">GTIN checker</a>.</p>
+   <p>For the column-by-column setup, the mapping screen, Feed Health fixes and the API in detail, read our guide to <a href="/awin-product-feed">Awin product data feeds</a>.</p>
+  </div>
+  <div class="x-callout">{{ICON:pin}}<div><strong>Trajekt route:</strong> Awin is supported directly in the self-serve app, which outputs an Awin CSV at a stable URL that Awin's scheduler can fetch. For a new Retail feed that Awin wants in Google format, the app's Google Shopping feed is already in that format, but Awin's hosting guide says Google-format XML needs an import adjustment on Awin's side, so agree the route with your Awin contact first. See <a href="/awin-product-feed">Awin product data feeds</a>.</div></div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="cj">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">Network 2</p>
+  <h2 class="x-h2">CJ product feed: Google's spec with CJ's rules.</h2>
+  <div class="x-prose">
+   <p>CJ, once Commission Junction, came to Publicis Groupe with its 2019 acquisition of Epsilon. London job listings place it at White City. Its advertiser feed documentation, on its developer portal, is the most detailed public spec we found among the networks in this guide.</p>
+   <p>CJ accepts three feed specifications: "Shopping (Google format)", "CJ Travel and Experiences" and "Finance". Retailers use Shopping, which follows the feed specification of Google Merchant Center. CJ says a Merchant Center feed works "with just a few modifications". You register feeds under Campaigns, then AD ASSETS, then Product Feeds.</p>
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>Item</th><th>What CJ documents</th></tr></thead>
+    <tbody>
+     <tr><td>How you supply it</td><td>POST: you upload to CJ's SFTP, as often as you like. FETCH: CJ collects from your FTP, SFTP or HTTP(S) server once a day, at a time CJ chooses.</td></tr>
+     <tr><td>File rules</td><td>The file name is case-sensitive, must stay the same every time and must sit in the SFTP root folder.</td></tr>
+     <tr><td>Formats</td><td>CSV, pipe-delimited, tab-delimited or XML. Zip files over 4GB. CJ rejects files over 20GB.</td></tr>
+     <tr><td>Required (Shopping)</td><td><code>id</code>, <code>title</code>, <code>description</code>, <code>link</code>, <code>availability</code>, <code>price</code> and <code>condition</code>. <code>brand</code> when <code>condition</code> is new. <code>gtin</code> or <code>mpn</code> for new products, depending on the identifiers the product has.</td></tr>
+     <tr><td>Optional but worth it</td><td><code>image_link</code> is optional. <code>google_product_category</code> is optional, but without it you get no product reporting in CJ Insights.</td></tr>
+     <tr><td>Merchant Center extras</td><td>Fields such as <code>promotion_id</code> and <code>included_destination</code> are accepted but not stored.</td></tr>
+     <tr><td>Feed health</td><td>A receipt email and a results email for every submission. The results email summarises line-level errors and attaches a JSON file with up to 15 examples of each error type. A test mode processes the file without publishing it.</td></tr>
+     <tr><td>How publishers get it</td><td>Joined publishers subscribe to a feed export. Products appear in Account Manager product search and the Product Feeds GraphQL API only if you opt in to "Product Search Results and API".</td></tr>
+    </tbody>
+   </table></div>
+   <h3>What this means in practice</h3>
+   <p>If you already run Google Shopping, the gap to CJ is small but specific. Make sure every new product carries <code>brand</code> and a <code>gtin</code> or <code>mpn</code>, keep <code>google_product_category</code> in so CJ's reporting works, and leave the Merchant Center management fields where they are, because CJ ignores them safely. Although CJ does not require <code>image_link</code>, a publisher listing with no image is a poor listing, so send one.</p>
+   <p>The delivery choice matters more than it looks. FETCH runs once a day at a time CJ picks, so a price change at 10am may not reach publishers until the next day. If your prices move during the day, POST to CJ's SFTP after each change. Either way, keep the file name fixed: CJ requires the same case-sensitive name every time, so a date stamp in the name breaks that rule. Run your first file in test mode and read the results email before you publish.</p>
+   <p>Finally, opt in to "Product Search Results and API", or your products stay out of CJ's product search and API.</p>
+  </div>
+  <div class="x-callout">{{ICON:pin}}<div><strong>Trajekt route:</strong> CJ's Shopping spec follows Google's, so where the network accepts Google format, the same Google Shopping feed the app produces can be used, with CJ fetching it from its stable URL once a day. Check <code>brand</code>, <code>gtin</code> and <code>mpn</code> on new products first. The app has no CJ-specific output. If you need intraday SFTP posts, or CJ's Travel and Experiences or Finance specs, our <a href="/managed-feed-management">managed service</a> builds a <a href="/custom-product-feed">custom feed</a>.</div></div>
+ </div>
+</section>
+
+<section class="x-sec" id="rakuten">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">Network 3</p>
+  <h2 class="x-h2">Rakuten Advertising product feed: the spec sits behind a login.</h2>
+  <div class="x-prose">
+   <p>Rakuten Advertising, formerly Rakuten Marketing, is a Rakuten subsidiary. Its UK hub is at Vintners Place, 68 Upper Thames Street, London. Its advertiser "Product Catalog Implementation Guidelines" live on its advertiser help centre, which returned a login wall when we checked. So the affiliate catalogue's field list, file formats and delivery method are not documented publicly, and we do not reproduce anything from non-public material here.</p>
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>Item</th><th>What is public</th></tr></thead>
+    <tbody>
+     <tr><td>Affiliate catalogue spec</td><td>Not documented publicly. The advertiser guidelines are behind a login.</td></tr>
+     <tr><td>How you supply it</td><td>Not documented publicly.</td></tr>
+     <tr><td>Google format for affiliate feeds</td><td>Not documented publicly.</td></tr>
+     <tr><td>Media-channel feeds</td><td>For its Social, Display and Search channels, Rakuten says it prefers a Google product feed, as .csv, .tsv/.txt, .zip or .gz, with <code>id</code>, <code>title</code>, <code>brand</code>, <code>description</code>, <code>item_group_id</code>, <code>link</code>, <code>Image_link</code>, <code>price</code> and <code>availability</code> required.</td></tr>
+    </tbody>
+   </table></div>
+   <p>Be careful with that last row. Rakuten's public page on Google product feeds covers its media channels, which is a different product from the affiliate catalogue that publishers download. It tells you Rakuten is comfortable with Google's format in part of its business. It does not tell you the affiliate spec matches.</p>
+   <p>What to do: ask your Rakuten account manager for the current Product Catalog Implementation Guidelines, and ask directly whether your Google Shopping feed is accepted for the affiliate catalogue. Get the answer in writing before you build. If you run Rakuten's media channels as well, ask whether one Google-format file can serve both.</p>
+  </div>
+  <div class="x-callout">{{ICON:pin}}<div><strong>Trajekt route:</strong> the app has no Rakuten output. If Rakuten confirms it accepts Google format for your programme, the same Google Shopping feed the app produces can be used. Otherwise, once you share the spec from your account, our managed service builds and maintains a <a href="/custom-product-feed">custom feed</a> in Rakuten's format.</div></div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="webgains">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">Network 4</p>
+  <h2 class="x-h2">Webgains product feed: Google format, nine required fields.</h2>
+  <div class="x-prose">
+   <p>Webgains has been part of the ad pepper media group since 2006 and lists teams in Manchester, London and Bristol. It is the most Google-aligned network here: it takes product feeds in Google Shopping format, as an automated XML or CSV, and nothing else.</p>
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>Item</th><th>What Webgains documents</th></tr></thead>
+    <tbody>
+     <tr><td>How you supply it</td><td>Webgains fetches the feed from your URL, at a frequency you set.</td></tr>
+     <tr><td>Formats</td><td>XML in RSS 2.0 or Atom 1.0, with the <code>g:</code> prefix on tags. CSV delimited by comma, semicolon or tab. Headers are case-sensitive.</td></tr>
+     <tr><td>Required (9)</td><td><code>id</code>, <code>title</code>, <code>description</code>, <code>link</code>, <code>image_link</code>, <code>availability</code>, <code>price</code>, <code>google_product_category</code> and <code>shipping</code>. <code>energy_efficiency_class</code> for some electronics.</td></tr>
+     <tr><td>Recommended</td><td>SKU or MPN on every product, full delivery costs, a best-sellers rank field and a promotional-details field.</td></tr>
+     <tr><td>Limits</td><td>Feeds with more than 10 custom fields are not processed. Default limit of 25 feeds per merchant.</td></tr>
+     <tr><td>Feed health</td><td>An ERROR status with the HTTP code when a fetch fails. Error and history logs can be downloaded.</td></tr>
+     <tr><td>How publishers get it</td><td>After joining your programme, as CSV, XML or TSV through a feed URL or download, and through the platform API.</td></tr>
+    </tbody>
+   </table></div>
+   <h3>What this means in practice</h3>
+   <p>Webgains requires two fields that neither CJ's Shopping spec nor Awin's Google format makes mandatory: <code>google_product_category</code> and <code>shipping</code>. A Google Shopping feed that leans on Merchant Center account settings for delivery costs, or leaves categories to Google, will not meet Webgains' required list. Add both to every row. Our <a href="/google-product-category">Google product category</a> guide covers choosing the right one.</p>
+   <p>The other traps are mechanical. Headers are case-sensitive, so <code>Title</code> is not <code>title</code>. XML tags need the <code>g:</code> prefix. And if your feed carries extra columns for other channels, count them: more than 10 custom fields and Webgains will not process the feed at all.</p>
+  </div>
+  <div class="x-callout">{{ICON:pin}}<div><strong>Trajekt route:</strong> Webgains accepts Google format, so the same Google Shopping feed the app produces can be used, fetched from its stable URL at the frequency you set in Webgains. Check every product carries <code>google_product_category</code> and <code>shipping</code> before you point Webgains at it.</div></div>
+ </div>
+</section>
+
+<section class="x-sec" id="partnerize">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">Network 5</p>
+  <h2 class="x-h2">Partnerize product feed: any text file, no published columns.</h2>
+  <div class="x-prose">
+   <p>Partnerize raised a $50m round led by Accel-KKR in January 2020 and later acquired Pepperjam. Its getting-started guide lists an address at West One, Forth Banks, Newcastle upon Tyne. Its feed model is the loosest in this guide.</p>
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>Item</th><th>What Partnerize documents</th></tr></thead>
+    <tbody>
+     <tr><td>How you supply it</td><td>You register a hosted feed URL against a campaign. Partnerize downloads it "periodically" and inserts each partner's tracking into every anchor link.</td></tr>
+     <tr><td>Formats</td><td>"Any text based file format is supported", according to its brand API reference.</td></tr>
+     <tr><td>API fields for the feed</td><td><code>location</code>, <code>fetch_frequency</code> (in seconds), <code>active</code> and <code>name</code>.</td></tr>
+     <tr><td>Required columns</td><td>Not documented publicly.</td></tr>
+     <tr><td>Google format</td><td>Not documented publicly.</td></tr>
+     <tr><td>How publishers get it</td><td>The Partners API lists the feeds available to each publisher.</td></tr>
+    </tbody>
+   </table></div>
+   <p>Partnerize treats the feed as a file it carries, not a schema it enforces. That is flexible, but it moves the question of columns to your partners: the comparison or content site at the other end decides what it can read. Two practical points follow. Because Partnerize rewrites every link in the file, include only links you want partners to send traffic through. And because <code>fetch_frequency</code> is set in seconds, you can agree a refresh rate that matches how often your prices change.</p>
+   <p>Ask your Partnerize contact which columns the partners on your campaign expect, and whether a Google Shopping file suits them.</p>
+  </div>
+  <div class="x-callout">{{ICON:pin}}<div><strong>Trajekt route:</strong> the app has no Partnerize output. If Partnerize and your partners confirm a Google Shopping file suits them, the same Google Shopping feed the app produces can be used. Otherwise our managed service builds a <a href="/custom-product-feed">custom feed</a> to the columns your partners need.</div></div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="impact">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">Network 6</p>
+  <h2 class="x-h2">impact.com product catalogue: its own columns, or Google's.</h2>
+  <div class="x-prose">
+   <p>impact.com has a London office at 15 Rathbone Place, W1T 1HU. It calls feeds product catalogues, and it is the most flexible network here on intake: it takes its own column format and also the formats of Google Merchant Center, CJ, eBay and Connexity.</p>
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>Item</th><th>What impact.com documents</th></tr></thead>
+    <tbody>
+     <tr><td>How you supply it</td><td>In impact.com's order of preference: Pull From URL; Integrated Shopping Cart Import (Shopify, BigCommerce, WooCommerce, Shoplazza, Amazon); Impact FTP; Impact SFTP (specific integrations only); Direct Upload.</td></tr>
+     <tr><td>Formats</td><td>TXT/TSV, CSV, PSV and XML. Also Google Merchant Center formats (tab-delimited TXT, RSS or Atom XML), and CJ, eBay and Connexity formats.</td></tr>
+     <tr><td>Required (9)</td><td><code>CatalogItemId</code>, <code>Name</code>, <code>Description</code>, <code>Product Url</code>, <code>Image Url</code>, <code>Stock Availability</code>, <code>Original Price</code>, <code>Current Price</code> and <code>Currency</code>.</td></tr>
+     <tr><td>Strongly recommended</td><td><code>Manufacturer</code>, <code>Category</code>, <code>GTIN</code> (with <code>GTIN Type</code>), <code>MPN</code>, <code>Is Parent</code>, <code>Parent Sku</code> and <code>Condition</code>.</td></tr>
+     <tr><td>Feed health</td><td>Each catalogue is rated Pending, Processing, Excellent, Good or Poor. Poor means more than 10% of required data is missing. You can drill into errors, warnings and duplicates.</td></tr>
+     <tr><td>How publishers get it</td><td>By FTP, API or browser download, limited to the partners or groups you choose.</td></tr>
+    </tbody>
+   </table></div>
+   <h3>What this means in practice</h3>
+   <p>impact.com's native columns split price in a way Google's do not. <code>Original Price</code> and <code>Current Price</code> are both required, and <code>Currency</code> is its own column. If you build a native impact.com file, every product needs both prices even when nothing is on sale. The rating system is a useful early warning: a catalogue rated Poor is missing more than a tenth of its required data, and the drill-down tells you which rows.</p>
+   <p>The access control is worth using. You can make a catalogue available only to the partners or groups you choose, which lets you give comparison partners your full range and keep a narrower catalogue for others.</p>
+  </div>
+  <div class="x-callout">{{ICON:pin}}<div><strong>Trajekt route:</strong> impact.com accepts Google Merchant Center formats, so the same Google Shopping feed the app produces can be used, through Pull From URL, impact.com's first-choice method. If you want impact.com's native columns, our managed service builds a <a href="/custom-product-feed">custom feed</a>.</div></div>
+ </div>
+</section>
+
+<section class="x-sec" id="tradedoubler">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">Network 7</p>
+  <h2 class="x-h2">Tradedoubler product feed: an API, not a file.</h2>
+  <div class="x-prose">
+   <p>Tradedoubler's developer documentation is live. Its parent company and UK presence were not verified in our research, so we make no claim about either. What stands out is the intake: Tradedoubler documents a REST Products API that you post products to, not a file it fetches.</p>
+  </div>
+<pre class="x-code"><code>POST https://api.tradedoubler.com/1.0/products;fid={feedId}?token={token}
+Content: JSON or XML, UTF-8 only
+Optional: mode=replace (replace the whole feed)
+Delete: by sourceProductId</code></pre>
+  <div class="x-prose">
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>Item</th><th>What Tradedoubler documents</th></tr></thead>
+    <tbody>
+     <tr><td>How you supply it</td><td>POST JSON or XML to the Products API. Your Tradedoubler contact supplies the feed ID.</td></tr>
+     <tr><td>Formats</td><td>JSON or XML, UTF-8 only.</td></tr>
+     <tr><td>Required (7)</td><td><code>sourceProductId</code>, <code>name</code>, <code>description</code>, <code>price</code>, <code>productUrl</code>, <code>productImage</code> (<code>url</code>) and <code>categories</code> (<code>id</code> or <code>name</code>).</td></tr>
+     <tr><td>Optional</td><td><code>availability</code>, <code>brand</code>, <code>identifiers</code> (<code>ean</code>, <code>sku</code>, <code>upc</code>, <code>isbn</code>, <code>mpn</code>), <code>inStock</code>, <code>shippingCost</code> and <code>deliveryTime</code>, among others.</td></tr>
+     <tr><td>Google format</td><td>Not documented publicly.</td></tr>
+     <tr><td>How publishers get it</td><td>Product search and the <code>productsUnlimited</code> feed download, through the same API.</td></tr>
+    </tbody>
+   </table></div>
+   <h3>What this means in practice</h3>
+   <p>Every field name differs from Google's: <code>name</code> not <code>title</code>, <code>productUrl</code> not <code>link</code>, <code>sourceProductId</code> not <code>id</code>, and identifiers nested inside an <code>identifiers</code> object. So a Google Shopping file cannot simply be pointed at Tradedoubler. Something has to transform your data and call the API on a schedule.</p>
+   <p>Two details matter. Products only leave the feed if you delete them by <code>sourceProductId</code> or resend everything with <code>mode=replace</code>, so a process that only posts current products can leave discontinued ones live. And the API takes UTF-8 only, so check any export that contains accented characters or symbols.</p>
+  </div>
+  <div class="x-callout">{{ICON:pin}}<div><strong>Trajekt route:</strong> the app has no Tradedoubler output. Our managed service builds and maintains a <a href="/custom-product-feed">custom feed</a> in Tradedoubler's format, from the same catalogue as your other feeds.</div></div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="tradetracker">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">Network 8</p>
+  <h2 class="x-h2">TradeTracker product feed: an old public spec.</h2>
+  <div class="x-prose">
+   <p>TradeTracker trades in the UK as TradeTracker UK Limited, company 06294566, with its registered office in London. Its public description of product feeds is a 2012 article on its Benelux site. That article says a feed always includes an ID, name, price, product URL and image URL; that TradeTracker downloads the advertiser's feed once every 24 hours and converts it into a standard format; and that publishers download it as CSV, RSS or XML from a generated URL.</p>
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>Item</th><th>What is public</th></tr></thead>
+    <tbody>
+     <tr><td>Advertiser field spec</td><td>Not documented publicly. The 2012 article names ID, name, price, product URL and image URL.</td></tr>
+     <tr><td>How you supply it</td><td>Not documented publicly. The 2012 article says TradeTracker downloads the feed every 24 hours.</td></tr>
+     <tr><td>Google format</td><td>Not documented publicly.</td></tr>
+     <tr><td>How publishers get it</td><td>CSV, RSS or XML from a generated URL (2012 article).</td></tr>
+    </tbody>
+   </table></div>
+   <p>Fourteen years is a long time in feed specifications, so treat the article as background, not a spec. Confirm the current columns, formats and refresh schedule with TradeTracker before you build.</p>
+  </div>
+  <div class="x-callout">{{ICON:pin}}<div><strong>Trajekt route:</strong> the app has no TradeTracker output. Once TradeTracker confirms its current spec, our managed service builds and maintains a <a href="/custom-product-feed">custom feed</a> to it, or uses your Google Shopping feed if TradeTracker says it accepts Google format.</div></div>
+ </div>
+</section>
+
+<section class="x-sec" id="admitad">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">Network 9</p>
+  <h2 class="x-h2">Admitad product feed: Google XML or Admitad's CSV.</h2>
+  <div class="x-prose">
+   <p>Admitad sits in the Mitgo group. We found no UK office. Its feed setup is staff-led: you give Admitad a feed link, its team enters it under Product feeds in your programme settings, and Admitad uploads and configures it. Feeds then update every six hours.</p>
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>Item</th><th>What Admitad documents</th></tr></thead>
+    <tbody>
+     <tr><td>How you supply it</td><td>A feed link, given to Admitad staff, who configure it. Updates every 6 hours.</td></tr>
+     <tr><td>Required, Google Merchant XML</td><td><code>title</code>, <code>link</code>, <code>g:id</code>, <code>g:image_link</code>, <code>g:price</code> and <code>google_product_category</code>.</td></tr>
+     <tr><td>Required, CSV</td><td><code>category_name</code>, <code>offer_id</code>, <code>url</code>, <code>price</code> and <code>currencyId</code>. CSV column names can vary.</td></tr>
+    </tbody>
+   </table></div>
+   <p>The Google Merchant XML route is the simpler one for most retailers, with one catch: <code>google_product_category</code> is required on every product, so a feed that leaves categories to Google needs them filled in first. The CSV route uses Admitad's own names, including a separate <code>currencyId</code>. A six-hour refresh is quicker than CJ's daily fetch, but still slow for a flash sale, so time big price changes with that in mind.</p>
+  </div>
+  <div class="x-callout">{{ICON:pin}}<div><strong>Trajekt route:</strong> Admitad accepts Google Merchant XML, so the same Google Shopping feed the app produces can be used. Give Admitad its stable URL and check that <code>google_product_category</code> is filled on every product.</div></div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="adtraction">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">Network 10</p>
+  <h2 class="x-h2">Adtraction product feed, now including Affiliate Future.</h2>
+  <div class="x-prose">
+   <p>Adtraction bought the London network Affiliate Future in November 2025. Migration started in January 2026, and on 18 June 2026 Adtraction said it was close to done, with the Affiliate Future platform closing once it finishes. If you ran a programme on Affiliate Future, your feed now goes to Adtraction's spec.</p>
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>Item</th><th>What Adtraction documents</th></tr></thead>
+    <tbody>
+     <tr><td>How you supply it</td><td>A static FTP or HTTPS address. No dates in the file name.</td></tr>
+     <tr><td>Formats</td><td>XML, CSV or TXT. Not XLS. A Google Shopping feed "will in most cases also work".</td></tr>
+     <tr><td>Required (11)</td><td><code>id</code>, <code>title</code>, <code>description</code>, <code>link</code>, <code>image_link</code> (at least 500x500), <code>availability</code>, <code>price</code>, <code>brand</code>, <code>product_type</code>, <code>shipping</code> and <code>gtin</code>.</td></tr>
+     <tr><td>Fashion</td><td>Also <code>gender</code>, <code>size</code>, <code>age_group</code>, <code>color</code>, <code>material</code> and <code>pattern</code>.</td></tr>
+     <tr><td>UK feeds</td><td>Also <code>multipack</code>, <code>is_bundle</code> and <code>item_group_id</code>. UK electronics also need <code>energy_efficiency_class</code>.</td></tr>
+    </tbody>
+   </table></div>
+   <h3>What this means in practice</h3>
+   <p>Adtraction has the longest required list of any Google-format network here. <code>gtin</code>, <code>brand</code>, <code>product_type</code> and <code>shipping</code> are required on every product, images must be at least 500 by 500 pixels, and UK feeds add <code>multipack</code>, <code>is_bundle</code> and <code>item_group_id</code>. A fashion retailer's UK feed needs all of those plus six apparel attributes. That is why Adtraction says a Google feed works "in most cases" rather than always: a lean Google feed will fall short. Our <a href="/product-feed-fields">product feed fields</a> reference explains each attribute.</p>
+  </div>
+  <div class="x-callout">{{ICON:pin}}<div><strong>Trajekt route:</strong> Adtraction accepts Google format in most cases, so the same Google Shopping feed the app produces can be used, provided it carries Adtraction's extra required and UK fields. Where your Google feed cannot carry them, our managed service builds a <a href="/custom-product-feed">custom feed</a> for Adtraction.</div></div>
+ </div>
+</section>
+
+<section class="x-sec" id="daisycon">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">Network 11</p>
+  <h2 class="x-h2">Daisycon product feed: 22 standards to pick from.</h2>
+  <div class="x-prose">
+   <p>Daisycon is part of Linehub, with offices in the Netherlands, Denmark, Belgium, Germany, Romania, Finland and Sweden, and none in the UK. It still runs UK campaigns. Its feed documentation is organised by vertical: 22 feed standards, including General, Fashion, Electronics and Home and Garden, each with its own fields.</p>
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>Item</th><th>What Daisycon documents</th></tr></thead>
+    <tbody>
+     <tr><td>Required (General standard)</td><td><code>title</code>, <code>description</code>, <code>link</code>, <code>price</code>, <code>sku</code> and a default image.</td></tr>
+     <tr><td>High priority (General)</td><td><code>brand</code>, <code>category</code>, <code>category_path</code>, <code>delivery_time</code>, <code>ean</code>, <code>google_category_id</code>, <code>in_stock</code>, <code>in_stock_amount</code>, <code>price_old</code> and <code>price_shipping</code>.</td></tr>
+     <tr><td>How you supply it, and how often</td><td>Not documented publicly. The advertiser FAQ refers you to Daisycon's feed guides.</td></tr>
+     <tr><td>Google format</td><td>Not documented publicly.</td></tr>
+     <tr><td>Last updated</td><td>The General standard page was updated on 17 November 2026.</td></tr>
+    </tbody>
+   </table></div>
+   <p>Pick the standard that matches your range before you build, because the fields differ by vertical. Daisycon's own names are close to Google's in places and not in others: <code>sku</code> is the product ID, <code>price_old</code> carries the previous price, and there is a separate <code>google_category_id</code> field alongside your own <code>category</code>. Ask your Daisycon contact how the feed should be delivered and how often it is read.</p>
+  </div>
+  <div class="x-callout">{{ICON:pin}}<div><strong>Trajekt route:</strong> the app has no Daisycon output, and Daisycon does not say it takes Google format. Our managed service builds and maintains a <a href="/custom-product-feed">custom feed</a> to the right Daisycon standard.</div></div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="optimise">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">Network 12</p>
+  <h2 class="x-h2">Optimise Media product feed: XML in Optimise's own namespace.</h2>
+  <div class="x-prose">
+   <p>Optimise Media is headquartered in Norwich and was shortlisted at the UK Performance Marketing Awards 2026. It publishes a full advertiser feed specification, with its own field names and an XML schema.</p>
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>Item</th><th>What Optimise Media documents</th></tr></thead>
+    <tbody>
+     <tr><td>How you supply it</td><td>A remote URL data source, imported daily, or a one-off manual upload. FTP is not mentioned.</td></tr>
+     <tr><td>Formats</td><td>XML preferred: RSS 2.0 with the <code>omg</code> namespace, plus a published XSD. CSV delimited by comma, pipe or tab.</td></tr>
+     <tr><td>Required (10)</td><td><code>ProductSKU</code>, <code>ProductName</code>, <code>ProductDescription</code>, <code>ProductPrice</code>, <code>ProductPriceCurrency</code>, <code>ProductURL</code>, <code>PID</code>, <code>MID</code>, <code>CategoryName</code> and <code>CategoryPathAsString</code>.</td></tr>
+     <tr><td>Google format</td><td>Not documented publicly.</td></tr>
+    </tbody>
+   </table></div>
+   <p>Two things stand out. Currency sits in its own column, <code>ProductPriceCurrency</code>, rather than inside the price. And Optimise wants both a category name and the full category path as a string, so a flat category export will not do. Because Optimise publishes an XSD, you can validate the XML before you hand over the URL, so you can catch structural errors before the daily import. Note that an image column is not in the required list, but a listing with no image is a weak one, so check how Optimise's spec names it and send one.</p>
+  </div>
+  <div class="x-callout">{{ICON:pin}}<div><strong>Trajekt route:</strong> the app has no Optimise output. Our managed service builds and maintains a <a href="/custom-product-feed">custom feed</a> in Optimise's XML format, validated against its XSD.</div></div>
+ </div>
+</section>
+
+<section class="x-sec" id="paid-on-results">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">Network 13</p>
+  <h2 class="x-h2">Paid On Results: no public feed spec.</h2>
+  <div class="x-prose">
+   <p>Paid On Results is an active UK network; its site footer reads "&#169; 2002-2026 Paid On Results Ltd". We found no advertiser product feed specification on its merchant pages. How it takes feeds, in what format and with which fields, is not documented publicly.</p>
+   <p>If you run a programme there, ask your contact for the current feed requirements before you build. The questions worth asking every undocumented network are the same: which file formats, which required columns and their exact names, whether a Google Shopping feed is accepted, how the file is delivered, and how often it is read.</p>
+  </div>
+  <div class="x-callout">{{ICON:pin}}<div><strong>Trajekt route:</strong> once you have the spec, our managed service builds and maintains a <a href="/custom-product-feed">custom feed</a> to it, or uses your Google Shopping feed if Paid On Results accepts Google format.</div></div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="closed">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">Closed and merged</p>
+  <h2 class="x-h2">Closed, merged and publisher-side networks.</h2>
+  <p class="x-sub">Two networks UK retailers used to feed have gone, and two names you will hear take no advertiser feeds at all.</p>
+  <div class="x-prose">
+   <h3>ShareASale, now Awin</h3>
+   <p>The ShareASale platform closed on 6 October 2025, completing its upgrade to Awin. During the move, Awin pulled each advertiser's feed directly from ShareASale and translated it into Awin's format. That was temporary. Former ShareASale advertisers now need to host a feed Awin can fetch over HTTP(S), FTP or SFTP, or switch to Awin's Shopify, WooCommerce or Shoplazza plugin, and Google-format feeds go in through Awin's API. If your old ShareASale feed is still running on Awin's translation, check what Awin is actually receiving. See the <a href="#awin">Awin section</a> above.</p>
+   <h3>Affiliate Future, now Adtraction</h3>
+   <p>Adtraction acquired Affiliate Future in November 2025, began migrating programmes in January 2026, and said on 18 June 2026 that the work was close to done. The Affiliate Future platform closes once it is. Feeds go to Adtraction's specification, covered in the <a href="#adtraction">Adtraction section</a>.</p>
+   <h3>Skimlinks and Sovrn Commerce: publisher-side</h3>
+   <p>Skimlinks, part of Taboola through the Connexity acquisition, works for publishers. It says merchants "start working with us via an affiliate network", its merchant FAQ mentions no direct feed submission, and offers uploaded to Awin, CJ or Rakuten are synced to it. Sovrn Commerce offers publishers a Product Data API built from "merchant product feeds and merchant APIs", but whether merchants can send it a feed directly is not documented publicly. For both, the practical answer is the same: the feed you give your network is the one that reaches them.</p>
+   <h3>Left out</h3>
+   <p>Commission Factory is headquartered in Sydney and focused on Asia Pacific, and we found no evidence of UK expansion. FlexOffers lists UK programmes, but we found no UK office and no UK advertiser feed documentation.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec" id="mapping">
+ <div class="x-wrap">
+  <p class="x-eyebrow">Field mapping</p>
+  <h2 class="x-h2">One catalogue, many networks.</h2>
+  <p class="x-sub">Keep one master catalogue and derive every network's file from it. The data is the same everywhere; only the column names and a few rules change.</p>
+  <div class="x-prose" style="max-width:780px">
+   <p>The worst way to run three affiliate networks is three hand-maintained spreadsheets. Prices drift, a product discontinued on one stays live on another, and nobody knows which file is right. The better way is one master catalogue, built from your store, with every product's ID, title, price, stock, link, image, brand, identifiers and category held once. Each network's feed is then a transformation: rename the columns, apply that network's rules, and publish on its schedule.</p>
+   <p>The table shows how the same master field is named by each network that documents it. "Not listed" means the field is not in the network's required or recommended lists that we read, not that it is forbidden.</p>
+  </div>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th>Master field</th><th>Awin (CSV)</th><th>Google format (CJ, Webgains, Adtraction, Awin Retail)</th><th>impact.com</th><th>Tradedoubler</th><th>Daisycon</th><th>Optimise Media</th></tr></thead>
+   <tbody>
+    <tr><td>Product ID</td><td><code>product_id</code></td><td><code>id</code></td><td><code>CatalogItemId</code></td><td><code>sourceProductId</code></td><td><code>sku</code></td><td><code>ProductSKU</code></td></tr>
+    <tr><td>Title</td><td><code>product_name</code></td><td><code>title</code></td><td><code>Name</code></td><td><code>name</code></td><td><code>title</code></td><td><code>ProductName</code></td></tr>
+    <tr><td>Description</td><td><code>description</code></td><td><code>description</code></td><td><code>Description</code></td><td><code>description</code></td><td><code>description</code></td><td><code>ProductDescription</code></td></tr>
+    <tr><td>Product URL</td><td><code>deep_link</code></td><td><code>link</code></td><td><code>Product Url</code></td><td><code>productUrl</code></td><td><code>link</code></td><td><code>ProductURL</code></td></tr>
+    <tr><td>Image URL</td><td><code>image_url</code></td><td><code>image_link</code></td><td><code>Image Url</code></td><td><code>productImage</code> (<code>url</code>)</td><td>Default image</td><td>Not listed</td></tr>
+    <tr><td>Price</td><td><code>price</code></td><td><code>price</code></td><td><code>Current Price</code></td><td><code>price</code></td><td><code>price</code></td><td><code>ProductPrice</code></td></tr>
+    <tr><td>Previous or full price</td><td><code>rrp_price</code>, <code>product_price_old</code></td><td><code>price</code> with <code>sale_price</code></td><td><code>Original Price</code></td><td>Not listed</td><td><code>price_old</code></td><td>Not listed</td></tr>
+    <tr><td>Currency</td><td><code>currency</code></td><td>Not listed</td><td><code>Currency</code></td><td>Not listed</td><td>Not listed</td><td><code>ProductPriceCurrency</code></td></tr>
+    <tr><td>Stock</td><td><code>in_stock</code>, <code>stock_quantity</code></td><td><code>availability</code></td><td><code>Stock Availability</code></td><td><code>availability</code>, <code>inStock</code></td><td><code>in_stock</code>, <code>in_stock_amount</code></td><td>Not listed</td></tr>
+    <tr><td>Brand</td><td><code>brand_name</code></td><td><code>brand</code></td><td><code>Manufacturer</code></td><td><code>brand</code></td><td><code>brand</code></td><td>Not listed</td></tr>
+    <tr><td>GTIN or EAN</td><td><code>ean</code>, <code>product_GTIN</code></td><td><code>gtin</code></td><td><code>GTIN</code> with <code>GTIN Type</code></td><td><code>identifiers</code> (<code>ean</code>)</td><td><code>ean</code></td><td>Not listed</td></tr>
+    <tr><td>MPN</td><td><code>mpn</code></td><td><code>mpn</code></td><td><code>MPN</code></td><td><code>identifiers</code> (<code>mpn</code>)</td><td>Not listed</td><td>Not listed</td></tr>
+    <tr><td>Category</td><td><code>merchant_category</code></td><td><code>google_product_category</code>; Adtraction also <code>product_type</code></td><td><code>Category</code></td><td><code>categories</code></td><td><code>category</code>, <code>category_path</code>, <code>google_category_id</code></td><td><code>CategoryName</code>, <code>CategoryPathAsString</code></td></tr>
+    <tr><td>Delivery cost</td><td><code>delivery_cost</code></td><td><code>shipping</code></td><td>Not listed</td><td><code>shippingCost</code></td><td><code>price_shipping</code></td><td>Not listed</td></tr>
+    <tr><td>Variant group</td><td><code>parent_product_id</code></td><td><code>item_group_id</code></td><td><code>Is Parent</code>, <code>Parent Sku</code></td><td>Not listed</td><td>Not listed</td><td>Not listed</td></tr>
+   </tbody>
+  </table></div>
+  <div class="x-prose" style="max-width:780px">
+   <h3>Five rules for a master catalogue that maps cleanly</h3>
+   <ol>
+    <li><strong>One stable product ID, everywhere.</strong> Eight names, one value: the six above, plus <code>pid</code> in Awin's XML and <code>offer_id</code> in Admitad's CSV. Never reuse an ID for a different product: Awin keeps only the first instance of a duplicate, and impact.com flags duplicates.</li>
+    <li><strong>Hold both prices.</strong> Store the regular price and the current price separately. impact.com needs both on every row, Awin and Daisycon use the old price to show a saving, and Google format expresses it as <code>price</code> plus <code>sale_price</code>.</li>
+    <li><strong>Keep currency explicit.</strong> Awin, impact.com, Optimise Media and Admitad's CSV each have a currency column. Store GBP on every product rather than relying on a programme default.</li>
+    <li><strong>Hold a Google category and your own path.</strong> Webgains and Admitad require <code>google_product_category</code>, Daisycon has <code>google_category_id</code>, and Optimise Media needs your full category path as a string. One master record with both covers every network.</li>
+    <li><strong>Never add tracking yourself.</strong> Send plain product URLs. Awin generates <code>aw_deep_link</code>, Partnerize rewrites every link, and a pre-tracked URL can double-track or break.</li>
+   </ol>
+   <p>For what each attribute means and how to fill it well, see our <a href="/product-feed-fields">product feed fields</a> reference and the <a href="/product-feed-glossary">feed glossary</a>.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="problems">
+ <div class="x-wrap">
+  <p class="x-eyebrow">Troubleshooting</p>
+  <h2 class="x-h2">Common affiliate feed problems and fixes.</h2>
+  <p class="x-sub">Each of these comes from a network's own documentation. Most are mechanical, and most are invisible until a publisher complains or sales dip.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th>Problem</th><th>Where it bites</th><th>What the network does</th><th>Fix</th></tr></thead>
+   <tbody>
+    <tr><td>File name changes each run (for example, a date stamp)</td><td>CJ, Adtraction</td><td>CJ needs the same case-sensitive name every time, in the SFTP root. Adtraction wants a static address with no dates.</td><td>Publish to one fixed file name and URL. Overwrite it; never rename.</td></tr>
+    <tr><td>Column mapping not finished</td><td>Awin</td><td>Feed Health goes red, the schedule is switched off, and publishers keep the last working feed.</td><td>Confirm every column mapping once, then watch Feed Health after any change to your columns.</td></tr>
+    <tr><td>Duplicate product IDs</td><td>Awin, impact.com</td><td>Awin keeps only the first instance and flags amber. impact.com lists duplicates in the catalogue drill-down.</td><td>Make IDs unique per variant and stable over time. Never recycle an ID.</td></tr>
+    <tr><td>Unmapped merchant categories</td><td>Awin</td><td>Amber; unmapped categories show red in the mapping screen until you map them.</td><td>Map every category in Awin, and map new ones when you add them to the store.</td></tr>
+    <tr><td>Missing <code>google_product_category</code> or <code>shipping</code></td><td>Webgains, Admitad; CJ reporting</td><td>Required by Webgains, and by Admitad's XML route. CJ accepts the feed without a category but gives no product reporting in Insights.</td><td>Fill a Google category on every product and send delivery cost in the feed, not only in account settings.</td></tr>
+    <tr><td>Missing <code>brand</code>, <code>gtin</code> or <code>mpn</code></td><td>CJ, Adtraction</td><td>CJ requires <code>brand</code> and a <code>gtin</code> or <code>mpn</code> on new products. Adtraction requires <code>gtin</code> and <code>brand</code> on every product.</td><td>Hold identifiers in your store. Check them with the <a href="/gtin-checker">GTIN checker</a>.</td></tr>
+    <tr><td>Wrong header case or missing <code>g:</code> prefix</td><td>Webgains</td><td>Headers are case-sensitive and XML tags need the <code>g:</code> prefix.</td><td>Use Google's exact lower-case names and namespace.</td></tr>
+    <tr><td>Too many extra columns</td><td>Webgains</td><td>Feeds with more than 10 custom fields are not processed.</td><td>Send Webgains its own output, trimmed to what it uses.</td></tr>
+    <tr><td>Images too small</td><td>Adtraction</td><td>Requires <code>image_link</code> of at least 500x500.</td><td>Point to your full-size product image, not a thumbnail.</td></tr>
+    <tr><td>Wrong file type</td><td>Awin, Adtraction</td><td>Neither accepts XLS. Awin's CSV importer cannot read JSON, and a wrong file type turns the feed red.</td><td>Export CSV or XML as the network specifies. Send JSON Lines only to Awin's API.</td></tr>
+    <tr><td>Non-UTF-8 characters</td><td>Tradedoubler, Awin</td><td>Tradedoubler's API takes UTF-8 only. Awin requires UTF-8 for CSV.</td><td>Export in UTF-8 and test with product names that contain accents or symbols.</td></tr>
+    <tr><td>Slow server</td><td>Awin</td><td>The feed URL must respond within 10 minutes.</td><td>Serve a pre-built file, not one generated on request.</td></tr>
+    <tr><td>Discontinued products stay live</td><td>Tradedoubler</td><td>Products persist until deleted by <code>sourceProductId</code> or replaced with <code>mode=replace</code>.</td><td>Use replace mode, or delete removed products on every run.</td></tr>
+    <tr><td>One bad product rejects the upload</td><td>Awin Advertiser API</td><td>A single validation error rejects the whole feed. Warnings come back for the first 1,000 affected products.</td><td>Validate every row before you post. Fix the first error and resubmit.</td></tr>
+    <tr><td>Prices lag the website</td><td>CJ (FETCH), Admitad, Optimise Media</td><td>CJ's FETCH runs once a day, Admitad every 6 hours, Optimise daily.</td><td>Use CJ's POST route for intraday changes, and plan big price moves around each network's refresh.</td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-note">Running Google Shopping too? The same data errors show up there first. Our <a href="/merchant-center-errors">Merchant Center error library</a> explains each issue Google raises, and a <a href="/feed-audit">free feed audit</a> checks your affiliate and Google feeds together.</p>
+ </div>
+</section>
+
+<section class="x-sec" id="falls-short">
+ <div class="x-wrap">
+  <p class="x-eyebrow">The honest view</p>
+  <h2 class="x-h2">Where affiliate feeds fall short.</h2>
+  <p class="x-sub">A feed is necessary, not sufficient. These are the real limits a retailer should plan around.</p>
+  <div class="x-grid2">
+   <div class="x-card"><span class="x-tag x-tag-bad">Limit</span><h3>Four of 13 specs are not public</h3><p>Rakuten Advertising, Partnerize, TradeTracker and Paid On Results publish no current advertiser field list, and Daisycon does not publish how its feed is delivered. You cannot build properly until an account manager sends the spec, and specs behind logins can change without notice.</p></div>
+   <div class="x-card"><span class="x-tag x-tag-bad">Limit</span><h3>You do not control the listing</h3><p>Publishers decide how your products appear. A Google Shopping ad is assembled by one platform under one set of rules; an affiliate feed is reused by many sites, each with its own layout and refresh habits.</p></div>
+   <div class="x-card"><span class="x-tag x-tag-bad">Limit</span><h3>Refresh is set by the network</h3><p>CJ's FETCH runs once a day at a time CJ chooses. Admitad refreshes every six hours, Optimise Media daily. Your price change is not live on publishers until the network reads the new file and they read the network.</p></div>
+   <div class="x-card"><span class="x-tag x-tag-bad">Limit</span><h3>Failures can freeze old data</h3><p>When an Awin scheduled feed goes red, Awin unschedules it and publishers keep the last working version. That protects your listings from vanishing, but it also means old prices stay live until someone notices.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="choose">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">Priorities</p>
+  <h2 class="x-h2">Which networks to feed, and in what order.</h2>
+  <p class="x-sub">You only need a feed for the networks you run a programme on. Within those, order the work by what each feed costs to build and keep right.</p>
+  <div class="x-prose">
+   <p>Start from your programmes, not from this list. A feed for a network you are not on does nothing. Then sort the networks you are on into the three groups from the comparison table, and work through them in that order.</p>
+   <ol>
+    <li><strong>Get the Google Shopping feed right first.</strong> Six networks accept Google format, and most retailers need the feed for Google anyway. Fill the fields the affiliate networks add on top of Google's own: <code>google_product_category</code> and <code>shipping</code> for Webgains, <code>brand</code> plus <code>gtin</code> or <code>mpn</code> for CJ, and <code>product_type</code>, <code>gtin</code>, <code>multipack</code>, <code>is_bundle</code> and <code>item_group_id</code> for Adtraction's UK feeds. One feed that clears all of those serves CJ, Webgains, impact.com, Admitad and, in most cases, Adtraction.</li>
+    <li><strong>Then Awin, in the format your vertical needs.</strong> Awin is the largest network here by its own count, and it runs two formats. Confirm with Awin whether your programme uses the Awin CSV or Google format, then build to it and map every column and category.</li>
+    <li><strong>Then the networks with their own published schema.</strong> Tradedoubler, Daisycon and Optimise Media each need a separate build to their own names, and Tradedoubler needs an API integration. Prioritise by the revenue each programme drives.</li>
+    <li><strong>Last, the undocumented networks.</strong> For Rakuten Advertising, Partnerize, TradeTracker and Paid On Results, get the spec in writing first and ask whether a Google Shopping feed will do. If it will, they move to step 1.</li>
+   </ol>
+   <h3>Who should do what</h3>
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>Your situation</th><th>Sensible starting point</th></tr></thead>
+    <tbody>
+     <tr><td>On Awin only</td><td>The Awin feed, built and mapped properly. Read our <a href="/awin-product-feed">Awin product data feeds</a> guide.</td></tr>
+     <tr><td>On Awin plus one or two Google-format networks</td><td>One master catalogue producing an Awin feed and a Google Shopping feed that meets each network's extra rules.</td></tr>
+     <tr><td>Fashion retailer on Adtraction or Webgains</td><td>Apparel attributes held in the master catalogue: <code>gender</code>, <code>size</code>, <code>age_group</code>, <code>color</code>, <code>material</code> and <code>pattern</code> for Adtraction.</td></tr>
+     <tr><td>Electronics retailer</td><td><code>energy_efficiency_class</code> where it applies, which Webgains and Adtraction's UK feeds require.</td></tr>
+     <tr><td>On Tradedoubler</td><td>A developer or managed service to run the Products API on a schedule, with deletes handled.</td></tr>
+     <tr><td>Former ShareASale or Affiliate Future advertiser</td><td>Check what Awin or Adtraction is actually receiving today, and move to a feed you host to their spec.</td></tr>
+    </tbody>
+   </table></div>
+   <p>Price comparison sites outside the networks, such as <a href="/idealo-feed">Idealo</a> and <a href="/kelkoo-feed">Kelkoo</a>, and retargeting platforms such as <a href="/criteo-product-feed">Criteo</a>, take their own feeds directly. The same master catalogue should drive those too.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec" id="ai">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">Context</p>
+  <h2 class="x-h2">Affiliate feeds, Google Shopping and AI shopping.</h2>
+  <p class="x-sub">Your affiliate feed is one of several outputs from the same product data. Here is how they line up.</p>
+  <div class="x-prose">
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>Feed</th><th>Who receives it</th><th>What it does</th></tr></thead>
+    <tbody>
+     <tr><td>Affiliate feed</td><td>A network, which passes it to publishers</td><td>Lets comparison, cashback, voucher and content sites list your products and earn commission.</td></tr>
+     <tr><td><a href="/google-shopping-feed">Google Shopping feed</a></td><td>Google Merchant Center</td><td>Powers Shopping ads and free listings. Also the format six affiliate networks accept.</td></tr>
+     <tr><td><a href="/chatgpt-product-feed">ChatGPT product feed</a></td><td>OpenAI</td><td>Supplies product data for shopping in ChatGPT. OpenAI names its own routes for merchants, not affiliate networks.</td></tr>
+     <tr><td>Comparison and retargeting feeds</td><td>Idealo, Kelkoo, Criteo and others</td><td>Each platform's own spec, supplied directly.</td></tr>
+    </tbody>
+   </table></div>
+   <p>Will your affiliate feed reach AI shopping assistants? On the official record, not directly. We checked Awin's newsroom and help centre on 16 December 2026 and found no announcement of an OpenAI partnership, of Awin product data appearing in ChatGPT shopping, or of feed distribution to AI agents. OpenAI's own post of 24 March 2026 says merchants supply product feeds through the Agentic Commerce Protocol, Salesforce, Stripe or Shopify Catalog, and names no affiliate networks.</p>
+   <p>AI is touching affiliate sales in other ways. In November 2026 Awin said that "0.2 to 0.5% of Awin affiliate sales now include a click from an AI tool", based on July 2026 data from the UK, US, Germany and France. It advised brands to keep data accurate in Google Merchant Center and in any feed sent to AI platforms. Awin has also launched an AI Visibility report, which counts AI-platform visits to partner pages, and a read-only MCP server that lets assistants query Awin account data. Neither involves product feeds.</p>
+   <p>The practical conclusion: run AI shopping as its own feed, built from the same master catalogue as your affiliate and Google feeds. Our <a href="/chatgpt-product-feed">ChatGPT product feed</a> page covers that route. Keeping all of them on one source of truth is what stops a price fixed for Google staying wrong on a cashback site.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="verdict">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">Verdict</p>
+  <h2 class="x-h2">The verdict on affiliate product feeds.</h2>
+  <div class="post-verdict"><h3>The Trajekt verdict</h3><p><strong>Build one master catalogue, make your Google Shopping feed strict enough for the affiliate networks, and treat every other network as a mapping job, not a new project.</strong> Six of the 13 active UK networks we checked accept Google format, so a Google feed that also carries <code>google_product_category</code>, <code>shipping</code>, <code>brand</code>, <code>gtin</code> or <code>mpn</code>, and Adtraction's UK fields covers most of the market. Awin needs its own attention because it runs two formats and is the largest network here by its own count. Tradedoubler, Daisycon and Optimise Media need builds to their own schemas, and four networks will not tell you their spec until you ask. The strongest case against feeding every network you are on is effort: a feed nobody maintains is worse than none, because publishers keep repeating its stale prices. Feed fewer networks well before you feed all of them badly.</p></div>
+ </div>
+</section>
+
+<section class="x-sec" id="trajekt">
+ <div class="x-wrap x-split">
+  <div class="x-txt">
+   <span class="x-eyebrow">How Trajekt helps</span>
+   <h2>Every network fed from one catalogue.</h2>
+   <p>You can hand the whole job to us or run the supported feeds yourself. Either way, the feeds come from one catalogue built from your store, so every network gets the same prices, stock and links.</p>
+   <ul class="x-list">
+    <li>{{ICON:check}}<span><strong>Awin, directly in the app.</strong> The self-serve app outputs an Awin CSV at a stable URL Awin can fetch on schedule.</span></li>
+    <li>{{ICON:check}}<span><strong>Google-format networks, from the same feed.</strong> The app outputs a Google Shopping XML feed. Where the network accepts Google format, the same Google Shopping feed the app produces can be used: CJ, Webgains, impact.com, Admitad and, in most cases, Adtraction.</span></li>
+    <li>{{ICON:puzzle}}<span><strong>Every other network, built for you.</strong> The app has no output for Rakuten, Partnerize, Tradedoubler, TradeTracker, Daisycon, Optimise Media or Paid On Results. Our managed service builds and maintains a <a href="/custom-product-feed">custom feed</a> in each network's format.</span></li>
+    <li>{{ICON:user}}<span><strong>Fully managed, from &pound;300 a month.</strong> A named specialist builds every feed, maps columns and categories, watches each network's error reports and keeps prices and stock in step. Priced on scope after a free feed audit.</span></li>
+    <li>{{ICON:settings}}<span><strong>Do it yourself, free for 90 days.</strong> Connect Shopify in one click or point the app at a feed or file link. No card needed, then from &pound;19 a month, or stay on the free plan for up to 50 products.</span></li>
+   </ul>
+   <p>See <a href="/managed-feed-management">how managed feed management works</a>, or start with a <a href="/feed-audit">free feed audit</a> of what your networks are receiving today.</p>
+   <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=affiliate-product-feeds&amp;v=awin" data-cta="audit">Book a free affiliate feed audit</a></div>
+  </div>
+  <div class="x-vis" aria-label="Example affiliate feed plan">
+   <div class="vh"><span>Affiliate feed plan</span><span>Example</span></div>
+   <div class="dline"><span><span class="live"></span>Master catalogue</span><span class="v ok">From mystore.co.uk</span></div>
+   <div class="dline"><span>Awin</span><span class="v ok">Awin CSV, app</span></div>
+   <div class="dline"><span>CJ and Webgains</span><span class="v ok">Google Shopping feed</span></div>
+   <div class="dline"><span>Tradedoubler</span><span class="v">Custom feed, managed</span></div>
+   <div class="dline"><span>Rakuten</span><span class="v warn">Awaiting spec from network</span></div>
+   <div class="dline"><span>Prices checked against site</span><span class="v ok">Match</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="faq">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Questions</span>
+  <h2 class="x-h2">Affiliate product feed questions, answered.</h2>
+  <div class="x-faq">
+   <details open><summary>What is an affiliate product feed?</summary><div class="a"><p>An affiliate product feed is a file, or an API upload, of every product you sell, with its price, link, image and stock, that you supply to an affiliate network. The network hosts it and adds tracking, and its publishers, such as comparison, cashback, voucher and content sites, download it or query it through an API to promote your products. Each network documents its own format and required fields.</p></div></details>
+   <details><summary>Can I use my Google Shopping feed for affiliate networks?</summary><div class="a"><p>For some of them. CJ, Webgains, impact.com, Admitad and Adtraction say in their own documentation that they take a Google Shopping or Google Merchant Center format feed, and Awin now asks for Google format on new Retail feeds. Each adds its own rules: Webgains requires google_product_category and shipping, CJ requires brand and a gtin or mpn for new products, and Adtraction requires gtin, brand and extra UK fields. Tradedoubler, Optimise Media and Daisycon publish their own schemas, and Rakuten, Partnerize, TradeTracker and Paid On Results do not publish a current advertiser field list.</p></div></details>
+   <details><summary>What does a CJ product feed need?</summary><div class="a"><p>CJ's Shopping spec follows Google Merchant Center. Every product needs id, title, description, link, availability, price and condition. brand is required when condition is new, and new products need a gtin or mpn. image_link is optional, and google_product_category is optional but needed for product reporting in CJ Insights. Files can be CSV, pipe-delimited, tab-delimited or XML, posted to CJ's SFTP or fetched by CJ from your server once a day.</p></div></details>
+   <details><summary>Does Tradedoubler accept a Google Shopping feed?</summary><div class="a"><p>Tradedoubler's public developer documentation does not say so. It documents a REST Products API that takes JSON or XML in UTF-8, with its own field names: sourceProductId, name, description, price, productUrl, productImage and categories are required. Ask your Tradedoubler contact, who also supplies the feed ID, whether any other route is available for your programme.</p></div></details>
+   <details><summary>Which UK affiliate networks accept Google Shopping format?</summary><div class="a"><p>Six networks say so in their own documentation: Awin, which requires Google format for new Retail feeds; CJ, whose Shopping spec follows Google Merchant Center; Webgains, which takes only Google format; impact.com, which accepts Google Merchant Center files alongside its own columns; Admitad, which takes Google Merchant XML; and Adtraction, which says a Google Shopping feed will in most cases work. The others either publish their own schema or no public spec at all.</p></div></details>
+   <details><summary>How often should an affiliate feed update?</summary><div class="a"><p>At least daily, and the network sets the ceiling. Awin processes scheduled feeds daily, up to four times a day, or weekly, and recommends at least every 24 hours. CJ fetches once a day but accepts posted files as often as you like. Admitad updates every six hours, Optimise Media imports daily and Webgains fetches at a frequency you set. If your prices change during the day, choose a route that refreshes more than once.</p></div></details>
+   <details><summary>What happened to ShareASale and Affiliate Future feeds?</summary><div class="a"><p>ShareASale closed on 6 October 2025 after its upgrade to Awin. Awin pulled former ShareASale feeds temporarily and translated them, but advertisers now need to host a feed Awin can fetch or use Awin's Shopify, WooCommerce or Shoplazza plugin. Adtraction bought Affiliate Future in November 2025, and in June 2026 said the migration was close to done, after which the Affiliate Future platform closes. Former Affiliate Future advertisers supply feeds to Adtraction's spec.</p></div></details>
+   <details><summary>Do Skimlinks and Sovrn Commerce need a product feed from me?</summary><div class="a"><p>Not directly, on the evidence we found. Skimlinks says merchants start working with it through an affiliate network, and offers uploaded to Awin, CJ or Rakuten are synced to it. Sovrn Commerce builds its product data from merchant feeds and APIs, but whether merchants can send it a feed directly is not documented publicly. For both, the feed you give your network is the one that matters.</p></div></details>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec" id="sources">
+ <div class="x-wrap x-narrow">
+  <p class="x-eyebrow">Further reading</p>
+  <h2 class="x-h2">Related reading and sources.</h2>
+  <div class="x-prose">
+   <h3>Related reading</h3>
+   <ul>
+    <li><a href="/awin-product-feed">Awin product data feeds: setup, API and optimisation</a></li>
+    <li><a href="/google-shopping-feed">Google Shopping feed management</a></li>
+    <li><a href="/chatgpt-product-feed">ChatGPT product feed</a></li>
+    <li><a href="/idealo-feed">Idealo product feed</a> and <a href="/kelkoo-feed">Kelkoo feed</a></li>
+    <li><a href="/criteo-product-feed">Criteo product feed</a></li>
+    <li><a href="/product-feed-fields">Product feed fields reference</a></li>
+    <li><a href="/google-product-category">Google product category guide</a></li>
+    <li><a href="/gtin-checker">Free GTIN checker</a></li>
+    <li><a href="/custom-product-feed">Custom feeds for any platform</a></li>
+   </ul>
+   <h3>Sources</h3>
+  </div>
+  <ol class="post-sources">
+   <li><a href="https://www.awin.com/gb/about-us" rel="nofollow noopener" target="_blank">About us</a>, Awin, checked 16 December 2026</li>
+   <li><a href="https://www.awin.com/us/news-and-events/awin-news/shareasale-to-awin-upgrade" rel="nofollow noopener" target="_blank">ShareASale to Awin upgrade</a>, Awin, checked 16 December 2026</li>
+   <li><a href="https://help.awin.com/docs/updating-your-product-feed-after-upgrading-to-awin" rel="nofollow noopener" target="_blank">Updating your product feed after upgrading to Awin</a>, Awin help centre, checked 16 December 2026</li>
+   <li><a href="https://help.awin.com/docs/product-feed-faqs" rel="nofollow noopener" target="_blank">Product feed FAQs</a>, Awin help centre, checked 16 December 2026</li>
+   <li><a href="https://help.awin.com/developers/docs/hosting-feeds" rel="nofollow noopener" target="_blank">Hosting feeds</a>, Awin developer docs, checked 16 December 2026</li>
+   <li><a href="https://help.awin.com/developers/docs/accepted-feed-formats" rel="nofollow noopener" target="_blank">Accepted feed formats</a>, Awin developer docs, checked 16 December 2026</li>
+   <li><a href="https://help.awin.com/developers/docs/managing-your-feed" rel="nofollow noopener" target="_blank">Managing your feed</a>, Awin developer docs, checked 16 December 2026</li>
+   <li><a href="https://help.awin.com/developers/docs/enhanced-feeds-prod-spec" rel="nofollow noopener" target="_blank">Enhanced feeds product specification</a>, Awin developer docs, checked 16 December 2026</li>
+   <li><a href="https://help.awin.com/developers/docs/new-enhanced-google-feeds-faq" rel="nofollow noopener" target="_blank">New Enhanced Google feeds FAQ</a>, Awin developer docs, checked 16 December 2026</li>
+   <li><a href="https://help.awin.com/developers/docs/shopify-product-feed" rel="nofollow noopener" target="_blank">Shopify product feed</a>, Awin developer docs, checked 16 December 2026</li>
+   <li><a href="https://help.awin.com/developers/docs/woocommerce-product-feeds" rel="nofollow noopener" target="_blank">WooCommerce product feeds</a>, Awin developer docs, checked 16 December 2026</li>
+   <li><a href="https://help.awin.com/docs/checking-your-product-feed-health" rel="nofollow noopener" target="_blank">Checking your product feed health</a>, Awin help centre, checked 16 December 2026</li>
+   <li><a href="https://help.awin.com/apidocs/retail-advertiser-productapidocumentation" rel="nofollow noopener" target="_blank">Retail advertiser product API</a>, Awin API docs, checked 16 December 2026</li>
+   <li><a href="https://help.awin.com/developers/docs/downloading-feeds-using-create-a-feed" rel="nofollow noopener" target="_blank">Downloading feeds using Create-a-Feed</a>, Awin developer docs, checked 16 December 2026</li>
+   <li><a href="https://help.awin.com/apidocs/list-products-publishers" rel="nofollow noopener" target="_blank">List products (publishers), Awin Public API</a>, Awin API docs, published 14 December 2026</li>
+   <li><a href="https://www.awin.com/gb/affiliate-marketing/ai-search-in-affiliate-marketing" rel="nofollow noopener" target="_blank">AI search in affiliate marketing</a>, Awin, November 2026</li>
+   <li><a href="https://help.awin.com/docs/ai-visibility-report" rel="nofollow noopener" target="_blank">AI Visibility report</a>, Awin help centre, December 2026</li>
+   <li><a href="https://www.awin.com/ie/news-and-events/post/awin-mcp-ai-assistants" rel="nofollow noopener" target="_blank">Awin MCP server for AI assistants</a>, Awin, October 2026</li>
+   <li><a href="https://openai.com/index/powering-product-discovery-in-chatgpt/" rel="nofollow noopener" target="_blank">Powering product discovery in ChatGPT</a>, OpenAI, March 2026</li>
+   <li><a href="https://developers.cj.com/docs/data-imports/product-feeds" rel="nofollow noopener" target="_blank">Product feeds</a>, CJ developer portal, checked 16 December 2026</li>
+   <li><a href="https://www.adexchanger.com/agencies/breaking-down-epsilons-stack-whats-in-it-for-publicis/" rel="nofollow noopener" target="_blank">Breaking down Epsilon's stack</a>, AdExchanger, checked 16 December 2026</li>
+   <li><a href="https://blog.rakutenadvertising.com/en-uk/news/rakuten-advertisings-new-london-office/" rel="nofollow noopener" target="_blank">Rakuten Advertising's new London office</a>, Rakuten Advertising, checked 16 December 2026</li>
+   <li><a href="https://advhelp.rakutenmarketing.com/hc/en-us/articles/203940359-Product-Catalog-Implementation-Guidelines" rel="nofollow noopener" target="_blank">Product Catalog Implementation Guidelines</a>, Rakuten Advertising advertiser help (login required), checked 16 December 2026</li>
+   <li><a href="https://rakutenadvertising.com/?p=7734" rel="nofollow noopener" target="_blank">Google product feed for media channels</a>, Rakuten Advertising, checked 16 December 2026</li>
+   <li><a href="https://webgains.com/about/" rel="nofollow noopener" target="_blank">About Webgains</a>, Webgains, checked 16 December 2026</li>
+   <li><a href="https://knowledgehub.webgains.com/home/product-feed" rel="nofollow noopener" target="_blank">Product feed</a>, Webgains knowledge hub, checked 16 December 2026</li>
+   <li><a href="https://knowledgehub.webgains.com/home/product-feeds-common-errors-troubleshooting" rel="nofollow noopener" target="_blank">Product feeds: common errors and troubleshooting</a>, Webgains knowledge hub, checked 16 December 2026</li>
+   <li><a href="https://knowledgehub.webgains.com/home/providing-a-product-feed" rel="nofollow noopener" target="_blank">Providing a product feed</a>, Webgains knowledge hub, checked 16 December 2026</li>
+   <li><a href="https://knowledgehub.webgains.com/home/product-feeds-for-publishers" rel="nofollow noopener" target="_blank">Product feeds for publishers</a>, Webgains knowledge hub, checked 16 December 2026</li>
+   <li><a href="https://api-docs.partnerize.com/brand/" rel="nofollow noopener" target="_blank">Brand API reference</a>, Partnerize, checked 16 December 2026</li>
+   <li><a href="https://api-docs.partnerize.com/partner/" rel="nofollow noopener" target="_blank">Partner API reference</a>, Partnerize, checked 16 December 2026</li>
+   <li><a href="https://docs.partnerize.com/Getting_Started_Guide_EV2.pdf" rel="nofollow noopener" target="_blank">Getting started guide</a>, Partnerize, checked 16 December 2026</li>
+   <li><a href="https://app.mergerlinks.com/transactions/2020-01-08-partnerize" rel="nofollow noopener" target="_blank">Partnerize funding round, January 2020</a>, MergerLinks, checked 16 December 2026</li>
+   <li><a href="https://www.mediapost.com/publications/article/354176/" rel="nofollow noopener" target="_blank">Partnerize acquires Pepperjam</a>, MediaPost, checked 16 December 2026</li>
+   <li><a href="https://impact.com/contact/" rel="nofollow noopener" target="_blank">Contact</a>, impact.com, checked 16 December 2026</li>
+   <li><a href="https://help.impact.com/brand/what-would-you-like-to-learn-about/platform-features/product-catalogs/add-product-catalogs-as-a-brand" rel="nofollow noopener" target="_blank">Add product catalogues as a brand</a>, impact.com help centre, checked 16 December 2026</li>
+   <li><a href="https://help.impact.com/brand/what-would-you-like-to-learn-about/platform-features/product-catalogs/file-formats-for-product-catalogs" rel="nofollow noopener" target="_blank">File formats for product catalogues</a>, impact.com help centre, checked 16 December 2026</li>
+   <li><a href="https://help.impact.com/brand/what-would-you-like-to-learn-about/platform-features/product-catalogs/product-catalog-field-requirements" rel="nofollow noopener" target="_blank">Product catalogue field requirements</a>, impact.com help centre, checked 16 December 2026</li>
+   <li><a href="https://dev.tradedoubler.com/products/advertiser" rel="nofollow noopener" target="_blank">Products API for advertisers</a>, Tradedoubler developer docs, checked 16 December 2026</li>
+   <li><a href="https://dev.tradedoubler.com/products/publisher" rel="nofollow noopener" target="_blank">Products API for publishers</a>, Tradedoubler developer docs, checked 16 December 2026</li>
+   <li><a href="https://pay.company-information.service.gov.uk/company/06294566" rel="nofollow noopener" target="_blank">TradeTracker UK Limited, company 06294566</a>, Companies House, checked 16 December 2026</li>
+   <li><a href="https://tradetracker.com/benl/wat-zijn-productfeeds-en-hoe-gebruik-je-ze/" rel="nofollow noopener" target="_blank">Wat zijn productfeeds en hoe gebruik je ze</a>, TradeTracker, 2012</li>
+   <li><a href="https://admitad.com/blog/introducing-mitgo" rel="nofollow noopener" target="_blank">Introducing Mitgo</a>, Admitad, checked 16 December 2026</li>
+   <li><a href="https://admitad.useresponse.com/knowledge-base/article/product-feed-what-it-is-and-how-to-upload-it-to-affiliate-program_3" rel="nofollow noopener" target="_blank">Product feed: what it is and how to upload it</a>, Admitad knowledge base, checked 16 December 2026</li>
+   <li><a href="https://www.mynewsdesk.com/adtraction-marketing-ab/pressreleases/affiliate-future-becomes-fully-integrated-into-adtraction-3455034" rel="nofollow noopener" target="_blank">Affiliate Future becomes fully integrated into Adtraction</a>, Adtraction, June 2026</li>
+   <li><a href="https://adtraction.com/feed.htm" rel="nofollow noopener" target="_blank">Product feed specification</a>, Adtraction, checked 16 December 2026</li>
+   <li><a href="https://daisycon.com/en/about-daisycon" rel="nofollow noopener" target="_blank">About Daisycon</a>, Daisycon, checked 16 December 2026</li>
+   <li><a href="https://faq-advertiser.daisycon.com/hc/en-us/articles/28174836484252-Product-feed-standards-overview" rel="nofollow noopener" target="_blank">Product feed standards overview</a>, Daisycon advertiser FAQ, checked 16 December 2026</li>
+   <li><a href="https://faq-advertiser.daisycon.com/hc/en-us/articles/115001431109-Productfeed-standard-General" rel="nofollow noopener" target="_blank">Product feed standard: General</a>, Daisycon advertiser FAQ, updated 17 November 2026</li>
+   <li><a href="https://docs.optimisemedia.com/docs/advertisers/getting-started/publisher-content/advertiserproductfeeds" rel="nofollow noopener" target="_blank">Advertiser product feeds</a>, Optimise Media docs, checked 16 December 2026</li>
+   <li><a href="https://optimisemedia.com/blog/optimise-media-shortlisted-at-the-uk-performance-marketing-awards-2026/" rel="nofollow noopener" target="_blank">Shortlisted at the UK Performance Marketing Awards 2026</a>, Optimise Media, checked 16 December 2026</li>
+   <li><a href="https://www.paidonresults.com/merchants/" rel="nofollow noopener" target="_blank">Merchants</a>, Paid On Results, checked 16 December 2026</li>
+   <li><a href="https://www.skimlinks.com/?p=4422" rel="nofollow noopener" target="_blank">Merchant FAQ</a>, Skimlinks, checked 16 December 2026</li>
+   <li><a href="https://developer.sovrn.com/reference/prod-data-api" rel="nofollow noopener" target="_blank">Product Data API</a>, Sovrn developer docs, checked 16 December 2026</li>
+  </ol>
+ </div>
+</section>
+
+<section class="x-band">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Free affiliate feed audit</span>
+  <h2>Find out what your networks are actually receiving.</h2>
+  <p>We check the feeds your affiliate networks hold against each network's documented spec and your own website: columns, categories, identifiers, prices and stock. Then we show you what to fix and which networks your Google Shopping feed can already serve. No charge, no obligation.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=affiliate-product-feeds&amp;v=awin" data-cta="audit">Book a free affiliate feed audit</a><a class="btn btn-outline btn-lg" href="https://app.trajekt.co.uk/onboarding/">Or build it yourself</a></div>
+ </div>
+</section>

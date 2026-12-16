@@ -1287,6 +1287,553 @@
         "https://support.google.com/merchants/answer/14968709",
         "https://support.google.com/merchants/answer/13760862"
       ]
+    },
+    {
+      "slug": "vehicle-price-mismatch",
+      "error": "Vehicle price mismatch",
+      "aka": [
+        "Mismatched vehicle information: price"
+      ],
+      "attribute": "price",
+      "severity": "warning",
+      "where": "Account issues (since April 2026)",
+      "summary": "The price in your vehicle feed is different from the price on that vehicle's description page (VDP) for the same location. Google compares the feed price with the most prominent or final price on the page. It is raised as an account warning with a deadline, and mismatches left unfixed can lead to disapproval or account suspension.",
+      "causes": [
+        "A price change was made on the website but the feed has not refreshed yet, or the other way round.",
+        "A sale started or ended on the site without the feed following.",
+        "The feed sends a price without VAT or without a compulsory admin or preparation fee that the page includes.",
+        "The page shows a finance or monthly figure more prominently than the cash price, so Google reads the wrong number.",
+        "The price is missing from the VDP altogether, or only appears after a click."
+      ],
+      "fix_steps": [
+        "In Merchant Center open the account issue and download the list of affected vehicles.",
+        "For each one, decide which price is right, then correct the source (your DMS or stock record) so the website and feed both take it.",
+        "Make sure the feed price includes VAT and every non-optional charge, in the format 18995.00 GBP.",
+        "Check that the cash price is the most prominent price on the page and is visible on load.",
+        "Re-fetch the feed, then request a re-review from the issue in Merchant Center."
+      ],
+      "feed_example": {
+        "bad": "<g:price>18995.00 GBP</g:price>\n(page shows £19,190 including a £195 admin fee)",
+        "good": "<g:price>19190.00 GBP</g:price>\n(page shows £19,190 including a £195 admin fee)"
+      },
+      "prevent": [
+        "Feed the website and the vehicle feed from the same price field in your DMS, never two copies.",
+        "Refresh the feed several times a day, and straight after a price change.",
+        "Put any compulsory fee into the advertised price everywhere, or stop charging it.",
+        "Keep the structured data price on the page generated from the same value as the visible price."
+      ],
+      "uk_notes": "Google's UK rule is that the price includes all taxes and non-optional charges the buyer actually pays. Google does not publish a UK list of which dealer fees count, so the safe reading is: if a buyer cannot avoid it, it belongs in the price on the page and in the feed. The same principle runs through CMA price transparency guidance.",
+      "related": [
+        "vehicle-mileage-mismatch",
+        "vehicle-availability-mismatch",
+        "vehicle-mismatch"
+      ],
+      "trajekt_help": "We take price from the same DMS field your website uses, check every vehicle's feed price against its live page before Google does, and flag any car where the two disagree.",
+      "sources": [
+        "https://support.google.com/merchants/answer/16635961?hl=en-GB",
+        "https://support.google.com/merchants/answer/16911068",
+        "https://support.google.com/merchants/answer/11192663?hl=en-GB",
+        "https://support.google.com/merchants/answer/11544533?hl=en-GB"
+      ],
+      "group": "Google Vehicle ads issues",
+      "group_lead": "Issues specific to vehicle ads, the Merchant Center programme behind Google Vehicle ads. Since mid-April 2026 Google checks every vehicle in the feed against its vehicle description page, and mismatches appear under Account issues with a deadline before suspension.",
+      "guide": [
+        "/google-vehicle-ads-feed",
+        "Google Vehicle Ads UK: the complete dealer guide"
+      ],
+      "affects": "Google Vehicle ads"
+    },
+    {
+      "slug": "vehicle-mileage-mismatch",
+      "error": "Vehicle mileage mismatch",
+      "aka": [
+        "Mismatched vehicle information: mileage"
+      ],
+      "attribute": "mileage",
+      "severity": "warning",
+      "where": "Account issues (since April 2026)",
+      "summary": "The mileage in your feed differs from the mileage on the vehicle's page by more than 3% across several vehicles. Google raises it as an account warning, and unresolved mismatches can lead to suspension.",
+      "causes": [
+        "The feed carries mileage from when the car was taken in, while the page shows an updated odometer reading.",
+        "The unit is wrong: kilometres sent as miles, or the unit is missing.",
+        "Mileage is rounded or bucketed on the page (for example 24,500) but exact in the feed.",
+        "The page does not show mileage prominently, so Google cannot read it."
+      ],
+      "fix_steps": [
+        "Download the affected vehicles from the account issue in Merchant Center.",
+        "Correct the mileage in the stock record so the page and the feed carry the same value.",
+        "Send mileage as a whole number with its unit, for example 24533 Miles.",
+        "Make mileage clearly visible on every used vehicle's page, then re-fetch the feed and request a re-review."
+      ],
+      "feed_example": {
+        "bad": "<g:mileage>24.5k</g:mileage>\n(page shows 24,533 miles)",
+        "good": "<g:mileage>24533 Miles</g:mileage>"
+      },
+      "prevent": [
+        "Use one mileage field for the website and the feed.",
+        "Update mileage when cars are moved, demonstrated or re-photographed, and let both outputs follow.",
+        "Check the unit on any car imported from Europe."
+      ],
+      "uk_notes": "UK stock is advertised in miles, so the unit in the feed should be Miles. Imported vehicles with a kilometre odometer need converting consistently on both the page and the feed.",
+      "related": [
+        "vehicle-price-mismatch",
+        "vehicle-condition-mismatch",
+        "vehicle-mismatch"
+      ],
+      "trajekt_help": "We send mileage with its unit from the same field your website shows and check it against the live page, so a 3% gap is caught before Google raises it.",
+      "sources": [
+        "https://support.google.com/merchants/answer/16635591?hl=en-GB",
+        "https://support.google.com/merchants/answer/16911068",
+        "https://support.google.com/merchants/answer/15312145?hl=en-GB"
+      ],
+      "group": "Google Vehicle ads issues",
+      "group_lead": "Issues specific to vehicle ads, the Merchant Center programme behind Google Vehicle ads. Since mid-April 2026 Google checks every vehicle in the feed against its vehicle description page, and mismatches appear under Account issues with a deadline before suspension.",
+      "guide": [
+        "/google-vehicle-ads-feed",
+        "Google Vehicle Ads UK: the complete dealer guide"
+      ],
+      "affects": "Google Vehicle ads"
+    },
+    {
+      "slug": "vehicle-mismatch",
+      "error": "Vehicle mismatch",
+      "aka": [
+        "Mismatched vehicle information",
+        "VIN, brand or model mismatch"
+      ],
+      "attribute": "VIN, brand, model",
+      "severity": "warning",
+      "where": "Account issues (since April 2026)",
+      "summary": "The VIN, brand (make) or model in your feed does not match what the vehicle's page says. Google raises it as an account warning, and unresolved mismatches can lead to suspension.",
+      "causes": [
+        "Trim or derivative words are in model, for example \"Golf 1.5 TSI Life\" instead of \"Golf\".",
+        "The make is missing from brand, or sits in model instead.",
+        "The VIN is not 17 characters, or the same VIN is used on more than one vehicle.",
+        "A registration number has been sent in the VIN field."
+      ],
+      "fix_steps": [
+        "Download the affected vehicles from the account issue.",
+        "Send the make in brand and the base model only in model; move trim words to the trim attribute.",
+        "Send a full 17-character VIN, or leave VIN out (it is optional in the UK) rather than sending something else.",
+        "Make sure the same make, model and VIN or id appear on the page, then re-fetch and request a re-review."
+      ],
+      "feed_example": {
+        "bad": "<g:brand>Volkswagen Golf</g:brand>\n<g:model>Golf 1.5 TSI Life 5dr</g:model>\n<g:VIN>AB19CDE</g:VIN>",
+        "good": "<g:brand>Volkswagen</g:brand>\n<g:model>Golf</g:model>\n<g:trim>1.5 TSI Life</g:trim>"
+      },
+      "prevent": [
+        "Map make, model and trim to separate attributes from the DMS rather than splitting a title.",
+        "Validate that every VIN you send is exactly 17 characters and unique."
+      ],
+      "uk_notes": "VIN is optional for UK vehicle ads. If you leave it out, your own id (such as a stock number) must appear on the vehicle's page instead, because that is what Google matches on in the UK.",
+      "related": [
+        "vehicle-duplicate-vin",
+        "vehicle-missing-required-attribute",
+        "vehicle-price-mismatch"
+      ],
+      "trajekt_help": "We map make, model and trim from separate DMS fields, check every VIN for length and duplicates, and make sure the id we send is printed on the vehicle page.",
+      "sources": [
+        "https://support.google.com/merchants/answer/16635968?hl=en-GB",
+        "https://support.google.com/merchants/answer/14154510?hl=en-GB",
+        "https://support.google.com/merchants/answer/11192663?hl=en-GB"
+      ],
+      "group": "Google Vehicle ads issues",
+      "group_lead": "Issues specific to vehicle ads, the Merchant Center programme behind Google Vehicle ads. Since mid-April 2026 Google checks every vehicle in the feed against its vehicle description page, and mismatches appear under Account issues with a deadline before suspension.",
+      "guide": [
+        "/google-vehicle-ads-feed",
+        "Google Vehicle Ads UK: the complete dealer guide"
+      ],
+      "affects": "Google Vehicle ads"
+    },
+    {
+      "slug": "vehicle-availability-mismatch",
+      "error": "Vehicle availability mismatch",
+      "aka": [
+        "Mismatched vehicle information: availability"
+      ],
+      "attribute": "availability",
+      "severity": "warning",
+      "where": "Account issues (since April 2026)",
+      "summary": "A vehicle is in your feed but its page shows it as sold, reserved or unavailable, or does not show its availability clearly. Google raises it as an account warning, and unresolved mismatches can lead to suspension.",
+      "causes": [
+        "Sold or reserved cars stay in the feed until the next nightly export.",
+        "The website marks a car as sold but keeps the page live, while the feed still lists it.",
+        "Incoming stock is advertised before it arrives.",
+        "Availability is not shown on the page at all."
+      ],
+      "fix_steps": [
+        "Remove sold, reserved, unavailable and incoming vehicles from the feed. Google does not allow them in vehicle ads.",
+        "Show availability clearly on every vehicle page.",
+        "Do not send the availability attribute at all, except as build_to_order; Google says it causes errors on other offers.",
+        "Re-fetch the feed and request a re-review."
+      ],
+      "feed_example": {
+        "bad": "<g:id>STK1042</g:id>\n<g:availability>in stock</g:availability>\n(page shows SOLD)",
+        "good": "STK1042 removed from the feed when it was marked sold"
+      },
+      "prevent": [
+        "Run the feed several times a day so sold cars drop out within hours.",
+        "Filter out reserved and incoming stock at export."
+      ],
+      "uk_notes": "UK dealers often take a deposit and mark a car reserved for days. Reserved stock is not allowed in Google Vehicle ads, so treat reserved the same as sold for the feed.",
+      "related": [
+        "vehicle-price-mismatch",
+        "vehicle-description-page-errors",
+        "vehicle-condition-mismatch"
+      ],
+      "trajekt_help": "We pull stock status from the DMS on a schedule, drop sold, reserved and incoming vehicles automatically, and never send the availability attribute.",
+      "sources": [
+        "https://support.google.com/merchants/answer/16636260?hl=en-GB",
+        "https://support.google.com/merchants/answer/15312145?hl=en-GB",
+        "https://support.google.com/merchants/answer/11192663?hl=en-GB"
+      ],
+      "group": "Google Vehicle ads issues",
+      "group_lead": "Issues specific to vehicle ads, the Merchant Center programme behind Google Vehicle ads. Since mid-April 2026 Google checks every vehicle in the feed against its vehicle description page, and mismatches appear under Account issues with a deadline before suspension.",
+      "guide": [
+        "/google-vehicle-ads-feed",
+        "Google Vehicle Ads UK: the complete dealer guide"
+      ],
+      "affects": "Google Vehicle ads"
+    },
+    {
+      "slug": "vehicle-condition-mismatch",
+      "error": "Vehicle condition mismatch",
+      "aka": [
+        "New vehicle's mileage is too high"
+      ],
+      "attribute": "condition",
+      "severity": "warning",
+      "where": "Account issues (since April 2026)",
+      "summary": "The condition in your feed (New or Used) does not match the vehicle's page. A related issue, \"New vehicle's mileage is too high\", appears when a car marked New has 200 or more miles. Mismatches are raised as account warnings and can lead to suspension.",
+      "causes": [
+        "Pre-registered and ex-demonstrator cars are sent as New.",
+        "The condition field defaults to New for every car in the export.",
+        "The page says nearly new or ex-demo while the feed says New."
+      ],
+      "fix_steps": [
+        "Send condition as New only for cars under 200 miles; everything else is Used.",
+        "Make the page and the feed say the same thing.",
+        "For the mileage issue, change the vehicle to Used or remove it, then re-fetch and request a re-review."
+      ],
+      "feed_example": {
+        "bad": "<g:condition>New</g:condition>\n<g:mileage>1240 Miles</g:mileage>",
+        "good": "<g:condition>Used</g:condition>\n<g:mileage>1240 Miles</g:mileage>"
+      },
+      "prevent": [
+        "Derive condition from mileage and registration status at export, not from a default."
+      ],
+      "uk_notes": "Pre-registered and ex-demonstrator cars are common on UK forecourts. However they are described in showroom language, they count as Used for Google once they pass 200 miles.",
+      "related": [
+        "vehicle-mileage-mismatch",
+        "vehicle-mismatch",
+        "vehicle-missing-required-attribute"
+      ],
+      "trajekt_help": "We set condition from mileage and registration status rather than a default, so pre-reg and demo stock goes out as Used.",
+      "sources": [
+        "https://support.google.com/merchants/answer/16635742?hl=en-GB",
+        "https://support.google.com/merchants/answer/15175676?hl=en-GB",
+        "https://support.google.com/merchants/answer/11192663?hl=en-GB"
+      ],
+      "group": "Google Vehicle ads issues",
+      "group_lead": "Issues specific to vehicle ads, the Merchant Center programme behind Google Vehicle ads. Since mid-April 2026 Google checks every vehicle in the feed against its vehicle description page, and mismatches appear under Account issues with a deadline before suspension.",
+      "guide": [
+        "/google-vehicle-ads-feed",
+        "Google Vehicle Ads UK: the complete dealer guide"
+      ],
+      "affects": "Google Vehicle ads"
+    },
+    {
+      "slug": "vehicle-description-page-errors",
+      "error": "Vehicle description page errors",
+      "aka": [
+        "Destination not working",
+        "Destination not accessible",
+        "Generic landing page"
+      ],
+      "attribute": "link / link_template",
+      "severity": "disapproved",
+      "where": "Products, Needs attention",
+      "summary": "Google could not load the vehicle's description page, or the link leads somewhere other than that specific vehicle. The vehicle is disapproved. Google re-checks automatically within about 72 hours of a fix, and a manual appeal takes up to 48 hours.",
+      "causes": [
+        "The page returns a 404 or a server (5xx) error, often because the car has sold and the page was removed.",
+        "More than two redirects, or a redirect to a different domain.",
+        "robots.txt or a firewall such as Cloudflare blocks Google's AdsBot.",
+        "link or link_template points to a search results page or the homepage rather than the vehicle (\"Generic landing page\").",
+        "Required details only appear after a click or after scripts the crawler cannot run."
+      ],
+      "fix_steps": [
+        "Open a few affected URLs from Merchant Center and check they load the right vehicle directly.",
+        "Allow Google's AdsBot in robots.txt and in any bot protection.",
+        "Point link, or link_template with ?store={store_code}, at the exact vehicle page.",
+        "Make sure price, the id or VIN, availability, mileage and the dealership name show on load.",
+        "Wait for the automatic re-check, or request a review."
+      ],
+      "feed_example": {
+        "bad": "<g:link_template>https://www.mystore.co.uk/used-cars</g:link_template>",
+        "good": "<g:link_template>https://www.mystore.co.uk/used-cars/stk1042?store={store_code}</g:link_template>"
+      },
+      "prevent": [
+        "Remove sold vehicles from the feed before their pages go.",
+        "Keep vehicle page URLs stable for the life of the listing.",
+        "Monitor bot-protection rules after website changes."
+      ],
+      "uk_notes": "Many UK dealer websites are run by a website supplier. If AdsBot is blocked, the fix is usually a ticket to that supplier rather than a feed change.",
+      "related": [
+        "vehicle-availability-mismatch",
+        "vehicle-store-code-issues",
+        "vehicle-pending-data-quality-review"
+      ],
+      "trajekt_help": "We check that every vehicle link resolves to its own page before the feed goes out, and drop vehicles whose pages have gone.",
+      "sources": [
+        "https://support.google.com/merchants/answer/13807603?hl=en-GB",
+        "https://support.google.com/merchants/answer/15201422?hl=en-GB",
+        "https://support.google.com/merchants/answer/11544533?hl=en-GB"
+      ],
+      "group": "Google Vehicle ads issues",
+      "group_lead": "Issues specific to vehicle ads, the Merchant Center programme behind Google Vehicle ads. Since mid-April 2026 Google checks every vehicle in the feed against its vehicle description page, and mismatches appear under Account issues with a deadline before suspension.",
+      "guide": [
+        "/google-vehicle-ads-feed",
+        "Google Vehicle Ads UK: the complete dealer guide"
+      ],
+      "affects": "Google Vehicle ads"
+    },
+    {
+      "slug": "vehicle-missing-required-attribute",
+      "error": "Item missing required attribute",
+      "aka": [
+        "Missing value",
+        "Invalid value"
+      ],
+      "attribute": "required vehicle attributes",
+      "severity": "disapproved",
+      "where": "Products, Needs attention",
+      "summary": "A vehicle is missing a required attribute, or one has an invalid value, so the vehicle is disapproved. For UK vehicle ads the required set is id, google_product_category, vehicle_fulfillment, image_link, price, condition, brand, model, year, mileage and color, plus store_code and link_template for in-store offers or link for online ones.",
+      "causes": [
+        "The DMS field for colour, year or mileage is blank on some cars.",
+        "google_product_category is missing; vehicle ads use 916 (cars, vans), 920 (camper vans) or 4243 (travel trailers).",
+        "vehicle_fulfillment is missing, or set to in_store without a store_code.",
+        "Values are in the wrong format, such as a price without currency or mileage without a unit."
+      ],
+      "fix_steps": [
+        "Filter Needs attention by this issue to see which attribute is missing on which vehicles.",
+        "Fill the gap at source in the DMS, or set a default where one is genuinely true (for example the category).",
+        "Correct formats: price as 18995.00 GBP, mileage as 24533 Miles, year as four digits.",
+        "Re-fetch the feed."
+      ],
+      "feed_example": {
+        "bad": "<g:id>STK1043</g:id>\n<g:brand>Ford</g:brand>\n<g:model>Puma</g:model>\n<g:price>17995</g:price>",
+        "good": "<g:id>STK1043</g:id>\n<g:google_product_category>916</g:google_product_category>\n<g:vehicle_fulfillment>\n  <g:option>in_store</g:option>\n  <g:store_code>NORTH01</g:store_code>\n</g:vehicle_fulfillment>\n<g:brand>Ford</g:brand>\n<g:model>Puma</g:model>\n<g:year>2022</g:year>\n<g:mileage>18450 Miles</g:mileage>\n<g:color>Blue</g:color>\n<g:condition>Used</g:condition>\n<g:price>17995.00 GBP</g:price>"
+      },
+      "prevent": [
+        "Make colour, year and mileage mandatory fields when stock is entered.",
+        "Validate the feed against the required list before upload."
+      ],
+      "uk_notes": "In the UK, VIN is optional but your id must then appear on the vehicle's page. Year is listed as optional in some countries without naming them, so send it.",
+      "related": [
+        "vehicle-mismatch",
+        "vehicle-store-code-issues",
+        "vehicle-image-issues"
+      ],
+      "trajekt_help": "We validate every vehicle against Google's required list before the feed goes out and report which cars are missing what, in plain English.",
+      "sources": [
+        "https://support.google.com/merchants/answer/15201211?hl=en-GB",
+        "https://support.google.com/merchants/answer/11192663?hl=en-GB"
+      ],
+      "group": "Google Vehicle ads issues",
+      "group_lead": "Issues specific to vehicle ads, the Merchant Center programme behind Google Vehicle ads. Since mid-April 2026 Google checks every vehicle in the feed against its vehicle description page, and mismatches appear under Account issues with a deadline before suspension.",
+      "guide": [
+        "/google-vehicle-ads-feed",
+        "Google Vehicle Ads UK: the complete dealer guide"
+      ],
+      "affects": "Google Vehicle ads"
+    },
+    {
+      "slug": "vehicle-image-issues",
+      "error": "Invalid vehicle image",
+      "aka": [
+        "Promotional overlay on Vehicle image: image link [image_link]"
+      ],
+      "attribute": "image_link",
+      "severity": "disapproved",
+      "where": "Products, Needs attention",
+      "summary": "The main image is not a usable photo of this vehicle: it shows a different car, a placeholder or logo, or it carries a promotional overlay such as dealer branding, text, a call to action or a watermark. Invalid images are disapproved; overlays raise warnings until fixed.",
+      "causes": [
+        "A \"photos coming soon\" placeholder is used for cars not yet photographed.",
+        "The website supplier adds a branded frame, price banner or watermark to every image.",
+        "Stock manufacturer images are used for used cars (only allowed for new cars of the same make, model and colour).",
+        "The image is below 500 by 500 pixels."
+      ],
+      "fix_steps": [
+        "Send clean, unbranded photos of the actual vehicle as image_link; keep branded versions for the website if you want them.",
+        "Leave cars out of the feed until real photos exist.",
+        "Use a front three-quarter view as the main image, at least 500 by 500 pixels (1500 by 1500 recommended).",
+        "Submit the new image URLs and re-fetch the feed."
+      ],
+      "feed_example": {
+        "bad": "<g:image_link>https://cdn.mystore.co.uk/stk1042/framed-price-banner.jpg</g:image_link>",
+        "good": "<g:image_link>https://cdn.mystore.co.uk/stk1042/clean-front-34.jpg</g:image_link>"
+      },
+      "prevent": [
+        "Ask your website or photo supplier for an unbranded image URL per vehicle.",
+        "Exclude vehicles with placeholder images at export."
+      ],
+      "uk_notes": "Branded image frames with finance offers are common on UK dealer sites. They help on the website but get vehicle ads images rejected, so the feed needs the clean originals.",
+      "related": [
+        "vehicle-missing-required-attribute",
+        "vehicle-description-page-errors"
+      ],
+      "trajekt_help": "We send the clean original photo URLs, hold back cars that only have placeholders, and check image size before upload.",
+      "sources": [
+        "https://support.google.com/merchants/answer/15141850?hl=en-GB",
+        "https://support.google.com/merchants/answer/15174398?hl=en-GB",
+        "https://support.google.com/merchants/answer/11190670?hl=en-GB"
+      ],
+      "group": "Google Vehicle ads issues",
+      "group_lead": "Issues specific to vehicle ads, the Merchant Center programme behind Google Vehicle ads. Since mid-April 2026 Google checks every vehicle in the feed against its vehicle description page, and mismatches appear under Account issues with a deadline before suspension.",
+      "guide": [
+        "/google-vehicle-ads-feed",
+        "Google Vehicle Ads UK: the complete dealer guide"
+      ],
+      "affects": "Google Vehicle ads"
+    },
+    {
+      "slug": "vehicle-store-code-issues",
+      "error": "Store code issues",
+      "aka": [
+        "Missing valid in-store shop code",
+        "Missing valid in-store store code",
+        "Store not under linked Business Profile",
+        "Unverified store"
+      ],
+      "attribute": "store_code",
+      "severity": "not eligible",
+      "where": "Products, Needs attention",
+      "summary": "Google cannot match the vehicle to a verified dealership location. The store_code is missing or does not match your Business Profile, the location sits in a different location group, or the Business Profile location is not verified. The in-store option is ignored or the vehicle is ineligible.",
+      "causes": [
+        "store_code is blank, or vehicle_fulfillment is in_store without one.",
+        "The code does not exactly match the Business Profile store code (codes are case-sensitive).",
+        "The location is in a Business Profile group that is not linked to this Merchant Center account.",
+        "The Business Profile location has not been verified."
+      ],
+      "fix_steps": [
+        "List your store codes in Business Profile and copy them exactly, including case.",
+        "Link the right Business Profile location group to the Merchant Center account.",
+        "Verify any unverified locations in Business Profile.",
+        "Send vehicle_fulfillment with option in_store and the matching store_code, then re-fetch."
+      ],
+      "feed_example": {
+        "bad": "<g:vehicle_fulfillment>\n  <g:option>in_store</g:option>\n  <g:store_code>north01</g:store_code>\n</g:vehicle_fulfillment>",
+        "good": "<g:vehicle_fulfillment>\n  <g:option>in_store</g:option>\n  <g:store_code>NORTH01</g:store_code>\n</g:vehicle_fulfillment>"
+      },
+      "prevent": [
+        "Keep one master list of site codes and use it for Business Profile and the feed.",
+        "When a site opens or moves, update Business Profile first, then the feed."
+      ],
+      "uk_notes": "On en-GB Merchant Center pages Google says \"shop\" where US pages say \"store\", so the same issue can appear as \"Missing valid in-store shop code\".",
+      "related": [
+        "vehicle-description-page-errors",
+        "vehicle-missing-required-attribute",
+        "vehicle-duplicate-vin"
+      ],
+      "trajekt_help": "We hold each site's store code once, check it against your Business Profile, and set vehicle_fulfillment per vehicle from the site that holds it.",
+      "sources": [
+        "https://support.google.com/merchants/answer/11354841?hl=en-GB",
+        "https://support.google.com/merchants/answer/11488924?hl=en-GB",
+        "https://support.google.com/merchants/answer/11490667?hl=en-GB"
+      ],
+      "group": "Google Vehicle ads issues",
+      "group_lead": "Issues specific to vehicle ads, the Merchant Center programme behind Google Vehicle ads. Since mid-April 2026 Google checks every vehicle in the feed against its vehicle description page, and mismatches appear under Account issues with a deadline before suspension.",
+      "guide": [
+        "/google-vehicle-ads-feed",
+        "Google Vehicle Ads UK: the complete dealer guide"
+      ],
+      "affects": "Google Vehicle ads"
+    },
+    {
+      "slug": "vehicle-pending-data-quality-review",
+      "error": "Pending initial data quality review",
+      "aka": [],
+      "attribute": "",
+      "severity": "pending",
+      "where": "Merchant Center, after first upload",
+      "summary": "Google is reviewing your website and feed before vehicle ads can serve. Google says the review takes 3 to 5 working days after upload and asks you to wait 5 working days before contacting support. Ads do not serve until it passes.",
+      "causes": [
+        "This is a normal stage for every new vehicle ads account, not an error.",
+        "It can last longer if the feed or website changes heavily during the review."
+      ],
+      "fix_steps": [
+        "Upload a complete, accurate feed before the review starts.",
+        "Check a sample of vehicle pages show price, the id or VIN, availability, mileage and the dealership name on load.",
+        "Avoid large changes to the feed or website while the review runs.",
+        "If nothing has changed after 5 working days, contact Merchant Center support."
+      ],
+      "feed_example": {},
+      "prevent": [
+        "Fix price, mileage and availability mismatches before you upload, because the review looks for exactly those."
+      ],
+      "uk_notes": "The UK is an open beta: the review only starts after Google has allowlisted your dedicated Merchant Center account through its vehicle ads contact form.",
+      "related": [
+        "vehicle-description-page-errors",
+        "vehicle-price-mismatch",
+        "vehicle-missing-required-attribute"
+      ],
+      "trajekt_help": "We check the feed and a sample of vehicle pages against Google's requirements before the first upload, so the initial review has nothing to find.",
+      "sources": [
+        "https://support.google.com/merchants/answer/15779838?hl=en-GB",
+        "https://support.google.com/merchants/answer/15560833?hl=en-GB"
+      ],
+      "group": "Google Vehicle ads issues",
+      "group_lead": "Issues specific to vehicle ads, the Merchant Center programme behind Google Vehicle ads. Since mid-April 2026 Google checks every vehicle in the feed against its vehicle description page, and mismatches appear under Account issues with a deadline before suspension.",
+      "guide": [
+        "/google-vehicle-ads-feed",
+        "Google Vehicle Ads UK: the complete dealer guide"
+      ],
+      "affects": "Google Vehicle ads"
+    },
+    {
+      "slug": "vehicle-duplicate-vin",
+      "error": "Duplicate offer with same VIN",
+      "aka": [],
+      "attribute": "VIN",
+      "severity": "limited performance",
+      "where": "Products, Needs attention",
+      "summary": "More than one vehicle in your feed shares the same VIN for the same country and language. Google says this causes serving problems and lost impressions.",
+      "causes": [
+        "A car listed at two sites is sent as two rows, one per site.",
+        "A car was re-entered in the DMS under a new stock number when it came back from auction or a trade.",
+        "A placeholder VIN is reused across vehicles."
+      ],
+      "fix_steps": [
+        "Keep one offer per VIN.",
+        "To list a car at more than one site, repeat vehicle_fulfillment with each store code on that single offer (up to 3).",
+        "Remove placeholder VINs; leave VIN empty rather than inventing one.",
+        "Re-fetch the feed."
+      ],
+      "feed_example": {
+        "bad": "STK1042  WVWZZZ1KZ8W000002  store NORTH01\nSTK1042B WVWZZZ1KZ8W000002  store SOUTH02",
+        "good": "STK1042  WVWZZZ1KZ8W000002  stores NORTH01, SOUTH02"
+      },
+      "prevent": [
+        "De-duplicate by VIN at export.",
+        "Share stock between sites through store codes, not extra rows."
+      ],
+      "uk_notes": "Multi-site UK groups often show the same car at several branches. Google wants that as one offer with several store codes.",
+      "related": [
+        "vehicle-mismatch",
+        "vehicle-store-code-issues"
+      ],
+      "trajekt_help": "We de-duplicate by VIN at export and attach every site that holds a car as a store code on one offer.",
+      "sources": [
+        "https://support.google.com/merchants/answer/15142357?hl=en-GB",
+        "https://support.google.com/merchants/answer/11192663?hl=en-GB"
+      ],
+      "group": "Google Vehicle ads issues",
+      "group_lead": "Issues specific to vehicle ads, the Merchant Center programme behind Google Vehicle ads. Since mid-April 2026 Google checks every vehicle in the feed against its vehicle description page, and mismatches appear under Account issues with a deadline before suspension.",
+      "guide": [
+        "/google-vehicle-ads-feed",
+        "Google Vehicle Ads UK: the complete dealer guide"
+      ],
+      "affects": "Google Vehicle ads"
     }
   ]
 }

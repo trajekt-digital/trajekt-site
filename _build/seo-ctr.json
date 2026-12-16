@@ -11,16 +11,12 @@
   "description": "How UK dealers get stock into Facebook and Instagram Automotive Inventory Ads: the vehicle fields Meta needs, common rejections and the fixes. Free feed audit."
  },
  "awin-product-feed.html": {
-  "title": "Awin Product Data Feeds: Set Up, Optimise, Fix | Trajekt",
+  "title": "Awin Product Data Feeds: Setup, API and Fixes | Trajekt",
   "description": "Get your Awin product data feed right: the columns publishers rely on, the feed API and the Feed Health errors to fix first. Run it free, or we run it for you."
  },
  "for-automotive.html": {
   "title": "Automotive Feed Management: UK Dealers, Done for You | Trajekt",
   "description": "We turn your DMS stock into accurate, approved vehicle feeds for Meta, Google and Microsoft, with sold stock removed automatically. From £300 a month."
- },
- "vehicle-ads-guide.html": {
-  "title": "Vehicle Ads UK: Google vs Meta vs Bing for Dealers | Trajekt",
-  "description": "Which vehicle ads should a UK dealer run first? Google Vehicle ads, Meta Automotive Inventory Ads and Microsoft compared: eligibility, feed fields and costs."
  },
  "blog/advertise-leisure-vehicles-online.html": {
   "title": "Advertise Caravans and Motorhomes Online: UK Guide | Trajekt",
@@ -58,12 +54,6 @@
  },
  "meta-shopping-feed.html": {
   "title": "Facebook Product Feed: Set Up Your Meta Catalogue | Trajekt"
- },
- "blog/google-vehicle-ads-uk-guide.html": {
-  "title": "Google Vehicle Ads UK: How Dealers Get Approved | Trajekt"
- },
- "blog/awin-affiliate-feed-guide.html": {
-  "title": "Awin Product Feed Guide: Every Field Explained | Trajekt"
  },
  "blog/gtin-mpn-ean-which-identifiers.html": {
   "title": "GTIN, MPN or EAN? Which Identifiers You Need | Trajekt"
