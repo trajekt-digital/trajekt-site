@@ -26,6 +26,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 ORG = {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "Trajekt",
        "alternateName": ["Trajekt Feeds", "Trajekt product feed management"], "url": SITE,
+       "legalName": "Trajekt Digital Ltd", "foundingDate": "2022-08-16",
+       "identifier": {"@type": "PropertyValue", "propertyID": "Companies House company number", "value": "14300040"},
+       "address": {"@type": "PostalAddress", "streetAddress": "Crabtree Hall Business Centre, Little Holtby",
+                   "addressLocality": "Northallerton", "postalCode": "DL7 9NY", "addressCountry": "GB"},
        "logo": f"{SITE}/images/trajekt-logo-512.png", "email": "hello@trajekt.co.uk", "areaServed": "GB",
        "description": "Specialist product feed management for UK automotive, affiliate and ecommerce brands: managed service and feed platform.",
        "sameAs": ["https://www.linkedin.com/company/trajekt-feeds/", "https://www.facebook.com/profile.php?id=61597378510997"],

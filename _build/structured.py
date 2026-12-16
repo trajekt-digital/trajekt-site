@@ -255,6 +255,10 @@ ORG_ALT = ["Trajekt Feeds", "Trajekt product feed management"]
 ORG_KNOWS = ["Product feed management", "Google Merchant Center", "Google Shopping feeds", "Meta Automotive Inventory Ads",
              "Google Vehicle Ads", "Awin product feeds", "ChatGPT product feeds"]
 ORG_FULL = {"@type": "Organization", "@id": ORG_ID, "name": "Trajekt", "alternateName": ORG_ALT, "url": f"{SITE}/",
+            "legalName": "Trajekt Digital Ltd", "foundingDate": "2022-08-16",
+            "identifier": {"@type": "PropertyValue", "propertyID": "Companies House company number", "value": "14300040"},
+            "address": {"@type": "PostalAddress", "streetAddress": "Crabtree Hall Business Centre, Little Holtby",
+                        "addressLocality": "Northallerton", "postalCode": "DL7 9NY", "addressCountry": "GB"},
             "logo": {"@type": "ImageObject", "url": LOGO, "width": 512, "height": 512},
             "sameAs": ["https://www.linkedin.com/company/trajekt-feeds/", "https://www.facebook.com/profile.php?id=61597378510997"],
             "knowsAbout": ORG_KNOWS}
@@ -326,6 +330,12 @@ def enrich_schema(h, path, today):
                     it["logo"] = {"@type": "ImageObject", "url": LOGO, "width": 512, "height": 512}; touched = True
                 if not it.get("url"):
                     it["url"] = f"{SITE}/"; touched = True
+                if it.get("name") == "Trajekt":
+                    # Hand-written org nodes (e.g. /about had "#org", foundingDate "2025" and a country-only address)
+                    # are the same registered company: one @id, and Companies House facts win (Gav, 16 Dec 2026).
+                    for k in ("@id", "legalName", "foundingDate", "identifier", "address"):
+                        if it.get(k) != ORG_FULL[k]:
+                            it[k] = ORG_FULL[k]; touched = True
             if "HowTo" in ts and not it.get("step"):
                 steps = visible_steps(h)
                 if steps:

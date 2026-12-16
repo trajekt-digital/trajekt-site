@@ -37,7 +37,7 @@ data = {
         "/google-merchant-center: 3 FAQs from autocomplete (linking to Google Ads, vs Business Profile, vs Manufacturer Center)",
         "/product-feed-fields, /google-product-category, /google-ai-mode-feed, /supplemental-feed: titles fixed or matched to searches",
         "New page /merchant-center-errors/account-suspended (UK fix checklist sourced from Google's help pages), linked from the hub and the misrepresentation page, with an OG card",
-        "Organization schema: alternateName 'Trajekt Feeds', knowsAbout topics, LinkedIn and Facebook sameAs",
+        "Organization schema: legal name Trajekt Digital Ltd, company number 14300040, registered office, founding date, alternateName 'Trajekt Feeds', knowsAbout, sameAs",
         "robots.txt: Crawl-delay removed; explicit allows for Googlebot, Bingbot, OAI-SearchBot, GPTBot, ChatGPT-User, PerplexityBot, ClaudeBot, Applebot",
         "IndexNow key file and _build/indexnow.py (dry run by default)",
         "Image preconnect fixed (crossorigin removed so photos reuse the connection)",

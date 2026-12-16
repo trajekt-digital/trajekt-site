@@ -3379,12 +3379,12 @@
  {
   "path": "feed-audit.html",
   "url": "/feed-audit",
-  "title": "Free Product Feed Audit: Google, Meta and Awin | Trajekt",
-  "tlen": 56,
-  "desc": "Check your product feed free in seconds, or get a specialist audit. Scores titles, identifiers, pricing, images and required fields for Google, Meta and Awin.",
-  "dlen": 158,
+  "title": "Free Google Shopping Feed Checker and Validator | Trajekt",
+  "tlen": 57,
+  "desc": "Free product feed checker and validator for Google Shopping, Meta and Awin. Paste a feed URL to score titles, GTINs, prices, images and required fields.",
+  "dlen": 152,
   "h1": [
-   "Audit your product feed, free."
+   "Free product feed checker: test your feed in seconds."
   ],
   "n_h1": 1,
   "h2": [
@@ -3393,12 +3393,12 @@
    "Four steps, no sales script.",
    "Before you run it."
   ],
-  "words": 770,
-  "kw": "free product feed audit",
+  "words": 774,
+  "kw": "free google shopping feed checker and validator",
   "kw_title_front": true,
-  "kw_h1": true,
+  "kw_h1": false,
   "kw_desc": true,
-  "kw_first100": true,
+  "kw_first100": false,
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 0,
@@ -3438,7 +3438,7 @@
    "Look up the exact error you are seeing.",
    "Stop disapprovals costing you revenue"
   ],
-  "words": 1435,
+  "words": 1437,
   "kw": "fix google shopping feed disapprovals",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3776,8 +3776,8 @@
  {
   "path": "google-ai-mode-feed.html",
   "url": "/google-ai-mode-feed",
-  "title": "Google AI Mode Feed: Product Feed for Google's | Trajekt",
-  "tlen": 56,
+  "title": "Google AI Mode Shopping: Product Feed Guide (UK) | Trajekt",
+  "tlen": 58,
   "desc": "Be visible in Google's AI Mode and AI Overviews. Trajekt structures your product data so Google's AI search can find, understand and recommend your products.",
   "dlen": 157,
   "h1": [
@@ -3791,15 +3791,15 @@
    "Optimise your product feed for Google AI Mode today"
   ],
   "words": 1212,
-  "kw": "google ai mode feed",
+  "kw": "google ai mode shopping",
   "kw_title_front": true,
   "kw_h1": false,
   "kw_desc": false,
   "kw_first100": true,
-  "kw_h2": true,
-  "kw_url": true,
-  "kw_count": 1,
-  "density": 0.33,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 0,
+  "density": 0.0,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -3837,7 +3837,7 @@
    "Look up the exact error you are seeing.",
    "Ready to automate your Merchant Center feed?"
   ],
-  "words": 1859,
+  "words": 2056,
   "kw": "google merchant center setup uk (2026 guide)",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3856,8 +3856,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 11,
-  "faq_schema": 11,
+  "faq_visible": 14,
+  "faq_schema": 14,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -3867,8 +3867,8 @@
  {
   "path": "google-product-category.html",
   "url": "/google-product-category",
-  "title": "Google Product Category Mapping Guide for UK Stores | Trajekt",
-  "tlen": 61,
+  "title": "Google Product Category Finder: Search Every ID | Trajekt",
+  "tlen": 57,
   "desc": "Search all 5,595 Google product categories in UK English and copy the ID. Plus how to map google_product_category correctly, with checked UK examples.",
   "dlen": 150,
   "h1": [
@@ -3886,7 +3886,7 @@
    "Automate your Google product category mapping"
   ],
   "words": 1418,
-  "kw": "google product category mapping guide for uk stores",
+  "kw": "google product category finder",
   "kw_title_front": true,
   "kw_h1": false,
   "kw_desc": false,
@@ -4052,12 +4052,12 @@
  {
   "path": "gtin-checker.html",
   "url": "/gtin-checker",
-  "title": "Free GTIN Checker: Validate EAN and UPC Barcodes | Trajekt",
+  "title": "Free GTIN and EAN Checker: Check Digit Validator | Trajekt",
   "tlen": 58,
   "desc": "Check GTIN, EAN and UPC barcodes in bulk before Google rejects them. Validates length, check digit and ranges Google does not accept. Free, runs in your browser.",
   "dlen": 161,
   "h1": [
-   "GTIN checker: find the barcodes Google will reject."
+   "GTIN and EAN checker: find the barcodes Google will reject."
   ],
   "n_h1": 1,
   "h2": [
@@ -4066,14 +4066,14 @@
    "GTINs, answered.",
    "Hundreds of barcodes to fix?"
   ],
-  "words": 698,
-  "kw": "free gtin checker",
+  "words": 799,
+  "kw": "free gtin and ean checker",
   "kw_title_front": true,
   "kw_h1": true,
   "kw_desc": false,
   "kw_first100": true,
   "kw_h2": false,
-  "kw_url": true,
+  "kw_url": false,
   "kw_count": 0,
   "density": 0.0,
   "schema_types": {
@@ -4084,8 +4084,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 5,
-  "faq_schema": 5,
+  "faq_visible": 7,
+  "faq_schema": 7,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -6553,6 +6553,51 @@
   "title_has_number": false
  },
  {
+  "path": "merchant-center-errors/account-suspended.html",
+  "url": "/merchant-center-errors/account-suspended",
+  "title": "Merchant Center Account Suspended? UK Fix Checklist | Trajekt",
+  "tlen": 61,
+  "desc": "A setup and policy issue that affects your whole account, not one product. Causes, step-by-step fixes and feed examples.",
+  "dlen": 120,
+  "h1": [
+   "Merchant Center account suspendedWhat it means and how to fix it."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "Common causes.",
+   "How to fix it.",
+   "Prevent it.",
+   "Errors that often come with this one.",
+   "Frequently asked questions",
+   "Tired of chasing feed errors?"
+  ],
+  "words": 953,
+  "kw": "merchant center account suspended? uk fix checklist",
+  "kw_title_front": true,
+  "kw_h1": false,
+  "kw_desc": false,
+  "kw_first100": false,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 0,
+  "density": 0.0,
+  "schema_types": {
+   "Organization": 1,
+   "BreadcrumbList": 1,
+   "TechArticle": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 2,
+  "faq_schema": 2,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
   "path": "merchant-center-errors/automatic-updates-mismatched-price.html",
   "url": "/merchant-center-errors/automatic-updates-mismatched-price",
   "title": "Automatic Item Updates Mismatched Price: Fix | Trajekt",
@@ -6982,7 +7027,7 @@
    "Warning",
    "Would you rather not fix these yourself?"
   ],
-  "words": 779,
+  "words": 799,
   "kw": "google merchant center errors",
   "kw_title_front": true,
   "kw_h1": true,
@@ -6991,7 +7036,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.51,
+  "density": 0.5,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -7256,7 +7301,7 @@
    "Frequently asked questions",
    "Tired of chasing feed errors?"
   ],
-  "words": 650,
+  "words": 669,
   "kw": "misrepresentation in merchant center",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9427,12 +9472,12 @@
  {
   "path": "openai-ads.html",
   "url": "/openai-ads",
-  "title": "OpenAI Ads: ChatGPT Advertising for UK Merchants | Trajekt",
-  "tlen": 58,
+  "title": "ChatGPT Ads (OpenAI Ads): UK Merchant Guide | Trajekt",
+  "tlen": 53,
   "desc": "ChatGPT ads for UK merchants: where they appear, UK self-serve status, product feed campaigns, budgets and what your feed needs before you spend.",
   "dlen": 145,
   "h1": [
-   "OpenAI Ads: ChatGPT is becoming the next major shopping channel"
+   "ChatGPT ads (OpenAI Ads): what UK merchants need to know"
   ],
   "n_h1": 1,
   "h2": [
@@ -9446,15 +9491,15 @@
    "Prefer a specialist to run your feeds?"
   ],
   "words": 2084,
-  "kw": "openai ads",
+  "kw": "chatgpt ads (openai ads)",
   "kw_title_front": true,
   "kw_h1": true,
   "kw_desc": false,
   "kw_first100": true,
-  "kw_h2": true,
-  "kw_url": true,
-  "kw_count": 17,
-  "density": 1.63,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 0,
+  "density": 0.0,
   "schema_types": {
    "WebPage": 1,
    "BreadcrumbList": 1,
@@ -9738,10 +9783,10 @@
  {
   "path": "product-feed-fields.html",
   "url": "/product-feed-fields",
-  "title": "Google Shopping Feed Fields: Complete Attribute | Trajekt",
-  "tlen": 57,
-  "desc": "Every Google Shopping attribute explained, item_group_id, sale_price, product_type, custom labels, identifier_exists and more. A practical UK field reference.",
-  "dlen": 158,
+  "title": "Google Shopping Feed Specification: All Attributes | Trajekt",
+  "tlen": 60,
+  "desc": "The Google Shopping feed specification in plain English: every attribute, what UK shops must send, formats and limits, and the fields behind most disapprovals.",
+  "dlen": 159,
   "h1": [
    "Google Shopping feed field reference"
   ],
@@ -9753,11 +9798,11 @@
    "Get every field right, automatically"
   ],
   "words": 1300,
-  "kw": "google shopping feed fields",
+  "kw": "google shopping feed specification",
   "kw_title_front": true,
   "kw_h1": false,
-  "kw_desc": false,
-  "kw_first100": true,
+  "kw_desc": true,
+  "kw_first100": false,
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 0,
@@ -10010,6 +10055,92 @@
   "title_has_number": false
  },
  {
+  "path": "reports/seo-review-2026-12/plan.html",
+  "url": "/reports/seo-review-2026-12/plan",
+  "title": "Trajekt SEO and GEO plan",
+  "tlen": 24,
+  "desc": "",
+  "dlen": 0,
+  "h1": [
+   "Trajekt is seen but not chosen. Win where the demand and the AI citations are."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "Three things only Gav can do this week",
+   "The ranked plan: 26 owned tasks",
+   "30/60/90: fix the base, earn the citations, then publish data",
+   "Ready to ship on the branch",
+   "Content calendar: 26 posts to 11 March",
+   "Links, PR and listings: proposals for Gav",
+   "AI answers: cited in 3 of 12, all automotive or ChatGPT feeds",
+   "The scorecard for 16 March",
+   "What the research found"
+  ],
+  "words": 1263,
+  "kw": "trajekt seo and geo plan",
+  "kw_title_front": true,
+  "kw_h1": false,
+  "kw_desc": false,
+  "kw_first100": false,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 0,
+  "density": 0.0,
+  "schema_types": {},
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 0,
+  "faq_schema": 0,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
+  "path": "reports/seo-review-2026-12/plan.template.html",
+  "url": "/reports/seo-review-2026-12/plan.template",
+  "title": "Trajekt SEO and GEO plan",
+  "tlen": 24,
+  "desc": "",
+  "dlen": 0,
+  "h1": [
+   "Trajekt is seen but not chosen. Win where the demand and the AI citations are."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "Three things only Gav can do this week",
+   "The ranked plan: 26 owned tasks",
+   "30/60/90: fix the base, earn the citations, then publish data",
+   "Ready to ship on the branch",
+   "Content calendar: 26 posts to 11 March",
+   "Links, PR and listings: proposals for Gav",
+   "AI answers: cited in 3 of 12, all automotive or ChatGPT feeds",
+   "The scorecard for 16 March",
+   "What the research found"
+  ],
+  "words": 1263,
+  "kw": "trajekt seo and geo plan",
+  "kw_title_front": true,
+  "kw_h1": false,
+  "kw_desc": false,
+  "kw_first100": false,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 0,
+  "density": 0.0,
+  "schema_types": {},
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 0,
+  "faq_schema": 0,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
   "path": "reynolds-power-vehicle-feed.html",
   "url": "/reynolds-power-vehicle-feed",
   "title": "Reynolds POWER Vehicle Feed for Google and Meta Ads | Trajekt",
@@ -10188,8 +10319,8 @@
  {
   "path": "supplemental-feed.html",
   "url": "/supplemental-feed",
-  "title": "Supplemental Feed Google Shopping: Complete | Trajekt",
-  "tlen": 53,
+  "title": "Supplemental Feeds in Merchant Center: UK Guide | Trajekt",
+  "tlen": 57,
   "desc": "What a Google Shopping supplemental feed is, when to use one, and how to set it up in Merchant Center to fix and enrich data without touching your primary feed.",
   "dlen": 160,
   "h1": [
@@ -10205,10 +10336,10 @@
    "Primary and supplemental feeds from one platform"
   ],
   "words": 1081,
-  "kw": "supplemental feed google shopping",
+  "kw": "supplemental feeds in merchant center",
   "kw_title_front": true,
-  "kw_h1": true,
-  "kw_desc": true,
+  "kw_h1": false,
+  "kw_desc": false,
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,

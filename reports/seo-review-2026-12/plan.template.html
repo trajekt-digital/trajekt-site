@@ -144,13 +144,11 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 
 <section class="band" id="this-week">
  <div class="in">
-  <h2>Five things only Gav can do this week</h2>
-  <p>Everything else in the first week is done or queued on Claude's side.</p>
+  <h2>Three things only Gav can do this week</h2>
+  <p>Everything else in the first week is done or queued on Claude's side. The stale apex sitemap is already removed from Search Console, and the company details (Trajekt Digital Ltd, 14300040) are in the schema on the branch.</p>
   <div class="do">
    <div><b>Say go on the branch</b>Ten pages are improved, one new page is built, and robots.txt and IndexNow are ready on <code>claude/seo-geo-review-9a0272</code>. QA: 0 hard failures. Nothing deploys until you say so.</div>
    <div><b>Verify Bing Webmaster Tools</b>Import from Search Console and submit the sitemap. Bing feeds Copilot and ChatGPT search, and Trajekt is absent from Bing's top 10.</div>
-   <div><b>Remove the stale apex sitemap</b>In Search Console, delete https://trajekt.co.uk/sitemap.xml (188 old URLs). Keep the www one.</div>
-   <div><b>Send the legal details</b>Registered company name, Companies House number and address, for Organization schema and the About page.</div>
    <div><b>Open Capterra and G2</b>Free vendor listings named "Trajekt Feeds", then ask every active client for an honest review.</div>
   </div>
  </div>
@@ -179,7 +177,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
   <h2>30/60/90: fix the base, earn the citations, then publish data</h2>
   <div class="phases">
    <div class="phase"><h3>This week</h3><ol>
-    <li>Ship the on-site fixes (T01)</li><li>Bing Webmaster Tools and IndexNow (T02)</li><li>Clean up Search Console and re-request indexing (T03)</li><li>Legal entity details (T11)</li><li>Measurement baseline and GA4 key events (T12)</li></ol></div>
+    <li>Ship the on-site fixes (T01)</li><li>Bing Webmaster Tools and IndexNow (T02)</li><li>Clean up Search Console and re-request indexing (T03)</li><li>Legal entity in schema (T11, done)</li><li>Measurement baseline and GA4 key events (T12)</li></ol></div>
    <div class="phase"><h3>By 15 January</h3><ol>
     <li>Capterra, G2, SourceForge, AlternativeTo, Trustpilot (T04)</li><li>VFSP application (T05)</li><li>DMS partner outreach (T06)</li><li>Page-1 CTR rewrites (T07)</li><li>Listicle inclusion requests (T08)</li><li>Managed page proof and CTA (T16)</li></ol></div>
    <div class="phase"><h3>By 15 February</h3><ol>
@@ -204,7 +202,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
     <li>Fast-forward main and push. Vercel deploys.</li>
     <li>Run <code>python3 _build/indexnow.py --send</code> with the 10 changed paths (listed in the hand-over note) to ping Bing and the other IndexNow engines.</li>
     <li>Add the 10 changed URLs to the daily Search Console indexing queue.</li>
-    <li>Gav removes the apex sitemap in Search Console.</li>
+    
    </ol>
    <p class="mute" style="font-size:14px;margin-top:14px">The new content calendar entries and refresh-rotation actions live in the same branch. The Tuesday/Thursday blog run and the key-page refresh only pick them up after the merge.</p>
   </div>
@@ -269,7 +267,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
    <div><h3>The technical base is clean</h3><p>Every page has one H1 and valid schema, and FAQ schema matches the visible FAQs. There are no near-duplicates or orphans, everything is within two clicks, response time is about 25 ms and redirects all 308 to the clean URL. The gaps were small and are fixed on the branch: a Crawl-delay, AI crawlers not named, a CORS preconnect that plain images can't use, two truncated titles and wording that didn't match searches.</p></div>
    <div><h3>Indexing lags the rewrites</h3><p>58 of 222 known pages are not indexed. 27 were "crawled, not indexed", most last crawled July to September, before the 14 Dec rewrites. Re-request them after deploy, then merge or noindex whatever is still out on 31 Jan.</p></div>
    <div><h3>Competitors win off-site</h3><p>Shoptimised, DataFeedWatch, Channable and Feedonomics own the review-site and listicle citations. Productsup, Lengow, GoDataFeed and Intelligent Reach (now Athos Commerce) have no Trajekt comparison page. Trajekt's open lanes are automotive (dealers and DMS feeds), UK-specific Merchant Center fixes, and AI shopping feeds.</p></div>
-   <div><h3>Trust and entity gaps</h3><p>The site has no case studies, reviews, partner badges, legal name or company number, and no team page. The brand query "trajekt" ranks only 9th because the name is shared with Croatian ferries and a US pitching-machine maker. Using "Trajekt Feeds" consistently off-site, plus sameAs, helps.</p></div>
+   <div><h3>Trust and entity gaps</h3><p>The site has no case studies, reviews, partner badges or team page, and until this review had no legal name or company number in its schema. The brand query "trajekt" ranks only 9th because the name is shared with Croatian ferries and a US pitching-machine maker. Using "Trajekt Feeds" consistently off-site, plus sameAs, helps.</p></div>
   </div>
  </div>
 </section>
