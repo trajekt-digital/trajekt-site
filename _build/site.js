@@ -9,8 +9,72 @@
     params.page_path = location.pathname;
     try { dl.push(Object.assign({ event: name }, params)); } catch (e) {}
     try { if (typeof window.gtag === 'function') window.gtag('event', name, params); } catch (e) {}
+    try { metaEvent(name, params); } catch (e) {}
   }
   window.trajektTrack = track;
+
+  /* ── Consent (UK PECR) + Meta pixel ──
+     Consent Mode v2 defaults are set in <head> by build.py (denied until the visitor chooses).
+     The choice is a cookie on .trajekt.co.uk so the app subdomain can honour it too.
+     The Meta pixel loads only after Accept, and only once META_PIXEL_ID is filled in. */
+  var META_PIXEL_ID = '2356115801905432';
+  var CONSENT_COOKIE = 'tj_consent';
+  function readConsent() { var m = document.cookie.match(/(?:^|; )tj_consent=([^;]+)/); return m ? m[1] : null; }
+  function writeConsent(v) {
+    var dom = /(^|\.)trajekt\.co\.uk$/.test(location.hostname) ? '; domain=.trajekt.co.uk' : '';
+    document.cookie = CONSENT_COOKIE + '=' + v + '; max-age=15552000; path=/; SameSite=Lax' + dom + (location.protocol === 'https:' ? '; Secure' : '');
+  }
+  function granted() { return readConsent() === 'granted'; }
+  function loadPixel() {
+    if (!META_PIXEL_ID || window.fbq) return;
+    /* Meta's standard base code */
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
+    s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    window.fbq('init', META_PIXEL_ID);
+    window.fbq('track', 'PageView');
+  }
+  function scoreBand(s) { s = Number(s); if (!isFinite(s) || s <= 0) return ''; return s < 50 ? 'under_50' : s < 70 ? '50_69' : '70_plus'; }
+  /* site event -> Meta event. Standard events where one fits, custom events otherwise. */
+  function metaEvent(name, p) {
+    if (!window.fbq || !granted()) return;
+    var id = name + '.' + Date.now().toString(36) + '.' + Math.random().toString(36).slice(2, 8); /* eventID: dedupe with CAPI later */
+    var opt = { eventID: id };
+    if (name === 'generate_lead') window.fbq('track', 'Lead', { content_name: p.service || p.tool || 'audit', content_category: p.vertical || '', score_band: scoreBand(p.avg_score) }, opt);
+    else if (name === 'booking_click') window.fbq('track', 'Schedule', {}, opt);
+    else if (name === 'tool_use' && p.tool === 'feed_check') window.fbq('trackCustom', 'FeedCheck', { score: Number(p.avg_score) || 0, score_band: scoreBand(p.avg_score), items: Number(p.items) || 0, source: p.matched || '' }, opt);
+    else if (name === 'tool_use') window.fbq('trackCustom', 'ToolUse', { tool: p.tool || '' }, opt);
+    else if (name === 'sign_up_click') window.fbq('trackCustom', 'SignUpClick', { tool: p.tool || '' }, opt);
+    else if (name === 'audit_cta_click') window.fbq('trackCustom', 'AuditClick', {}, opt);
+    else if (name === 'audit_form_start') window.fbq('trackCustom', 'AuditFormStart', {}, opt);
+  }
+  function applyConsent(v, fromUser) {
+    var g = v === 'granted' ? 'granted' : 'denied';
+    if (typeof window.gtag === 'function') window.gtag('consent', 'update', { ad_storage: g, ad_user_data: g, ad_personalization: g, analytics_storage: g });
+    if (fromUser) { writeConsent(g); try { dl.push({ event: 'consent_update', consent: g }); } catch (e) {} }
+    if (g === 'granted') loadPixel();
+    else if (window.fbq) window.fbq('consent', 'revoke');
+  }
+  function consentBanner() {
+    var old = document.getElementById('cc'); if (old) old.remove();
+    var el = document.createElement('div');
+    el.id = 'cc'; el.className = 'cc'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Cookie choices');
+    el.innerHTML = '<p><strong>Cookies, your choice.</strong> We would like to use analytics and advertising cookies from Google and Meta to see what works and to show our ads to people who have visited. Nothing runs until you choose. <a href="/privacy#cookies">Details</a></p>'
+      + '<div class="cc-b"><button type="button" class="btn btn-outline" data-cc="denied">Reject</button><button type="button" class="btn btn-primary" data-cc="granted">Accept</button></div>';
+    el.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('[data-cc]') : null; if (!b) return;
+      applyConsent(b.getAttribute('data-cc'), true); el.remove();
+    });
+    document.body.appendChild(el);
+  }
+  (function initConsent() {
+    var c = readConsent();
+    if (c) applyConsent(c, false); else consentBanner();
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('[data-cookie-settings]') : null; if (!a) return;
+      e.preventDefault(); consentBanner();
+    });
+  })();
 
   /* ── Mobile drawer ── */
   var burger = document.getElementById('nav-burger'), drawer = document.getElementById('nav-drawer');

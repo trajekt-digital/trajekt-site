@@ -251,7 +251,8 @@ def git_dates(path):
 
 
 ORG_FULL = {"@type": "Organization", "@id": ORG_ID, "name": "Trajekt", "url": f"{SITE}/",
-            "logo": {"@type": "ImageObject", "url": LOGO, "width": 512, "height": 512}}
+            "logo": {"@type": "ImageObject", "url": LOGO, "width": 512, "height": 512},
+            "sameAs": ["https://www.linkedin.com/company/trajekt-feeds/", "https://www.facebook.com/profile.php?id=61597378510997"]}
 # Real published plans (pricing page): Free £0, Starter £19, Growth £49, Pro £99, Agency £149 a month.
 PRICE_RANGE = {"@type": "AggregateOffer", "priceCurrency": "GBP", "lowPrice": "0", "highPrice": "149", "offerCount": 5,
                "url": f"{SITE}/pricing"}

@@ -227,10 +227,16 @@ def footer_html():
         'Run by people, powered by our own feed engine.</p>'
         f'<a class="btn btn-primary" href="{AUDIT_URL}">Book a free feed audit</a>'
         '<a class="footer-mail" href="mailto:hello@trajekt.co.uk">hello@trajekt.co.uk</a>'
+        '<div class="footer-social">'
+        '<a href="https://www.linkedin.com/company/trajekt-feeds/" target="_blank" rel="noopener" aria-label="Trajekt on LinkedIn">'
+        '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.5h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.53 4.78 5.82v5.63h-4v-4.99c0-1.19-.02-2.72-1.66-2.72-1.66 0-1.92 1.3-1.92 2.63v5.08h-4z"/></svg></a>'
+        '<a href="https://www.facebook.com/profile.php?id=61597378510997" target="_blank" rel="noopener" aria-label="Trajekt on Facebook">'
+        '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.53l.38-2.94H13.5V8.68c0-.85.24-1.43 1.46-1.43h1.56V4.62a20.9 20.9 0 0 0-2.27-.12c-2.25 0-3.79 1.37-3.79 3.89v2.17H7.92v2.94h2.54V21z"/></svg></a>'
+        '</div>'
         '</div>'
         f'<div class="footer-grid">{cols}</div></div>'
         '<div class="footer-bottom"><span>&#169; 2026 Trajekt. Built in the UK for UK businesses.</span>'
-        '<div class="fb-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a>'
+        '<div class="fb-links"><a href="/privacy">Privacy</a><a href="/privacy#cookies" data-cookie-settings>Cookie settings</a><a href="/terms">Terms</a>'
         '<a href="/sitemap.xml">Sitemap</a><a href="/llms.txt">llms.txt</a></div></div></footer>'
     )
 
