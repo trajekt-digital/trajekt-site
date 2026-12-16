@@ -111,6 +111,40 @@
   document.addEventListener('click', function (e) { if (!e.target.closest || !e.target.closest('.nav-item')) closeAll(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAll(); });
 
+  /* ── Ad attribution hand-off to the app ──
+     Visitors land here from ads (gclid / fbclid / utm_*), then sign up on app.trajekt.co.uk.
+     Forward those parameters on every app link so the app can record where each account came
+     from (Admin -> Accounts "Source") and Google/Meta can match the sign-up to the click.
+     Parameters on the current URL are always forwarded (no storage). Only with consent do we
+     also remember the landing parameters for the rest of this browser session (sessionStorage),
+     so a visitor who browses a few pages before signing up is still attributed. */
+  var ATTR_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'gbraid', 'wbraid', 'fbclid'];
+  function landingAttr() {
+    var q = new URLSearchParams(location.search), out = {}, any = false;
+    ATTR_KEYS.forEach(function (k) { var v = q.get(k); if (v) { out[k] = v.slice(0, 200); any = true; } });
+    if (any) {
+      out.tj_lp = location.pathname.slice(0, 200);
+      var ref = document.referrer || '';
+      if (ref && !/^https?:\/\/([^/]*\.)?trajekt\.co\.uk/i.test(ref)) { try { out.tj_ref = new URL(ref).hostname; } catch (e) {} }
+    }
+    return any ? out : null;
+  }
+  (function rememberLanding() {
+    var a = landingAttr();
+    if (!a || !granted()) return;
+    try { if (!sessionStorage.getItem('tj_attr')) sessionStorage.setItem('tj_attr', JSON.stringify(a)); } catch (e) {}
+  })();
+  function decorateAppLink(a) {
+    var attr = landingAttr();
+    if (!attr && granted()) { try { attr = JSON.parse(sessionStorage.getItem('tj_attr') || 'null'); } catch (e) {} }
+    if (!attr) return;
+    try {
+      var u = new URL(a.href);
+      Object.keys(attr).forEach(function (k) { if (!u.searchParams.has(k)) u.searchParams.set(k, attr[k]); });
+      a.href = u.toString();
+    } catch (e) {}
+  }
+
   /* ── Click measurement ── */
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
@@ -118,6 +152,7 @@
     var href = a.getAttribute('href') || '';
     var text = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100);
     if (href.indexOf('app.trajekt.co.uk') > -1) {
+      decorateAppLink(a);
       track(/sign in/i.test(text) ? 'sign_in_click' : 'sign_up_click', { link_text: text, destination: href });
     } else if (href.indexOf('/feed-audit') === 0 || a.getAttribute('data-cta') === 'audit') {
       track('audit_cta_click', { link_text: text, destination: href });
