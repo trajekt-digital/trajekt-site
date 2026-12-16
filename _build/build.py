@@ -1107,15 +1107,18 @@ def write_sitemap(pages):
 
 
 # Every link into the app says which tab to open: "Sign in" links land on the Sign in tab, every other
-# app link (Start for free, Get started, Start 90 days free ...) on Create account. The app reads ?view=.
-APP_LINK_RE = re.compile(r'(<a\b[^>]*?\bhref=")https://app\.trajekt\.co\.uk/?(?:\?view=\w+)?("[^>]*>)(.*?)(</a>)', re.S)
+# app link (Start for free, Get started, Start 90 days free ...) goes to app onboarding (/onboarding/), where a
+# signed-out visitor creates an account first. Sign in keeps ?view=signin, which the app reads.
+APP_LINK_RE = re.compile(r'(<a\b[^>]*?\bhref=")https://app\.trajekt\.co\.uk(?:/onboarding/?|/?(?:\?view=\w+)?)("[^>]*>)(.*?)(</a>)', re.S)
+SIGNUP_URL = "https://app.trajekt.co.uk/onboarding/"  # Gav, 16 Dec 2026: every sign-up CTA opens app onboarding
 
 
 def app_link_intent(h):
     def rep(m):
         text = re.sub(r"<[^>]+>", " ", m.group(3))
         view = "signin" if re.search(r"\b(sign|log)\s*in\b", text, re.I) else "signup"
-        return f"{m.group(1)}https://app.trajekt.co.uk/?view={view}{m.group(2)}{m.group(3)}{m.group(4)}"
+        url = "https://app.trajekt.co.uk/?view=signin" if view == "signin" else SIGNUP_URL
+        return f"{m.group(1)}{url}{m.group(2)}{m.group(3)}{m.group(4)}"
     return APP_LINK_RE.sub(rep, h)
 
 
