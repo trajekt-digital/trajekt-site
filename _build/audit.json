@@ -373,7 +373,7 @@
    "Prefer a specialist to run your feeds?",
    "Connect BigCommerce to Google Shopping today"
   ],
-  "words": 900,
+  "words": 907,
   "kw": "bigcommerce google shopping",
   "kw_title_front": true,
   "kw_h1": true,
@@ -418,7 +418,7 @@
    "Prefer a specialist to run your feeds?",
    "Connect your BigCommerce store to every channel today"
   ],
-  "words": 1328,
+  "words": 1335,
   "kw": "bigcommerce product feed for every channel",
   "kw_title_front": true,
   "kw_h1": false,
@@ -518,7 +518,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5547,
+  "words": 5538,
   "kw": "agentic commerce protocol (acp) explained",
   "kw_title_front": true,
   "kw_h1": true,
@@ -618,7 +618,7 @@
    "Where to next",
    "Sources"
   ],
-  "words": 5586,
+  "words": 5581,
   "kw": "conversational commerce uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1718,7 +1718,7 @@
    "Performance on large catalogues",
    "A Magento feed checklist"
   ],
-  "words": 5339,
+  "words": 5390,
   "kw": "magento product feed pitfalls and how to fix them",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1918,7 +1918,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5484,
+  "words": 5475,
   "kw": "chatgpt ads (openai ads) explained for uk merchants",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2068,7 +2068,7 @@
    "Common mistakes in Shopping keyword work",
    "A monthly checklist"
   ],
-  "words": 5142,
+  "words": 5140,
   "kw": "shopping keyword gaps",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2518,7 +2518,7 @@
    "What the dealer still does",
    "Caravans, motorhomes and campervans"
   ],
-  "words": 5599,
+  "words": 5590,
   "kw": "managed vehicle feeds for uk dealers explained",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2818,7 +2818,7 @@
    "A weekly accuracy check",
    "The counter-argument: \"Google fixes it for me\""
   ],
-  "words": 5848,
+  "words": 5842,
   "kw": "what incorrect product data costs uk retailers",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3614,7 +3614,7 @@
    "Prefer a specialist to run your feeds?",
    "Start managing all your feeds in one place"
   ],
-  "words": 1196,
+  "words": 1203,
   "kw": "product feed management for ecommerce teams",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3704,7 +3704,7 @@
    "Prefer a specialist to run your feeds?",
    "Start for free: no card, no expiry, no catch"
   ],
-  "words": 900,
+  "words": 905,
   "kw": "free product feed tool",
   "kw_title_front": true,
   "kw_h1": true,
@@ -3933,7 +3933,7 @@
    "Look up the exact error you are seeing.",
    "Better Google Shopping performance starts with a better feed"
   ],
-  "words": 1840,
+  "words": 1841,
   "kw": "google shopping feed management for uk stores",
   "kw_title_front": true,
   "kw_h1": false,
@@ -4450,7 +4450,7 @@
    "Not listed?",
    "Common questions"
   ],
-  "words": 346,
+  "words": 512,
   "kw": "connect magento, bigcommerce or prestashop",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4459,7 +4459,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 1.45,
+  "density": 0.98,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5692,7 +5692,7 @@
    "Tips for a clean first run",
    "Common questions"
   ],
-  "words": 432,
+  "words": 434,
   "kw": "quick start",
   "kw_title_front": true,
   "kw_h1": true,
@@ -6077,7 +6077,7 @@
    "Prefer a specialist to run your feeds?",
    "See it working on your own products"
   ],
-  "words": 924,
+  "words": 941,
   "kw": "how trajekt works",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6297,7 +6297,7 @@
    "Prefer a specialist to run your feeds?",
    "Connect your store, reach every channel"
   ],
-  "words": 874,
+  "words": 890,
   "kw": "integrations",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6410,90 +6410,97 @@
  {
   "path": "magento-google-shopping.html",
   "url": "/magento-google-shopping",
-  "title": "Magento Google Shopping: Correct Feed Setup Guide | Trajekt",
-  "tlen": 59,
-  "desc": "Connect Magento 2 to Google Shopping the right way, configurable variants, GTIN mapping and daily-refreshed feeds, without developer time.",
-  "dlen": 138,
+  "title": "Magento Google Shopping Feed: Setup Guide | Trajekt",
+  "tlen": 51,
+  "desc": "Set up a Magento or Adobe Commerce Google Shopping feed: paste your store's XML or CSV feed link, fix variants, VAT and GTINs, then send it to Merchant Center.",
+  "dlen": 159,
   "h1": [
-   "Connect Magento to Google Shopping: the right way"
+   "Magento Google Shopping feed: set up properly, kept approved."
   ],
   "n_h1": 1,
   "h2": [
-   "Connect Magento to Google Shopping in 5 steps",
-   "How Magento product variants map to Google Shopping",
-   "Frequently asked questions",
+   "Three ways to get Magento products into Google Shopping.",
+   "Set up a Magento Google Shopping feed in five steps.",
+   "What a Magento Google Shopping feed must contain.",
+   "Why Magento feeds get disapproved in Merchant Center.",
+   "One configurable product, as Google should see it.",
+   "Magento Google Shopping, answered.",
    "Related reading",
-   "Prefer a specialist to run your feeds?",
-   "Connect Magento to Google Shopping today"
+   "Get your Magento products into Google Shopping."
   ],
-  "words": 901,
-  "kw": "magento google shopping",
+  "words": 1296,
+  "kw": "magento google shopping feed",
   "kw_title_front": true,
   "kw_h1": true,
   "kw_desc": true,
   "kw_first100": true,
   "kw_h2": true,
-  "kw_url": true,
-  "kw_count": 0,
-  "density": 0.0,
+  "kw_url": false,
+  "kw_count": 3,
+  "density": 0.93,
   "schema_types": {
-   "WebPage": 1,
+   "Organization": 1,
    "BreadcrumbList": 1,
    "HowTo": 1,
    "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 6,
-  "faq_schema": 6,
+  "faq_visible": 7,
+  "faq_schema": 7,
   "faq_only_schema": [],
   "faq_only_visible": [],
-  "desc_has_cta": false,
-  "desc_has_number": true,
+  "desc_has_cta": true,
+  "desc_has_number": false,
   "title_has_number": false
  },
  {
   "path": "magento-product-feed.html",
   "url": "/magento-product-feed",
-  "title": "Magento Product Feed for Google, Meta and AI | Trajekt",
-  "tlen": 54,
-  "desc": "Run Google Shopping, Meta and ChatGPT feeds from Magento 2 or Adobe Commerce with no developer time. Connected via the REST API and updated automatically.",
-  "dlen": 154,
+  "title": "Magento Product Feed for Google, Meta and Awin | Trajekt",
+  "tlen": 56,
+  "desc": "Magento and Adobe Commerce product feeds for Google Shopping, Meta and Awin, built from the XML or CSV feed your store already makes. Nothing to install.",
+  "dlen": 153,
   "h1": [
-   "Magento product feed that updates automatically, with no developer time"
+   "Magento product feeds for Google, Meta and Awin, from the feed you already have."
   ],
   "n_h1": 1,
   "h2": [
-   "Magento Product Feed: what Trajekt does for you",
-   "Magento Product Feed: frequently asked questions",
-   "How Magento data maps to feed attributes",
-   "Common Magento feed problems: and how Trajekt fixes them",
-   "Prefer a specialist to run your feeds?",
-   "Connect your Magento or Adobe Commerce store to every channel"
+   "From Magento feed link to live channel feeds.",
+   "Where a Magento store's feed link comes from.",
+   "One Magento feed in, a feed for every channel out.",
+   "What usually goes wrong in a Magento feed, and how it gets fixed.",
+   "How a Magento feed maps to Google.",
+   "Why Trajekt reads your feed instead of your database.",
+   "Rather we set it up?",
+   "Magento product feeds, answered.",
+   "Got a Magento feed link?"
   ],
-  "words": 1388,
-  "kw": "magento product feed for google, meta and ai",
+  "words": 1766,
+  "kw": "magento product feed for google, meta and awin",
   "kw_title_front": true,
-  "kw_h1": false,
-  "kw_desc": false,
-  "kw_first100": false,
+  "kw_h1": true,
+  "kw_desc": true,
+  "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 0,
   "density": 0.0,
   "schema_types": {
+   "Organization": 1,
    "BreadcrumbList": 1,
-   "WebPage": 1,
+   "Service": 1,
+   "HowTo": 1,
    "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 14,
-  "faq_schema": 14,
+  "faq_visible": 9,
+  "faq_schema": 9,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
-  "desc_has_number": true,
+  "desc_has_number": false,
   "title_has_number": false
  },
  {
@@ -9567,7 +9574,7 @@
    "Prefer a specialist to run your feeds?",
    "Connect PrestaShop to Google Shopping today"
   ],
-  "words": 881,
+  "words": 888,
   "kw": "prestashop google shopping feed setup",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9612,7 +9619,7 @@
    "Prefer a specialist to run your feeds?",
    "Connect your PrestaShop store to every channel"
   ],
-  "words": 1361,
+  "words": 1362,
   "kw": "prestashop product feed for every channel",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9702,7 +9709,7 @@
    "Prefer a specialist to run your feeds?",
    "Automate your product feeds today"
   ],
-  "words": 944,
+  "words": 954,
   "kw": "automated product feed management",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9711,7 +9718,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 2,
-  "density": 0.85,
+  "density": 0.84,
   "schema_types": {
    "WebPage": 1,
    "BreadcrumbList": 1,
@@ -9776,7 +9783,7 @@
   "url": "/product-feed-glossary",
   "title": "Product Feed Glossary: Feed Terms Explained A to Z | Trajekt",
   "tlen": 60,
-  "desc": "53 product feed terms explained in plain English, from GTIN and item_group_id to custom labels, supplemental feeds and vehicle ads. UK focused.",
+  "desc": "54 product feed terms explained in plain English, from GTIN and item_group_id to custom labels, supplemental feeds and vehicle ads. UK focused.",
   "dlen": 143,
   "h1": [
    "Product feed glossary."
@@ -9796,7 +9803,7 @@
    "M",
    "P"
   ],
-  "words": 1805,
+  "words": 1854,
   "kw": "product feed glossary",
   "kw_title_front": true,
   "kw_h1": true,
@@ -9805,7 +9812,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.17,
+  "density": 0.16,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -9891,7 +9898,7 @@
    "Product feed management, answered.",
    "Related reading"
   ],
-  "words": 2991,
+  "words": 3004,
   "kw": "product feed management software and service",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10065,7 +10072,7 @@
    "Prefer a specialist to run your feeds?",
    "Connect your Shopify store to Google Shopping today"
   ],
-  "words": 1230,
+  "words": 1239,
   "kw": "shopify google shopping feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10111,7 +10118,7 @@
    "Prefer a specialist to run your feeds?",
    "Connect your Shopify store to every channel today"
   ],
-  "words": 1505,
+  "words": 1526,
   "kw": "shopify product feed for google, meta and chatgpt",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10932,7 +10939,7 @@
    "Prefer a specialist to run your feeds?",
    "Connect WooCommerce to Google Shopping today"
   ],
-  "words": 1001,
+  "words": 1011,
   "kw": "woocommerce google shopping",
   "kw_title_front": true,
   "kw_h1": true,
@@ -10941,7 +10948,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 2,
-  "density": 0.6,
+  "density": 0.59,
   "schema_types": {
    "WebPage": 1,
    "BreadcrumbList": 1,
@@ -10978,7 +10985,7 @@
    "Prefer a specialist to run your feeds?",
    "Connect your WooCommerce store to every channel"
   ],
-  "words": 1399,
+  "words": 1406,
   "kw": "woocommerce product feed for every channel",
   "kw_title_front": true,
   "kw_h1": false,

@@ -596,5 +596,29 @@
    "Can you help move existing client feeds into Trajekt?",
    "Yes. If you would like help configuring your branding or migrating existing client feeds across, get in touch with the team. Trajekt helps agencies onboard, so you do not have to set everything up on your own."
   ]
+ ],
+ "google-merchant-center.html": [
+  [
+   "How do I link Google Merchant Center to Google Ads?",
+   "In Merchant Center, open the settings for linked apps and services, choose Google Ads and send a link request to your Google Ads customer ID. Then approve the request in Google Ads under linked accounts. You need admin access on both accounts, and Shopping and Performance Max campaigns can only use products from a linked Merchant Center."
+  ],
+  [
+   "What is the difference between Google Merchant Center and Google Business Profile?",
+   "Google Business Profile is the listing for your business itself: address, opening hours, photos and reviews on Search and Maps. Merchant Center holds your product data for Shopping ads, free listings and local inventory. A shop with a physical store can link the two so in-store stock shows against the store location."
+  ],
+  [
+   "What is the difference between Manufacturer Center and Merchant Center?",
+   "Manufacturer Center is for brand owners and manufacturers to give Google authoritative information about the products they make. Merchant Center is for the businesses that sell those products and want them shown in Shopping ads and free listings. A retailer needs Merchant Center; only a brand that makes its own products would also use Manufacturer Center."
+  ]
+ ],
+ "gtin-checker.html": [
+  [
+   "Is this an EAN checker as well?",
+   "Yes. An EAN-13 is a 13-digit GTIN, the barcode on most UK retail goods, so the checker validates EAN-13 and EAN-8 as well as 12-digit UPC-A and 14-digit GTIN-14 codes. It checks the length, the check digit and the number ranges Google does not accept."
+  ],
+  [
+   "Can this tool look up who a GTIN belongs to?",
+   "No. It checks that a code is well formed and acceptable to Google, but it does not look codes up in a database. To see which company registered a barcode, use GS1's own Verified by GS1 lookup."
+  ]
  ]
 }

@@ -250,9 +250,14 @@ def git_dates(path):
     return (out[-1], out[0]) if out else (None, None)
 
 
-ORG_FULL = {"@type": "Organization", "@id": ORG_ID, "name": "Trajekt", "url": f"{SITE}/",
+# alternateName + knowsAbout disambiguate the brand ("trajekt" is also Croatian for ferry and a US pitching-machine maker).
+ORG_ALT = ["Trajekt Feeds", "Trajekt product feed management"]
+ORG_KNOWS = ["Product feed management", "Google Merchant Center", "Google Shopping feeds", "Meta Automotive Inventory Ads",
+             "Google Vehicle Ads", "Awin product feeds", "ChatGPT product feeds"]
+ORG_FULL = {"@type": "Organization", "@id": ORG_ID, "name": "Trajekt", "alternateName": ORG_ALT, "url": f"{SITE}/",
             "logo": {"@type": "ImageObject", "url": LOGO, "width": 512, "height": 512},
-            "sameAs": ["https://www.linkedin.com/company/trajekt-feeds/", "https://www.facebook.com/profile.php?id=61597378510997"]}
+            "sameAs": ["https://www.linkedin.com/company/trajekt-feeds/", "https://www.facebook.com/profile.php?id=61597378510997"],
+            "knowsAbout": ORG_KNOWS}
 # Real published plans (pricing page): Free £0, Starter £19, Growth £49, Pro £99, Agency £149 a month.
 PRICE_RANGE = {"@type": "AggregateOffer", "priceCurrency": "GBP", "lowPrice": "0", "highPrice": "149", "offerCount": 5,
                "url": f"{SITE}/pricing"}

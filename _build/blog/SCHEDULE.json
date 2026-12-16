@@ -184,16 +184,17 @@
  },
  {
   "date": "2027-01-28",
-  "slug": "affiliate-feeds-rakuten-webgains-cj",
-  "category": "Affiliate",
-  "working_title": "Affiliate feeds beyond Awin: Rakuten, Webgains and CJ compared",
-  "angle": "Feed formats, required fields, delivery methods and update frequency for the main UK affiliate networks other than Awin, in one comparison table, with network documentation as sources.",
+  "slug": "acp-vs-ucp-agentic-commerce-protocols",
+  "category": "AI commerce",
+  "working_title": "ACP vs UCP: OpenAI's and Google's agentic commerce protocols for UK merchants",
+  "angle": "What the Agentic Commerce Protocol (OpenAI/Stripe) and Google's Universal Commerce Protocol each are, who can use them in the UK today, what product data each expects, how they relate to a product feed, and what a UK merchant should do now. Primary sources only (OpenAI, Stripe, Google developer docs), dated; say plainly what is US-only or unconfirmed. Replaces the Rakuten/Webgains/CJ post: autocomplete shows near-zero demand for those, while 'agentic commerce' is 1k-10k UK searches a month and 'openai acp vs google ucp' is autocompleted. Added by the SEO/GEO review 16 Dec 2026 (reports/seo-review-2026-12/demand-research.md).",
   "target_queries": [
-   "rakuten product feed specification",
-   "webgains product feed",
-   "cj product feed"
+   "agentic commerce protocol",
+   "universal commerce protocol",
+   "acp vs ucp",
+   "agentic commerce"
   ],
-  "supports": "/awin-product-feed",
+  "supports": "/chatgpt-product-feed",
   "status": "planned"
  },
  {
@@ -222,6 +223,146 @@
    "agency product feed management"
   ],
   "supports": "/for-agencies",
+  "status": "planned"
+ },
+ {
+  "date": "2027-02-09",
+  "slug": "best-product-feed-management-tools-uk",
+  "category": "Comparisons",
+  "working_title": "Best product feed management tools for UK retailers (2027)",
+  "angle": "An honest, dated roundup of the main feed tools and services a UK retailer will shortlist (Shoptimised, DataFeedWatch, Channable, Feedonomics, Productsup, Feedoptimise, Simprosys, Trajekt): who each suits, service model (self-serve, managed, hybrid), UK presence, published pricing taken only from each vendor's own pricing page on the day of writing, and a comparison table. Trajekt is included with the same honesty, including what it does not do (no CSS, no marketplace order sync). This is the format Google AI Mode and ChatGPT cite for 'best feed management software UK' questions. Added by the SEO/GEO review 16 Dec 2026 (reports/seo-review-2026-12/demand-research.md).",
+  "target_queries": [
+   "best product feed management software uk",
+   "product feed management tools",
+   "feed management software"
+  ],
+  "supports": "/product-feed-management-software",
+  "status": "planned"
+ },
+ {
+  "date": "2027-02-11",
+  "slug": "chatgpt-ads-cost-uk",
+  "category": "AI commerce",
+  "working_title": "ChatGPT ads: how they work, what they cost and what your feed needs (UK)",
+  "angle": "How ads in ChatGPT work, who can buy them in the UK and when, the pricing model as OpenAI states it, and how product feeds feed into them. Only OpenAI's own statements and dated reporting; flag anything not available in the UK. 'chatgpt ads' has richer commercial autocomplete (cost, pricing, manager) than 'openai ads'. Added by the SEO/GEO review 16 Dec 2026 (reports/seo-review-2026-12/demand-research.md).",
+  "target_queries": [
+   "chatgpt ads cost",
+   "chatgpt ads pricing",
+   "how do chatgpt ads work"
+  ],
+  "supports": "/openai-ads",
+  "status": "planned"
+ },
+ {
+  "date": "2027-02-16",
+  "slug": "google-shopping-feed-template",
+  "category": "Google",
+  "working_title": "Google Shopping feed template (CSV and XML) with a worked UK example",
+  "angle": "A downloadable Google Shopping feed template in CSV and XML, with a filled-in UK example row per common product type, the required vs recommended columns, and the mistakes that cause disapprovals. Autocomplete shows 'google shopping feed template download', 'example', 'xml example' and 'csv'. Host the template files under /assets or /data and link from /product-feed-fields. Added by the SEO/GEO review 16 Dec 2026 (reports/seo-review-2026-12/demand-research.md).",
+  "target_queries": [
+   "google shopping feed template",
+   "google shopping feed example",
+   "google shopping feed xml example"
+  ],
+  "supports": "/product-feed-fields",
+  "status": "planned"
+ },
+ {
+  "date": "2027-02-18",
+  "slug": "facebook-catalogue-feed-template",
+  "category": "Meta",
+  "working_title": "Facebook catalogue feed template and example (CSV and XML)",
+  "angle": "A downloadable Meta catalogue template (CSV and XML) with a UK example, required fields, image sizes, and how to upload it in Commerce Manager. Autocomplete: 'facebook product feed xml example', 'csv example', 'template'. Added by the SEO/GEO review 16 Dec 2026 (reports/seo-review-2026-12/demand-research.md).",
+  "target_queries": [
+   "facebook product feed template",
+   "facebook catalogue template",
+   "facebook product feed example"
+  ],
+  "supports": "/meta-shopping-feed",
+  "status": "planned"
+ },
+ {
+  "date": "2027-02-23",
+  "slug": "datafeedwatch-vs-channable-vs-feedonomics",
+  "category": "Comparisons",
+  "working_title": "DataFeedWatch vs Channable vs Feedonomics: a neutral comparison",
+  "angle": "A neutral three-way comparison for searchers who have shortlisted these vendors: service model, channels, rules, pricing as published, support and who each suits, with sources from each vendor's own site. Trajekt appears only as a closing note. Head-to-head 'X vs Y' queries are autocompleted, and an 'X vs Trajekt' page cannot rank for them. Added by the SEO/GEO review 16 Dec 2026 (reports/seo-review-2026-12/demand-research.md).",
+  "target_queries": [
+   "datafeedwatch vs channable",
+   "feedonomics vs datafeedwatch",
+   "channable vs feedonomics"
+  ],
+  "supports": "/vs",
+  "status": "planned"
+ },
+ {
+  "date": "2027-02-25",
+  "slug": "google-css-partners-uk-explained",
+  "category": "Google",
+  "working_title": "Google CSS partners in the UK: what they are and whether you need one",
+  "angle": "What a Comparison Shopping Service is, why CSS pricing exists in the UK and EEA, what a CSS can and cannot save, how to switch, and how it relates to your feed. Google AI Mode answers for 'best feed software UK' lean on CSS as a deciding factor, and 'google shopping css partners' is autocompleted. Say clearly that Trajekt is not a CSS. Added by the SEO/GEO review 16 Dec 2026 (reports/seo-review-2026-12/demand-research.md).",
+  "target_queries": [
+   "google css partners uk",
+   "google shopping css",
+   "what is a css google shopping"
+  ],
+  "supports": "/google-shopping-feed",
+  "status": "planned"
+ },
+ {
+  "date": "2027-03-02",
+  "slug": "google-vehicle-ads-cost-uk",
+  "category": "Automotive",
+  "working_title": "How much do Google Vehicle Ads cost in the UK?",
+  "angle": "Cost model of Google Vehicle Ads (bidding, what you pay for, call and lead options), what UK dealers report, and how feed quality changes cost per lead. 'google vehicle ads cost' is in Search Console and autocomplete. Use only Google's documentation and clearly sourced UK figures; no invented benchmarks. Added by the SEO/GEO review 16 Dec 2026 (reports/seo-review-2026-12/demand-research.md).",
+  "target_queries": [
+   "google vehicle ads cost",
+   "google vehicle ads uk",
+   "vehicle listing ads cost"
+  ],
+  "supports": "/google-vehicle-ads-feed",
+  "status": "planned"
+ },
+ {
+  "date": "2027-03-04",
+  "slug": "shopify-merchant-center-misrepresentation",
+  "category": "Google",
+  "working_title": "Shopify and Merchant Center misrepresentation: the UK fix checklist",
+  "angle": "The Shopify-specific causes of misrepresentation and account suspension (missing policies pages, contact details, shipping settings, checkout, app conflicts) and a step-by-step fix. Autocomplete shows 'shopify google merchant center misrepresentation'. Link to /merchant-center-errors/account-suspended and /merchant-center-errors/misrepresentation. Added by the SEO/GEO review 16 Dec 2026 (reports/seo-review-2026-12/demand-research.md).",
+  "target_queries": [
+   "shopify merchant center misrepresentation",
+   "merchant center misrepresentation fix",
+   "merchant center suspended"
+  ],
+  "supports": "/merchant-center-errors/misrepresentation",
+  "status": "planned"
+ },
+ {
+  "date": "2027-03-09",
+  "slug": "uk-vehicle-ads-readiness-index-2027",
+  "category": "Automotive",
+  "working_title": "UK Vehicle Ads Readiness Index 2027 (original research)",
+  "angle": "Original data: audit a sample of UK car, van and leisure-vehicle dealer websites against Google's vehicle ads landing-page and data requirements (price shown, mileage, VIN or registration, structured data, stock pages). Publish the method and the anonymised results. Needs a data-collection run before writing; this is the digital-PR asset for trade press. Do not name dealers negatively. Added by the SEO/GEO review 16 Dec 2026 (reports/seo-review-2026-12/demand-research.md).",
+  "target_queries": [
+   "google vehicle ads uk",
+   "vehicle ads requirements",
+   "car dealer google ads"
+  ],
+  "supports": "/for-automotive",
+  "status": "planned"
+ },
+ {
+  "date": "2027-03-11",
+  "slug": "tiktok-shop-fees-uk",
+  "category": "Channels",
+  "working_title": "TikTok Shop fees in the UK: what sellers pay",
+  "angle": "Current UK TikTok Shop seller fees from TikTok's own UK seller help pages, dated, with worked examples per order value, and what the product feed needs. 'tiktok shop fees uk' and 'tiktok shop fee calculator uk' are autocompleted. Added by the SEO/GEO review 16 Dec 2026 (reports/seo-review-2026-12/demand-research.md).",
+  "target_queries": [
+   "tiktok shop fees uk",
+   "tiktok shop fee calculator uk",
+   "tiktok shop fees for sellers uk"
+  ],
+  "supports": "/tiktok-shopping-feed",
   "status": "planned"
  }
 ]

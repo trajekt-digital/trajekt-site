@@ -325,7 +325,9 @@
   "description": "Product feed management for PPC agencies: run every client's Google, Meta and Awin feeds from one account, white-label options, and specialist support."
  },
  "feed-audit.html": {
-  "title": "Free Product Feed Audit: Google, Meta and Awin | Trajekt"
+  "title": "Free Google Shopping Feed Checker and Validator | Trajekt",
+  "description": "Free product feed checker and validator for Google Shopping, Meta and Awin. Paste a feed URL to score titles, GTINs, prices, images and required fields.",
+  "h1": "Free product feed checker: test your feed in seconds."
  },
  "blog/gtin-mpn-ean-which-identifiers.html": {
   "title": "GTIN, MPN or EAN: Which Does Your Feed Need? | Trajekt"
@@ -384,12 +386,30 @@
   "title": "Why Your ChatGPT Product Feed Matters Most | Trajekt"
  },
  "google-product-category.html": {
-  "title": "Google Product Category Mapping Guide for UK Stores | Trajekt"
+  "title": "Google Product Category Finder: Search Every ID | Trajekt"
  },
  "blog/ai-product-description-optimisation.html": {
   "title": "Product Descriptions for AI Shopping Assistants | Trajekt"
  },
  "blog/product-images-feed-guide.html": {
   "title": "Product Feed Image Requirements by Channel | Trajekt"
+ },
+ "openai-ads.html": {
+  "title": "ChatGPT Ads (OpenAI Ads): UK Merchant Guide | Trajekt",
+  "h1": "ChatGPT ads (OpenAI Ads): what UK merchants need to know"
+ },
+ "google-ai-mode-feed.html": {
+  "title": "Google AI Mode Shopping: Product Feed Guide (UK) | Trajekt"
+ },
+ "supplemental-feed.html": {
+  "title": "Supplemental Feeds in Merchant Center: UK Guide | Trajekt"
+ },
+ "product-feed-fields.html": {
+  "title": "Google Shopping Feed Specification: All Attributes | Trajekt",
+  "description": "The Google Shopping feed specification in plain English: every attribute, what UK shops must send, formats and limits, and the fields behind most disapprovals."
+ },
+ "gtin-checker.html": {
+  "title": "Free GTIN and EAN Checker: Check Digit Validator | Trajekt",
+  "h1": "GTIN and EAN checker: find the barcodes Google will reject."
  }
 }

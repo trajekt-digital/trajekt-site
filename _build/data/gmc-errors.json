@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "errors": [
     {
       "slug": "missing-gtin",
@@ -1160,6 +1160,56 @@
       ]
     },
     {
+      "slug": "account-suspended",
+      "error": "Merchant Center account suspended",
+      "aka": [
+        "Account suspended",
+        "Your account is suspended",
+        "Setup & policy issue: account suspension",
+        "Suspended for misrepresentation",
+        "Online store transparency"
+      ],
+      "attribute": "",
+      "severity": "account suspension",
+      "summary": "A setup and policy issue that affects your whole account, not one product. If it is not fixed within the warning period of 7 or 28 days, the account is suspended and none of your products appear across Google. Egregious issues are suspended immediately with no warning.",
+      "causes": [
+        "Misrepresentation: Google judges that the business or its offers are not presented honestly or completely, for example missing business details or hidden costs.",
+        "Online store transparency: the store does not show an accurate business address, phone number and email, or working returns and delivery policies.",
+        "Product data that does not exactly match the online store, such as prices, availability or attributes that differ between the feed and the product page.",
+        "A checkout that customers cannot complete, or personal and payment details collected on a page that is not protected by SSL.",
+        "Merchant verification not completed, or completed with details that do not match the business information in Merchant Center."
+      ],
+      "fix_steps": [
+        "Read the warning or suspension email, then in Merchant Center open Products, go to the Needs attention tab and select View setup and policy issues to see the exact issue named.",
+        "Fix the whole website, not just the products listed: business name, address, phone and email, a clear returns and refund policy, delivery costs and a checkout that completes.",
+        "Make every product's price, availability and attributes match the product page exactly, then let the next feed fetch run.",
+        "Complete merchant verification if Merchant Center asks for it, using details that match your business information.",
+        "Only then select I fixed the issue (or I disagree with the issue) and Request review. Google says setup reviews can take up to 7 business days, and in places up to 2 weeks.",
+        "Request reviews sparingly. Google allows one courtesy review during the warning period and may give you only one chance to disagree. If the issue is not resolved by the second review attempt, a one-week cool-down may begin, it may lengthen with each unsuccessful review, and Google support cannot shorten it."
+      ],
+      "feed_example": null,
+      "prevent": [
+        "Keep business name, address and contact details identical on the website and in Merchant Center.",
+        "Check feed prices and availability against the live product pages after every catalogue change, not just when Google complains.",
+        "Act on warning emails inside the 7 or 28 day warning period rather than waiting for the suspension.",
+        "Sign in to Merchant Center at least once every 14 months so the account stays active."
+      ],
+      "uk_notes": "For UK shops, the store should show a UK business name, a contact address, phone and email, prices including VAT where you sell to consumers, delivery costs before checkout, and a returns policy that reflects your customers' statutory rights.",
+      "related": [
+        "misrepresentation",
+        "mismatched-price",
+        "mismatched-availability",
+        "product-page-unavailable"
+      ],
+      "trajekt_help": "We audit the site and the feed against Google's requirements before any review is requested, because each failed review can extend the cool-down.",
+      "sources": [
+        "https://support.google.com/merchants/answer/12153802",
+        "https://support.google.com/merchants/answer/13585221",
+        "https://support.google.com/merchants/answer/12475474",
+        "https://support.google.com/merchants/answer/12756116"
+      ]
+    },
+    {
       "slug": "misrepresentation",
       "error": "Misrepresentation",
       "aka": [],
@@ -1189,6 +1239,7 @@
       ],
       "uk_notes": "Show a UK business name, address and contact details that match your Merchant Center business information, and state delivery costs and returns terms before checkout.",
       "related": [
+        "account-suspended",
         "inconsistent-language",
         "mismatched-price",
         "mismatched-availability"

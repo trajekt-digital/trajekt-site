@@ -61,11 +61,28 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "@type": "Organization",
    "@id": "https://www.trajekt.co.uk/#organization",
    "name": "Trajekt",
+   "alternateName": [
+    "Trajekt Feeds",
+    "Trajekt product feed management"
+   ],
    "url": "https://www.trajekt.co.uk",
    "logo": "https://www.trajekt.co.uk/images/trajekt-logo-512.png",
    "email": "hello@trajekt.co.uk",
    "areaServed": "GB",
-   "description": "Specialist product feed management for UK automotive, affiliate and ecommerce brands: managed service and feed platform."
+   "description": "Specialist product feed management for UK automotive, affiliate and ecommerce brands: managed service and feed platform.",
+   "sameAs": [
+    "https://www.linkedin.com/company/trajekt-feeds/",
+    "https://www.facebook.com/profile.php?id=61597378510997"
+   ],
+   "knowsAbout": [
+    "Product feed management",
+    "Google Merchant Center",
+    "Google Shopping feeds",
+    "Meta Automotive Inventory Ads",
+    "Google Vehicle Ads",
+    "Awin product feeds",
+    "ChatGPT product feeds"
+   ]
   },
   {
    "@type": "BreadcrumbList",
@@ -131,7 +148,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script>
 <meta name="theme-color" content="#08080a">
-<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need a Magento extension to use Trajekt for Google Shopping?","acceptedAnswer":{"@type":"Answer","text":"You need a product feed file at a web address, and in Magento that usually comes from a feed extension or a scheduled export. Trajekt itself installs nothing in Magento and does not use Magento API keys. It reads that file, fixes it and builds the Google Shopping feed that Merchant Center fetches."}},{"@type":"Question","name":"Does this work for Adobe Commerce?","acceptedAnswer":{"@type":"Answer","text":"Yes. The process is the same for Magento 2 Open Source, Adobe Commerce and Adobe Commerce on cloud infrastructure, because Trajekt works from the feed file rather than the platform."}},{"@type":"Question","name":"My extension already sends a feed to Google. Why add Trajekt?","acceptedAnswer":{"@type":"Answer","text":"An extension gets products listed, but every fix has to be made inside Magento. Trajekt adds a rules engine and AI enrichment for titles, categories, identifiers and custom labels, checks every product before publishing, and builds Meta, Microsoft, Awin and AI shopping feeds from the same source."}},{"@type":"Question","name":"How do I stop Magento variants showing as one product?","acceptedAnswer":{"@type":"Answer","text":"List simple products, not configurable parents, in your source feed, and include a parent SKU or parent ID column. Map that column to item_group_id and give each row its own colour and size. Google then groups the rows as variants of one product."}},{"@type":"Question","name":"Should Magento prices in the feed include VAT?","acceptedAnswer":{"@type":"Answer","text":"Yes. For UK Shopping ads the feed price must match the price shoppers see on the product page, which for UK consumers includes VAT. If your Magento feed exports net prices, a Trajekt rule can add VAT before the feed is published."}},{"@type":"Question","name":"How often will Merchant Center see my Magento price and stock changes?","acceptedAnswer":{"@type":"Answer","text":"Three schedules line up: your extension regenerates its file, Trajekt fetches it (daily on Starter, twice a day on Growth and above), and Merchant Center fetches the Trajekt feed. Set them in that order, a little apart, so each step picks up the last."}},{"@type":"Question","name":"How long does setup take?","acceptedAnswer":{"@type":"Answer","text":"If your Magento store already publishes a feed, creating the Google Shopping feed and mapping its fields usually takes under an hour. Most of the time after that goes into rules that improve titles and fix disapprovals."}}]}</script>
 </head>
 <body class="v26">

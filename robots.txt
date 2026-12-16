@@ -2,11 +2,26 @@ User-agent: *
 Allow: /
 Disallow: /404
 
-# Allow AI crawlers specifically
+# Search and AI answer crawlers: all allowed (listed explicitly so intent is clear)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: GPTBot
 Allow: /
 
 User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
 Allow: /
 
 User-agent: Claude-Web
@@ -15,10 +30,7 @@ Allow: /
 User-agent: anthropic-ai
 Allow: /
 
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Googlebot
+User-agent: Applebot
 Allow: /
 
 # LLM files
@@ -27,6 +39,3 @@ Allow: /llms-full.txt
 
 # Sitemap
 Sitemap: https://www.trajekt.co.uk/sitemap.xml
-
-# Crawl-delay for polite crawlers
-Crawl-delay: 1

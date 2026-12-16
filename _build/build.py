@@ -346,7 +346,7 @@ def add_photos(h, path):
     if 'class="x-ph"' in h:
         return h
     if "images.unsplash.com" not in h.split("</head>")[0]:
-        h = h.replace("</head>", '<link rel="preconnect" href="https://images.unsplash.com" crossorigin>\n</head>', 1)
+        h = h.replace("</head>", '<link rel="preconnect" href="https://images.unsplash.com">\n</head>', 1)
     d = h.find('id="nav-drawer"')
     after_nav = h.find("</div>", d) + 6 if d > -1 else h.find("</nav>")
     used = []
