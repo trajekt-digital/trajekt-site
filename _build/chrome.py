@@ -248,7 +248,9 @@ def footer_html():
         '</div>'
         '</div>'
         f'<div class="footer-grid">{cols}</div></div>'
-        '<div class="footer-bottom"><span>&#169; 2026 Trajekt. Built in the UK for UK businesses.</span>'
+        '<div class="footer-bottom"><span>&#169; 2026 Trajekt. Built in the UK for UK businesses.'
+        '<span class="fb-legal">Trajekt Digital Ltd, registered in England and Wales, company number 14300040. '
+        'Registered office: Crabtree Hall Business Centre, Little Holtby, Northallerton, DL7&#160;9NY.</span></span>'
         '<div class="fb-links"><a href="/privacy">Privacy</a><a href="/privacy#cookies" data-cookie-settings>Cookie settings</a><a href="/terms">Terms</a>'
         '<a href="/sitemap.xml">Sitemap</a><a href="/llms.txt">llms.txt</a></div></div></footer>'
     )
