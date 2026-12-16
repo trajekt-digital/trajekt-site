@@ -309,8 +309,12 @@ def attr_esc(s):
     return htmllib.escape(s, quote=True)
 
 
-def apply_seo(h, path):
-    o = SEO.get(path)
+SEO_CTR = {k: v for k, v in json.loads((BUILD / "seo-ctr.json").read_text()).items() if not k.startswith("_")} \
+    if (BUILD / "seo-ctr.json").exists() else {}
+
+
+def apply_seo(h, path, table=None):
+    o = (SEO if table is None else table).get(path)
     if not o:
         return h
     if "title" in o:
@@ -1088,6 +1092,7 @@ def build_page(path):
     h = strip_removed(h, path)
     h = apply_shopify_connect(h, path)
     h = apply_blog_rewrite(h, path)
+    h = apply_seo(h, path, SEO_CTR)  # CTR pass (seo-ctr.json) wins over every earlier title/description
     h = apply_blog_index(h, path)
     h = add_photos(h, path)
     h = set_og_image(h, path)
