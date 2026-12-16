@@ -214,7 +214,8 @@ img{max-width:100%;height:auto}
 .x-lead{font-size:clamp(17px,1.9vw,21px);color:var(--t2);max-width:56ch;margin-top:24px;line-height:1.6}
 .x-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
 .x-micro{margin-top:18px;font-size:13.5px;color:var(--t3);display:flex;gap:6px 18px;flex-wrap:wrap}
-.x-micro span{display:inline-flex;align-items:center;gap:7px}.x-micro .ico{width:15px;height:15px;color:var(--accent2)}
+.x-micro span{display:inline-flex;align-items:center;gap:7px}
+.x-price{margin:22px 0 0;font-size:17px;line-height:1.5;color:var(--t2)}.x-price strong{color:var(--ink,#f3f4f7);font-weight:600}.x-hero .x-price+.x-cta{margin-top:18px}.x-micro .ico{width:15px;height:15px;color:var(--accent2)}
 .x-sec{padding:clamp(70px,9vw,120px) 0;border-top:1px solid var(--border)}
 .x-sec.tight{padding:clamp(48px,6vw,80px) 0}
 .x-sec.alt{background:var(--bg2)}
