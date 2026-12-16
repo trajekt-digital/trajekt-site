@@ -18,7 +18,7 @@ Google Shopping, Meta, Microsoft, TikTok, price comparison and AI shopping feeds
 
 ## The self-serve platform
 
-Trajekt also offers the same engine as a self-serve SaaS product feed management platform built for UK ecommerce merchants and digital marketing agencies. It connects to Shopify, WooCommerce, Magento, and BigCommerce stores via API and generates correctly-formatted product feeds for every major advertising channel and marketplace.
+Trajekt also offers the same engine as a self-serve SaaS product feed management platform built for UK ecommerce merchants and digital marketing agencies. It connects to Shopify, WooCommerce and BigCommerce stores via API, reads Magento / Adobe Commerce and any other platform from an XML or CSV feed URL, and generates correctly-formatted product feeds for every major advertising channel and marketplace.
 
 Trajekt handles the technical complexity of product feed management: different channels require different file formats (XML, CSV, JSONL), different field names, different delivery methods (scheduled fetch URL, SFTP push), and different validation rules. Trajekt manages all of this automatically, updating feeds on a daily or twice-daily schedule without manual intervention.
 
@@ -80,7 +80,7 @@ AI enrichment is included on every plan, including Free, and is billed from pay-
 
 - Shopify: via Admin GraphQL API (reads products, variants, metafields, collections, inventory)
 - WooCommerce: via REST API (reads products, variations, custom attributes)
-- Magento 2 / Adobe Commerce: via REST API (reads configurable products, EAV attributes, multi-store views)
+- Magento 2 / Adobe Commerce: via the XML or CSV product feed URL the store already publishes (from a feed extension or scheduled export). No Magento API connection or extension. Guides: https://www.trajekt.co.uk/magento-product-feed and https://www.trajekt.co.uk/magento-google-shopping
 - BigCommerce: via V3 Products API (reads products, options, custom fields)
 - PrestaShop: via REST API
 - Any XML or CSV feed URL: direct source import

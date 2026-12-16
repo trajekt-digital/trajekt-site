@@ -112,7 +112,10 @@ def run(root, pages):
     gs = ["shopify", "woocommerce", "magento", "bigcommerce", "prestashop"]
     for i, g in enumerate(gs):
         plan.setdefault(f"{g}-google-shopping.html", []).extend(
-            [f"/{gs[(i + k) % 5]}-google-shopping" for k in (1, 2)] + [f"/{g}-product-feed", "/google-shopping-feed"])
+            [f"/{gs[(i + k) % 5]}-google-shopping" for k in (1, 2, 3, 4)] + [f"/{g}-product-feed", "/google-shopping-feed"])
+    # Store platform pages link to every sibling platform (Dec 2026: Magento was missing from the others).
+    for g in gs:
+        plan.setdefault(f"{g}-product-feed.html", []).extend([f"/{o}-product-feed" for o in gs if o != g] + ["/integrations"])
     for p, us in EXTRA.items():
         plan.setdefault(p, []).extend(us)
     for p in blogs:

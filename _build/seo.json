@@ -282,11 +282,6 @@
   "title": "Microsoft Vehicle Ads: Bing Automotive Feed Setup | Trajekt",
   "description": "Microsoft Vehicle Ads for UK dealers: the automotive feed Bing needs, how it differs from Google Vehicle ads, and how to run both from your DMS stock."
  },
- "magento-product-feed.html": {
-  "title": "Magento Product Feed for Google, Meta and AI | Trajekt",
-  "description": "Run Google Shopping, Meta and ChatGPT feeds from Magento 2 or Adobe Commerce with no developer time. Connected via the REST API and updated automatically.",
-  "h1": "Magento product feed that updates automatically, with no developer time"
- },
  "shopify-product-feed.html": {
   "title": "Shopify Product Feed for Google, Meta and ChatGPT | Trajekt",
   "description": "One Shopify connection, every feed: Google Shopping, Meta, ChatGPT, TikTok and more, built from the Admin API and refreshed daily. Free for 90 days, no card.",

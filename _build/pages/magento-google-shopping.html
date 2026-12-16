@@ -1,0 +1,152 @@
+<!--META
+{
+ "title": "Magento Google Shopping Feed: Setup Guide | Trajekt",
+ "description": "Set up a Magento or Adobe Commerce Google Shopping feed: paste your store's XML or CSV feed link, fix variants, VAT and GTINs, then send it to Merchant Center.",
+ "path": "/magento-google-shopping",
+ "breadcrumb": [["Home", "/"], ["Magento product feed", "/magento-product-feed"], ["Magento Google Shopping", "/magento-google-shopping"]],
+ "schema": [
+  {"@type": "HowTo", "name": "How to set up a Magento Google Shopping feed with Trajekt",
+   "description": "Turn the XML or CSV product feed a Magento or Adobe Commerce store already publishes into a clean Google Shopping feed that Merchant Center fetches on a schedule.",
+   "step": [
+    {"@type": "HowToStep", "position": 1, "name": "Get your Magento feed link", "text": "Copy the address of the XML or CSV product feed your Magento feed extension or scheduled export publishes, such as https://www.mystore.co.uk/media/feeds/google.xml."},
+    {"@type": "HowToStep", "position": 2, "name": "Create a Google Shopping feed in Trajekt", "text": "Create a feed in Trajekt, choose the XML / Google source, which also takes CSV, paste the link into Feed URL and pick Google Shopping as the output."},
+    {"@type": "HowToStep", "position": 3, "name": "Map the fields Google needs", "text": "Map your feed's columns to id, title, description, link, image_link, price, availability, brand, gtin and item_group_id."},
+    {"@type": "HowToStep", "position": 4, "name": "Fix the data with rules", "text": "Use rules to include VAT in prices, rewrite titles, map categories, set custom labels and leave out products that would be disapproved."},
+    {"@type": "HowToStep", "position": 5, "name": "Add the feed to Merchant Center", "text": "In Merchant Center, add a product source from a file, enter the link to your Trajekt Google Shopping feed and set it to fetch daily."}
+   ]}
+ ]
+}
+-->
+<section class="x-hero">
+ <div class="x-wrap">
+  {{BREADCRUMB}}
+  <span class="pill"><span class="d"></span>Magento to Google Shopping</span>
+  <h1 class="x-h1">Magento Google Shopping feed: set up properly, kept approved.</h1>
+  <p class="x-lead">How to get a Magento or Adobe Commerce catalogue into Google Shopping with a feed Merchant Center accepts: correct variants, VAT-inclusive prices, real GTINs and titles that match what people search for. Built from the feed your store already makes.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="https://app.trajekt.co.uk">Start for free</a><a class="btn btn-outline btn-lg" href="/feed-audit?ref=magento-google-shopping" data-cta="audit">Book a free feed audit</a></div>
+  <div class="x-micro"><span>{{ICON:link}}Paste your Magento feed link</span><span>{{ICON:layers}}Variants grouped correctly</span><span>{{ICON:refresh}}Fetched by Merchant Center daily</span></div>
+ </div>
+</section>
+
+<section class="x-sec tight">
+ <div class="x-wrap x-narrow">
+  <div class="x-callout" style="margin-top:0">{{ICON:book}}<div><strong>In short:</strong> copy the link to the XML or CSV product feed your Magento extension or export publishes, paste it into Trajekt and choose Google Shopping as the output. Map the fields Google needs, fix prices, titles and variants with rules, then give Merchant Center the link to the Trajekt feed and set it to fetch daily. Nothing is installed in Magento.</div></div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Your options</span>
+  <h2 class="x-h2">Three ways to get Magento products into Google Shopping.</h2>
+  <p class="x-sub">Each works. The right one depends on how many channels you run and how much the feed needs fixing.</p>
+  <div class="x-grid3">
+   <div class="x-card">{{ICON:puzzle}}<h3>An extension straight to Google</h3><p>A Google Shopping extension builds the feed inside Magento and Merchant Center fetches it. Fine for a small, tidy catalogue on one channel. Every fix has to be made in Magento or in the extension's own settings.</p></div>
+   <div class="x-card">{{ICON:swap}}<h3>Your extension's feed, through Trajekt</h3><p>Keep the extension, but point Trajekt at its file. Trajekt fixes the data with rules and AI, checks it against Google's requirements and builds Meta, Microsoft and Awin feeds from the same source.</p></div>
+   <div class="x-card">{{ICON:users}}<h3>Managed for you</h3><p>Our team gets a clean source feed out of Magento with your developer, builds the Google feed and watches Merchant Center for you. See <a href="/managed-feed-management">managed feed management</a>.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Step by step</span>
+  <h2 class="x-h2">Set up a Magento Google Shopping feed in five steps.</h2>
+  <div class="x-steps">
+   <div class="x-step"><span class="n">01</span><h3>Get your Magento feed link</h3><p>Find the address of the file your feed extension or scheduled export publishes, for example <code>https://www.mystore.co.uk/media/feeds/google.xml</code>. Open it in a browser to check it loads and lists your products.</p></div>
+   <div class="x-step"><span class="n">02</span><h3>Create the feed in Trajekt</h3><p>Create a feed, choose the XML / Google source (it takes CSV too) and paste the link into Feed URL, adding a username and password if it is protected. Pick Google Shopping as the output.</p></div>
+   <div class="x-step"><span class="n">03</span><h3>Map the fields</h3><p>Tell Trajekt which column holds each field Google needs. Most extensions name them clearly, so this takes minutes, and Trajekt remembers it for every run.</p></div>
+   <div class="x-step"><span class="n">04</span><h3>Fix it with rules</h3><p>Include VAT in prices, rewrite titles, map categories, set custom labels for bidding and leave out anything that would be disapproved. Trajekt checks every product before it publishes.</p></div>
+   <div class="x-step"><span class="n">05</span><h3>Add it to Merchant Center</h3><p>In Merchant Center, add a product source from a file, enter the link to your Trajekt Google Shopping feed and set it to fetch daily. The full walkthrough is in <a href="/help/google-merchant-center-setup">our Merchant Center guide</a>.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap x-split">
+  <div class="x-txt">
+   <span class="x-eyebrow">The fields Google needs</span>
+   <h2 class="x-h2">What a Magento Google Shopping feed must contain.</h2>
+   <p>These are the core fields. Clothing and shoes also need <code>color</code>, <code>size</code>, <code>gender</code> and <code>age_group</code>. If your Magento feed is missing one, a rule can usually build it from columns you already have.</p>
+   <p>For what each field means and the values Google accepts, see <a href="/product-feed-fields">product feed fields</a> and the <a href="/product-feed-glossary">feed glossary</a>.</p>
+  </div>
+  <div class="x-vis" aria-label="Core Google Shopping fields and where they come from in Magento">
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>Google field</th><th>Usually from Magento</th></tr></thead>
+    <tbody>
+     <tr><td><code>id</code></td><td>Simple product SKU</td></tr>
+     <tr><td><code>item_group_id</code></td><td>Parent configurable SKU</td></tr>
+     <tr><td><code>title</code></td><td>Product name, plus brand and variant</td></tr>
+     <tr><td><code>description</code></td><td>Description, HTML removed</td></tr>
+     <tr><td><code>link</code></td><td>Product URL for the store view</td></tr>
+     <tr><td><code>image_link</code></td><td>Base image</td></tr>
+     <tr><td><code>price</code></td><td>Price including VAT</td></tr>
+     <tr><td><code>availability</code></td><td>Stock status</td></tr>
+     <tr><td><code>brand</code></td><td>Manufacturer or brand attribute</td></tr>
+     <tr><td><code>gtin</code></td><td>EAN or barcode attribute</td></tr>
+    </tbody>
+   </table></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Common problems</span>
+  <h2 class="x-h2">Why Magento feeds get disapproved in Merchant Center.</h2>
+  <p class="x-sub">Most Magento disapprovals come back to a handful of causes. Each has a fix you set once.</p>
+  <div class="x-grid2">
+   <div class="x-card">{{ICON:layers}}<h3>Parents exported instead of variants</h3><p>If the feed lists configurable parents only, Google sees one product with no colour or size, and often the wrong price. List the simple products instead, each with the parent SKU in <code>item_group_id</code>.</p></div>
+   <div class="x-card">{{ICON:pound}}<h3>Price mismatch</h3><p>Net prices, catalogue price rules or a different store view's currency make the feed disagree with the page, which Google reports as a <a href="/merchant-center-errors/mismatched-price">mismatched price</a>. Use the price your storefront shows, including VAT.</p></div>
+   <div class="x-card">{{ICON:hash}}<h3>Missing or wrong GTINs</h3><p>GTINs often sit in a custom attribute the extension does not export, or hold internal codes. Map the real barcode to <code>gtin</code> and check it with our <a href="/gtin-checker">GTIN checker</a>.</p></div>
+   <div class="x-card">{{ICON:box}}<h3>Availability out of date</h3><p>If the extension regenerates its file once a day but stock changes hourly, Google sees <a href="/merchant-center-errors/mismatched-availability">mismatched availability</a>. Line up the extension's schedule with Trajekt's runs and Merchant Center's fetch.</p></div>
+  </div>
+  <p class="x-note">Seeing a specific error? Look it up in the <a href="/merchant-center-errors">Merchant Center error library</a>, or read the longer <a href="/blog/magento-product-feed-pitfalls">Magento feed pitfalls guide</a>.</p>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap x-split rev">
+  <div class="x-txt">
+   <span class="x-eyebrow">Example</span>
+   <h2 class="x-h2">One configurable product, as Google should see it.</h2>
+   <p>A jacket sold in two colours and two sizes is one configurable product in Magento and four rows in the feed. Each row has its own <code>id</code> and its own colour and size, and all four share the parent's SKU as <code>item_group_id</code>, so Google groups them as variants of one product.</p>
+  </div>
+  <div class="x-vis" aria-label="Example variant rows for one Magento configurable product">
+   <div class="x-tablewrap"><table class="x-table">
+    <thead><tr><th>id</th><th>item_group_id</th><th>color</th><th>size</th></tr></thead>
+    <tbody>
+     <tr><td>JKT-100-NVY-M</td><td>JKT-100</td><td>Navy</td><td>M</td></tr>
+     <tr><td>JKT-100-NVY-L</td><td>JKT-100</td><td>Navy</td><td>L</td></tr>
+     <tr><td>JKT-100-OLV-M</td><td>JKT-100</td><td>Olive</td><td>M</td></tr>
+     <tr><td>JKT-100-OLV-L</td><td>JKT-100</td><td>Olive</td><td>L</td></tr>
+    </tbody>
+   </table></div>
+   <p class="x-micro" style="margin-top:12px">Example only.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap x-narrow">
+  <span class="x-eyebrow">Questions</span>
+  <h2 class="x-h2">Magento Google Shopping, answered.</h2>
+  <div class="x-faq">
+   <details open><summary>Do I need a Magento extension to use Trajekt for Google Shopping?</summary><div class="a"><p>You need a product feed file at a web address, and in Magento that usually comes from a feed extension or a scheduled export. Trajekt itself installs nothing in Magento and does not use Magento API keys. It reads that file, fixes it and builds the Google Shopping feed that Merchant Center fetches.</p></div></details>
+   <details><summary>Does this work for Adobe Commerce?</summary><div class="a"><p>Yes. The process is the same for Magento 2 Open Source, Adobe Commerce and Adobe Commerce on cloud infrastructure, because Trajekt works from the feed file rather than the platform.</p></div></details>
+   <details><summary>My extension already sends a feed to Google. Why add Trajekt?</summary><div class="a"><p>An extension gets products listed, but every fix has to be made inside Magento. Trajekt adds a rules engine and AI enrichment for titles, categories, identifiers and custom labels, checks every product before publishing, and builds Meta, Microsoft, Awin and AI shopping feeds from the same source.</p></div></details>
+   <details><summary>How do I stop Magento variants showing as one product?</summary><div class="a"><p>List simple products, not configurable parents, in your source feed, and include a parent SKU or parent ID column. Map that column to <code>item_group_id</code> and give each row its own colour and size. Google then groups the rows as variants of one product.</p></div></details>
+   <details><summary>Should Magento prices in the feed include VAT?</summary><div class="a"><p>Yes. For UK Shopping ads the feed price must match the price shoppers see on the product page, which for UK consumers includes VAT. If your Magento feed exports net prices, a Trajekt rule can add VAT before the feed is published.</p></div></details>
+   <details><summary>How often will Merchant Center see my Magento price and stock changes?</summary><div class="a"><p>Three schedules line up: your extension regenerates its file, Trajekt fetches it (daily on Starter, twice a day on Growth and above), and Merchant Center fetches the Trajekt feed. Set them in that order, a little apart, so each step picks up the last.</p></div></details>
+   <details><summary>How long does setup take?</summary><div class="a"><p>If your Magento store already publishes a feed, creating the Google Shopping feed and mapping its fields usually takes under an hour. Most of the time after that goes into rules that improve titles and fix disapprovals.</p></div></details>
+  </div>
+  <p class="x-note">More on Magento: the <a href="/magento-product-feed">Magento product feed overview</a> and the <a href="/help/connect-magento-bigcommerce-prestashop">Magento setup help article</a>. Other platforms: <a href="/shopify-google-shopping">Shopify</a>, <a href="/woocommerce-google-shopping">WooCommerce</a>, <a href="/bigcommerce-google-shopping">BigCommerce</a> and <a href="/prestashop-google-shopping">PrestaShop</a>.</p>
+ </div>
+</section>
+
+<section class="x-band">
+ <div class="x-wrap">
+  <h2 class="x-h2">Get your Magento products into Google Shopping.</h2>
+  <p class="x-lead">Paste your Magento feed link into Trajekt and build your Google Shopping feed today, or have us check your current one first.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="https://app.trajekt.co.uk">Start for free</a><a class="btn btn-outline btn-lg" href="/feed-audit?ref=magento-google-shopping" data-cta="audit">Book a free feed audit</a></div>
+ </div>
+</section>

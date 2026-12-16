@@ -122,3 +122,52 @@ for _path, _pairs in {
                     '<div class="faq-a">Modern product feed management software is designed for ' + _E + 'ecommerce managers and marketers</a>')],
 }.items():
     FIX.setdefault(_path, []).extend(_pairs)
+
+
+# Magento, 16 Dec 2026: the app has no Magento connector (no API, no extension). A Magento or Adobe Commerce
+# store connects by pasting the XML or CSV feed URL its feed extension or export publishes. Only the Magento
+# part of each sentence is changed; claims about other platforms are left for Gav to review.
+_MG = '<a href="/magento-product-feed">'
+for _path, _pairs in {
+    "help/connect-magento-bigcommerce-prestashop.html": [
+        ('<p class="kb-lede">Magento, BigCommerce and PrestaShop each connect through their own API. The pattern is the same: create read-only credentials in your platform, then add them to a new source in Trajekt.</p>',
+         '<p class="kb-lede">Magento and Adobe Commerce stores connect through the product feed file they already publish, so there is nothing to install. The steps for BigCommerce and PrestaShop follow.</p>'),
+        ('<p>Create an integration under <em>System &gt; Extensions &gt; Integrations</em> with read access to catalogue and inventory, then activate it to get an access token. Add a Magento source in Trajekt with your base URL and token. Configurable products and their child variants are pulled through.</p>',
+         '<p>Trajekt does not connect to the Magento API, so you do not create an integration or share an access token. It reads the XML or CSV product feed your store already publishes, usually made by a Google Shopping or product feed extension, or by a scheduled export your developer sets up.</p>'
+         '<ol><li>Find your feed&#8217;s web address, for example <code>https://www.mystore.co.uk/media/feeds/products.xml</code>, and open it in a browser to check it lists your products.</li>'
+         '<li>In Trajekt, create a feed, choose the <em>XML / Google</em> source (it takes CSV too) and paste the address into <em>Feed URL</em>. If the file is password protected, add its username and password.</li>'
+         '<li>Map the columns: which one is the title, price, image, link and so on. Map a parent SKU column to <code>item_group_id</code> so the variants of configurable products group correctly.</li>'
+         '<li>Choose your outputs, such as Google Shopping, Meta or Awin, and schedule the feed. Set your extension to regenerate its file shortly before each Trajekt run.</li></ol>'
+         '<p>More detail: the ' + _MG + 'Magento product feed</a> overview and the <a href="/magento-google-shopping">Magento Google Shopping guide</a>.</p>'),
+    ],
+    "for-ecommerce.html": [
+        ("Trajekt natively connects to Shopify (Admin GraphQL API), WooCommerce (REST API), Magento 2 / Adobe Commerce (REST API), and BigCommerce (V3 API). For other platforms, Trajekt can pull from any XML or CSV feed URL.",
+         "Trajekt natively connects to Shopify (Admin GraphQL API), WooCommerce (REST API) and BigCommerce (V3 API). Magento 2 and Adobe Commerce stores, and any other platform, connect through an XML or CSV feed URL, such as the one a Magento feed extension publishes."),
+    ],
+    "how-it-works.html": [
+        ("Link Shopify, WooCommerce, Magento or BigCommerce with a guided API connection, or point Trajekt at a CSV, XML file or Google Sheet.",
+         "Link Shopify, WooCommerce or BigCommerce with a guided API connection, or point Trajekt at a CSV or XML feed, such as the one your Magento store already publishes, or a Google Sheet."),
+        ("Link Shopify, WooCommerce, Magento or BigCommerce via API, or point Trajekt at any CSV, XML or Google Sheet.",
+         "Link Shopify, WooCommerce or BigCommerce via API, or point Trajekt at any CSV, XML or Google Sheet, such as the feed a Magento store already publishes."),
+        ("As well as connecting Shopify, WooCommerce, Magento and BigCommerce directly, Trajekt can read a CSV, XML file or Google Sheet as the source, useful for suppliers, dropship catalogues or custom exports.",
+         "As well as connecting Shopify, WooCommerce and BigCommerce directly, Trajekt can read a CSV, XML file or Google Sheet as the source. That is how Magento stores connect, and it suits suppliers, dropship catalogues and custom exports too."),
+        ('<span class="hiw-chip"> Magento</span>', '<span class="hiw-chip"> BigCommerce</span>'),
+    ],
+    "integrations.html": [
+        ('<span class="intg-desc">Adobe Commerce &amp; Magento Open Source, including configurable products.</span>',
+         '<span class="intg-desc">Adobe Commerce and Magento Open Source, from the product feed your store already publishes.</span>'),
+        ("Trajekt connects directly to Shopify, WooCommerce, Magento (Adobe Commerce), BigCommerce and PrestaShop. It can also read any CSV, XML file or Google Sheet as a source, so supplier files and custom exports work too.",
+         "Trajekt connects directly to Shopify, WooCommerce, BigCommerce and PrestaShop. Magento and Adobe Commerce stores connect through the XML or CSV product feed they already publish, and any CSV, XML file or Google Sheet can be a source, so supplier files and custom exports work too."),
+    ],
+    "product-feed-automation.html": [
+        ("Pulls your complete product catalogue from Shopify, WooCommerce, Magento, or BigCommerce via API.",
+         "Pulls your complete product catalogue from Shopify, WooCommerce or BigCommerce via API, or from the XML or CSV feed your Magento store publishes."),
+    ],
+    # Internal link from the free tool's sidebar to the Magento page (it listed only the Shopify guide).
+    "free-product-feed-tool.html": [
+        ('">Shopify connection guide <span style="color:var(--t3)"></span></a>',
+         '">Shopify connection guide <span style="color:var(--t3)"></span></a>'
+         '<a href="/magento-product-feed" style="display:block;padding:10px 0;font-size:14px;color:var(--t1);text-decoration:none;display:flex;align-items:center;justify-content:space-between">Magento and Adobe Commerce feeds <span style="color:var(--t3)"></span></a>'),
+    ],
+}.items():
+    FIX.setdefault(_path, []).extend(_pairs)

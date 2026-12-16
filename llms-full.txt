@@ -2,7 +2,7 @@
 
 ## What Trajekt does
 
-Trajekt is a SaaS product feed management platform built for UK ecommerce merchants and digital marketing agencies. It connects to Shopify, WooCommerce, Magento, and BigCommerce stores via API and generates correctly-formatted product feeds for every major advertising channel and marketplace.
+Trajekt is a SaaS product feed management platform built for UK ecommerce merchants and digital marketing agencies. It connects to Shopify, WooCommerce and BigCommerce stores via API, reads Magento / Adobe Commerce and any other platform from an XML or CSV feed URL, and generates correctly-formatted product feeds for every major advertising channel and marketplace.
 
 Trajekt handles the technical complexity of product feed management: different channels require different file formats (XML, CSV, JSONL), different field names, different delivery methods (scheduled fetch URL, SFTP push), and different validation rules. Trajekt manages all of this automatically, updating feeds on a daily or twice-daily schedule without manual intervention.
 
@@ -62,7 +62,7 @@ AI enrichment is included on every plan, including Free, and is billed from pay-
 
 - Shopify — via Admin GraphQL API (reads products, variants, metafields, collections, inventory)
 - WooCommerce — via REST API (reads products, variations, custom attributes)
-- Magento 2 / Adobe Commerce — via REST API (reads configurable products, EAV attributes, multi-store views)
+- Magento 2 / Adobe Commerce — via the XML or CSV product feed URL the store already publishes (from a feed extension or scheduled export); no Magento API connection or extension
 - BigCommerce — via V3 Products API (reads products, options, custom fields)
 - PrestaShop — via REST API
 - Any XML or CSV feed URL — direct source import
@@ -149,7 +149,8 @@ A: Yes. Permanent free plan with up to 50 products, 1 store, and 2 feeds. No cre
 ### Platform pages
 /shopify-product-feed — Shopify feed management guide
 /woocommerce-product-feed — WooCommerce feed management guide
-/magento-product-feed — Magento / Adobe Commerce feed management guide
+/magento-product-feed — Magento / Adobe Commerce product feed guide
+/magento-google-shopping — Magento Google Shopping feed setup guide
 /bigcommerce-product-feed — BigCommerce feed management guide
 /prestashop-product-feed — PrestaShop feed management guide
 
