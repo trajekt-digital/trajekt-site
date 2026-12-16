@@ -86,7 +86,7 @@
   <h2 class="x-h2">Which API do you actually mean?</h2>
   <p class="x-sub">"Awin product feed API" means two different things depending on which side of the network you are on.</p>
   <div class="x-grid2">
-   <div class="x-card">{{ICON:upload}}<h3>Advertisers: sending products to Awin</h3><p>Awin's Enhanced feeds use Google's product data format. Advertisers can submit them to the Advertiser API as JSON Lines, one product per line. It currently covers the retail vertical, allows five requests a minute, rejects the whole file if a single product has an error, and is still labelled a pilot by Awin.</p><p style="margin-top:12px">Since April 2026, new retail feeds use the Google Shopping format. Most advertisers still supply a scheduled CSV through My Product Feeds, which is the most robust route.</p></div>
+   <div class="x-card">{{ICON:upload}}<h3>Advertisers: sending products to Awin</h3><p>Awin's Enhanced feeds use Google's product data format. Advertisers can submit them to the Advertiser API as JSON Lines, one product per line. It currently covers the retail vertical, asks advertisers to keep to five requests a minute, rejects the whole file if a single product has an error, and is still labelled a pilot by Awin.</p><p style="margin-top:12px">Since April 2026, new retail feeds use the Google Shopping format. Most advertisers still supply a scheduled CSV through My Product Feeds, which is the most robust route.</p></div>
    <div class="x-card">{{ICON:arrow}}<h3>Publishers: pulling advertisers' products</h3><p>Publishers build downloads in Create-a-Feed, choosing advertisers, columns and compression, and get a CSV. A separate publisher download API serves Enhanced feeds as JSON Lines.</p><p style="margin-top:12px">Publisher downloads use Awin's prefixed column names, such as <code>aw_product_id</code> and <code>aw_deep_link</code>. That is why you see two sets of names across Awin's documents.</p></div>
   </div>
   <div class="x-callout">{{ICON:bulb}}<div><strong>A common trap:</strong> pointing a JSON or JSONL file at the CSV importer. Sampling fails with a message that Awin could not find any product data, and the feed is rejected. The importer wants CSV; Enhanced JSON Lines go through the API.</div></div>
@@ -108,7 +108,7 @@
 <section class="x-sec">
  <div class="x-wrap">
   <span class="x-eyebrow">Optimisation</span>
-  <h2 class="x-h2">How to optimise an Awin product feed.</h2>
+  <h2 class="x-h2">How to optimise an Awin product data feed.</h2>
   <p class="x-sub">Awin itself says price mismatches cost sales and recommends updating at least daily. These are the changes that make publishers want to promote you.</p>
   <div class="x-grid3">
    <div class="x-card">{{ICON:pound}}<h3>Prices that match the site</h3><p>Refresh at least daily and on every sale. A cashback or comparison listing showing the wrong price loses the click and the publisher's trust.</p></div>

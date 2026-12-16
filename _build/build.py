@@ -346,7 +346,7 @@ def add_photos(h, path):
     if 'class="x-ph"' in h:
         return h
     if "images.unsplash.com" not in h.split("</head>")[0]:
-        h = h.replace("</head>", '<link rel="preconnect" href="https://images.unsplash.com" crossorigin>\n</head>', 1)
+        h = h.replace("</head>", '<link rel="preconnect" href="https://images.unsplash.com">\n</head>', 1)
     d = h.find('id="nav-drawer"')
     after_nav = h.find("</div>", d) + 6 if d > -1 else h.find("</nav>")
     used = []
@@ -1109,16 +1109,42 @@ def write_sitemap(pages):
 
 
 # Every link into the app says which tab to open: "Sign in" links land on the Sign in tab, every other
-# app link (Start for free, Get started, Start 90 days free ...) on Create account. The app reads ?view=.
-APP_LINK_RE = re.compile(r'(<a\b[^>]*?\bhref=")https://app\.trajekt\.co\.uk/?(?:\?view=\w+)?("[^>]*>)(.*?)(</a>)', re.S)
+# app link (Start for free, Get started, Start 90 days free ...) goes to app onboarding (/onboarding/), where a
+# signed-out visitor creates an account first. Sign in keeps ?view=signin, which the app reads.
+APP_LINK_RE = re.compile(r'(<a\b[^>]*?\bhref=")https://app\.trajekt\.co\.uk(?:/onboarding/?|/?(?:\?view=\w+)?)("[^>]*>)(.*?)(</a>)', re.S)
+SIGNUP_URL = "https://app.trajekt.co.uk/onboarding/"  # Gav, 16 Dec 2026: every sign-up CTA opens app onboarding
 
 
 def app_link_intent(h):
     def rep(m):
         text = re.sub(r"<[^>]+>", " ", m.group(3))
         view = "signin" if re.search(r"\b(sign|log)\s*in\b", text, re.I) else "signup"
-        return f"{m.group(1)}https://app.trajekt.co.uk/?view={view}{m.group(2)}{m.group(3)}{m.group(4)}"
+        url = "https://app.trajekt.co.uk/?view=signin" if view == "signin" else SIGNUP_URL
+        return f"{m.group(1)}{url}{m.group(2)}{m.group(3)}{m.group(4)}"
     return APP_LINK_RE.sub(rep, h)
+
+
+CONSENT_DEFAULT = """<!-- Consent Mode v2: nothing non-essential until the visitor chooses (site.js banner) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  (function(){var c=(document.cookie.match(/(?:^|; )tj_consent=([^;]+)/)||[])[1];
+  var g=c==='granted'?'granted':'denied';
+  gtag('consent','default',{ad_storage:g,ad_user_data:g,ad_personalization:g,analytics_storage:g,wait_for_update:500});
+  gtag('set','ads_data_redaction',g==='denied');gtag('set','url_passthrough',true);})();
+</script>"""
+
+
+def consent_default(h):
+    """Consent defaults must run before gtag.js and GTM, so they go first in <head>."""
+    if "gtag('consent','default'" in h:
+        return h
+    i = h.find("<!-- Google tag (gtag.js) -->")
+    if i < 0:
+        i = h.find('<script async src="https://www.googletagmanager.com/gtag/js')
+    if i < 0:
+        return h
+    return h[:i] + CONSENT_DEFAULT + "\n" + h[i:]
 
 
 def main():
@@ -1148,6 +1174,7 @@ def main():
         if n1 != 1 or n2 != 1:
             miss.append((p, n1, n2))
         h = app_link_intent(h)
+        h = consent_default(h)
         out = ROOT / p
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(h)

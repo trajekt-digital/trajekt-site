@@ -26,6 +26,7 @@ LIBS = {
             "missing-apparel-attributes": "Missing Size, Color, Gender, Age Group: Fix It | Trajekt",
             "missing-variant-attribute": "Missing Variant Attribute Value: How to Fix It | Trajekt",
             "automatic-updates-mismatched-price": "Automatic Item Updates Mismatched Price: Fix | Trajekt",
+            "account-suspended": "Merchant Center Account Suspended? UK Fix Checklist | Trajekt",
         }),
     "meta-catalogue-errors": dict(
         data="meta-errors.json", platform="Meta Commerce Manager", short="Meta catalogue",

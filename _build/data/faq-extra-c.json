@@ -100,11 +100,11 @@
  "help/connect-magento-bigcommerce-prestashop.html": [
   [
    "What permissions do the API credentials need?",
-   "Read access is enough. For Magento, give the integration read access to catalogue and inventory. For BigCommerce, use read scopes for Products and Inventory. For PrestaShop, generate a webservice key with read permissions. Trajekt does not need write access to orders, customers or checkout."
+   "None for Magento: Trajekt reads the product feed file your store publishes, so no Magento integration or access token is needed, only a username and password if the file is protected. For BigCommerce, use read scopes for Products and Inventory. For PrestaShop, generate a webservice key with read permissions. Trajekt does not need write access to orders, customers or checkout."
   ],
   [
    "Does Trajekt import configurable products and their variants from Magento?",
-   "Yes. Once you add a Magento source with your base URL and the access token from your activated integration, configurable products and their child variants are pulled through. Adobe Commerce stores connect in the same way."
+   "Yes, as long as your source feed lists the simple products with a parent SKU or parent ID column. Map that column to item_group_id and each variant appears as its own row, grouped under its parent. If your feed extension only exports parent products, change its setting to include child products. Adobe Commerce stores work in the same way."
   ],
   [
    "My platform is not one of these. Can I still use Trajekt?",
@@ -474,7 +474,7 @@
  "help/quick-start.html": [
   [
    "What do I need before setting up Trajekt?",
-   "Just two things: a store or product file to pull from, and a channel you want to feed. Shopify, WooCommerce, Magento, BigCommerce and PrestaShop stores connect directly, and if you use another platform you can point Trajekt at a CSV, XML file or Google Sheet."
+   "Just two things: a store or product file to pull from, and a channel you want to feed. Shopify, WooCommerce, BigCommerce and PrestaShop stores connect directly. Magento stores, and any other platform, connect by pointing Trajekt at a CSV or XML feed URL or a Google Sheet."
   ],
   [
    "Do I need a developer to get a feed live?",
@@ -595,6 +595,30 @@
   [
    "Can you help move existing client feeds into Trajekt?",
    "Yes. If you would like help configuring your branding or migrating existing client feeds across, get in touch with the team. Trajekt helps agencies onboard, so you do not have to set everything up on your own."
+  ]
+ ],
+ "google-merchant-center.html": [
+  [
+   "How do I link Google Merchant Center to Google Ads?",
+   "In Merchant Center, open the settings for linked apps and services, choose Google Ads and send a link request to your Google Ads customer ID. Then approve the request in Google Ads under linked accounts. You need admin access on both accounts, and Shopping and Performance Max campaigns can only use products from a linked Merchant Center."
+  ],
+  [
+   "What is the difference between Google Merchant Center and Google Business Profile?",
+   "Google Business Profile is the listing for your business itself: address, opening hours, photos and reviews on Search and Maps. Merchant Center holds your product data for Shopping ads, free listings and local inventory. A shop with a physical store can link the two so in-store stock shows against the store location."
+  ],
+  [
+   "What is the difference between Manufacturer Center and Merchant Center?",
+   "Manufacturer Center is for brand owners and manufacturers to give Google authoritative information about the products they make. Merchant Center is for the businesses that sell those products and want them shown in Shopping ads and free listings. A retailer needs Merchant Center; only a brand that makes its own products would also use Manufacturer Center."
+  ]
+ ],
+ "gtin-checker.html": [
+  [
+   "Is this an EAN checker as well?",
+   "Yes. An EAN-13 is a 13-digit GTIN, the barcode on most UK retail goods, so the checker validates EAN-13 and EAN-8 as well as 12-digit UPC-A and 14-digit GTIN-14 codes. It checks the length, the check digit and the number ranges Google does not accept."
+  ],
+  [
+   "Can this tool look up who a GTIN belongs to?",
+   "No. It checks that a code is well formed and acceptable to Google, but it does not look codes up in a database. To see which company registered a barcode, use GS1's own Verified by GS1 lookup."
   ]
  ]
 }

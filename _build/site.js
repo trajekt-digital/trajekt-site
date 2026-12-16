@@ -9,8 +9,72 @@
     params.page_path = location.pathname;
     try { dl.push(Object.assign({ event: name }, params)); } catch (e) {}
     try { if (typeof window.gtag === 'function') window.gtag('event', name, params); } catch (e) {}
+    try { metaEvent(name, params); } catch (e) {}
   }
   window.trajektTrack = track;
+
+  /* ── Consent (UK PECR) + Meta pixel ──
+     Consent Mode v2 defaults are set in <head> by build.py (denied until the visitor chooses).
+     The choice is a cookie on .trajekt.co.uk so the app subdomain can honour it too.
+     The Meta pixel loads only after Accept, and only once META_PIXEL_ID is filled in. */
+  var META_PIXEL_ID = '2356115801905432';
+  var CONSENT_COOKIE = 'tj_consent';
+  function readConsent() { var m = document.cookie.match(/(?:^|; )tj_consent=([^;]+)/); return m ? m[1] : null; }
+  function writeConsent(v) {
+    var dom = /(^|\.)trajekt\.co\.uk$/.test(location.hostname) ? '; domain=.trajekt.co.uk' : '';
+    document.cookie = CONSENT_COOKIE + '=' + v + '; max-age=15552000; path=/; SameSite=Lax' + dom + (location.protocol === 'https:' ? '; Secure' : '');
+  }
+  function granted() { return readConsent() === 'granted'; }
+  function loadPixel() {
+    if (!META_PIXEL_ID || window.fbq) return;
+    /* Meta's standard base code */
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
+    s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    window.fbq('init', META_PIXEL_ID);
+    window.fbq('track', 'PageView');
+  }
+  function scoreBand(s) { s = Number(s); if (!isFinite(s) || s <= 0) return ''; return s < 50 ? 'under_50' : s < 70 ? '50_69' : '70_plus'; }
+  /* site event -> Meta event. Standard events where one fits, custom events otherwise. */
+  function metaEvent(name, p) {
+    if (!window.fbq || !granted()) return;
+    var id = name + '.' + Date.now().toString(36) + '.' + Math.random().toString(36).slice(2, 8); /* eventID: dedupe with CAPI later */
+    var opt = { eventID: id };
+    if (name === 'generate_lead') window.fbq('track', 'Lead', { content_name: p.service || p.tool || 'audit', content_category: p.vertical || '', score_band: scoreBand(p.avg_score) }, opt);
+    else if (name === 'booking_click') window.fbq('track', 'Schedule', {}, opt);
+    else if (name === 'tool_use' && p.tool === 'feed_check') window.fbq('trackCustom', 'FeedCheck', { score: Number(p.avg_score) || 0, score_band: scoreBand(p.avg_score), items: Number(p.items) || 0, source: p.matched || '' }, opt);
+    else if (name === 'tool_use') window.fbq('trackCustom', 'ToolUse', { tool: p.tool || '' }, opt);
+    else if (name === 'sign_up_click') window.fbq('trackCustom', 'SignUpClick', { tool: p.tool || '' }, opt);
+    else if (name === 'audit_cta_click') window.fbq('trackCustom', 'AuditClick', {}, opt);
+    else if (name === 'audit_form_start') window.fbq('trackCustom', 'AuditFormStart', {}, opt);
+  }
+  function applyConsent(v, fromUser) {
+    var g = v === 'granted' ? 'granted' : 'denied';
+    if (typeof window.gtag === 'function') window.gtag('consent', 'update', { ad_storage: g, ad_user_data: g, ad_personalization: g, analytics_storage: g });
+    if (fromUser) { writeConsent(g); try { dl.push({ event: 'consent_update', consent: g }); } catch (e) {} }
+    if (g === 'granted') loadPixel();
+    else if (window.fbq) window.fbq('consent', 'revoke');
+  }
+  function consentBanner() {
+    var old = document.getElementById('cc'); if (old) old.remove();
+    var el = document.createElement('div');
+    el.id = 'cc'; el.className = 'cc'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Cookie choices');
+    el.innerHTML = '<p><strong>Cookies, your choice.</strong> We would like to use analytics and advertising cookies from Google and Meta to see what works and to show our ads to people who have visited. Nothing runs until you choose. <a href="/privacy#cookies">Details</a></p>'
+      + '<div class="cc-b"><button type="button" class="btn btn-outline" data-cc="denied">Reject</button><button type="button" class="btn btn-primary" data-cc="granted">Accept</button></div>';
+    el.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('[data-cc]') : null; if (!b) return;
+      applyConsent(b.getAttribute('data-cc'), true); el.remove();
+    });
+    document.body.appendChild(el);
+  }
+  (function initConsent() {
+    var c = readConsent();
+    if (c) applyConsent(c, false); else consentBanner();
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('[data-cookie-settings]') : null; if (!a) return;
+      e.preventDefault(); consentBanner();
+    });
+  })();
 
   /* ── Mobile drawer ── */
   var burger = document.getElementById('nav-burger'), drawer = document.getElementById('nav-drawer');
@@ -47,6 +111,40 @@
   document.addEventListener('click', function (e) { if (!e.target.closest || !e.target.closest('.nav-item')) closeAll(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAll(); });
 
+  /* ── Ad attribution hand-off to the app ──
+     Visitors land here from ads (gclid / fbclid / utm_*), then sign up on app.trajekt.co.uk.
+     Forward those parameters on every app link so the app can record where each account came
+     from (Admin -> Accounts "Source") and Google/Meta can match the sign-up to the click.
+     Parameters on the current URL are always forwarded (no storage). Only with consent do we
+     also remember the landing parameters for the rest of this browser session (sessionStorage),
+     so a visitor who browses a few pages before signing up is still attributed. */
+  var ATTR_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'gbraid', 'wbraid', 'fbclid'];
+  function landingAttr() {
+    var q = new URLSearchParams(location.search), out = {}, any = false;
+    ATTR_KEYS.forEach(function (k) { var v = q.get(k); if (v) { out[k] = v.slice(0, 200); any = true; } });
+    if (any) {
+      out.tj_lp = location.pathname.slice(0, 200);
+      var ref = document.referrer || '';
+      if (ref && !/^https?:\/\/([^/]*\.)?trajekt\.co\.uk/i.test(ref)) { try { out.tj_ref = new URL(ref).hostname; } catch (e) {} }
+    }
+    return any ? out : null;
+  }
+  (function rememberLanding() {
+    var a = landingAttr();
+    if (!a || !granted()) return;
+    try { if (!sessionStorage.getItem('tj_attr')) sessionStorage.setItem('tj_attr', JSON.stringify(a)); } catch (e) {}
+  })();
+  function decorateAppLink(a) {
+    var attr = landingAttr();
+    if (!attr && granted()) { try { attr = JSON.parse(sessionStorage.getItem('tj_attr') || 'null'); } catch (e) {} }
+    if (!attr) return;
+    try {
+      var u = new URL(a.href);
+      Object.keys(attr).forEach(function (k) { if (!u.searchParams.has(k)) u.searchParams.set(k, attr[k]); });
+      a.href = u.toString();
+    } catch (e) {}
+  }
+
   /* ── Click measurement ── */
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
@@ -54,6 +152,7 @@
     var href = a.getAttribute('href') || '';
     var text = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100);
     if (href.indexOf('app.trajekt.co.uk') > -1) {
+      decorateAppLink(a);
       track(/sign in/i.test(text) ? 'sign_in_click' : 'sign_up_click', { link_text: text, destination: href });
     } else if (href.indexOf('/feed-audit') === 0 || a.getAttribute('data-cta') === 'audit') {
       track('audit_cta_click', { link_text: text, destination: href });
@@ -207,7 +306,7 @@
       '<div class="n">' + n(l.count) + '<small>products</small></div></div></li>';
   }
   function cta(r) {
-    return '<div class="fc-cta"><a class="btn btn-primary btn-lg" href="https://app.trajekt.co.uk/?view=signup" data-fc="signup">Fix these free for 90 days</a>' +
+    return '<div class="fc-cta"><a class="btn btn-primary btn-lg" href="https://app.trajekt.co.uk/onboarding/" data-fc="signup">Fix these free for 90 days</a>' +
       '<a class="btn btn-outline btn-lg" href="#request" data-fc="specialist">Have a specialist review it</a></div>';
   }
   function animate() {
@@ -425,4 +524,47 @@
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(id).then(done, done); else done();
     track('tool_use', { tool: 'gpc_finder_copy' });
   });
+})();
+
+/* ── Visitor counter (first-party, cookieless; Dec 2026) ──
+   GA4 counts Meta's crawlers and misses everyone who declines cookies, so the site also counts
+   real people itself: one beacon per page view to the Trajekt app (/api/site-hit, Admin → Site visitors).
+   Sent only once the page has been on screen ~2.5s or the visitor really interacts, so bots that load
+   and leave are never counted; the server drops crawlers and data-centre traffic too.
+   No cookie, no identifier and nothing stored on the device. Not counted: Trajekt admins (tj_admin flag
+   cookie set by the app on admin sign-in), anyone who opts out with ?notrack=1 (remembered in this
+   browser at their request; ?notrack=0 undoes it), automated browsers. */
+(function () {
+  var ENDPOINT = 'https://app.trajekt.co.uk/api/site-hit';
+  var DWELL_MS = 2500;
+  if (!/(^|\.)trajekt\.co\.uk$/.test(location.hostname) || !navigator.sendBeacon || navigator.webdriver) return;
+  try {
+    var ls = window.localStorage;
+    if (/[?&]notrack=1\b/.test(location.search)) ls.setItem('tj_notrack', '1');
+    else if (/[?&]notrack=0\b/.test(location.search)) ls.removeItem('tj_notrack');
+    if (ls.getItem('tj_notrack') === '1') return;
+  } catch (e) {}
+  if (/(?:^|; )tj_admin=1(?:;|$)/.test(document.cookie)) return;
+
+  function param(k) { var m = new RegExp('[?&]' + k + '=([^&#]*)').exec(location.search); try { return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')).slice(0, 100) : ''; } catch (e) { return ''; } }
+  /* Only the referrer's origin is sent (the server only needs the site name). A referrer on our own
+     site means a page within the same visit, which the server does not count as a new visit. */
+  var ref = (/^https?:\/\/[^\/?#]+/i.exec(document.referrer || '') || [''])[0];
+
+  var sent = false, shown = 0, timer = null;
+  var EVENTS = ['pointerdown', 'keydown', 'touchstart', 'wheel'];
+  function send() {
+    if (sent) return;
+    sent = true;
+    clearInterval(timer);
+    EVENTS.forEach(function (t) { removeEventListener(t, onInteract, true); });
+    var body = JSON.stringify({ p: location.pathname, r: ref, us: param('utm_source'), um: param('utm_medium'), uc: param('utm_campaign'), g: param('gclid') ? 1 : 0, f: param('fbclid') ? 1 : 0 });
+    try { navigator.sendBeacon(ENDPOINT, body); } catch (e) {}
+  }
+  function onInteract(e) { if (e.isTrusted && !document.prerendering) send(); }
+  EVENTS.forEach(function (t) { addEventListener(t, onInteract, { capture: true, passive: true }); });
+  timer = setInterval(function () {
+    if (document.visibilityState === 'visible' && !document.prerendering) shown += 250;
+    if (shown >= DWELL_MS) send();
+  }, 250);
 })();

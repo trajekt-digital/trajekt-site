@@ -77,7 +77,7 @@
  },
  "meta-vehicle-ads-feed.html": {
   "title": "Meta Automotive Inventory Ads: UK Feed Setup | Trajekt",
-  "description": "How to set up Meta (Facebook) Automotive Inventory Ads in the UK: the vehicle catalogue fields Meta needs, common rejections and how to fix them, or we run it."
+  "description": "Meta (Facebook) Automotive Inventory Ads for UK dealers: every vehicle catalogue field with examples, pixel events, rejections and fixes. Free feed audit."
  },
  "product-feed-management.html": {
   "title": "Product Feed Management Software and Service | Trajekt",
@@ -236,8 +236,8 @@
   "description": "A genuinely free product feed tool: 50 products, 1 store and 2 feeds on any channel, with no expiry and no card. Every paid plan is also free for 90 days."
  },
  "awin-product-feed.html": {
-  "title": "Awin Product Data Feeds: API, Setup and Fixes | Trajekt",
-  "description": "Awin product data feeds explained: required columns, the product feed API, Enhanced feeds, Feed Health errors and how to optimise. Or we run your Awin feed."
+  "title": "Awin Product Data Feeds: Optimise, API and Setup | Trajekt",
+  "description": "How to optimise an Awin product data feed: the columns that matter, the advertiser and publisher feed API, and Feed Health fixes. Or we run it for you."
  },
  "google-shopping-feed.html": {
   "title": "Google Shopping Feed Management for UK Stores | Trajekt",
@@ -282,11 +282,6 @@
   "title": "Microsoft Vehicle Ads: Bing Automotive Feed Setup | Trajekt",
   "description": "Microsoft Vehicle Ads for UK dealers: the automotive feed Bing needs, how it differs from Google Vehicle ads, and how to run both from your DMS stock."
  },
- "magento-product-feed.html": {
-  "title": "Magento Product Feed for Google, Meta and AI | Trajekt",
-  "description": "Run Google Shopping, Meta and ChatGPT feeds from Magento 2 or Adobe Commerce with no developer time. Connected via the REST API and updated automatically.",
-  "h1": "Magento product feed that updates automatically, with no developer time"
- },
  "shopify-product-feed.html": {
   "title": "Shopify Product Feed for Google, Meta and ChatGPT | Trajekt",
   "description": "One Shopify connection, every feed: Google Shopping, Meta, ChatGPT, TikTok and more, built from the Admin API and refreshed daily. Free for 90 days, no card.",
@@ -330,7 +325,9 @@
   "description": "Product feed management for PPC agencies: run every client's Google, Meta and Awin feeds from one account, white-label options, and specialist support."
  },
  "feed-audit.html": {
-  "title": "Free Product Feed Audit: Google, Meta and Awin | Trajekt"
+  "title": "Free Google Shopping Feed Checker and Validator | Trajekt",
+  "description": "Free product feed checker and validator for Google Shopping, Meta and Awin. Paste a feed URL to score titles, GTINs, prices, images and required fields.",
+  "h1": "Free product feed checker: test your feed in seconds."
  },
  "blog/gtin-mpn-ean-which-identifiers.html": {
   "title": "GTIN, MPN or EAN: Which Does Your Feed Need? | Trajekt"
@@ -389,12 +386,30 @@
   "title": "Why Your ChatGPT Product Feed Matters Most | Trajekt"
  },
  "google-product-category.html": {
-  "title": "Google Product Category Mapping Guide for UK Stores | Trajekt"
+  "title": "Google Product Category Finder: Search Every ID | Trajekt"
  },
  "blog/ai-product-description-optimisation.html": {
   "title": "Product Descriptions for AI Shopping Assistants | Trajekt"
  },
  "blog/product-images-feed-guide.html": {
   "title": "Product Feed Image Requirements by Channel | Trajekt"
+ },
+ "openai-ads.html": {
+  "title": "ChatGPT Ads (OpenAI Ads): UK Merchant Guide | Trajekt",
+  "h1": "ChatGPT ads (OpenAI Ads): what UK merchants need to know"
+ },
+ "google-ai-mode-feed.html": {
+  "title": "Google AI Mode Shopping: Product Feed Guide (UK) | Trajekt"
+ },
+ "supplemental-feed.html": {
+  "title": "Supplemental Feeds in Merchant Center: UK Guide | Trajekt"
+ },
+ "product-feed-fields.html": {
+  "title": "Google Shopping Feed Specification: All Attributes | Trajekt",
+  "description": "The Google Shopping feed specification in plain English: every attribute, what UK shops must send, formats and limits, and the fields behind most disapprovals."
+ },
+ "gtin-checker.html": {
+  "title": "Free GTIN and EAN Checker: Check Digit Validator | Trajekt",
+  "h1": "GTIN and EAN checker: find the barcodes Google will reject."
  }
 }

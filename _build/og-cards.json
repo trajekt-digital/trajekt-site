@@ -43,7 +43,7 @@
  },
  {
   "slug": "awin-product-feed",
-  "title": "Awin Product Data Feeds: API, Setup and Fixes",
+  "title": "Awin Product Data Feeds: Optimise, API and Setup",
   "eyebrow": "Affiliate",
   "photo": "1563013544-824ae1b704d3"
  },
@@ -421,7 +421,7 @@
  },
  {
   "slug": "feed-audit",
-  "title": "Free Product Feed Audit: Google, Meta and Awin",
+  "title": "Free Google Shopping Feed Checker and Validator",
   "eyebrow": "Managed feed management",
   "photo": "1551288049-bebda4e38f71"
  },
@@ -481,7 +481,7 @@
  },
  {
   "slug": "google-ai-mode-feed",
-  "title": "Google AI Mode Feed: Product Feed for Google's AI Search",
+  "title": "Google AI Mode Shopping: Product Feed Guide (UK)",
   "eyebrow": "Product feed management",
   "photo": "1523374228107-6e44bd2b524e"
  },
@@ -493,7 +493,7 @@
  },
  {
   "slug": "google-product-category",
-  "title": "Google Product Category Mapping Guide for UK Stores",
+  "title": "Google Product Category Finder: Search Every ID",
   "eyebrow": "Product feed management",
   "photo": "1658660854207-8886b1d69bb8"
  },
@@ -517,7 +517,7 @@
  },
  {
   "slug": "gtin-checker",
-  "title": "Free GTIN Checker: Validate EAN and UPC Barcodes",
+  "title": "Free GTIN and EAN Checker: Check Digit Validator",
   "eyebrow": "Product feed management",
   "photo": "1688494930045-328d0f95efe9"
  },
@@ -847,13 +847,13 @@
  },
  {
   "slug": "magento-google-shopping",
-  "title": "Magento Google Shopping: Connect Your Store the Right Way",
+  "title": "Magento Google Shopping Feed: Setup Guide",
   "eyebrow": "Product feed management",
   "photo": "1789098175597-e633516c3df8"
  },
  {
   "slug": "magento-product-feed",
-  "title": "Magento Product Feed for Google, Meta and AI",
+  "title": "Magento Product Feed for Google, Meta and Awin",
   "eyebrow": "Product feed management",
   "photo": "1784625351922-4927de2334e3"
  },
@@ -864,10 +864,16 @@
   "photo": "1603202662747-00e33e7d1468"
  },
  {
+  "slug": "merchant-center-errors-account-suspended",
+  "title": "Merchant Center Account Suspended? UK Fix Checklist",
+  "eyebrow": "Merchant Center errors",
+  "photo": "1506747111041-18b1844bf60f"
+ },
+ {
   "slug": "merchant-center-errors-automatic-updates-mismatched-price",
   "title": "Automatic Item Updates Mismatched Price: Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1506747111041-18b1844bf60f"
+  "photo": "1576975220179-dd57b19f7537"
  },
  {
   "slug": "merchant-center-errors-broken-image-link",
@@ -921,7 +927,7 @@
   "slug": "merchant-center-errors",
   "title": "Google Merchant Center Errors: Fix Guide Library",
   "eyebrow": "Merchant Center errors",
-  "photo": "1576975220179-dd57b19f7537"
+  "photo": "1618386230353-3631c1365be2"
  },
  {
   "slug": "merchant-center-errors-invalid-gtin",
@@ -945,7 +951,7 @@
   "slug": "merchant-center-errors-mismatched-availability",
   "title": "Mismatched product availability: How to Fix It",
   "eyebrow": "Merchant Center errors",
-  "photo": "1618386230353-3631c1365be2"
+  "photo": "1688494963827-9f9dc1c51bd0"
  },
  {
   "slug": "merchant-center-errors-mismatched-price",
@@ -969,7 +975,7 @@
   "slug": "merchant-center-errors-missing-brand",
   "title": "Missing brand in Merchant Center: How to Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1688494963827-9f9dc1c51bd0"
+  "photo": "1606814540563-5c02d62fd409"
  },
  {
   "slug": "merchant-center-errors-missing-gtin",
@@ -987,13 +993,13 @@
   "slug": "merchant-center-errors-missing-shipping",
   "title": "Missing shipping costs: How to Fix It",
   "eyebrow": "Merchant Center errors",
-  "photo": "1606814540563-5c02d62fd409"
+  "photo": "1504384308090-c894fdcc538d"
  },
  {
   "slug": "merchant-center-errors-missing-variant-attribute",
   "title": "Missing Variant Attribute Value: How to Fix It",
   "eyebrow": "Merchant Center errors",
-  "photo": "1504384308090-c894fdcc538d"
+  "photo": "1758640920659-0bb864175983"
  },
  {
   "slug": "merchant-center-errors-product-limit",
@@ -1047,7 +1053,7 @@
   "slug": "meta-catalogue-errors-broken-link",
   "title": "Broken Links in Meta Catalogue: How to Fix",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1758640920659-0bb864175983"
+  "photo": "1636190742981-8a2e4885da65"
  },
  {
   "slug": "meta-catalogue-errors-description-uppercase-or-same-as-title",
@@ -1059,7 +1065,7 @@
   "slug": "meta-catalogue-errors-duplicate-ids",
   "title": "Meta Catalogue Duplicate IDs: How to Fix",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1636190742981-8a2e4885da65"
+  "photo": "1763568258143-904ea924ac53"
  },
  {
   "slug": "meta-catalogue-errors-feed-file-cannot-be-accessed",
@@ -1107,7 +1113,7 @@
   "slug": "meta-catalogue-errors-invalid-product-category",
   "title": "Meta Invalid Product Category: How to Fix",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1763568258143-904ea924ac53"
+  "photo": "1576975220179-dd57b19f7537"
  },
  {
   "slug": "meta-catalogue-errors-low-catalogue-match-rate",
@@ -1261,7 +1267,7 @@
  },
  {
   "slug": "openai-ads",
-  "title": "OpenAI Ads: ChatGPT Advertising for UK Merchants",
+  "title": "ChatGPT Ads (OpenAI Ads): UK Merchant Guide",
   "eyebrow": "Product feed management",
   "photo": "1627398242454-45a1465c2479"
  },
@@ -1309,7 +1315,7 @@
  },
  {
   "slug": "product-feed-fields",
-  "title": "Google Shopping Feed Fields: Complete Attribute Reference",
+  "title": "Google Shopping Feed Specification: All Attributes",
   "eyebrow": "Product feed management",
   "photo": "1749836851384-24dbcfa77f08"
  },
@@ -1369,7 +1375,7 @@
  },
  {
   "slug": "supplemental-feed",
-  "title": "Supplemental Feed Google Shopping: Complete Guide",
+  "title": "Supplemental Feeds in Merchant Center: UK Guide",
   "eyebrow": "Product feed management",
   "photo": "1523374228107-6e44bd2b524e"
  },

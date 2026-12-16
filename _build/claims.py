@@ -773,12 +773,7 @@ CLAIMS = {
     # ------------------------------------------------------------------------------------------
     # Sweep. '250K+ SKUs in Trajekt's largest plan' contradicted /pricing (Agency is unlimited); '29% of top 10,000 sites' had no source. Adobe 2.4.7 support date from _build/blog/magento-product-feed-pitfalls.json.
     # ------------------------------------------------------------------------------------------
-    'magento-product-feed.html': [
-        ('<span class="hi">250K+</span></div><div class="stat-lbl">product SKUs supported in Trajekt\'s largest plan</div>',
-         '<span class="hi">Unlimited</span></div><div class="stat-lbl">products on the Agency plan, 100,000 on Pro</div>'),
-        ('<span class="hi">29%</span></div><div class="stat-lbl">of top 10,000 ecommerce sites globally use Magento or Adobe Commerce</div>',
-         '<span class="hi">31 May 2027</span></div><div class="stat-lbl">end of standard support for Adobe Commerce 2.4.7, per Adobe</div>'),
-    ],
+    # magento-product-feed.html: page rebuilt as a bespoke page (_build/pages), Dec 2026.
     # ------------------------------------------------------------------------------------------
     # Sweep. 'Unlimited products on Growth and Pro' contradicted /pricing (25,000 and 100,000). '28%' and '1M+ UK stores' had no source.
     # ------------------------------------------------------------------------------------------
@@ -1144,10 +1139,7 @@ CLAIMS2 = {
     # ------------------------------------------------------------------------------------------
     # Second pass. '11+ other channels' (uncounted) made neutral.
     # ------------------------------------------------------------------------------------------
-    'magento-product-feed.html': [
-        ('and 11+ other channels from the same store connection. One connect, all channels updated automatically.',
-         'and the other channels Trajekt supports, from the same store connection. One connection keeps every channel updated.'),
-    ],
+    # magento-product-feed.html: page rebuilt as a bespoke page (_build/pages), Dec 2026.
     # ------------------------------------------------------------------------------------------
     # Second pass. '11+ other channels' (uncounted) made neutral.
     # ------------------------------------------------------------------------------------------

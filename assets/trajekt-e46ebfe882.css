@@ -226,13 +226,15 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent2)
 .footer-brand p{font-size:14px;line-height:1.65;color:var(--t2);margin:16px 0 22px}
 .footer-brand .btn{min-height:42px;font-size:13.5px}
 .footer-mail{display:block;margin-top:16px;font-size:13.5px;color:var(--t2)!important}
+.footer-social{display:flex;gap:10px;margin-top:18px}.footer-social a{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid var(--line,rgba(255,255,255,.12));border-radius:8px;color:var(--t2)!important;transition:color .15s,border-color .15s}.footer-social a:hover{color:#fff!important;border-color:var(--acc2,#ab9fff)}.footer-social svg{width:17px;height:17px}
 footer.footer .footer-grid{display:grid!important;grid-template-columns:repeat(3,1fr);gap:34px 28px;max-width:none;margin:0}
 .footer-col h4{font-size:11.5px!important;font-weight:600!important;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)!important;margin-bottom:14px}
 .footer-col a{display:block;font-size:13.5px;color:var(--t3)!important;padding:4px 0;margin:0!important;text-decoration:none}
 .footer-col a:hover{color:var(--ink)!important}
 .footer-bottom{max-width:var(--max);margin:52px auto 0;padding-top:22px;border-top:1px solid var(--border)!important;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--t3)}
 .fb-links{display:flex;gap:18px;flex-wrap:wrap}.fb-links a{color:var(--t3)!important}.fb-links a:hover{color:var(--ink)!important}
-@media(min-width:1100px){footer.footer .footer-grid{grid-template-columns:repeat(6,1fr)}}
+.fb-legal{display:block;margin-top:6px;max-width:62ch;font-size:12px;line-height:1.5}
+@media(min-width:1100px){footer.footer .footer-grid{grid-template-columns:repeat(7,minmax(0,1fr));gap:34px 22px}}
 @media(max-width:860px){.footer-top{grid-template-columns:1fr;gap:40px}footer.footer .footer-grid{grid-template-columns:1fr 1fr}}
 
 /* ── Utilities ───────────────────────────────────────────── */
@@ -610,3 +612,11 @@ article.post header .crumbs{margin-bottom:14px}
 @media (max-width:560px){.gpc-list li{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"id copy" "path path";row-gap:6px}.gpc-id{grid-area:id}.gpc-copy{grid-area:copy}.gpc-path{grid-area:path}}
 .fc-tool{display:inline-block;margin:2px 0 6px;font-size:13.5px;font-weight:500;color:var(--accent2);text-decoration:underline;text-underline-offset:3px}
 .fc-tool:hover{color:var(--ink)}
+
+/* Cookie consent banner (site.js). Reject and Accept are the same size: rejecting is as easy as accepting. */
+.cc{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:760px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:18px 20px;background:rgba(16,16,20,.97);border:1px solid var(--border2,rgba(255,255,255,.14));border-radius:12px;box-shadow:0 24px 60px -20px rgba(0,0,0,.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.cc p{margin:0;font-size:13.5px;line-height:1.55;color:var(--t2)}
+.cc p strong{color:var(--ink)}
+.cc-b{display:flex;gap:10px;flex:none}
+.cc-b .btn{min-height:40px;min-width:96px;padding:0 18px;font-size:13.5px}
+@media (max-width:640px){.cc{flex-direction:column;align-items:stretch;gap:14px;left:10px;right:10px;bottom:10px}.cc-b .btn{flex:1}}
