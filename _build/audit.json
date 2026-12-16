@@ -310,10 +310,10 @@
  {
   "path": "awin-product-feed.html",
   "url": "/awin-product-feed",
-  "title": "Awin Product Data Feeds: API, Setup and Fixes | Trajekt",
-  "tlen": 55,
-  "desc": "Awin product data feeds explained: required columns, the product feed API, Enhanced feeds, Feed Health errors and how to optimise. Or we run your Awin feed.",
-  "dlen": 156,
+  "title": "Awin Product Data Feeds: Optimise, API and Setup | Trajekt",
+  "tlen": 58,
+  "desc": "How to optimise an Awin product data feed: the columns that matter, the advertiser and publisher feed API, and Feed Health fixes. Or we run it for you.",
+  "dlen": 151,
   "h1": [
    "Awin product feeds, set up right and kept right."
   ],
@@ -323,16 +323,16 @@
    "The Awin columns that matter.",
    "Which API do you actually mean?",
    "Green, amber or red, and what to do.",
-   "How to optimise an Awin product feed.",
+   "How to optimise an Awin product data feed.",
    "Want your Awin feed handled end to end?",
    "Awin feed questions, answered.",
    "Find out why publishers are not promoting you."
   ],
-  "words": 1540,
+  "words": 1545,
   "kw": "awin product data feeds",
   "kw_title_front": true,
   "kw_h1": false,
-  "kw_desc": true,
+  "kw_desc": false,
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
@@ -468,7 +468,7 @@
    "Specialist portals and marketplaces: what they still do better",
    "Costs per channel, side by side"
   ],
-  "words": 5353,
+  "words": 5356,
   "kw": "advertise caravans & motorhomes online (uk)",
   "kw_title_front": true,
   "kw_h1": false,
@@ -818,7 +818,7 @@
    "Common Awin feed mistakes, and why they happen",
    "The Awin feed checklist"
   ],
-  "words": 5880,
+  "words": 5876,
   "kw": "awin product feed guide",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1568,7 +1568,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5820,
+  "words": 5821,
   "kw": "gtin, mpn or ean",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1718,7 +1718,7 @@
    "Performance on large catalogues",
    "A Magento feed checklist"
   ],
-  "words": 5343,
+  "words": 5339,
   "kw": "magento product feed pitfalls and how to fix them",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1868,7 +1868,7 @@
    "Launch checklist",
    "Related reading"
   ],
-  "words": 5169,
+  "words": 5172,
   "kw": "onbuy for uk sellers",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1918,7 +1918,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5479,
+  "words": 5484,
   "kw": "chatgpt ads (openai ads) explained for uk merchants",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2018,7 +2018,7 @@
    "Measurement: the tag, the Conversions API and verified status",
    "Getting products in: app, plugin or feed tool"
   ],
-  "words": 5913,
+  "words": 5914,
   "kw": "pinterest shopping uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2568,7 +2568,7 @@
    "Which to run first: recommendation by dealer type",
    "A launch checklist for both channels"
   ],
-  "words": 5568,
+  "words": 5564,
   "kw": "google vs meta vehicle ads",
   "kw_title_front": true,
   "kw_h1": true,
@@ -3571,7 +3571,7 @@
    "Related reading",
    "Find out what your stock feed is missing."
   ],
-  "words": 1400,
+  "words": 1513,
   "kw": "automotive feed management for uk dealers",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3589,8 +3589,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 6,
-  "faq_schema": 6,
+  "faq_visible": 7,
+  "faq_schema": 7,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -9112,8 +9112,8 @@
   "url": "/meta-vehicle-ads-feed",
   "title": "Meta Automotive Inventory Ads: UK Feed Setup | Trajekt",
   "tlen": 54,
-  "desc": "How to set up Meta (Facebook) Automotive Inventory Ads in the UK: the vehicle catalogue fields Meta needs, common rejections and how to fix them, or we run it.",
-  "dlen": 159,
+  "desc": "Meta (Facebook) Automotive Inventory Ads for UK dealers: every vehicle catalogue field with examples, pixel events, rejections and fixes. Free feed audit.",
+  "dlen": 154,
   "h1": [
    "Meta Automotive Inventory Ads: the UK dealer feed guide."
   ],
@@ -9131,7 +9131,7 @@
    "Look up the exact error you are seeing.",
    "Find out what is holding your vehicles back on Meta."
   ],
-  "words": 2688,
+  "words": 2702,
   "kw": "meta automotive inventory ads",
   "kw_title_front": true,
   "kw_h1": true,
@@ -9139,8 +9139,8 @@
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
-  "kw_count": 6,
-  "density": 0.89,
+  "kw_count": 7,
+  "density": 1.04,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,

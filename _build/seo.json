@@ -77,7 +77,7 @@
  },
  "meta-vehicle-ads-feed.html": {
   "title": "Meta Automotive Inventory Ads: UK Feed Setup | Trajekt",
-  "description": "How to set up Meta (Facebook) Automotive Inventory Ads in the UK: the vehicle catalogue fields Meta needs, common rejections and how to fix them, or we run it."
+  "description": "Meta (Facebook) Automotive Inventory Ads for UK dealers: every vehicle catalogue field with examples, pixel events, rejections and fixes. Free feed audit."
  },
  "product-feed-management.html": {
   "title": "Product Feed Management Software and Service | Trajekt",
@@ -236,8 +236,8 @@
   "description": "A genuinely free product feed tool: 50 products, 1 store and 2 feeds on any channel, with no expiry and no card. Every paid plan is also free for 90 days."
  },
  "awin-product-feed.html": {
-  "title": "Awin Product Data Feeds: API, Setup and Fixes | Trajekt",
-  "description": "Awin product data feeds explained: required columns, the product feed API, Enhanced feeds, Feed Health errors and how to optimise. Or we run your Awin feed."
+  "title": "Awin Product Data Feeds: Optimise, API and Setup | Trajekt",
+  "description": "How to optimise an Awin product data feed: the columns that matter, the advertiser and publisher feed API, and Feed Health fixes. Or we run it for you."
  },
  "google-shopping-feed.html": {
   "title": "Google Shopping Feed Management for UK Stores | Trajekt",
