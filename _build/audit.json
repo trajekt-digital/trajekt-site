@@ -618,7 +618,7 @@
    "Where to next",
    "Sources"
   ],
-  "words": 5581,
+  "words": 5585,
   "kw": "conversational commerce uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -818,7 +818,7 @@
    "Common Awin feed mistakes, and why they happen",
    "The Awin feed checklist"
   ],
-  "words": 5876,
+  "words": 5884,
   "kw": "awin product feed guide",
   "kw_title_front": true,
   "kw_h1": true,
@@ -868,7 +868,7 @@
    "Step-by-step setup checklist",
    "Related reading"
   ],
-  "words": 5534,
+  "words": 5530,
   "kw": "bid by margin in google shopping with custom labels",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1018,7 +1018,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5154,
+  "words": 5150,
   "kw": "how much shopping happens in chatgpt? the evidence",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1268,7 +1268,7 @@
    "Common segmentation mistakes",
    "Related reading"
   ],
-  "words": 5212,
+  "words": 5211,
   "kw": "segment shopping and pmax campaigns with feed data",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1368,7 +1368,7 @@
    "Two-tier, three-tier or none: choosing a structure",
    "Measuring whether the funnel is working"
   ],
-  "words": 5518,
+  "words": 5521,
   "kw": "ghost campaigns",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1418,7 +1418,7 @@
    "Sources",
    "Related reading"
   ],
-  "words": 5341,
+  "words": 5344,
   "kw": "google shopping disapprovals",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1468,7 +1468,7 @@
    "Where to next",
    "Sources"
   ],
-  "words": 5340,
+  "words": 5343,
   "kw": "google shopping title formula",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1606,6 +1606,7 @@
   "n_h1": 1,
   "h2": [
    "Google Vehicle Ads UK: the complete dealer setup guide (2026)",
+   "How to Optimise an Awin Product Data Feed for the Publishers Who Use It",
    "Meta Automotive Inventory Ads in the UK: Setup, Vehicle Feed and Campaign Guide",
    "Demand Gen Product Feeds: What Your Merchant Center Data Needs (UK Guide)",
    "Google Shopping Keyword Research: Find Feed Gaps in Your Search Terms Data",
@@ -1615,10 +1616,9 @@
    "Seasonal Google Shopping Bidding: Using Your Feed for UK Peaks and Sales",
    "10 Product Feed Rules That Improve Shopping ROAS, and Why Each Works",
    "Bid by Margin in Google Shopping: Custom Labels, Target ROAS and COGS",
-   "Vehicle Ad Feeds: Why They Should Come From Your DMS, Not Your Website",
-   "What Trajekt Does for UK Car, Caravan and Motorhome Dealers, Stage by Stage"
+   "Vehicle Ad Feeds: Why They Should Come From Your DMS, Not Your Website"
   ],
-  "words": 3110,
+  "words": 3160,
   "kw": "product feed blog",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1718,7 +1718,7 @@
    "Performance on large catalogues",
    "A Magento feed checklist"
   ],
-  "words": 5390,
+  "words": 5398,
   "kw": "magento product feed pitfalls and how to fix them",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1868,7 +1868,7 @@
    "Launch checklist",
    "Related reading"
   ],
-  "words": 5172,
+  "words": 5171,
   "kw": "onbuy for uk sellers",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1940,6 +1940,56 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
+  "path": "blog/optimise-awin-product-data-feed.html",
+  "url": "/blog/optimise-awin-product-data-feed",
+  "title": "Optimise an Awin Product Data Feed for Publishers | Trajekt",
+  "tlen": 59,
+  "desc": "What Awin publishers see and filter on in your product data feed: categories, search_price, stock, savings, delivery, images, custom fields and the feed APIs.",
+  "dlen": 158,
+  "h1": [
+   "How to Optimise an Awin Product Data Feed for the Publishers Who Use It"
+  ],
+  "n_h1": 1,
+  "h2": [
+   "The feed publishers receive is not the feed you sent",
+   "How publishers find, choose and download your feed",
+   "What each publisher type filters on",
+   "Categories: the field that decides discovery",
+   "Price, saving and stock: the fields publishers filter on",
+   "Titles, descriptions and images that publishers can reuse",
+   "Identifiers and brand: how comparison sites match you",
+   "Custom fields and the publisher-friendly extras",
+   "Standard CSV or Enhanced Google format?",
+   "Freshness: what publishers can see about your feed",
+   "Feed rules that fix the common gaps",
+   "Mistakes that make publishers drop a feed"
+  ],
+  "words": 5511,
+  "kw": "optimise an awin product data feed for publishers",
+  "kw_title_front": true,
+  "kw_h1": true,
+  "kw_desc": false,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 0,
+  "density": 0.0,
+  "schema_types": {
+   "BlogPosting": 1,
+   "BreadcrumbList": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 8,
+  "faq_schema": 8,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": true,
   "desc_has_number": false,
   "title_has_number": false
  },
@@ -2068,7 +2118,7 @@
    "Common mistakes in Shopping keyword work",
    "A monthly checklist"
   ],
-  "words": 5140,
+  "words": 5141,
   "kw": "shopping keyword gaps",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2118,7 +2168,7 @@
    "Related reading",
    "Prefer a specialist to run your feeds?"
   ],
-  "words": 5385,
+  "words": 5386,
   "kw": "10 product feed rules that improve shopping roas",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2268,7 +2318,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5511,
+  "words": 5515,
   "kw": "seasonal google shopping bidding with your feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2418,7 +2468,7 @@
    "Sources",
    "Related reading"
   ],
-  "words": 5132,
+  "words": 5133,
   "kw": "shopify to chatgpt",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2468,7 +2518,7 @@
    "A launch checklist for UK merchants",
    "Related reading"
   ],
-  "words": 5418,
+  "words": 5421,
   "kw": "tiktok shop uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2818,7 +2868,7 @@
    "A weekly accuracy check",
    "The counter-argument: \"Google fixes it for me\""
   ],
-  "words": 5842,
+  "words": 5847,
   "kw": "what incorrect product data costs uk retailers",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2918,7 +2968,7 @@
    "When zero impressions are not worth fixing",
    "Related reading"
   ],
-  "words": 5387,
+  "words": 5388,
   "kw": "zero impressions in google shopping",
   "kw_title_front": true,
   "kw_h1": false,

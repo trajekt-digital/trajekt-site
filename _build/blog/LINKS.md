@@ -40,6 +40,7 @@
 /blog/microsoft-shopping-overlooked | Microsoft Shopping: The Channel UK Retailers Ignore
 /blog/onbuy-uk-marketplace-guide | OnBuy Product Feed Setup: UK Marketplace Guide
 /blog/openai-ads-explained | OpenAI Ads Explained: What UK Merchants Need to Know
+/blog/optimise-awin-product-data-feed | Optimise an Awin Product Data Feed for Publishers
 /blog/performance-max-feed-guide | Performance Max vs Standard Shopping Feeds
 /blog/pinterest-shopping-uk-guide | Pinterest Shopping Feed: Is It Worth It in the UK?
 /blog/product-feed-keyword-research-google-shopping | Find Google Shopping Keyword Gaps in Your Feed
