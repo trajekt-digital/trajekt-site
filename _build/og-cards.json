@@ -234,6 +234,12 @@
   "photo": "1624280433509-b01afeaf68e5"
  },
  {
+  "slug": "blog-optimise-awin-product-data-feed",
+  "title": "How to Optimise an Awin Product Data Feed for the Publishers Who Use It",
+  "eyebrow": "Trajekt blog",
+  "photo": "1789098175597-e633516c3df8"
+ },
+ {
   "slug": "blog-performance-max-feed-guide",
   "title": "Performance Max vs Standard Shopping: How Each Uses Your Product Feed",
   "eyebrow": "Trajekt blog",
@@ -279,7 +285,7 @@
   "slug": "blog-shopify-feed-management",
   "title": "Shopify Product Feeds in the UK: Native Apps, Data Model, Markets and Fixes",
   "eyebrow": "Trajekt blog",
-  "photo": "1789098175597-e633516c3df8"
+  "photo": "1644079446600-219068676743"
  },
  {
   "slug": "blog-shopify-to-chatgpt-end-to-end",
@@ -381,7 +387,7 @@
   "slug": "criteo-product-feed",
   "title": "Criteo Product Feed: Set Up Dynamic Retargeting",
   "eyebrow": "Product feed management",
-  "photo": "1644079446600-219068676743"
+  "photo": "1785741393025-d6b6ba1d1eee"
  },
  {
   "slug": "custom-product-feed",
@@ -411,7 +417,7 @@
   "slug": "ebay-product-feed",
   "title": "eBay Product Feed: List Your Catalogue on eBay",
   "eyebrow": "Product feed management",
-  "photo": "1785741393025-d6b6ba1d1eee"
+  "photo": "1770226415002-dbbd40327ec7"
  },
  {
   "slug": "feed-audit",
@@ -447,7 +453,7 @@
   "slug": "for-ecommerce",
   "title": "Trajekt for Ecommerce Teams: Feed Management for UK Online Retailers",
   "eyebrow": "Product feed management",
-  "photo": "1770226415002-dbbd40327ec7"
+  "photo": "1638376776402-9a4b75fe21bb"
  },
  {
   "slug": "for-fashion",
@@ -459,7 +465,7 @@
   "slug": "free-product-feed-tool",
   "title": "Free Product Feed Tool: A Free Plan, Not a Trial",
   "eyebrow": "Product feed management",
-  "photo": "1638376776402-9a4b75fe21bb"
+  "photo": "1515879218367-8466d910aaa4"
  },
  {
   "slug": "gemini-evolution-vehicle-feed",
@@ -501,7 +507,7 @@
   "slug": "google-shopping-title-checker",
   "title": "Free Google Shopping Title Checker",
   "eyebrow": "Product feed management",
-  "photo": "1515879218367-8466d910aaa4"
+  "photo": "1688494930045-328d0f95efe9"
  },
  {
   "slug": "google-vehicle-ads-feed",
@@ -513,7 +519,7 @@
   "slug": "gtin-checker",
   "title": "Free GTIN and EAN Checker: Check Digit Validator",
   "eyebrow": "Product feed management",
-  "photo": "1688494930045-328d0f95efe9"
+  "photo": "1503945438517-f65904a52ce6"
  },
  {
   "slug": "help-ai-credits",
@@ -585,13 +591,13 @@
   "slug": "help-custom-labels",
   "title": "Set Custom Labels for Smarter Bidding",
   "eyebrow": "Help centre",
-  "photo": "1503945438517-f65904a52ce6"
+  "photo": "1580863651130-346cbc74189f"
  },
  {
   "slug": "help-feed-delivery",
   "title": "Delivery: Feed URL vs SFTP",
   "eyebrow": "Help centre",
-  "photo": "1580863651130-346cbc74189f"
+  "photo": "1630487656049-6db93a53a7e9"
  },
  {
   "slug": "help-feed-errors",
@@ -609,7 +615,7 @@
   "slug": "help-feed-schedules",
   "title": "Feed Refresh Schedules",
   "eyebrow": "Help centre",
-  "photo": "1630487656049-6db93a53a7e9"
+  "photo": "1603201667230-bd139210db18"
  },
  {
   "slug": "help-filtering-products",
@@ -645,13 +651,13 @@
   "slug": "help",
   "title": "Help Centre: Guides & Support",
   "eyebrow": "Help centre",
-  "photo": "1603201667230-bd139210db18"
+  "photo": "1763568258143-904ea924ac53"
  },
  {
   "slug": "help-invite-team",
   "title": "Invite Your Team",
   "eyebrow": "Help centre",
-  "photo": "1763568258143-904ea924ac53"
+  "photo": "1613909207039-6b173b755cc1"
  },
  {
   "slug": "help-manual-reruns",
@@ -675,7 +681,7 @@
   "slug": "help-meta-catalogue-setup",
   "title": "Set Up a Meta (Facebook & Instagram) Catalogue",
   "eyebrow": "Help centre",
-  "photo": "1613909207039-6b173b755cc1"
+  "photo": "1558494949-ef010cbdcc31"
  },
  {
   "slug": "help-microsoft-bing-setup",
@@ -873,7 +879,7 @@
   "slug": "merchant-center-errors-broken-image-link",
   "title": "Broken image link in Merchant Center: How to Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1558494949-ef010cbdcc31"
+  "photo": "1618386230353-3631c1365be2"
  },
  {
   "slug": "merchant-center-errors-duplicate-variant",
@@ -921,13 +927,13 @@
   "slug": "merchant-center-errors",
   "title": "Google Merchant Center Errors: Fix Guide Library",
   "eyebrow": "Merchant Center errors",
-  "photo": "1618386230353-3631c1365be2"
+  "photo": "1654198340681-a2e0fc449f1b"
  },
  {
   "slug": "merchant-center-errors-invalid-gtin",
   "title": "Invalid value [gtin] in Merchant Center: How to Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1654198340681-a2e0fc449f1b"
+  "photo": "1606814540563-5c02d62fd409"
  },
  {
   "slug": "merchant-center-errors-invalid-price",
@@ -969,19 +975,19 @@
   "slug": "merchant-center-errors-missing-brand",
   "title": "Missing brand in Merchant Center: How to Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1606814540563-5c02d62fd409"
+  "photo": "1591960058276-b524ab3d402d"
  },
  {
   "slug": "merchant-center-errors-missing-gtin",
   "title": "Missing or incorrect GTIN: How to Fix It",
   "eyebrow": "Merchant Center errors",
-  "photo": "1591960058276-b524ab3d402d"
+  "photo": "1760344594784-60ff14035eb0"
  },
  {
   "slug": "merchant-center-errors-missing-image",
   "title": "Missing product image in Merchant Center: How to Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1760344594784-60ff14035eb0"
+  "photo": "1621111848501-8d3634f82336"
  },
  {
   "slug": "merchant-center-errors-missing-shipping",
@@ -1029,7 +1035,7 @@
   "slug": "merchant-center-errors-unable-to-show-image",
   "title": "Unable to show image in Merchant Center: How to Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1621111848501-8d3634f82336"
+  "photo": "1636190742981-8a2e4885da65"
  },
  {
   "slug": "merchant-center-errors-unsupported-gtin",
@@ -1113,13 +1119,13 @@
   "slug": "meta-catalogue-errors-broken-link",
   "title": "Broken Links in Meta Catalogue: How to Fix",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1636190742981-8a2e4885da65"
+  "photo": "1521737604893-d14cc237f11d"
  },
  {
   "slug": "meta-catalogue-errors-description-uppercase-or-same-as-title",
   "title": "Meta Description Uppercase or Same as Title",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1521737604893-d14cc237f11d"
+  "photo": "1503945438517-f65904a52ce6"
  },
  {
   "slug": "meta-catalogue-errors-duplicate-ids",
@@ -1131,13 +1137,13 @@
   "slug": "meta-catalogue-errors-feed-file-cannot-be-accessed",
   "title": "Meta Data Feed File Couldn't Be Accessed: Fix",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1503945438517-f65904a52ce6"
+  "photo": "1580863651130-346cbc74189f"
  },
  {
   "slug": "meta-catalogue-errors-id-conflicts-with-group-id",
   "title": "Meta ID Conflicts With Group ID: How to Fix",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1580863651130-346cbc74189f"
+  "photo": "1603201667141-5a2d4c673378"
  },
  {
   "slug": "meta-catalogue-errors-image-too-small",
@@ -1149,7 +1155,7 @@
   "slug": "meta-catalogue-errors-incorrect-number-of-columns",
   "title": "Meta Feed Incorrect Number of Columns: Fix",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1603201667141-5a2d4c673378"
+  "photo": "1588620353536-ded12e518f45"
  },
  {
   "slug": "meta-catalogue-errors-incorrect-product-data",
@@ -1161,13 +1167,13 @@
   "slug": "meta-catalogue-errors",
   "title": "Meta Catalogue Errors: Commerce Manager Fix Guide",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1588620353536-ded12e518f45"
+  "photo": "1675100328680-c953220a0143"
  },
  {
   "slug": "meta-catalogue-errors-invalid-gtin",
   "title": "Invalid GTIN in Meta Catalogue: How to Fix",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1675100328680-c953220a0143"
+  "photo": "1695668548342-c0c1ad479aee"
  },
  {
   "slug": "meta-catalogue-errors-invalid-product-category",
@@ -1335,7 +1341,7 @@
   "slug": "perplexity-product-feed",
   "title": "Perplexity Product Feed: Get Your Products Listed",
   "eyebrow": "Product feed management",
-  "photo": "1695668548342-c0c1ad479aee"
+  "photo": "1544259342-306eccfec481"
  },
  {
   "slug": "pinterest-product-feed",
