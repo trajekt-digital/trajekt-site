@@ -251,23 +251,28 @@
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function n(x) { return Number(x || 0).toLocaleString('en-GB'); }
-  // Google reports come from the shared rule engine: friendlier severity words, areas, coverage.
-  function isGoogle(r) { return !!(r && r.checksRun && r.source && r.source.channel === 'google'); }
+  // Rule-engine reports (Google and every other channel): friendlier severity words, areas, coverage.
+  function isGoogle(r) { return !!(r && r.checksRun); }
+  function isG(r) { return !!(r && r.source && r.source.channel === 'google'); }
+  function unit(r) { return (r && r.source && r.source.unit) || 'product'; }
+  function units(r, k) { return k === 1 ? unit(r) : unit(r) + 's'; }
+  function platform(r) { return (r && r.source && r.source.platform) || 'Google'; }
   var SEV_WORD = { critical: 'Fix now', warning: 'Worth fixing', opportunity: 'Opportunity', info: 'Notice' };
   function sevLabel(r, sev) { return isGoogle(r) ? (SEV_WORD[sev] || sev) : sev; }
   function covTone(c) { return c.level === 'optional' ? 'var(--accent2)' : c.pct >= 98 ? 'var(--green)' : (c.pct >= 70 || c.level === 'recommended') ? 'var(--amber)' : 'var(--red)'; }
   function coverage(r) {
     if (!isGoogle(r) || !r.coverage) return '';
     var row = function (c, ai) {
-      if (!c.applies) return '<div class="fc-cv na"><span class="l">' + esc(c.label) + '</span><span class="v">Not needed for your products</span></div>';
+      if (!c.applies) return '<div class="fc-cv na"><span class="l">' + esc(c.label) + '</span><span class="v">Not needed for your ' + units(r) + '</span></div>';
       var col = ai ? (c.pct >= 80 ? 'var(--green)' : c.pct > 0 ? 'var(--amber)' : 'var(--t3)') : covTone(c);
       return '<div class="fc-cv"><span class="l">' + esc(c.label) + (c.level === 'required' && !ai ? ' <em>Required</em>' : '') + (c.maybe ? ' <i>not public</i>' : '') + '</span>' +
         '<span class="bar"><b style="width:' + Math.max(c.pct, 1.5) + '%;background:' + col + '"></b></span><span class="v" style="color:' + col + '">' + c.pct + '%</span></div>';
     };
     var cat = r.categories || {};
-    var catLine = cat.apparel ? n(cat.apparel) + ' of your products look like clothing or accessories, so Google requires colour, gender and age group on them' + (cat.clothingShoes ? ', and size on ' + n(cat.clothingShoes) + ' clothing and shoe items' : '') + '.' : 'No clothing or accessories found, so Google\'s apparel rules do not apply.';
-    return '<div class="fc-covgrid"><div class="fc-covcard"><h4>What Google gets from your products</h4><p>' + esc(catLine) + '</p>' + r.coverage.map(function (c) { return row(c, false); }).join('') + '</div>' +
-      '<div class="fc-covcard"><h4>Google AI readiness</h4><p>Optional attributes Google lists for conversational shopping such as AI Mode. They do not affect approval, but they give Google more to work with when shoppers ask questions.</p>' + (r.ai || []).map(function (c) { return row(c, true); }).join('') + '</div></div>';
+    var catLine = !isG(r) ? 'How complete the fields ' + r.source.channelLabel + ' uses are, across every ' + unit(r) + ' we checked.' : cat.apparel ? n(cat.apparel) + ' of your products look like clothing or accessories, so Google requires colour, gender and age group on them' + (cat.clothingShoes ? ', and size on ' + n(cat.clothingShoes) + ' clothing and shoe items' : '') + '.' : 'No clothing or accessories found, so Google\'s apparel rules do not apply.';
+    var hasAi = !!(r.ai && r.ai.length);
+    return '<div class="fc-covgrid"' + (hasAi ? '' : ' style="grid-template-columns:1fr"') + '><div class="fc-covcard"><h4>What ' + esc(platform(r)) + ' gets from your ' + units(r) + '</h4><p>' + esc(catLine) + '</p>' + r.coverage.map(function (c) { return row(c, false); }).join('') + '</div>' +
+      (!hasAi ? '</div>' : '<div class="fc-covcard"><h4>Google AI readiness</h4><p>Optional attributes Google lists for conversational shopping such as AI Mode. They do not affect approval, but they give Google more to work with when shoppers ask questions.</p>' + (r.ai || []).map(function (c) { return row(c, true); }).join('') + '</div></div>');
   }
   function tone(p) { return p >= 90 ? 'var(--green)' : p >= 70 ? 'var(--amber)' : 'var(--red)'; }
   function post(body) {
@@ -287,12 +292,12 @@
     var name = s.storeName || s.host;
     var notes = [];
     if (s.note) notes.push(s.note);
-    if (s.sampled) notes.push('Your feed is large, so the first 20,000 products were checked.');
+    if (s.sampled) notes.push('Your feed is large, so the first 20,000 ' + units(r) + ' were checked.');
     else if (s.truncated) notes.push('Your feed is large, so we checked the part that downloaded in time.');
     var g = isGoogle(r);
     notes.push(g ? 'Every point lost is tied to an issue listed below.' : 'Scored strictly: every issue costs points, and a critical issue caps the score at 45.');
     var found = g
-      ? n(r.total) + ' products checked against ' + n(r.checksRun) + ' Google rules. ' + (function () {
+      ? n(r.total) + ' ' + units(r, r.total) + ' checked against ' + n(r.checksRun) + ' ' + esc(platform(r)) + ' rules' + (isG(r) ? '' : ' for ' + esc(s.channelLabel)) + '. ' + (function () {
           var parts = [];
           if (c.critical) parts.push(c.critical + ' to fix now');
           if (c.warning) parts.push(c.warning + ' worth fixing');
@@ -330,7 +335,7 @@
     return '<li><div class="fc-issue"><span class="fc-sev ' + i.sev + '">' + esc(sevLabel(r, i.sev)) + '</span><div><h4>' + esc(i.title) + '</h4><p>' + esc(i.detail) + '</p>' +
       (tool ? '<a class="fc-tool" href="' + tool[0] + '">' + tool[1] + '</a>' : '') + ba +
       (full && i.fixable ? '<span class="fc-fix">Fixable in bulk with a Trajekt rule</span>' : '') + ex + '</div>' +
-      '<div class="n">' + n(i.count) + '<small>' + i.pct + '% of products</small></div></div></li>';
+      '<div class="n">' + n(i.count) + '<small>' + i.pct + '% of ' + units(r) + '</small></div></div></li>';
   }
   function cta(r) {
     return '<div class="fc-cta"><a class="btn btn-primary btn-lg" href="https://app.trajekt.co.uk/onboarding/" data-fc="signup">Fix these free for 90 days</a>' +
