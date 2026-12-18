@@ -75,7 +75,7 @@ def shell(fragment):
 <meta name="description" content="{e(meta["description"])}">
 <meta name="robots" content="{robots}">
 <link rel="canonical" href="{url}">
-<link rel="icon" type="image/svg+xml" href="/images/trajekt-icon.svg">
+<link rel="icon" type="image/svg+xml" href="/images/trajekt-icon.svg?v=2">
 <link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">

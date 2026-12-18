@@ -337,7 +337,7 @@ LEGACY_TRACKER = re.compile(r"<script>\s*/\* CTA click tracking: fires a GA4 eve
 LEGACY_BURGER = re.compile(r"<script>\s*\(function\(\)\{\s*var burger = document.getElementById\('nav-burger'\);.*?</script>", re.S)
 
 
-ICON_TAGS = '<link rel="icon" type="image/svg+xml" href="/images/trajekt-icon.svg">\n<link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96.png">\n<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">\n<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">'
+ICON_TAGS = '<link rel="icon" type="image/svg+xml" href="/images/trajekt-icon.svg?v=2">\n<link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96.png?v=2">\n<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png?v=2">\n<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png?v=2">'
 
 
 def swap_chrome(h):
@@ -354,6 +354,8 @@ def swap_chrome(h):
         h = h.replace("</body>", f'<script src="{JS_PATH}" defer></script>\n</body>', 1)
     h = h.replace('<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">', ICON_TAGS)
     h = h.replace('/images/favicon.svg', '/images/trajekt-logo-512.png')  # schema logo
+    # Favicons changed to purple dots on white (18 Dec 2026): version every icon link so browsers refetch
+    h = re.sub(r'(href="/images/(?:trajekt-icon\.svg|favicon-(?:32|96)\.png|apple-touch-icon\.png))(?=")', r'\1?v=2', h)
     if 'name="theme-color"' not in h:
         h = h.replace("</head>", '<meta name="theme-color" content="#08080a">\n</head>', 1)
     return h, n1, n2
