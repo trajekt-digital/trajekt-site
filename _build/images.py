@@ -14,6 +14,16 @@ from pathlib import Path
 LIB = json.loads((Path(__file__).parent / "images.json").read_text())
 BY_ID = {x["id"]: x for x in LIB}
 CDN = "https://images.unsplash.com/photo-"
+# Our own dashboard-style images (built by _build/hero_charts.py, self-hosted in /images/hero/ at 800, 1400
+# and 2200 wide). Ids start "tj-"; they replace stock dashboards that showed unrelated metrics.
+LOCAL_WIDTHS = (800, 1400, 2200)
+# Stock dashboards swapped for ours at render time (the library keeps the stock ids, so the picker's choices
+# and every other page's photo stay exactly as they were).
+SWAP = {
+    "1551288049-bebda4e38f71": ("tj-margin-sales-v1", "A sales and margin dashboard"),
+    "1460925895917-afdab827c52f": ("tj-roas-labels-v1", "A ROAS by custom label dashboard"),
+    "1504868584819-f8e8b4b6d7e3": ("tj-feed-health-v1", "A feed health and impressions dashboard"),
+}
 
 # Hand-picked heroes for the hub pages (kept out of the shared pools so they stay unique).
 FEATURE = {
@@ -67,10 +77,17 @@ def _pick(path, slot, max_lum, avoid=()):
 
 
 def src(pid, w, q=62):
+    pid = SWAP.get(pid, (pid,))[0]
+    if pid.startswith("tj-"):
+        lw = next((x for x in LOCAL_WIDTHS if x >= w), LOCAL_WIDTHS[-1])
+        return f"/images/hero/{pid}-{lw}.jpg"
     return f"{CDN}{pid}?auto=format&fit=crop&w={w}&q={q}"
 
 
 def srcset(pid, widths, q=62):
+    pid = SWAP.get(pid, (pid,))[0]
+    if pid.startswith("tj-"):
+        return ", ".join(f"{src(pid, w)} {w}w" for w in LOCAL_WIDTHS)
     return ", ".join(f"{src(pid, w, q)} {w}w" for w in widths)
 
 
@@ -88,7 +105,7 @@ def inline_figure(path, avoid=(), cls="x-photo", slot="inline"):
     x = _pick(path, slot, INLINE_MAX_LUM, avoid)
     pid = x["id"]
     img = (f'<img src="{src(pid, 1400)}" srcset="{srcset(pid, (640, 1024, 1400, 2000))}" '
-           f'sizes="(max-width: 1200px) 100vw, 1200px" alt="{x["alt"]}" width="1400" height="600" '
+           f'sizes="(max-width: 1200px) 100vw, 1200px" alt="{SWAP.get(pid, (pid, x["alt"]))[1]}" width="1400" height="600" '
            f'loading="lazy" decoding="async">')
     return pid, f'<figure class="{cls}">{img}</figure>'
 
