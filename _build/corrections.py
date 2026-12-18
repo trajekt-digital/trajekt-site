@@ -8,7 +8,7 @@ FIX = {
     "privacy.html": [
         ('<h2 style="font-size:20px;margin-bottom:12px">8. Cookies</h2>',
          '<h2 id="cookies" style="font-size:20px;margin-bottom:12px">8. Cookies</h2>'),
-        ("Last updated: 1 July 2026", "Last updated: 16 December 2026"),
+        ("Last updated: 1 July 2026", "Last updated: 18 December 2026"),
         ("Trajekt uses the following third-party services: Google Tag Manager and Google Analytics (usage analytics), Stripe",
          "Trajekt uses the following third-party services: Google Tag Manager and Google Analytics (usage analytics, with your consent), Google Ads and Meta Platforms (advertising measurement, with your consent), Stripe"),
         ("Trajekt uses cookies for: session management (essential), analytics via Google Analytics (performance), and preference storage (functional). You can control cookies through your browser settings. Disabling analytics cookies does not affect your ability to use Trajekt.",
@@ -171,3 +171,32 @@ for _path, _pairs in {
     ],
 }.items():
     FIX.setdefault(_path, []).extend(_pairs)
+
+
+# ── Google OAuth verification (18 Dec 2026) ─────────────────────────────────────────────────────
+# Google checks the homepage's privacy policy for a Google user data section with the Limited Use
+# statement, and that claims match the requested scope (adwords = one full-access scope; we only read).
+_H = '<h2 style="font-size:20px;margin-bottom:12px">'
+_P = '<p style="margin-bottom:12px">'
+_NEXT = '  </div>\n\n  <div>\n    '
+_GOOGLE_PRIVACY = (
+    '<h2 id="google-user-data" style="font-size:20px;margin-bottom:12px">6a. Google user data</h2>\n'
+    '    ' + _P + '<strong>Google API Services Limited Use.</strong> Trajekt&#8217;s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>\n'
+    '    ' + _P + '<strong>What we access.</strong> When you link a Google Ads account to a feed in the Trajekt app, Trajekt receives an OAuth refresh token for that Google login and reads, through the Google Ads API reporting endpoints: the list of Google Ads accounts that login can access (account ID, name and currency), so you can choose which one to link; and aggregated, product-level performance metrics (impressions, clicks, cost, conversions and conversion value) for your own Shopping and Performance Max campaigns, over a reporting window of up to the last 90 days. We do not access your name, email address, contacts, billing details or any data about your customers.</p>\n'
+    '    ' + _P + '<strong>About the Google Ads permission.</strong> Google Ads offers a single OAuth scope (https://www.googleapis.com/auth/adwords), so Google&#8217;s consent screen describes it as permission to see, edit, create and delete your Google Ads data. Trajekt only ever reads reporting data with it. Our code calls only the Google Ads API reporting (search) methods and never creates, changes or deletes anything in your Google Ads account.</p>\n'
+    '    ' + _P + '<strong>How we use it.</strong> We use this data solely to provide features inside your own Trajekt account: showing product performance and running the performance-based feed rules you set up, for example labelling or excluding products by clicks, cost or conversions. We do not use Google user data for advertising, profiling, credit or lending decisions, or any unrelated purpose. We do not use it to develop, improve or train AI or machine learning models, and we do not send it to third-party AI services. No Trajekt staff read your Google user data except with your permission (for example, for support), where needed for security, or to comply with the law.</p>\n'
+    '    ' + _P + '<strong>Who we share it with.</strong> We do not sell Google user data or transfer it to data brokers, advertisers or any other third party. It is stored and processed only by the infrastructure providers that run the service on our behalf (Supabase for the database and Vercel for hosting), solely to provide the features above.</p>\n'
+    '    ' + _P + '<strong>How we protect it.</strong> Google OAuth tokens and performance data are stored server-side only and are never sent to your browser or to other customers. Data is encrypted in transit and at rest, and database access is restricted so each customer can only read data for their own feeds.</p>\n'
+    '    <p><strong>Retention and deletion.</strong> Performance data is refreshed on each sync and older figures are replaced, so we hold only the current reporting window. When you disconnect Google Ads in Trajekt, we delete the stored token and all Google Ads performance data for that feed straight away. You can also revoke access at any time from your <a href="https://myaccount.google.com/permissions">Google account permissions</a> page. If you close your Trajekt account or ask us to delete your data, we delete your Google tokens and Google Ads performance data with the rest of your account data.</p>\n'
+)
+_CONNECTED_TERMS = (
+    '<h2 id="connected-accounts" style="font-size:20px;margin-bottom:12px">6a. Connected advertising accounts</h2>\n'
+    '    ' + _P + 'You can connect your own advertising accounts, such as Google Ads or Meta, to a feed so Trajekt can read product performance data and use it in the feed rules you set up. You confirm you are authorised to connect any account you link.</p>\n'
+    '    ' + _P + 'Trajekt only reads reporting data from a connected account and never creates, changes or deletes anything in it. Google Ads has a single permission level, so Google&#8217;s consent screen lists full access to your Google Ads data; Trajekt still only reads reports.</p>\n'
+    '    <p>How we handle this data, including our compliance with the Google API Services User Data Policy and its Limited Use requirements, is set out in section 6a of our <a href="/privacy#google-user-data">Privacy Policy</a>. You can disconnect an account at any time in Trajekt or from your Google account permissions, and we then delete the stored access token and the performance data we hold for it. We are not responsible for the accuracy, availability or policies of third-party advertising platforms, or for any advertising outcome.</p>\n'
+)
+FIX["privacy.html"].append((_H + "7. Your rights</h2>", _GOOGLE_PRIVACY + _NEXT + _H + "7. Your rights</h2>"))
+FIX.setdefault("terms.html", []).extend([
+    ("Last updated: 1 July 2026", "Last updated: 18 December 2026"),
+    (_H + "7. Limitation of liability</h2>", _CONNECTED_TERMS + _NEXT + _H + "7. Limitation of liability</h2>"),
+])
