@@ -756,6 +756,7 @@ REMOVED = {"automanager-vehicle-feed", "dealercenter-vehicle-feed", "goxee-vehic
 # Thin duplicates merged into the stronger page (15 Dec 2026 quality review, content-plan-2027.md section 5).
 # The source page stops being built, links to it are rewritten to the target, and vercel.json 301s it.
 MERGED = {
+    "vs/shoptimised": "vs",  # 18 Dec 2026: owner wants no mention of Shoptimised anywhere on the site
     "gtin-mpn-ean-guide": "blog/gtin-mpn-ean-which-identifiers",
     "custom-labels-guide": "blog/custom-labels-advanced-guide",
     "product-feed-errors": "feed-error-decoder",
@@ -769,6 +770,8 @@ MERGED = {
 
 
 def rewrite_merged(h, path):
+    # No mention of Shoptimised anywhere (owner's instruction, 18 Dec 2026): drop any link naming it.
+    h = re.sub(r'<a\b[^>]*>[^<]*Shoptimised[^<]*</a>\s*', '', h, flags=re.I)
     for src, dst in MERGED.items():
         h = re.sub(r'href="(?:https://www\.trajekt\.co\.uk)?/' + re.escape(src) + r'(?=["#?])', 'href="/' + dst, h)
         if path == dst + ".html":

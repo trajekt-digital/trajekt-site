@@ -225,7 +225,7 @@ FOOTER_COLS = [
                      ("Google AI Mode", "/google-ai-mode-feed"), ("OpenAI Ads", "/openai-ads"),
                      ("AI feed rules", "/ai-product-feed-rules")]),
     ("Compare", [("vs Feedonomics", "/vs/feedonomics"), ("vs Channable", "/vs/channable"),
-                 ("vs DataFeedWatch", "/vs/datafeedwatch"), ("vs Shoptimised", "/vs/shoptimised"),
+                 ("vs DataFeedWatch", "/vs/datafeedwatch"),
                  ("vs ChannelAdvisor", "/vs/channeladvisor"), ("vs Feedoptimise", "/vs/feedoptimise"),
                  ("vs Simprosys", "/vs/simprosys"), ("vs FeedSEO", "/vs/feedseo")]),
     ("Company", [("About", "/about"), ("How it works", "/how-it-works"), ("Integrations", "/integrations"),

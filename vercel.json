@@ -94,6 +94,11 @@
       "permanent": true
     },
     {
+      "source": "/vs/shoptimised",
+      "destination": "/vs",
+      "permanent": true
+    },
+    {
       "source": "/blog/awin-affiliate-feed-guide",
       "destination": "/awin-product-feed",
       "permanent": true

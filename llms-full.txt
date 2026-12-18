@@ -171,7 +171,6 @@ A: Yes. Permanent free plan with up to 50 products, 1 store, and 2 feeds. No cre
 
 ### Comparison pages
 /vs/datafeedwatch — Trajekt vs DataFeedWatch
-/vs/shoptimised — Trajekt vs Shoptimised
 /vs/channable — Trajekt vs Channable
 
 ### Utility

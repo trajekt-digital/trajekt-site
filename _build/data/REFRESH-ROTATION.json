@@ -23,8 +23,7 @@
   ],
   [
    "/amazon-product-feed",
-   "/instagram-shopping-feed",
-   "/vs/shoptimised"
+   "/instagram-shopping-feed"
   ],
   [
    "/managed-feed-management",
@@ -128,7 +127,6 @@
   "/managed-feed-management": "Conversion page, not a traffic page (no autocomplete demand for 'managed feed management'). Keep the H1 but put 'product feed management service' and 'feed specialist' in the eyebrow or subhead. It is the Meta-ads landing page: 1.0 pages per visit on 16 Dec, so test a stronger above-the-fold proof point and a second CTA to the free checker. [SEO/GEO review 16 Dec 2026, reports/seo-review-2026-12]",
   "/feed-audit": "Retitled 16 Dec to 'Free Google Shopping Feed Checker and Validator' (searchers say checker/validator, not audit). Measure CTR from 15 Jan before changing again. [SEO/GEO review 16 Dec 2026, reports/seo-review-2026-12]",
   "/meta-shopping-feed": "Add FAQs: 'is Facebook catalogue free', 'how to create a Facebook catalogue', 'Facebook catalogue image size'; link the planned facebook-catalogue-feed-template post. [SEO/GEO review 16 Dec 2026, reports/seo-review-2026-12]",
-  "/tiktok-shopping-feed": "Add 'TikTok product feed specifications' section; link the planned tiktok-shop-fees-uk post. [SEO/GEO review 16 Dec 2026, reports/seo-review-2026-12]",
-  "/vs/shoptimised": "Highest-volume competitor term in the UK ('shoptimised' 1k-10k a month, Keyword Planner). Add honest 'Shoptimised pricing' and 'Shoptimised CSS' sections from Shoptimised's own pages, dated. [SEO/GEO review 16 Dec 2026, reports/seo-review-2026-12]"
+  "/tiktok-shopping-feed": "Add 'TikTok product feed specifications' section; link the planned tiktok-shop-fees-uk post. [SEO/GEO review 16 Dec 2026, reports/seo-review-2026-12]"
  }
 }

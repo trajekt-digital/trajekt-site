@@ -1,399 +1,394 @@
 {
- "autologica-vehicle-feed.html": {
-  "title": "Autologica Sky Vehicle Feed for Google and Meta Ads | Trajekt",
-  "description": "Get your Autologica Sky stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "automanager-vehicle-feed.html": {
-  "title": "AutoManager Vehicle Feed for Google and Meta Ads | Trajekt",
-  "description": "Get your AutoManager stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "autopromotor-vehicle-feed.html": {
-  "title": "Autopromotor Vehicle Feed for Google and Meta Ads | Trajekt",
-  "description": "Get your Autopromotor stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "autox-vehicle-feed.html": {
-  "title": "autoX Vehicle Feed for Google and Meta Ads | Trajekt",
-  "description": "Get your autoX stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "cardealer5-vehicle-feed.html": {
-  "title": "Car Dealer 5 Vehicle Feed for Google and Meta Ads | Trajekt",
-  "description": "Get your Car Dealer 5 stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "clickdms-vehicle-feed.html": {
-  "title": "ClickDMS Vehicle Feed for Google and Meta Ads | Trajekt",
-  "description": "Get your ClickDMS stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "dealercenter-vehicle-feed.html": {
-  "title": "DealerCenter Vehicle Feed for Google and Meta Ads | Trajekt",
-  "description": "Get your DealerCenter stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "dealerkit-vehicle-feed.html": {
-  "title": "DealerKit Vehicle Feed for Google and Meta Ads | Trajekt",
-  "description": "Get your DealerKit stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "dragondms-vehicle-feed.html": {
-  "title": "DragonDMS Vehicle Feed for Google and Meta Ads | Trajekt",
-  "description": "Get your DragonDMS stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "gemini-evolution-vehicle-feed.html": {
-  "title": "Gemini Evolution Feed for Google and Meta Vehicle Ads",
-  "description": "Get your Gemini Evolution stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "goxee-vehicle-feed.html": {
-  "title": "Goxee Dealer Vehicle Feed for Google and Meta Ads | Trajekt",
-  "description": "Get your Goxee Dealer stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "incadea-vehicle-feed.html": {
-  "title": "Incadea Vehicle Feed for Google and Meta Ads | Trajekt",
-  "description": "Get your Incadea stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "keyloop-vehicle-feed.html": {
-  "title": "Keyloop Vehicle Feed for Google and Meta Ads | Trajekt",
-  "description": "Get your Keyloop stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "motordesk-vehicle-feed.html": {
-  "title": "MotorDesk Vehicle Feed for Google and Meta Ads | Trajekt",
-  "description": "Get your MotorDesk stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "mydealershipview-vehicle-feed.html": {
-  "title": "MyDealershipView Feed for Google and Meta Vehicle Ads",
-  "description": "Get your MyDealershipView stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "reynolds-power-vehicle-feed.html": {
-  "title": "Reynolds POWER Vehicle Feed for Google and Meta Ads | Trajekt",
-  "description": "Get your Reynolds POWER stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "tekion-vehicle-feed.html": {
-  "title": "Tekion ARC Vehicle Feed for Google and Meta Ads | Trajekt",
-  "description": "Get your Tekion ARC stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "titan-dms-vehicle-feed.html": {
-  "title": "Titan DMS Vehicle Feed for Google and Meta Ads | Trajekt",
-  "description": "Get your Titan DMS stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "vehiso-vehicle-feed.html": {
-  "title": "Vehiso Vehicle Feed for Google and Meta Ads | Trajekt",
-  "description": "Get your Vehiso stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
- },
- "product-feed-management.html": {
-  "title": "Product Feed Management Software and Service | Trajekt",
-  "description": "Product feed management for UK brands: software you run yourself, or specialists who build, monitor and fix your Google, Meta, Awin and AI feeds. Free audit."
- },
- "blog/dms-google-meta-vehicle-ads.html": {
-  "title": "UK Dealer Management Systems for Vehicle Ads (2026) | Trajekt",
-  "description": "The 15 DMS platforms most used by UK dealers, from Keyloop to Reynolds POWER, and how to get stock from each onto Google Vehicle ads and Meta."
- },
- "blog/google-vehicle-ads-uk-guide.html": {
-  "title": "Google Vehicle Ads UK: Complete Setup Guide (2026) | Trajekt",
-  "description": "How UK dealers set up Google Vehicle ads in 2026: accounts, the feed spec, VIN and store_code details, common disapprovals and feeding it from your DMS."
- },
- "blog/trajekt-for-automotive-what-it-does.html": {
-  "title": "What We Do for Car, Caravan and Motorhome Dealers | Trajekt",
-  "description": "A plain-English tour of how Trajekt runs feeds for dealers: direct DMS feeds, Google and Meta vehicle ads from one source, sold-stock removal and UK rules."
- },
- "blog/vehicle-feed-direct-vs-website.html": {
-  "description": "The usual path, DMS to website to plugin to Google, ages your vehicle data at every hop. Why a direct DMS-to-channel feed is fresher and harder to break."
- },
- "blog/vehicle-id-url-matching-meta.html": {
-  "title": "Meta Vehicle Ads Not Matching? Fix the Vehicle ID | Trajekt",
-  "description": "Meta dynamic vehicle ads only retarget when the feed's vehicle ID matches the ID your Pixel sends. Why they drift for UK dealers and how to line them up."
- },
- "navigator-feed.html": {
-  "title": "Navigator DMS Vehicle Feeds for Google and Meta | Trajekt",
-  "description": "Turn your Navigator DMS stock list into Google Vehicle ads, Meta and other feeds directly, with no website in the middle. Sold stock removed automatically."
- },
- "dms-vehicle-feeds.html": {
-  "title": "DMS Vehicle Feeds for Google and Meta Ads | Trajekt",
-  "description": "Turn stock from any UK dealer management system, from Keyloop to Reynolds POWER, into Google Vehicle ads and Meta feeds. Sold stock removed automatically."
- },
- "privacy.html": {
-  "title": "Privacy Policy | Trajekt Product Feed Management"
- },
- "terms.html": {
-  "title": "Terms of Service | Trajekt Product Feed Management",
-  "description": "The terms that govern your use of Trajekt's product feed platform and managed feed services, including accounts, billing, acceptable use and liability."
- },
- "404.html": {
-  "title": "Page Not Found | Trajekt Product Feeds"
- },
- "help/ai-credits.html": {
-  "description": "How AI credits work in Trajekt, topping up, tracking usage, and keeping enrichment costs predictable. Step-by-step help from the Trajekt feed team."
- },
- "help/ai-enrich-descriptions.html": {
-  "description": "Rewrite thin or missing product descriptions across your whole catalogue with Trajekt's AI enrichment. Step-by-step help from the Trajekt feed team."
- },
- "help/ai-vs-manual-rules.html": {
-  "description": "When to use AI enrichment and when a plain rule is better in Trajekt, and how to combine them. Step-by-step help from the Trajekt feed team."
- },
- "help/billing-and-credits.html": {
-  "description": "How to manage your Trajekt subscription and AI credits, payment, invoices, upgrades and top-ups. Step-by-step help from the Trajekt feed team."
- },
- "help/chatgpt-shopping-setup.html": {
-  "description": "Publish your catalogue to ChatGPT Shopping with Trajekt, an OpenAI-compliant JSONL feed delivered by SFTP. Step-by-step help from the Trajekt feed team."
- },
- "help/feed-delivery.html": {
-  "description": "Understand the two ways Trajekt delivers feeds, a hosted feed URL and SFTP push, and which channels use each. Step-by-step help from the Trajekt feed team."
- },
- "help/feed-errors.html": {
-  "description": "Diagnose and fix common feed run errors in Trajekt, connection failures, source problems and delivery issues. Step-by-step help from the Trajekt feed team."
- },
- "help/feed-formats.html": {
-  "description": "A plain-English guide to the feed formats Trajekt generates, XML, CSV and JSONL, and which channels use each. Step-by-step help from the Trajekt feed team."
- },
- "help/feed-schedules.html": {
-  "description": "Set how often Trajekt refreshes your feeds so prices, stock and new products stay current on every channel. Step-by-step help from the Trajekt feed team."
- },
- "help/invite-team.html": {
-  "description": "Add colleagues to your Trajekt account, manage access and collaborate on feeds without sharing a login. Step-by-step help from the Trajekt feed team."
- },
- "help/merchant-center-disapprovals.html": {
-  "description": "The most common reasons Google disapproves products and how to fix each one from your Trajekt feed. Step-by-step help from the Trajekt feed team."
- },
- "help/microsoft-bing-setup.html": {
-  "description": "Connect a Trajekt feed to Microsoft Merchant Center for Bing Shopping and the Microsoft Audience Network. Step-by-step help from the Trajekt feed team."
- },
- "help/multi-store.html": {
-  "description": "Run feeds for several stores from one Trajekt account, ideal for multi-brand retailers and agencies. Step-by-step help from the Trajekt feed team."
- },
- "help/pinterest-setup.html": {
-  "description": "Publish your catalogue to Pinterest with Trajekt to enable Product Pins and Pinterest shopping ads. Step-by-step help from the Trajekt feed team."
- },
- "help/products-dropping-out.html": {
-  "description": "Why a Trajekt feed shows fewer products than expected, or none at all, and how to diagnose it fast. Step-by-step help from the Trajekt feed team."
- },
- "help/rule-order.html": {
-  "description": "Understand how Trajekt applies rules in sequence so you can layer several transformations without conflicts. Step-by-step help from the Trajekt feed team."
- },
- "help/tiktok-shop-setup.html": {
-  "description": "Generate a TikTok-format product feed with Trajekt for TikTok Shopping ads and catalogue listings. Step-by-step help from the Trajekt feed team."
- },
- "help/white-label.html": {
-  "description": "Present Trajekt under your own agency branding on the Agency plan, with sub-accounts for each client. Step-by-step help from the Trajekt feed team."
- },
- "vs/channable.html": {
-  "title": "Channable Alternative: Trajekt vs Channable Compared | Trajekt",
-  "description": "Looking for a Channable alternative? Compare Channable and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-  "h1": "Channable alternative: Trajekt vs Channable"
- },
- "vs/channeladvisor.html": {
-  "title": "ChannelAdvisor Alternative: Trajekt vs Rithum | Trajekt",
-  "description": "Looking for a ChannelAdvisor alternative? Compare ChannelAdvisor and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-  "h1": "ChannelAdvisor alternative: Trajekt vs ChannelAdvisor (Rithum)"
- },
- "vs/datafeedwatch.html": {
-  "title": "DataFeedWatch Alternative: Trajekt vs DataFeedWatch | Trajekt",
-  "description": "Looking for a DataFeedWatch alternative? Compare DataFeedWatch and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-  "h1": "DataFeedWatch alternative: Trajekt vs DataFeedWatch"
- },
- "vs/feedonomics.html": {
-  "title": "Feedonomics Alternative: Trajekt vs Feedonomics | Trajekt",
-  "description": "Looking for a Feedonomics alternative? Compare Feedonomics and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-  "h1": "Feedonomics alternative: Trajekt vs Feedonomics"
- },
- "vs/feedoptimise.html": {
-  "title": "Feedoptimise Alternative: Trajekt vs Feedoptimise | Trajekt",
-  "description": "Looking for a Feedoptimise alternative? Compare Feedoptimise and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-  "h1": "Feedoptimise alternative: Trajekt vs Feedoptimise"
- },
- "vs/feedseo.html": {
-  "title": "FeedSEO Alternative: Trajekt vs FeedSEO Compared | Trajekt",
-  "description": "Looking for a FeedSEO alternative? Compare FeedSEO and Trajekt on features, channels, pricing and support, plus a managed option where UK specialists run your feeds.",
-  "h1": "FeedSEO alternative: Trajekt vs FeedSEO"
- },
- "vs/shoptimised.html": {
-  "title": "Shoptimised Alternative: Trajekt vs Shoptimised | Trajekt",
-  "description": "Looking for a Shoptimised alternative? Compare Shoptimised and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-  "h1": "Shoptimised alternative: Trajekt vs Shoptimised"
- },
- "vs/simprosys.html": {
-  "title": "Simprosys Alternative: Trajekt vs Simprosys Compared | Trajekt",
-  "description": "Looking for a Simprosys alternative? Compare Simprosys and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-  "h1": "Simprosys alternative: Trajekt vs Simprosys"
- },
- "perplexity-product-feed.html": {
-  "title": "Perplexity Product Feed: Shopping Feed Setup | Trajekt",
-  "description": "Get your products into Perplexity shopping results: the product feed it reads, the fields that matter, and how to keep it accurate. Do it yourself or we run it.",
-  "h1": "Perplexity product feed: get into Perplexity's AI shopping results"
- },
- "pricing.html": {
-  "title": "Pricing: Managed Feed Management or Self-Serve | Trajekt",
-  "description": "Fully managed from £300 a month after a free audit, or run it yourself: every platform plan free for 90 days, no card. Then from £19 a month."
- },
- "free-product-feed-tool.html": {
-  "title": "Free Product Feed Tool: A Free Plan, Not a Trial | Trajekt",
-  "description": "A genuinely free product feed tool: 50 products, 1 store and 2 feeds on any channel, with no expiry and no card. Every paid plan is also free for 90 days."
- },
- "google-shopping-feed.html": {
-  "title": "Google Shopping Feed Management for UK Stores | Trajekt",
-  "description": "Google Shopping feed management for UK retailers: build your feed from Shopify, WooCommerce or Magento, fix disapprovals and keep it current. Free for 90 days.",
-  "h1": "Google Shopping feed management that converts, not just validates"
- },
- "for-automotive.html": {
-  "title": "Automotive Feed Management for UK Dealers | Trajekt",
-  "description": "Automotive feed management for UK dealers: we turn your DMS stock into accurate, approved vehicle feeds for Meta, Google and Microsoft ads. Free feed audit."
- },
- "microsoft-shopping-feed.html": {
-  "title": "Microsoft Merchant Center: Bing Shopping Feed | Trajekt",
-  "description": "Set up a Microsoft Merchant Center store and a product feed for Microsoft Shopping: Bing shopping feed requirements, Google Import, free listings, UK tips.",
-  "h1": "Bing Shopping feed: reach the searchers your Google campaigns miss"
- },
- "chatgpt-product-feed.html": {
-  "title": "ChatGPT Shopping Feed: Submit Products to ChatGPT | Trajekt",
-  "description": "How to submit your products to ChatGPT Shopping: the product feed format OpenAI reads, required fields, and automatic delivery from Shopify or WooCommerce.",
-  "h1": "ChatGPT shopping feed: put your products inside ChatGPT"
- },
- "pinterest-product-feed.html": {
-  "title": "Pinterest Product Feed: Catalogue Setup Guide | Trajekt",
-  "description": "Set up a Pinterest product feed and turn your catalogue into shoppable Pins. Built from Shopify or WooCommerce and updated automatically. Free for 90 days.",
-  "h1": "Pinterest product feed: turn your whole catalogue into shoppable Pins"
- },
- "meta-shopping-feed.html": {
-  "title": "Facebook Product Feed: Meta Catalogue Setup | Trajekt",
-  "description": "Build a Facebook product feed for your Meta catalogue: the fields Advantage+ catalogue ads and Shops need, updated daily from your store. Free for 90 days.",
-  "h1": "Facebook and Instagram product feed, updated daily"
- },
- "instagram-shopping-feed.html": {
-  "title": "Instagram Product Catalogue Feed for Shopping | Trajekt",
-  "description": "Set up an Instagram product catalogue feed to tag products in posts, Reels and Stories. Your Meta catalogue kept accurate automatically. Free for 90 days.",
-  "h1": "Instagram product catalogue feed: tag products in posts, Reels and Stories"
- },
- "amazon-product-feed.html": {
-  "title": "Amazon Product Feed: Automate UK Flat Files | Trajekt",
-  "description": "Automate your Amazon UK product feed: Seller Central flat files built from Shopify or WooCommerce with the right category template, stock and prices in sync.",
-  "h1": "Amazon product feed with the right category templates and fields"
- },
- "microsoft-vehicle-ads.html": {
-  "title": "Microsoft Vehicle Ads: Bing Automotive Feed Setup | Trajekt",
-  "description": "Microsoft Vehicle Ads for UK dealers: the automotive feed Bing needs, how it differs from Google Vehicle ads, and how to run both from your DMS stock."
- },
- "shopify-product-feed.html": {
-  "title": "Shopify Product Feed for Google, Meta and ChatGPT | Trajekt",
-  "description": "One Shopify connection, every feed: Google Shopping, Meta, ChatGPT, TikTok and more, built from the Admin API and refreshed daily. Free for 90 days, no card.",
-  "h1": "Shopify product feed for every channel, from one connection"
- },
- "tiktok-shopping-feed.html": {
-  "title": "TikTok Shop Product Feed for UK Sellers | Trajekt",
-  "description": "Build your TikTok Shop UK product feed in the right CSV format from Shopify or WooCommerce, and keep stock and prices updated daily. Free for 90 days.",
-  "h1": "TikTok Shop product feed: get discovered on the For You page"
- },
- "criteo-product-feed.html": {
-  "title": "Criteo Product Feed for Dynamic Retargeting | Trajekt",
-  "description": "Build a Criteo product feed for dynamic retargeting: the fields Criteo needs, how to keep prices and stock in sync, and automatic updates from your store."
- },
- "ebay-product-feed.html": {
-  "title": "eBay Product Feed: List Your Catalogue on eBay | Trajekt",
-  "description": "Build an eBay product feed from Shopify or WooCommerce: the fields eBay UK needs, category mapping, and keeping stock and prices in sync automatically."
- },
- "onbuy-product-feed.html": {
-  "title": "OnBuy Product Feed: UK Marketplace Setup | Trajekt",
-  "description": "List your products on OnBuy with a correctly formatted product feed: the fields OnBuy needs, category mapping and automatic stock and price updates."
- },
- "idealo-feed.html": {
-  "title": "Idealo Product Feed for UK Price Comparison | Trajekt",
-  "description": "Build an Idealo product feed to list on the UK price comparison site: required fields, delivery costs and keeping prices accurate automatically."
- },
- "advertise-campervans.html": {
-  "title": "Advertise Campervans Online with Vehicle Ads | Trajekt",
-  "description": "Advertise campervans online through Google and Meta vehicle ads: the feed fields leisure dealers need, how to show van conversions properly, and who can run it."
- },
- "advertise-motorhomes.html": {
-  "title": "Advertise Motorhomes Online with Vehicle Ads | Trajekt",
-  "description": "Advertise motorhomes online through Google and Meta vehicle ads: the feed fields leisure dealers need, berths and layouts, and how to keep stock current."
- },
- "feed-disapprovals.html": {
-  "title": "Fix Google Shopping Feed Disapprovals | Trajekt",
-  "description": "Why Google Shopping disapproves products and how to fix each cause: GTINs, prices, availability, images and policy. Look up your error or get a free audit."
- },
- "for-agencies.html": {
-  "title": "Feed Management for PPC Agencies, White-Label | Trajekt",
-  "description": "Product feed management for PPC agencies: run every client's Google, Meta and Awin feeds from one account, white-label options, and specialist support."
- },
- "feed-audit.html": {
-  "title": "Free Google Shopping Feed Checker and Validator | Trajekt",
-  "description": "Free product feed checker and validator for Google Shopping, Meta and Awin. Paste a feed URL to score titles, GTINs, prices, images and required fields.",
-  "h1": "Free product feed checker: test your feed in seconds."
- },
- "blog/gtin-mpn-ean-which-identifiers.html": {
-  "title": "GTIN, MPN or EAN: Which Does Your Feed Need? | Trajekt"
- },
- "blog/ai-enrich-10000-descriptions.html": {
-  "title": "How to Enrich 10,000 Product Descriptions with AI | Trajekt"
- },
- "blog/google-shopping-disapprovals.html": {
-  "title": "Google Shopping Disapprovals: 8 Common Causes | Trajekt"
- },
- "blog/woocommerce-google-shopping-guide.html": {
-  "title": "WooCommerce to Google Shopping: Complete Guide | Trajekt"
- },
- "blog/ai-commerce-rise-of-conversational.html": {
-  "title": "Conversational Commerce and Your Product Feed | Trajekt"
- },
- "blog/feed-driven-campaign-segmentation-google-shopping.html": {
-  "title": "Segment Google Shopping Campaigns with Your Feed | Trajekt"
- },
- "blog/demand-gen-product-feed-guide.html": {
-  "title": "Demand Gen Product Feed: What Your Data Needs | Trajekt",
-  "h1": "Demand Gen product feed: how your data powers Google's Demand Gen ads"
- },
- "blog/awin-affiliate-feed-guide.html": {
-  "title": "Awin Affiliate Feed Setup: Complete UK Guide | Trajekt",
-  "description": "How to set up an Awin product feed correctly: field names, CSV format, required data, update frequency, and how to connect Awin to ChatGPT shopping."
- },
- "blog/custom-labels-advanced-guide.html": {
-  "title": "Google Custom Labels: Advanced Guide for UK Stores | Trajekt"
- },
- "blog/feed-scheduling-guide.html": {
-  "title": "Feed Scheduling: How Often to Refresh Each Channel | Trajekt"
- },
- "blog/kelkoo-vs-google-shopping.html": {
-  "title": "Kelkoo vs Google Shopping for UK Retailers | Trajekt"
- },
- "blog/microsoft-shopping-overlooked.html": {
-  "title": "Microsoft Shopping: The Channel UK Retailers Ignore | Trajekt"
- },
- "blog/onbuy-uk-marketplace-guide.html": {
-  "title": "OnBuy Product Feed Setup: UK Marketplace Guide | Trajekt"
- },
- "blog/pinterest-shopping-uk-guide.html": {
-  "title": "Pinterest Shopping Feed: Is It Worth It in the UK? | Trajekt"
- },
- "blog/shopify-to-chatgpt-end-to-end.html": {
-  "title": "Shopify to ChatGPT Shopping: The Full Feed Journey | Trajekt"
- },
- "blog/shopify-to-chatgpt.html": {
-  "title": "How to Get Your Shopify Store into ChatGPT Shopping | Trajekt"
- },
- "blog/tiktok-shop-uk-guide.html": {
-  "title": "TikTok Shop Feed Requirements for UK Merchants | Trajekt"
- },
- "blog/why-chatgpt-product-feed-matters.html": {
-  "title": "Why Your ChatGPT Product Feed Matters Most | Trajekt"
- },
- "google-product-category.html": {
-  "title": "Google Product Category Finder: Search Every ID | Trajekt"
- },
- "blog/ai-product-description-optimisation.html": {
-  "title": "Product Descriptions for AI Shopping Assistants | Trajekt"
- },
- "blog/product-images-feed-guide.html": {
-  "title": "Product Feed Image Requirements by Channel | Trajekt"
- },
- "openai-ads.html": {
-  "title": "ChatGPT Ads (OpenAI Ads): UK Merchant Guide | Trajekt",
-  "h1": "ChatGPT ads (OpenAI Ads): what UK merchants need to know"
- },
- "google-ai-mode-feed.html": {
-  "title": "Google AI Mode Shopping: Product Feed Guide (UK) | Trajekt"
- },
- "supplemental-feed.html": {
-  "title": "Supplemental Feeds in Merchant Center: UK Guide | Trajekt"
- },
- "product-feed-fields.html": {
-  "title": "Google Shopping Feed Specification: All Attributes | Trajekt",
-  "description": "The Google Shopping feed specification in plain English: every attribute, what UK shops must send, formats and limits, and the fields behind most disapprovals."
- },
- "gtin-checker.html": {
-  "title": "Free GTIN and EAN Checker: Check Digit Validator | Trajekt",
-  "h1": "GTIN and EAN checker: find the barcodes Google will reject."
- }
+  "autologica-vehicle-feed.html": {
+    "title": "Autologica Sky Vehicle Feed for Google and Meta Ads | Trajekt",
+    "description": "Get your Autologica Sky stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "automanager-vehicle-feed.html": {
+    "title": "AutoManager Vehicle Feed for Google and Meta Ads | Trajekt",
+    "description": "Get your AutoManager stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "autopromotor-vehicle-feed.html": {
+    "title": "Autopromotor Vehicle Feed for Google and Meta Ads | Trajekt",
+    "description": "Get your Autopromotor stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "autox-vehicle-feed.html": {
+    "title": "autoX Vehicle Feed for Google and Meta Ads | Trajekt",
+    "description": "Get your autoX stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "cardealer5-vehicle-feed.html": {
+    "title": "Car Dealer 5 Vehicle Feed for Google and Meta Ads | Trajekt",
+    "description": "Get your Car Dealer 5 stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "clickdms-vehicle-feed.html": {
+    "title": "ClickDMS Vehicle Feed for Google and Meta Ads | Trajekt",
+    "description": "Get your ClickDMS stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "dealercenter-vehicle-feed.html": {
+    "title": "DealerCenter Vehicle Feed for Google and Meta Ads | Trajekt",
+    "description": "Get your DealerCenter stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "dealerkit-vehicle-feed.html": {
+    "title": "DealerKit Vehicle Feed for Google and Meta Ads | Trajekt",
+    "description": "Get your DealerKit stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "dragondms-vehicle-feed.html": {
+    "title": "DragonDMS Vehicle Feed for Google and Meta Ads | Trajekt",
+    "description": "Get your DragonDMS stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "gemini-evolution-vehicle-feed.html": {
+    "title": "Gemini Evolution Feed for Google and Meta Vehicle Ads",
+    "description": "Get your Gemini Evolution stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "goxee-vehicle-feed.html": {
+    "title": "Goxee Dealer Vehicle Feed for Google and Meta Ads | Trajekt",
+    "description": "Get your Goxee Dealer stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "incadea-vehicle-feed.html": {
+    "title": "Incadea Vehicle Feed for Google and Meta Ads | Trajekt",
+    "description": "Get your Incadea stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "keyloop-vehicle-feed.html": {
+    "title": "Keyloop Vehicle Feed for Google and Meta Ads | Trajekt",
+    "description": "Get your Keyloop stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "motordesk-vehicle-feed.html": {
+    "title": "MotorDesk Vehicle Feed for Google and Meta Ads | Trajekt",
+    "description": "Get your MotorDesk stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "mydealershipview-vehicle-feed.html": {
+    "title": "MyDealershipView Feed for Google and Meta Vehicle Ads",
+    "description": "Get your MyDealershipView stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "reynolds-power-vehicle-feed.html": {
+    "title": "Reynolds POWER Vehicle Feed for Google and Meta Ads | Trajekt",
+    "description": "Get your Reynolds POWER stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "tekion-vehicle-feed.html": {
+    "title": "Tekion ARC Vehicle Feed for Google and Meta Ads | Trajekt",
+    "description": "Get your Tekion ARC stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "titan-dms-vehicle-feed.html": {
+    "title": "Titan DMS Vehicle Feed for Google and Meta Ads | Trajekt",
+    "description": "Get your Titan DMS stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "vehiso-vehicle-feed.html": {
+    "title": "Vehiso Vehicle Feed for Google and Meta Ads | Trajekt",
+    "description": "Get your Vehiso stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+  },
+  "product-feed-management.html": {
+    "title": "Product Feed Management Software and Service | Trajekt",
+    "description": "Product feed management for UK brands: software you run yourself, or specialists who build, monitor and fix your Google, Meta, Awin and AI feeds. Free audit."
+  },
+  "blog/dms-google-meta-vehicle-ads.html": {
+    "title": "UK Dealer Management Systems for Vehicle Ads (2026) | Trajekt",
+    "description": "The 15 DMS platforms most used by UK dealers, from Keyloop to Reynolds POWER, and how to get stock from each onto Google Vehicle ads and Meta."
+  },
+  "blog/google-vehicle-ads-uk-guide.html": {
+    "title": "Google Vehicle Ads UK: Complete Setup Guide (2026) | Trajekt",
+    "description": "How UK dealers set up Google Vehicle ads in 2026: accounts, the feed spec, VIN and store_code details, common disapprovals and feeding it from your DMS."
+  },
+  "blog/trajekt-for-automotive-what-it-does.html": {
+    "title": "What We Do for Car, Caravan and Motorhome Dealers | Trajekt",
+    "description": "A plain-English tour of how Trajekt runs feeds for dealers: direct DMS feeds, Google and Meta vehicle ads from one source, sold-stock removal and UK rules."
+  },
+  "blog/vehicle-feed-direct-vs-website.html": {
+    "description": "The usual path, DMS to website to plugin to Google, ages your vehicle data at every hop. Why a direct DMS-to-channel feed is fresher and harder to break."
+  },
+  "blog/vehicle-id-url-matching-meta.html": {
+    "title": "Meta Vehicle Ads Not Matching? Fix the Vehicle ID | Trajekt",
+    "description": "Meta dynamic vehicle ads only retarget when the feed's vehicle ID matches the ID your Pixel sends. Why they drift for UK dealers and how to line them up."
+  },
+  "navigator-feed.html": {
+    "title": "Navigator DMS Vehicle Feeds for Google and Meta | Trajekt",
+    "description": "Turn your Navigator DMS stock list into Google Vehicle ads, Meta and other feeds directly, with no website in the middle. Sold stock removed automatically."
+  },
+  "dms-vehicle-feeds.html": {
+    "title": "DMS Vehicle Feeds for Google and Meta Ads | Trajekt",
+    "description": "Turn stock from any UK dealer management system, from Keyloop to Reynolds POWER, into Google Vehicle ads and Meta feeds. Sold stock removed automatically."
+  },
+  "privacy.html": {
+    "title": "Privacy Policy | Trajekt Product Feed Management"
+  },
+  "terms.html": {
+    "title": "Terms of Service | Trajekt Product Feed Management",
+    "description": "The terms that govern your use of Trajekt's product feed platform and managed feed services, including accounts, billing, acceptable use and liability."
+  },
+  "404.html": {
+    "title": "Page Not Found | Trajekt Product Feeds"
+  },
+  "help/ai-credits.html": {
+    "description": "How AI credits work in Trajekt, topping up, tracking usage, and keeping enrichment costs predictable. Step-by-step help from the Trajekt feed team."
+  },
+  "help/ai-enrich-descriptions.html": {
+    "description": "Rewrite thin or missing product descriptions across your whole catalogue with Trajekt's AI enrichment. Step-by-step help from the Trajekt feed team."
+  },
+  "help/ai-vs-manual-rules.html": {
+    "description": "When to use AI enrichment and when a plain rule is better in Trajekt, and how to combine them. Step-by-step help from the Trajekt feed team."
+  },
+  "help/billing-and-credits.html": {
+    "description": "How to manage your Trajekt subscription and AI credits, payment, invoices, upgrades and top-ups. Step-by-step help from the Trajekt feed team."
+  },
+  "help/chatgpt-shopping-setup.html": {
+    "description": "Publish your catalogue to ChatGPT Shopping with Trajekt, an OpenAI-compliant JSONL feed delivered by SFTP. Step-by-step help from the Trajekt feed team."
+  },
+  "help/feed-delivery.html": {
+    "description": "Understand the two ways Trajekt delivers feeds, a hosted feed URL and SFTP push, and which channels use each. Step-by-step help from the Trajekt feed team."
+  },
+  "help/feed-errors.html": {
+    "description": "Diagnose and fix common feed run errors in Trajekt, connection failures, source problems and delivery issues. Step-by-step help from the Trajekt feed team."
+  },
+  "help/feed-formats.html": {
+    "description": "A plain-English guide to the feed formats Trajekt generates, XML, CSV and JSONL, and which channels use each. Step-by-step help from the Trajekt feed team."
+  },
+  "help/feed-schedules.html": {
+    "description": "Set how often Trajekt refreshes your feeds so prices, stock and new products stay current on every channel. Step-by-step help from the Trajekt feed team."
+  },
+  "help/invite-team.html": {
+    "description": "Add colleagues to your Trajekt account, manage access and collaborate on feeds without sharing a login. Step-by-step help from the Trajekt feed team."
+  },
+  "help/merchant-center-disapprovals.html": {
+    "description": "The most common reasons Google disapproves products and how to fix each one from your Trajekt feed. Step-by-step help from the Trajekt feed team."
+  },
+  "help/microsoft-bing-setup.html": {
+    "description": "Connect a Trajekt feed to Microsoft Merchant Center for Bing Shopping and the Microsoft Audience Network. Step-by-step help from the Trajekt feed team."
+  },
+  "help/multi-store.html": {
+    "description": "Run feeds for several stores from one Trajekt account, ideal for multi-brand retailers and agencies. Step-by-step help from the Trajekt feed team."
+  },
+  "help/pinterest-setup.html": {
+    "description": "Publish your catalogue to Pinterest with Trajekt to enable Product Pins and Pinterest shopping ads. Step-by-step help from the Trajekt feed team."
+  },
+  "help/products-dropping-out.html": {
+    "description": "Why a Trajekt feed shows fewer products than expected, or none at all, and how to diagnose it fast. Step-by-step help from the Trajekt feed team."
+  },
+  "help/rule-order.html": {
+    "description": "Understand how Trajekt applies rules in sequence so you can layer several transformations without conflicts. Step-by-step help from the Trajekt feed team."
+  },
+  "help/tiktok-shop-setup.html": {
+    "description": "Generate a TikTok-format product feed with Trajekt for TikTok Shopping ads and catalogue listings. Step-by-step help from the Trajekt feed team."
+  },
+  "help/white-label.html": {
+    "description": "Present Trajekt under your own agency branding on the Agency plan, with sub-accounts for each client. Step-by-step help from the Trajekt feed team."
+  },
+  "vs/channable.html": {
+    "title": "Channable Alternative: Trajekt vs Channable Compared | Trajekt",
+    "description": "Looking for a Channable alternative? Compare Channable and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
+    "h1": "Channable alternative: Trajekt vs Channable"
+  },
+  "vs/channeladvisor.html": {
+    "title": "ChannelAdvisor Alternative: Trajekt vs Rithum | Trajekt",
+    "description": "Looking for a ChannelAdvisor alternative? Compare ChannelAdvisor and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
+    "h1": "ChannelAdvisor alternative: Trajekt vs ChannelAdvisor (Rithum)"
+  },
+  "vs/datafeedwatch.html": {
+    "title": "DataFeedWatch Alternative: Trajekt vs DataFeedWatch | Trajekt",
+    "description": "Looking for a DataFeedWatch alternative? Compare DataFeedWatch and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
+    "h1": "DataFeedWatch alternative: Trajekt vs DataFeedWatch"
+  },
+  "vs/feedonomics.html": {
+    "title": "Feedonomics Alternative: Trajekt vs Feedonomics | Trajekt",
+    "description": "Looking for a Feedonomics alternative? Compare Feedonomics and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
+    "h1": "Feedonomics alternative: Trajekt vs Feedonomics"
+  },
+  "vs/feedoptimise.html": {
+    "title": "Feedoptimise Alternative: Trajekt vs Feedoptimise | Trajekt",
+    "description": "Looking for a Feedoptimise alternative? Compare Feedoptimise and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
+    "h1": "Feedoptimise alternative: Trajekt vs Feedoptimise"
+  },
+  "vs/feedseo.html": {
+    "title": "FeedSEO Alternative: Trajekt vs FeedSEO Compared | Trajekt",
+    "description": "Looking for a FeedSEO alternative? Compare FeedSEO and Trajekt on features, channels, pricing and support, plus a managed option where UK specialists run your feeds.",
+    "h1": "FeedSEO alternative: Trajekt vs FeedSEO"
+  },
+  "vs/simprosys.html": {
+    "title": "Simprosys Alternative: Trajekt vs Simprosys Compared | Trajekt",
+    "description": "Looking for a Simprosys alternative? Compare Simprosys and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
+    "h1": "Simprosys alternative: Trajekt vs Simprosys"
+  },
+  "perplexity-product-feed.html": {
+    "title": "Perplexity Product Feed: Shopping Feed Setup | Trajekt",
+    "description": "Get your products into Perplexity shopping results: the product feed it reads, the fields that matter, and how to keep it accurate. Do it yourself or we run it.",
+    "h1": "Perplexity product feed: get into Perplexity's AI shopping results"
+  },
+  "pricing.html": {
+    "title": "Pricing: Managed Feed Management or Self-Serve | Trajekt",
+    "description": "Fully managed from £300 a month after a free audit, or run it yourself: every platform plan free for 90 days, no card. Then from £19 a month."
+  },
+  "free-product-feed-tool.html": {
+    "title": "Free Product Feed Tool: A Free Plan, Not a Trial | Trajekt",
+    "description": "A genuinely free product feed tool: 50 products, 1 store and 2 feeds on any channel, with no expiry and no card. Every paid plan is also free for 90 days."
+  },
+  "google-shopping-feed.html": {
+    "title": "Google Shopping Feed Management for UK Stores | Trajekt",
+    "description": "Google Shopping feed management for UK retailers: build your feed from Shopify, WooCommerce or Magento, fix disapprovals and keep it current. Free for 90 days.",
+    "h1": "Google Shopping feed management that converts, not just validates"
+  },
+  "for-automotive.html": {
+    "title": "Automotive Feed Management for UK Dealers | Trajekt",
+    "description": "Automotive feed management for UK dealers: we turn your DMS stock into accurate, approved vehicle feeds for Meta, Google and Microsoft ads. Free feed audit."
+  },
+  "microsoft-shopping-feed.html": {
+    "title": "Microsoft Merchant Center: Bing Shopping Feed | Trajekt",
+    "description": "Set up a Microsoft Merchant Center store and a product feed for Microsoft Shopping: Bing shopping feed requirements, Google Import, free listings, UK tips.",
+    "h1": "Bing Shopping feed: reach the searchers your Google campaigns miss"
+  },
+  "chatgpt-product-feed.html": {
+    "title": "ChatGPT Shopping Feed: Submit Products to ChatGPT | Trajekt",
+    "description": "How to submit your products to ChatGPT Shopping: the product feed format OpenAI reads, required fields, and automatic delivery from Shopify or WooCommerce.",
+    "h1": "ChatGPT shopping feed: put your products inside ChatGPT"
+  },
+  "pinterest-product-feed.html": {
+    "title": "Pinterest Product Feed: Catalogue Setup Guide | Trajekt",
+    "description": "Set up a Pinterest product feed and turn your catalogue into shoppable Pins. Built from Shopify or WooCommerce and updated automatically. Free for 90 days.",
+    "h1": "Pinterest product feed: turn your whole catalogue into shoppable Pins"
+  },
+  "meta-shopping-feed.html": {
+    "title": "Facebook Product Feed: Meta Catalogue Setup | Trajekt",
+    "description": "Build a Facebook product feed for your Meta catalogue: the fields Advantage+ catalogue ads and Shops need, updated daily from your store. Free for 90 days.",
+    "h1": "Facebook and Instagram product feed, updated daily"
+  },
+  "instagram-shopping-feed.html": {
+    "title": "Instagram Product Catalogue Feed for Shopping | Trajekt",
+    "description": "Set up an Instagram product catalogue feed to tag products in posts, Reels and Stories. Your Meta catalogue kept accurate automatically. Free for 90 days.",
+    "h1": "Instagram product catalogue feed: tag products in posts, Reels and Stories"
+  },
+  "amazon-product-feed.html": {
+    "title": "Amazon Product Feed: Automate UK Flat Files | Trajekt",
+    "description": "Automate your Amazon UK product feed: Seller Central flat files built from Shopify or WooCommerce with the right category template, stock and prices in sync.",
+    "h1": "Amazon product feed with the right category templates and fields"
+  },
+  "microsoft-vehicle-ads.html": {
+    "title": "Microsoft Vehicle Ads: Bing Automotive Feed Setup | Trajekt",
+    "description": "Microsoft Vehicle Ads for UK dealers: the automotive feed Bing needs, how it differs from Google Vehicle ads, and how to run both from your DMS stock."
+  },
+  "shopify-product-feed.html": {
+    "title": "Shopify Product Feed for Google, Meta and ChatGPT | Trajekt",
+    "description": "One Shopify connection, every feed: Google Shopping, Meta, ChatGPT, TikTok and more, built from the Admin API and refreshed daily. Free for 90 days, no card.",
+    "h1": "Shopify product feed for every channel, from one connection"
+  },
+  "tiktok-shopping-feed.html": {
+    "title": "TikTok Shop Product Feed for UK Sellers | Trajekt",
+    "description": "Build your TikTok Shop UK product feed in the right CSV format from Shopify or WooCommerce, and keep stock and prices updated daily. Free for 90 days.",
+    "h1": "TikTok Shop product feed: get discovered on the For You page"
+  },
+  "criteo-product-feed.html": {
+    "title": "Criteo Product Feed for Dynamic Retargeting | Trajekt",
+    "description": "Build a Criteo product feed for dynamic retargeting: the fields Criteo needs, how to keep prices and stock in sync, and automatic updates from your store."
+  },
+  "ebay-product-feed.html": {
+    "title": "eBay Product Feed: List Your Catalogue on eBay | Trajekt",
+    "description": "Build an eBay product feed from Shopify or WooCommerce: the fields eBay UK needs, category mapping, and keeping stock and prices in sync automatically."
+  },
+  "onbuy-product-feed.html": {
+    "title": "OnBuy Product Feed: UK Marketplace Setup | Trajekt",
+    "description": "List your products on OnBuy with a correctly formatted product feed: the fields OnBuy needs, category mapping and automatic stock and price updates."
+  },
+  "idealo-feed.html": {
+    "title": "Idealo Product Feed for UK Price Comparison | Trajekt",
+    "description": "Build an Idealo product feed to list on the UK price comparison site: required fields, delivery costs and keeping prices accurate automatically."
+  },
+  "advertise-campervans.html": {
+    "title": "Advertise Campervans Online with Vehicle Ads | Trajekt",
+    "description": "Advertise campervans online through Google and Meta vehicle ads: the feed fields leisure dealers need, how to show van conversions properly, and who can run it."
+  },
+  "advertise-motorhomes.html": {
+    "title": "Advertise Motorhomes Online with Vehicle Ads | Trajekt",
+    "description": "Advertise motorhomes online through Google and Meta vehicle ads: the feed fields leisure dealers need, berths and layouts, and how to keep stock current."
+  },
+  "feed-disapprovals.html": {
+    "title": "Fix Google Shopping Feed Disapprovals | Trajekt",
+    "description": "Why Google Shopping disapproves products and how to fix each cause: GTINs, prices, availability, images and policy. Look up your error or get a free audit."
+  },
+  "for-agencies.html": {
+    "title": "Feed Management for PPC Agencies, White-Label | Trajekt",
+    "description": "Product feed management for PPC agencies: run every client's Google, Meta and Awin feeds from one account, white-label options, and specialist support."
+  },
+  "feed-audit.html": {
+    "title": "Free Google Shopping Feed Checker and Validator | Trajekt",
+    "description": "Free product feed checker and validator for Google Shopping, Meta and Awin. Paste a feed URL to score titles, GTINs, prices, images and required fields.",
+    "h1": "Free product feed checker: test your feed in seconds."
+  },
+  "blog/gtin-mpn-ean-which-identifiers.html": {
+    "title": "GTIN, MPN or EAN: Which Does Your Feed Need? | Trajekt"
+  },
+  "blog/ai-enrich-10000-descriptions.html": {
+    "title": "How to Enrich 10,000 Product Descriptions with AI | Trajekt"
+  },
+  "blog/google-shopping-disapprovals.html": {
+    "title": "Google Shopping Disapprovals: 8 Common Causes | Trajekt"
+  },
+  "blog/woocommerce-google-shopping-guide.html": {
+    "title": "WooCommerce to Google Shopping: Complete Guide | Trajekt"
+  },
+  "blog/ai-commerce-rise-of-conversational.html": {
+    "title": "Conversational Commerce and Your Product Feed | Trajekt"
+  },
+  "blog/feed-driven-campaign-segmentation-google-shopping.html": {
+    "title": "Segment Google Shopping Campaigns with Your Feed | Trajekt"
+  },
+  "blog/demand-gen-product-feed-guide.html": {
+    "title": "Demand Gen Product Feed: What Your Data Needs | Trajekt",
+    "h1": "Demand Gen product feed: how your data powers Google's Demand Gen ads"
+  },
+  "blog/awin-affiliate-feed-guide.html": {
+    "title": "Awin Affiliate Feed Setup: Complete UK Guide | Trajekt",
+    "description": "How to set up an Awin product feed correctly: field names, CSV format, required data, update frequency, and how to connect Awin to ChatGPT shopping."
+  },
+  "blog/custom-labels-advanced-guide.html": {
+    "title": "Google Custom Labels: Advanced Guide for UK Stores | Trajekt"
+  },
+  "blog/feed-scheduling-guide.html": {
+    "title": "Feed Scheduling: How Often to Refresh Each Channel | Trajekt"
+  },
+  "blog/kelkoo-vs-google-shopping.html": {
+    "title": "Kelkoo vs Google Shopping for UK Retailers | Trajekt"
+  },
+  "blog/microsoft-shopping-overlooked.html": {
+    "title": "Microsoft Shopping: The Channel UK Retailers Ignore | Trajekt"
+  },
+  "blog/onbuy-uk-marketplace-guide.html": {
+    "title": "OnBuy Product Feed Setup: UK Marketplace Guide | Trajekt"
+  },
+  "blog/pinterest-shopping-uk-guide.html": {
+    "title": "Pinterest Shopping Feed: Is It Worth It in the UK? | Trajekt"
+  },
+  "blog/shopify-to-chatgpt-end-to-end.html": {
+    "title": "Shopify to ChatGPT Shopping: The Full Feed Journey | Trajekt"
+  },
+  "blog/shopify-to-chatgpt.html": {
+    "title": "How to Get Your Shopify Store into ChatGPT Shopping | Trajekt"
+  },
+  "blog/tiktok-shop-uk-guide.html": {
+    "title": "TikTok Shop Feed Requirements for UK Merchants | Trajekt"
+  },
+  "blog/why-chatgpt-product-feed-matters.html": {
+    "title": "Why Your ChatGPT Product Feed Matters Most | Trajekt"
+  },
+  "google-product-category.html": {
+    "title": "Google Product Category Finder: Search Every ID | Trajekt"
+  },
+  "blog/ai-product-description-optimisation.html": {
+    "title": "Product Descriptions for AI Shopping Assistants | Trajekt"
+  },
+  "blog/product-images-feed-guide.html": {
+    "title": "Product Feed Image Requirements by Channel | Trajekt"
+  },
+  "openai-ads.html": {
+    "title": "ChatGPT Ads (OpenAI Ads): UK Merchant Guide | Trajekt",
+    "h1": "ChatGPT ads (OpenAI Ads): what UK merchants need to know"
+  },
+  "google-ai-mode-feed.html": {
+    "title": "Google AI Mode Shopping: Product Feed Guide (UK) | Trajekt"
+  },
+  "supplemental-feed.html": {
+    "title": "Supplemental Feeds in Merchant Center: UK Guide | Trajekt"
+  },
+  "product-feed-fields.html": {
+    "title": "Google Shopping Feed Specification: All Attributes | Trajekt",
+    "description": "The Google Shopping feed specification in plain English: every attribute, what UK shops must send, formats and limits, and the fields behind most disapprovals."
+  },
+  "gtin-checker.html": {
+    "title": "Free GTIN and EAN Checker: Check Digit Validator | Trajekt",
+    "h1": "GTIN and EAN checker: find the barcodes Google will reject."
+  }
 }
