@@ -1,7 +1,7 @@
 <!--META
 {
  "title": "Free Product Feed Audit: Google, Meta and Awin | Trajekt",
- "description": "Check your product feed free in seconds, or get a specialist audit. Scores titles, identifiers, pricing, images and required fields for Google, Meta and Awin.",
+ "description": "Check your product feed free in seconds against over 150 Google Shopping rules, including the new AI attributes. Scores titles, apparel fields, identifiers, images and more, or get a specialist audit.",
  "path": "/feed-audit",
  "breadcrumb": [["Home", "/"], ["Free feed audit", "/feed-audit"]],
  "schema": [
@@ -11,11 +11,12 @@
    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP", "availability": "https://schema.org/InStock"}},
   {"@type": "WebApplication", "@id": "https://www.trajekt.co.uk/feed-audit#checker", "name": "Trajekt feed health checker", "url": "https://www.trajekt.co.uk/feed-audit#check",
    "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "isAccessibleForFree": true,
-   "description": "Scores a product feed (XML, CSV, JSON or a Shopify store) for Google Shopping, Meta, ChatGPT, Google Vehicle ads or Awin: required fields, titles, identifiers, categories, images, pricing, descriptions and availability.",
+   "description": "Scores a product feed (XML, CSV, JSON or a Shopify store) for Google Shopping, Meta, ChatGPT, Google Vehicle ads or Awin. For Google it runs over 150 rule-based checks from Google's product data specification: titles, descriptions, images, apparel fields, identifiers, categories, variants and the AI attributes.",
    "provider": {"@id": "https://www.trajekt.co.uk/#organization"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}},
   {"@type": "FAQPage", "mainEntity": [
    {"@type": "Question", "name": "Is the feed audit really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There is no charge and no obligation. We review your feed, write up what we find and walk you through it. If fixing it yourself is the right answer, we will say so."}},
-   {"@type": "Question", "name": "What does the instant feed check look at?", "acceptedAnswer": {"@type": "Answer", "text": "It reads your feed once and scores it against the channel you pick: required fields, titles, identifiers and brand, categories, images, pricing, descriptions and availability. You see the score and the top issues straight away, and the full list with the products affected when you add your email. We do not store your feed."}},
+   {"@type": "Question", "name": "What does the instant feed check look at?", "acceptedAnswer": {"@type": "Answer", "text": "For Google Shopping it runs over 150 rule-based checks taken from Google's product data specification: titles, descriptions, links and images, price and availability, categories, brand and barcodes, the apparel fields Google requires in the UK, variants, and the AI attributes Google uses in AI Mode. No AI guesswork: every finding is a rule your feed either passes or fails. You see the score and the top issues straight away, and every issue with what we found on your products when you add your email. We do not store your feed."}},
+   {"@type": "Question", "name": "Why can't the checker see my barcodes on Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "A Shopify store's public product data does not include barcodes or the Google category, and Google apps often keep gender, age group and colour in hidden fields. So when you check a Shopify store we never score what we cannot see, and we tell you when a finding depends on what your Google app adds. Paste your Google feed link instead to check everything."}},
    {"@type": "Question", "name": "What access do you need for a feed audit?", "acceptedAnswer": {"@type": "Answer", "text": "Usually just your website and, if you have one, your feed URL. For channel diagnostics we can work from screenshots or from read-only user access that you grant through Merchant Center, Commerce Manager or Awin. We never ask for passwords."}},
    {"@type": "Question", "name": "Do I need to be a Trajekt customer?", "acceptedAnswer": {"@type": "Answer", "text": "No. We audit feeds wherever they are built: your platform's own app, another feed tool, a DMS export or a hand-made spreadsheet."}},
    {"@type": "Question", "name": "Which channels can you audit?", "acceptedAnswer": {"@type": "Answer", "text": "Google Shopping and Merchant Center, Google Vehicle ads, Meta catalogues and Automotive Inventory Ads, Microsoft Shopping, Awin and other affiliate networks, TikTok, Pinterest, price comparison sites and AI shopping feeds such as ChatGPT and Perplexity."}},
@@ -29,7 +30,7 @@
   {{BREADCRUMB}}
   <span class="pill"><span class="d"></span>Free, instant, no sign-up to start</span>
   <h1 class="x-h1">Audit your product feed, free.</h1>
-  <p class="x-lead">Paste your feed link and get a health score in seconds, from the same checks Trajekt runs on every feed it builds. Want a person to go through it with you? Ask for a specialist audit further down.</p>
+  <p class="x-lead">Paste your feed link or Shopify store and get a health score in seconds. For Google Shopping that means over 150 checks taken straight from Google's product data specification, the same checks Trajekt runs on every feed it builds. Want a person to go through it with you? Ask for a specialist audit further down.</p>
   <div class="x-micro"><span>{{ICON:clock}}Results in seconds</span><span>{{ICON:shield}}Nothing stored, no passwords</span><span>{{ICON:user}}Specialist review on request</span></div>
  </div>
 </section>
@@ -50,6 +51,25 @@
    <p class="form-status" role="status" aria-live="polite"></p>
   </form>
   <div class="fc-result" id="fc-result" hidden></div>
+ </div>
+</section>
+
+<section class="x-sec tight" id="google-checks">
+ <div class="x-wrap">
+  <span class="x-eyebrow">What the Google check looks at</span>
+  <h2 class="x-h2">Over 150 rules, straight from Google's specification.</h2>
+  <p class="x-lead" style="max-width:760px">Each one is a plain rule your products pass or fail, so every point off your score points to something real you can fix. A few of the things it catches:</p>
+  <div class="fa-checks">
+   <div class="fa-check"><h3>Titles</h3><p>Promotional words, prices, delivery wording, your shop name, capitals for emphasis, and titles too short for Google to match on.</p><div class="fa-ba"><div><span>Avoid</span>Oak Side Table - FREE DELIVERY</div><div><span>Better</span>Solid Oak Side Table with Drawer, 50 cm</div></div></div>
+   <div class="fa-check"><h3>Descriptions</h3><p>Delivery dates, returns policies, links and sales copy that Google disallows, plus thin text that gives Google nothing to read.</p><div class="fa-ba"><div><span>Avoid</span>Order by Friday 19th for Christmas delivery!</div><div><span>Better</span>Hand-finished sterling silver charm, 12 mm, with a lobster clasp.</div></div></div>
+   <div class="fa-check"><h3>Clothing and accessories</h3><p>In the UK Google requires colour, gender and age group on clothing, shoes, bags and jewellery, and size on clothing and shoes. We work out which of your products that applies to.</p><div class="fa-ba"><div><span>Avoid</span>colour: Black, Gold</div><div><span>Better</span>colour: Black/Gold</div></div></div>
+   <div class="fa-check"><h3>Categories</h3><p>Google category IDs that are not in Google's list or stop at the top level, and one-word product types that tell Google little.</p><div class="fa-ba"><div><span>Avoid</span>product type: charm</div><div><span>Better</span>Jewellery > Charms > Sterling Silver Charms</div></div></div>
+   <div class="fa-check"><h3>Images</h3><p>Placeholder images, unsupported file types, thumbnail-sized links and images that are missing altogether.</p></div>
+   <div class="fa-check"><h3>Barcodes and brand</h3><p>GTINs with the wrong length or check digit, restricted and coupon ranges, spreadsheet damage like 5.06E+12, and placeholder brands such as "Generic".</p></div>
+   <div class="fa-check"><h3>Price and availability</h3><p>Missing currencies, sale prices that are not lower, sales that have ended, pre-orders without a date and prices far out of line with similar products.</p></div>
+   <div class="fa-check"><h3>Variants</h3><p>Sizes and colours that are not grouped together, variants that cannot be told apart, and colour options all showing the same photo.</p></div>
+   <div class="fa-check fa-ai fa-wide"><h3>Google's AI attributes</h3><p>Product highlights, product details, questions and answers, popularity rank, related products and variant options. Google uses them in AI Mode and conversational search. They are optional, which makes them easy to miss.</p><div class="fa-ba"><div><span>Avoid</span>No highlights</div><div><span>Better</span>Solid 925 sterling silver | Fits standard charm bracelets | Gift boxed</div></div></div>
+  </div>
  </div>
 </section>
 
@@ -147,7 +167,8 @@
   <h2 class="x-h2">Before you run it.</h2>
   <div class="x-faq">
    <details open><summary>Is the feed audit really free?</summary><div class="a"><p>Yes. There is no charge and no obligation. We review your feed, write up what we find and walk you through it. If fixing it yourself is the right answer, we will say so.</p></div></details>
-   <details><summary>What does the instant feed check look at?</summary><div class="a"><p>It reads your feed once and scores it against the channel you pick: required fields, titles, identifiers and brand, categories, images, pricing, descriptions and availability. You see the score and the top issues straight away, and the full list with the products affected when you add your email. We do not store your feed.</p></div></details>
+   <details><summary>What does the instant feed check look at?</summary><div class="a"><p>For Google Shopping it runs over 150 rule-based checks taken from Google's product data specification: titles, descriptions, links and images, price and availability, categories, brand and barcodes, the apparel fields Google requires in the UK, variants, and the AI attributes Google uses in AI Mode. No AI guesswork: every finding is a rule your feed either passes or fails. You see the score and the top issues straight away, and every issue with what we found on your products when you add your email. We do not store your feed.</p></div></details>
+   <details><summary>Why can't you see my barcodes on Shopify?</summary><div class="a"><p>A Shopify store's public product data does not include barcodes or the Google category, and Google apps often keep gender, age group and colour in hidden fields. So when you check a Shopify store we never score what we cannot see, and we tell you when a finding depends on what your Google app adds. Paste your Google feed link instead to check everything.</p></div></details>
    <details><summary>What access do you need?</summary><div class="a"><p>Usually just your website and, if you have one, your feed URL. For channel diagnostics we can work from screenshots, or from read-only user access that you grant through Merchant Center, Commerce Manager or Awin. We never ask for passwords.</p></div></details>
    <details><summary>Do I need to be a Trajekt customer?</summary><div class="a"><p>No. We audit feeds wherever they are built: your platform's own app, another feed tool, a DMS export or a hand-made spreadsheet.</p></div></details>
    <details><summary>Which channels can you audit?</summary><div class="a"><p>Google Shopping and Merchant Center, Google Vehicle ads, Meta catalogues and Automotive Inventory Ads, Microsoft Shopping, Awin and other affiliate networks, TikTok, Pinterest, price comparison sites and AI shopping feeds such as ChatGPT and Perplexity.</p></div></details>

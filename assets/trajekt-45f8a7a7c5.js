@@ -250,6 +250,24 @@
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function n(x) { return Number(x || 0).toLocaleString('en-GB'); }
+  // Google reports come from the shared rule engine: friendlier severity words, areas, coverage.
+  function isGoogle(r) { return !!(r && r.checksRun && r.source && r.source.channel === 'google'); }
+  var SEV_WORD = { critical: 'Fix now', warning: 'Worth fixing', opportunity: 'Opportunity', info: 'Notice' };
+  function sevLabel(r, sev) { return isGoogle(r) ? (SEV_WORD[sev] || sev) : sev; }
+  function covTone(c) { return c.level === 'optional' ? 'var(--accent2)' : c.pct >= 98 ? 'var(--green)' : (c.pct >= 70 || c.level === 'recommended') ? 'var(--amber)' : 'var(--red)'; }
+  function coverage(r) {
+    if (!isGoogle(r) || !r.coverage) return '';
+    var row = function (c, ai) {
+      if (!c.applies) return '<div class="fc-cv na"><span class="l">' + esc(c.label) + '</span><span class="v">Not needed for your products</span></div>';
+      var col = ai ? (c.pct >= 80 ? 'var(--green)' : c.pct > 0 ? 'var(--amber)' : 'var(--t3)') : covTone(c);
+      return '<div class="fc-cv"><span class="l">' + esc(c.label) + (c.level === 'required' && !ai ? ' <em>Required</em>' : '') + (c.maybe ? ' <i>not public</i>' : '') + '</span>' +
+        '<span class="bar"><b style="width:' + Math.max(c.pct, 1.5) + '%;background:' + col + '"></b></span><span class="v" style="color:' + col + '">' + c.pct + '%</span></div>';
+    };
+    var cat = r.categories || {};
+    var catLine = cat.apparel ? n(cat.apparel) + ' of your products look like clothing or accessories, so Google requires colour, gender and age group on them' + (cat.clothingShoes ? ', and size on ' + n(cat.clothingShoes) + ' clothing and shoe items' : '') + '.' : 'No clothing or accessories found, so Google\'s apparel rules do not apply.';
+    return '<div class="fc-covgrid"><div class="fc-covcard"><h4>What Google gets from your products</h4><p>' + esc(catLine) + '</p>' + r.coverage.map(function (c) { return row(c, false); }).join('') + '</div>' +
+      '<div class="fc-covcard"><h4>Google AI readiness</h4><p>Optional attributes Google uses in AI Mode, conversational search and agentic checkout. They do not affect approval, but they are what Google quotes when shoppers ask questions.</p>' + (r.ai || []).map(function (c) { return row(c, true); }).join('') + '</div></div>';
+  }
   function tone(p) { return p >= 90 ? 'var(--green)' : p >= 70 ? 'var(--amber)' : 'var(--red)'; }
   function post(body) {
     return fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
@@ -270,10 +288,19 @@
     if (s.note) notes.push(s.note);
     if (s.sampled) notes.push('Your feed is large, so the first 20,000 products were checked.');
     else if (s.truncated) notes.push('Your feed is large, so we checked the part that downloaded in time.');
-    notes.push('Scored strictly: every issue costs points, and a critical issue caps the score at 45.');
+    var g = isGoogle(r);
+    notes.push(g ? 'Every point lost is tied to an issue listed below.' : 'Scored strictly: every issue costs points, and a critical issue caps the score at 45.');
+    var found = g
+      ? n(r.total) + ' products checked against ' + n(r.checksRun) + ' Google rules. ' + (function () {
+          var parts = [];
+          if (c.critical) parts.push(c.critical + ' to fix now');
+          if (c.warning) parts.push(c.warning + ' worth fixing');
+          if (c.opportunity) parts.push(c.opportunity + ' opportunit' + (c.opportunity === 1 ? 'y' : 'ies'));
+          return parts.length ? 'Found ' + (parts.length > 1 ? parts.slice(0, -1).join(', ') + ' and ' + parts[parts.length - 1] : parts[0]) + '.' : 'Nothing to fix.';
+        })()
+      : n(r.total) + ' products checked against ' + esc(s.channelLabel) + '. ' + c.critical + ' critical, ' + c.warning + ' warning' + (c.warning === 1 ? '' : 's') + ' and ' + c.info + ' notice' + (c.info === 1 ? '' : 's') + ' found.';
     return '<div class="fc-head">' + ring(r.score) + '<div><span class="x-eyebrow">Feed health score' + (r.grade ? ': ' + esc(r.grade) : '') + '</span><h3>' + esc(name) + '</h3>' +
-      '<p>' + n(r.total) + ' products checked against ' + esc(s.channelLabel) + '. ' +
-      c.critical + ' critical, ' + c.warning + ' warning' + (c.warning === 1 ? '' : 's') + ' and ' + c.info + ' notice' + (c.info === 1 ? '' : 's') + ' found.</p>' +
+      '<p>' + found + '</p>' +
       (notes.length ? '<p class="fc-note">' + esc(notes.join(' ')) + '</p>' : '') + '</div></div>';
   }
   function dims(r) {
@@ -288,21 +315,24 @@
     if (/title/i.test(title) && !/no title/i.test(title)) return ['/google-shopping-title-checker', 'Grade titles with the title checker'];
     return null;
   }
-  function issueRow(i, full) {
-    var ex = '', tool = toolFor(i.title || '');
+  function issueRow(i, full, r) {
+    var ex = '', tool = toolFor(i.title || ''), ba = '';
     if (full && i.examples && i.examples.length) {
-      ex = '<details class="fc-ex"><summary>Show affected products</summary><ul>' + i.examples.map(function (e) {
+      var withFound = i.examples.some(function (e) { return e.found; });
+      ex = '<details class="fc-ex"' + (withFound ? ' open' : '') + '><summary>' + (withFound ? 'What we found' : 'Show affected products') + '</summary><ul' + (withFound ? ' class="found"' : '') + '>' + i.examples.map(function (e) {
         var t = esc(e.title || e.id || 'Untitled product');
-        return '<li>' + (e.link ? '<a href="' + esc(e.link) + '" target="_blank" rel="noopener nofollow">' + t + '</a>' : t) + '</li>';
-      }).join('') + (i.count > i.examples.length ? '<li>and ' + n(i.count - i.examples.length) + ' more</li>' : '') + '</ul></details>';
+        var prod = e.link ? '<a href="' + esc(e.link) + '" target="_blank" rel="noopener nofollow">' + t + '</a>' : t;
+        return '<li>' + (e.found ? '<code>' + esc(e.found) + '</code><span>' + prod + '</span>' : prod) + '</li>';
+      }).join('') + (i.count > i.examples.length ? '<li class="more">and ' + n(i.count - i.examples.length) + ' more</li>' : '') + '</ul></details>';
     }
-    return '<li><div class="fc-issue"><span class="fc-sev ' + i.sev + '">' + i.sev + '</span><div><h4>' + esc(i.title) + '</h4><p>' + esc(i.detail) + '</p>' +
-      (tool ? '<a class="fc-tool" href="' + tool[0] + '">' + tool[1] + '</a>' : '') +
+    if (i.example && i.example.bad) ba = '<div class="fc-ba"><div><span>Avoid</span>' + esc(i.example.bad) + '</div><div><span>Better</span>' + esc(i.example.good) + '</div></div>';
+    return '<li><div class="fc-issue"><span class="fc-sev ' + i.sev + '">' + esc(sevLabel(r, i.sev)) + '</span><div><h4>' + esc(i.title) + '</h4><p>' + esc(i.detail) + '</p>' +
+      (tool ? '<a class="fc-tool" href="' + tool[0] + '">' + tool[1] + '</a>' : '') + ba +
       (full && i.fixable ? '<span class="fc-fix">Fixable in bulk with a Trajekt rule</span>' : '') + ex + '</div>' +
       '<div class="n">' + n(i.count) + '<small>' + i.pct + '% of products</small></div></div></li>';
   }
-  function lockedRow(l) {
-    return '<li class="fc-lock"><div class="fc-issue"><span class="fc-sev ' + l.sev + '">' + l.sev + '</span><div><h4 aria-hidden="true">Hidden issue, unlock to see it</h4></div>' +
+  function lockedRow(l, r) {
+    return '<li class="fc-lock"><div class="fc-issue"><span class="fc-sev ' + l.sev + '">' + esc(sevLabel(r, l.sev)) + '</span><div><h4 aria-hidden="true">Hidden issue, unlock to see it</h4></div>' +
       '<div class="n">' + n(l.count) + '<small>products</small></div></div></li>';
   }
   function cta(r) {
@@ -329,12 +359,14 @@
   }
 
   function renderTeaser(r) {
-    var shown = r.issues.map(function (i) { return issueRow(i, false); }).join('');
-    var locked = (r.locked || []).map(lockedRow).join('');
+    var shown = r.issues.map(function (i) { return issueRow(i, false, r); }).join('');
+    var lk = r.locked || [];
+    var locked = lk.slice(0, 6).map(function (l) { return lockedRow(l, r); }).join('') +
+      (lk.length > 6 ? '<li class="fc-lock-more">and ' + (lk.length - 6) + ' more hidden issue' + (lk.length - 6 === 1 ? '' : 's') + '</li>' : '');
     var gate = '';
     if ((r.locked || []).length || r.issues.length) {
       gate = '<div class="fc-gate"><h4>' + ((r.locked || []).length ? 'Unlock the other ' + r.locked.length + ' issue' + (r.locked.length === 1 ? '' : 's') + ' and the products affected' : 'See the products affected and how to fix them') + '</h4>' +
-        '<p>Add your details to see every issue, example products for each one and which fields are filled. It stays on this page; we do not email it out.</p>' +
+        '<p>' + (isGoogle(r) ? 'Add your details to see every issue grouped by area, with what we found on your products and how to fix it. It stays on this page; we do not email it out.' : 'Add your details to see every issue, example products for each one and which fields are filled. It stays on this page; we do not email it out.') + '</p>' +
         '<form novalidate><input name="name" autocomplete="name" placeholder="Your name" required maxlength="120" aria-label="Your name">' +
         '<input name="email" type="email" autocomplete="email" placeholder="Work email" required maxlength="160" aria-label="Work email">' +
         '<input name="company" autocomplete="organization" placeholder="Company" maxlength="160" aria-label="Company">' +
@@ -343,7 +375,7 @@
         '<p class="form-status" role="status" aria-live="polite"></p>' +
         '<p class="fine">We use your details to follow up about your feed. See our <a href="/privacy">privacy policy</a>.</p></div>';
     }
-    out.innerHTML = head(r) + dims(r) +
+    out.innerHTML = head(r) + dims(r) + coverage(r) +
       (r.issues.length ? '<div class="fc-sub">Top issues</div><ul class="fc-issues">' + shown + locked + '</ul>' : '<p style="margin-top:26px">No issues found for this channel. Nice work.</p>') +
       gate + cta(r);
     out.hidden = false;
@@ -352,10 +384,19 @@
     if (g) g.addEventListener('submit', unlock);
   }
 
+  function grouped(r) {
+    var order = [], by = {};
+    r.issues.forEach(function (i) { var a = i.area || 'Other'; if (!by[a]) { by[a] = []; order.push(a); } by[a].push(i); });
+    return order.map(function (a) {
+      return '<div class="fc-area"><div class="fc-area-h">' + esc(a) + '<span>' + by[a].length + '</span></div><ul class="fc-issues">' + by[a].map(function (i) { return issueRow(i, true, r); }).join('') + '</ul></div>';
+    }).join('');
+  }
   function renderFull(r) {
     var fields = (r.fields || []).filter(function (f) { return f.required; });
-    out.innerHTML = head(r) + dims(r) +
-      (r.issues.length ? '<div class="fc-sub">All issues</div><ul class="fc-issues">' + r.issues.map(function (i) { return issueRow(i, true); }).join('') + '</ul>' : '<p style="margin-top:26px">No issues found for this channel.</p>') +
+    var issuesHtml = !r.issues.length ? '<p style="margin-top:26px">No issues found for this channel.</p>'
+      : isGoogle(r) ? '<div class="fc-sub">Every issue, by area</div>' + grouped(r)
+      : '<div class="fc-sub">All issues</div><ul class="fc-issues">' + r.issues.map(function (i) { return issueRow(i, true, r); }).join('') + '</ul>';
+    out.innerHTML = head(r) + dims(r) + coverage(r) + issuesHtml +
       (fields.length ? '<div class="fc-sub">Required fields for ' + esc(r.source.channelLabel) + '</div><div class="fc-fields">' + fields.map(function (f) {
         return '<div><code>' + esc(f.key) + '</code><span style="color:' + tone(f.pct) + '">' + f.pct + '% filled</span></div>';
       }).join('') + '</div>' : '') +
