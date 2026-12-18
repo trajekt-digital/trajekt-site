@@ -266,7 +266,7 @@
     var cat = r.categories || {};
     var catLine = cat.apparel ? n(cat.apparel) + ' of your products look like clothing or accessories, so Google requires colour, gender and age group on them' + (cat.clothingShoes ? ', and size on ' + n(cat.clothingShoes) + ' clothing and shoe items' : '') + '.' : 'No clothing or accessories found, so Google\'s apparel rules do not apply.';
     return '<div class="fc-covgrid"><div class="fc-covcard"><h4>What Google gets from your products</h4><p>' + esc(catLine) + '</p>' + r.coverage.map(function (c) { return row(c, false); }).join('') + '</div>' +
-      '<div class="fc-covcard"><h4>Google AI readiness</h4><p>Optional attributes Google uses in AI Mode, conversational search and agentic checkout. They do not affect approval, but they are what Google quotes when shoppers ask questions.</p>' + (r.ai || []).map(function (c) { return row(c, true); }).join('') + '</div></div>';
+      '<div class="fc-covcard"><h4>Google AI readiness</h4><p>Optional attributes Google lists for conversational shopping such as AI Mode. They do not affect approval, but they give Google more to work with when shoppers ask questions.</p>' + (r.ai || []).map(function (c) { return row(c, true); }).join('') + '</div></div>';
   }
   function tone(p) { return p >= 90 ? 'var(--green)' : p >= 70 ? 'var(--amber)' : 'var(--red)'; }
   function post(body) {
