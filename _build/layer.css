@@ -632,3 +632,14 @@ article.post header .crumbs{margin-bottom:14px}
 .fa-ba div+div span{color:var(--green)}
 @media (max-width:760px){.fa-checks{grid-template-columns:1fr}.fa-ba{grid-template-columns:1fr}}
 .fc-lock-more{font-size:13.5px;color:var(--t3);text-align:center}
+.fcp{padding:clamp(48px,6vw,72px) 0;border-top:1px solid var(--border);background:radial-gradient(120% 140% at 0% 0%,rgba(111,99,255,.10),transparent 55%)}
+.fcp-in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.fcp-eyebrow{display:block;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent2);margin-bottom:12px}
+.fcp-copy h2{font-size:clamp(24px,2.8vw,34px);line-height:1.15;letter-spacing:-.02em;color:var(--ink);margin:0}
+.fcp-copy p{font-size:15.5px;line-height:1.6;color:var(--t2);margin-top:12px;max-width:560px}
+.fcp-form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:14px}
+.fcp-form input[name=url]{min-height:50px;padding:12px 14px;font-size:15.5px;width:100%}
+.fcp-form .btn{min-height:50px;white-space:nowrap}
+.fcp-more{grid-column:1/-1;font-size:13.5px;color:var(--accent2);text-decoration:underline;text-underline-offset:3px;justify-self:start;padding:2px 2px 0}
+.fcp-more:hover{color:var(--ink)}
+@media (max-width:860px){.fcp-in{grid-template-columns:1fr}.fcp-form{grid-template-columns:1fr}}

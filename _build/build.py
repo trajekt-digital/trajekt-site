@@ -1102,6 +1102,42 @@ def apply_blog_rewrite(h, path):
     return h
 
 
+# ══ Free feed checker promo on every page (Gav, 18 Dec 2026) ═══════════════════════
+# A compact band above the footer on every page except the checker itself. The box submits to
+# /feed-audit?url=...&channel=... and the checker pre-fills and runs from those params (site.js).
+# Vehicle pages default to Google Vehicle ads, Awin pages to Awin, everything else to Google Shopping.
+PROMO_SKIP = {"feed-audit.html", "404.html"}
+
+
+def insert_checker_promo(h, path):
+    if path in PROMO_SKIP or 'id="feed-check"' in h or 'class="fcp"' in h:
+        return h
+    j = h.rfind("<footer")
+    if j < 0:
+        return h
+    c = cluster(path)
+    chan, head, what = {
+        "auto": ("google_vehicles", "How healthy is your vehicle feed?",
+                 "Paste your vehicle feed link and we score it against Google Vehicle ads: required fields, pricing, mileage, images and more."),
+        "awin": ("awin", "How healthy is your Awin feed?",
+                 "Paste your feed link and we score it against Awin's feed requirements: required fields, deep links, pricing, stock and more."),
+    }.get(c, ("google", "How healthy is your Google Shopping feed?",
+              "Paste your feed link or Shopify store and we run over 150 checks built on Google's product data specification, including the new AI attributes."))
+    band = (
+        '<section class="fcp" aria-labelledby="fcp-h"><div class="container fcp-in">'
+        '<div class="fcp-copy"><span class="fcp-eyebrow">Free feed checker</span>'
+        f'<h2 id="fcp-h">{head}</h2><p>{what} See every issue and the products affected in seconds. Free, no sign-up.</p></div>'
+        '<form class="fcp-form" action="/feed-audit#check" method="get">'
+        '<input name="url" inputmode="url" autocomplete="url" spellcheck="false" required maxlength="2000" '
+        'placeholder="yourstore.co.uk" aria-label="Your feed link or store address">'
+        f'<input type="hidden" name="channel" value="{chan}">'
+        '<button type="submit" class="btn btn-primary">Check my feed</button>'
+        '<a class="fcp-more" href="/feed-audit">See what it checks</a></form>'
+        '</div></section>\n'
+    )
+    return h[:j] + band + h[j:]
+
+
 GENERATED = set(errors.paths()) | set(glossary.paths())
 
 
@@ -1159,6 +1195,7 @@ def build_page(path):
     # Merged pages (MERGED): runs last so links added by blog rewrites and claims are caught too.
     h = rewrite_merged(h, path)
     h = autolink(h, path)
+    h = insert_checker_promo(h, path)
     return h, (n1, n2)
 
 

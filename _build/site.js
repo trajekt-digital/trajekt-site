@@ -235,9 +235,10 @@
 })();
 
 /* ── Instant feed checker (/feed-audit) ──
-   POSTs the feed link to the app's /api/feed-check. The first answer is a teaser (score, dimensions,
-   top issues, locked counts) plus a sealed token; posting the token with a name and email returns the
-   full report. Events: tool_use (tool=feed_check) on a result, generate_lead on unlock. */
+   POSTs the feed link to the app's /api/feed-check and shows the WHOLE report straight away (nothing is
+   masked). An optional "help me fix this" form sends the sealed token back with a name and email so a
+   specialist can follow up. ?url= on the page pre-fills and runs a check (the site-wide promo uses it).
+   Events: tool_use (tool=feed_check) on a result, generate_lead on a help request. */
 (function () {
   var form = document.getElementById('feed-check');
   var out = document.getElementById('fc-result');
@@ -331,10 +332,6 @@
       (full && i.fixable ? '<span class="fc-fix">Fixable in bulk with a Trajekt rule</span>' : '') + ex + '</div>' +
       '<div class="n">' + n(i.count) + '<small>' + i.pct + '% of products</small></div></div></li>';
   }
-  function lockedRow(l, r) {
-    return '<li class="fc-lock"><div class="fc-issue"><span class="fc-sev ' + l.sev + '">' + esc(sevLabel(r, l.sev)) + '</span><div><h4 aria-hidden="true">Hidden issue, unlock to see it</h4></div>' +
-      '<div class="n">' + n(l.count) + '<small>products</small></div></div></li>';
-  }
   function cta(r) {
     return '<div class="fc-cta"><a class="btn btn-primary btn-lg" href="https://app.trajekt.co.uk/onboarding/" data-fc="signup">Fix these free for 90 days</a>' +
       '<a class="btn btn-outline btn-lg" href="#request" data-fc="specialist">Have a specialist review it</a></div>';
@@ -358,30 +355,16 @@
     });
   }
 
-  function renderTeaser(r) {
-    var shown = r.issues.map(function (i) { return issueRow(i, false, r); }).join('');
-    var lk = r.locked || [];
-    var locked = lk.slice(0, 6).map(function (l) { return lockedRow(l, r); }).join('') +
-      (lk.length > 6 ? '<li class="fc-lock-more">and ' + (lk.length - 6) + ' more hidden issue' + (lk.length - 6 === 1 ? '' : 's') + '</li>' : '');
-    var gate = '';
-    if ((r.locked || []).length || r.issues.length) {
-      gate = '<div class="fc-gate"><h4>' + ((r.locked || []).length ? 'Unlock the other ' + r.locked.length + ' issue' + (r.locked.length === 1 ? '' : 's') + ' and the products affected' : 'See the products affected and how to fix them') + '</h4>' +
-        '<p>' + (isGoogle(r) ? 'Add your details to see every issue grouped by area, with what we found on your products and how to fix it. It stays on this page; we do not email it out.' : 'Add your details to see every issue, example products for each one and which fields are filled. It stays on this page; we do not email it out.') + '</p>' +
-        '<form novalidate><input name="name" autocomplete="name" placeholder="Your name" required maxlength="120" aria-label="Your name">' +
-        '<input name="email" type="email" autocomplete="email" placeholder="Work email" required maxlength="160" aria-label="Work email">' +
-        '<input name="company" autocomplete="organization" placeholder="Company" maxlength="160" aria-label="Company">' +
-        '<div class="hp" aria-hidden="true" style="position:absolute;left:-9999px"><input name="hp" tabindex="-1" autocomplete="off"></div>' +
-        '<button type="submit" class="btn btn-primary">Unlock full report</button></form>' +
-        '<p class="form-status" role="status" aria-live="polite"></p>' +
-        '<p class="fine">We use your details to follow up about your feed. See our <a href="/privacy">privacy policy</a>.</p></div>';
-    }
-    out.innerHTML = head(r) + dims(r) + coverage(r) +
-      (r.issues.length ? '<div class="fc-sub">Top issues</div><ul class="fc-issues">' + shown + locked + '</ul>' : '<p style="margin-top:26px">No issues found for this channel. Nice work.</p>') +
-      gate + cta(r);
-    out.hidden = false;
-    animate(); bindCta(r);
-    var g = out.querySelector('.fc-gate form');
-    if (g) g.addEventListener('submit', unlock);
+  function helpBox() {
+    return '<div class="fc-gate"><h4>Want help fixing this?</h4>' +
+      '<p>Leave your details and a feed specialist will go through these results with you. Free, and no obligation. Or fix them yourself with Trajekt, free for 90 days.</p>' +
+      '<form novalidate><input name="name" autocomplete="name" placeholder="Your name" required maxlength="120" aria-label="Your name">' +
+      '<input name="email" type="email" autocomplete="email" placeholder="Work email" required maxlength="160" aria-label="Work email">' +
+      '<input name="company" autocomplete="organization" placeholder="Company" maxlength="160" aria-label="Company">' +
+      '<div class="hp" aria-hidden="true" style="position:absolute;left:-9999px"><input name="hp" tabindex="-1" autocomplete="off"></div>' +
+      '<button type="submit" class="btn btn-primary">Get help with this</button></form>' +
+      '<p class="form-status" role="status" aria-live="polite"></p>' +
+      '<p class="fine">We use your details only to follow up about your feed. See our <a href="/privacy">privacy policy</a>.</p></div>';
   }
 
   function grouped(r) {
@@ -401,25 +384,38 @@
         return '<div><code>' + esc(f.key) + '</code><span style="color:' + tone(f.pct) + '">' + f.pct + '% filled</span></div>';
       }).join('') + '</div>' : '') +
       (r.titles ? '<div class="fc-sub">Titles</div><p style="color:var(--t2);font-size:14.5px">Average ' + r.titles.avg + ' characters (median ' + r.titles.median + '). ' + n(r.titles.short) + ' under 30 characters, ' + n(r.titles.long) + ' over 150, ' + n(r.titles.dupes) + ' sharing a title with another product.</p>' : '') +
-      cta(r);
+      (r.issues.length ? helpBox() : '') + cta(r);
+    out.hidden = false;
     animate(); bindCta(r);
+    var g = out.querySelector('.fc-gate form');
+    if (g) g.addEventListener('submit', askHelp);
   }
 
-  function unlock(e) {
+  function askHelp(e) {
     e.preventDefault();
-    var g = e.target, st = g.parentNode.querySelector('.form-status'), b = g.querySelector('button');
+    var g = e.target, box = g.parentNode, st = box.querySelector('.form-status'), b = g.querySelector('button');
     var body = { token: token, name: g.name.value.trim(), email: g.email.value.trim(), company: g.company.value.trim(), hp: g.hp.value };
     if (!body.name) { st.textContent = 'Please add your name.'; return; }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(body.email)) { st.textContent = 'Please add a valid work email.'; return; }
-    b.disabled = true; b.textContent = 'Unlocking...'; st.textContent = '';
+    b.disabled = true; b.textContent = 'Sending...'; st.textContent = '';
     post(body).then(function (res) {
-      if (!res.ok) { b.disabled = false; b.textContent = 'Unlock full report'; st.textContent = res.error || 'Something went wrong. Try again.'; return; }
+      if (!res.ok) { b.disabled = false; b.textContent = 'Get help with this'; st.textContent = res.error || 'Something went wrong. Try again.'; return; }
       track('generate_lead', { service: 'Feed check', vertical: '', spend: '', tool: 'feed_check', avg_score: teaser ? teaser.score : '' });
-      renderFull(res.report);
-    }).catch(function () { b.disabled = false; b.textContent = 'Unlock full report'; st.textContent = 'Could not connect. Check your connection and try again.'; });
+      box.innerHTML = '<h4>Thanks, ' + esc(body.name.split(' ')[0]) + '. We have your results.</h4><p>A feed specialist will be in touch within one working day. If you would rather pick a time now, <a href="https://calendar.app.google/1wCfDuNrQB5SVvS88" target="_blank" rel="noopener">book a walkthrough</a>.</p>';
+    }).catch(function () { b.disabled = false; b.textContent = 'Get help with this'; st.textContent = 'Could not connect. Check your connection and try again.'; });
   }
 
   var started_tracked = false;
+  // ?url= (from the site-wide promo): pre-fill and run the check once.
+  try {
+    var pq = new URLSearchParams(location.search), pu = (pq.get('url') || '').trim();
+    if (pu && pu.length <= 2000) {
+      form.url.value = pu;
+      var pc = (pq.get('channel') || '').replace(/[^a-z_]/g, '');
+      if (pc && form.channel.querySelector('option[value="' + pc + '"]')) form.channel.value = pc;
+      setTimeout(function () { if (form.requestSubmit) form.requestSubmit(); else btn.click(); }, 50);
+    }
+  } catch (e) {}
   form.addEventListener('focusin', function () { if (!started_tracked) { started_tracked = true; track('tool_use', { tool: 'feed_check_start' }); } });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
@@ -434,7 +430,7 @@
       if (!res.ok) { status.className = 'form-status warn'; status.textContent = res.error || 'Something went wrong. Try again.'; return; }
       status.textContent = '';
       token = res.token; teaser = res.report;
-      renderTeaser(res.report);
+      renderFull(res.report);
       out.scrollIntoView({ behavior: 'smooth', block: 'start' });
       track('tool_use', { tool: 'feed_check', items: res.report.total, avg_score: res.report.score, matched: res.report.source.kind });
     }).catch(function () {
