@@ -1353,3 +1353,15 @@ CLAIMS.pop("vehicle-ads-guide.html", None)
 CLAIMS.setdefault("used-car-dealer-feed.html", []).append((
     "The dominant car portals keep raising subscription costs, and every listing sits next to a dozen competitors.",
     'The dominant car portals keep raising subscription costs, and every listing sits next to a dozen competitors (our guide to <a href="/autotrader-alternatives">Auto Trader alternatives</a> sets out what dealers pay and the options).'))
+
+# 18 Dec 2026 key-page refresh: Microsoft Merchant Center store steps, sourced from
+# learn.microsoft.com/en-us/advertising/guides/product-ads and
+# about.ads.microsoft.com/en/solutions/ad-products-formats/retail/shopping-campaigns (+ /performance-max).
+# Replaces the unsourced "Products > Feeds, Scheduled fetch" path.
+CLAIMS.setdefault("microsoft-shopping-feed.html", []).extend([
+    ("How do I set up Microsoft Merchant Center?", "How do I create a Microsoft Merchant Center store?"),
+    ("Go to ads.microsoft.com, create a Microsoft Advertising account, then Tools > Microsoft Merchant Center > Create Store. Verify your website, add a feed under Products > Feeds, choose Scheduled fetch, enter your Trajekt URL.",
+     "Sign in to Microsoft Advertising (or create an account), then claim your website domain: Microsoft requires this before you can build a store, and an existing UET tag on your site can be used to validate it. Next go to Tools > Microsoft Merchant Center, click Create store and enter your store details. Add products with Google Import from your Google Merchant Center account, by uploading a feed file (FTP or SFTP), or through the Content API. Microsoft reviews the store and its product offers before any eligible ads can serve."),
+    ("Microsoft's equivalent of Performance Max uses the same product feed as Shopping campaigns.",
+     "Performance Max on Microsoft Advertising can use the same Merchant Center product feed as Shopping campaigns."),
+])

@@ -106,9 +106,10 @@
    "One feed, both channels",
    "Caravans Vehicle Ads: FAQs",
    "Rather we ran your vehicle feeds for you?",
+   "Look up the exact error you are seeing.",
    "Get your caravan stock advertising today"
   ],
-  "words": 885,
+  "words": 970,
   "kw": "advertise caravans on google & meta vehicle ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -152,9 +153,10 @@
    "One feed, both channels",
    "Motorhomes Vehicle Ads: FAQs",
    "Rather we ran your vehicle feeds for you?",
+   "Look up the exact error you are seeing.",
    "Get your motorhome stock advertising today"
   ],
-  "words": 726,
+  "words": 811,
   "kw": "advertise motorhomes online with vehicle ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -180,6 +182,57 @@
   "title_has_number": false
  },
  {
+  "path": "affiliate-product-feeds.html",
+  "url": "/affiliate-product-feeds",
+  "title": "Affiliate Product Feeds: Every UK Network's Spec | Trajekt",
+  "tlen": 58,
+  "desc": "Affiliate product feed specs for every UK network: Awin, CJ, Rakuten, Webgains, impact.com, Tradedoubler and more, with formats, fields and Google support.",
+  "dlen": 155,
+  "h1": [
+   "Affiliate product feeds: how to supply every UK network."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "What an affiliate product feed is, and who uses it.",
+   "Every UK affiliate network compared.",
+   "Awin product feed: the Awin CSV or Google format.",
+   "CJ product feed: Google's spec with CJ's rules.",
+   "Rakuten Advertising product feed: the spec sits behind a login.",
+   "Webgains product feed: Google format, nine required fields.",
+   "Partnerize product feed: any text file, no published columns.",
+   "impact.com product catalogue: its own columns, or Google's.",
+   "Tradedoubler product feed: an API, not a file.",
+   "TradeTracker product feed: an old public spec.",
+   "Admitad product feed: Google XML or Admitad's CSV.",
+   "Adtraction product feed, now including Affiliate Future."
+  ],
+  "words": 10149,
+  "kw": "affiliate product feeds",
+  "kw_title_front": true,
+  "kw_h1": true,
+  "kw_desc": false,
+  "kw_first100": true,
+  "kw_h2": true,
+  "kw_url": true,
+  "kw_count": 2,
+  "density": 0.06,
+  "schema_types": {
+   "Organization": 1,
+   "BreadcrumbList": 1,
+   "TechArticle": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 8,
+  "faq_schema": 8,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
   "path": "ai-product-feed-rules.html",
   "url": "/ai-product-feed-rules",
   "title": "AI Product Feed Rules: Enrich Your Feed with AI | Trajekt",
@@ -196,7 +249,7 @@
    "Prefer a specialist to run your feeds?",
    "Start enriching your product feed with AI today"
   ],
-  "words": 1209,
+  "words": 1249,
   "kw": "ai product feed rules",
   "kw_title_front": true,
   "kw_h1": false,
@@ -205,7 +258,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 3,
-  "density": 0.99,
+  "density": 0.96,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -224,10 +277,10 @@
  {
   "path": "amazon-product-feed.html",
   "url": "/amazon-product-feed",
-  "title": "Amazon Product Feed: Automate UK Flat Files | Trajekt",
-  "tlen": 53,
-  "desc": "Automate your Amazon UK product feed: Seller Central flat files built from Shopify or WooCommerce with the right category template, stock and prices in sync.",
-  "dlen": 157,
+  "title": "Amazon Product Feed UK: Automate Your Flat Files | Trajekt",
+  "tlen": 58,
+  "desc": "Stop hand-editing Amazon flat files. Build your Amazon UK product feed from Shopify or WooCommerce with the right category template, stock and prices in sync.",
+  "dlen": 158,
   "h1": [
    "Amazon product feed with the right category templates and fields"
   ],
@@ -239,16 +292,16 @@
    "Prefer a specialist to run your feeds?",
    "Get your products onto Amazon UK today"
   ],
-  "words": 1165,
-  "kw": "amazon product feed",
+  "words": 1205,
+  "kw": "amazon product feed uk",
   "kw_title_front": true,
   "kw_h1": true,
   "kw_desc": true,
   "kw_first100": true,
   "kw_h2": true,
   "kw_url": true,
-  "kw_count": 2,
-  "density": 0.52,
+  "kw_count": 0,
+  "density": 0.0,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -282,7 +335,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Autopromotor stock live on Google & Meta"
   ],
-  "words": 664,
+  "words": 702,
   "kw": "autopromotor vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -308,31 +361,35 @@
   "title_has_number": false
  },
  {
-  "path": "awin-product-feed.html",
-  "url": "/awin-product-feed",
-  "title": "Awin Product Data Feeds: Optimise, API and Setup | Trajekt",
-  "tlen": 58,
-  "desc": "How to optimise an Awin product data feed: the columns that matter, the advertiser and publisher feed API, and Feed Health fixes. Or we run it for you.",
-  "dlen": 151,
+  "path": "autotrader-alternatives.html",
+  "url": "/autotrader-alternatives",
+  "title": "Auto Trader Alternatives for Dealers: Costs Compared | Trajekt",
+  "tlen": 62,
+  "desc": "Auto Trader alternatives for UK car dealers: what Auto Trader costs on average, every rival site including the closed ones, and vehicle ads on Google and Meta.",
+  "dlen": 159,
   "h1": [
-   "Awin product feeds, set up right and kept right."
+   "Auto Trader alternatives for UK dealers: what it costs, and what else works."
   ],
   "n_h1": 1,
   "h2": [
-   "From your store to Awin's publishers.",
-   "The Awin columns that matter.",
-   "Which API do you actually mean?",
-   "Green, amber or red, and what to do.",
-   "How to optimise an Awin product data feed.",
-   "Want your Awin feed handled end to end?",
-   "Awin feed questions, answered.",
-   "Find out why publishers are not promoting you."
+   "What Auto Trader costs dealers, and how it has changed.",
+   "Why dealers are looking for alternatives.",
+   "Where Auto Trader is still strong.",
+   "Every Auto Trader alternative compared.",
+   "The marketplace alternatives, one by one.",
+   "Closed, merged or not what they seem.",
+   "Paid vehicle ads: Google, Meta and Microsoft.",
+   "Your own website and stock feed.",
+   "Working out cost per lead and cost per sale.",
+   "Who should stay, and who should diversify.",
+   "The verdict.",
+   "Own more of your demand, without learning three ad platforms."
   ],
-  "words": 1545,
-  "kw": "awin product data feeds",
+  "words": 8637,
+  "kw": "auto trader alternatives for dealers",
   "kw_title_front": true,
-  "kw_h1": false,
-  "kw_desc": false,
+  "kw_h1": true,
+  "kw_desc": true,
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
@@ -341,16 +398,69 @@
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
+   "TechArticle": 1,
    "Service": 1,
    "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 6,
-  "faq_schema": 6,
+  "faq_visible": 8,
+  "faq_schema": 8,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
+  "path": "awin-product-feed.html",
+  "url": "/awin-product-feed",
+  "title": "Awin Product Data Feeds: Setup, API and Fixes | Trajekt",
+  "tlen": 55,
+  "desc": "Get your Awin product data feed right: the columns publishers rely on, the feed API and the Feed Health errors to fix first. Run it free, or we run it for you.",
+  "dlen": 159,
+  "h1": [
+   "Awin product data feeds: the complete UK guide for advertisers."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "From your store to Awin's publishers.",
+   "Two feed formats now run side by side.",
+   "The Awin columns that matter.",
+   "Google-format (Enhanced) feeds: what changes.",
+   "Which Awin product feed API do you actually mean?",
+   "Setting up a standard Awin feed, step by step.",
+   "Awin integrations: Shopify, WooCommerce, Magento 2 and everything else.",
+   "How stale can a publisher's price get?",
+   "Green, amber or red, and what to do.",
+   "Which publishers actually use your feed.",
+   "How to optimise an Awin product data feed.",
+   "UK pricing rules that reach into your feed."
+  ],
+  "words": 11002,
+  "kw": "awin product data feeds",
+  "kw_title_front": true,
+  "kw_h1": true,
+  "kw_desc": false,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 1,
+  "density": 0.04,
+  "schema_types": {
+   "Organization": 1,
+   "BreadcrumbList": 1,
+   "TechArticle": 1,
+   "Service": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 14,
+  "faq_schema": 14,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": true,
   "desc_has_number": false,
   "title_has_number": false
  },
@@ -418,7 +528,7 @@
    "Prefer a specialist to run your feeds?",
    "Connect your BigCommerce store to every channel today"
   ],
-  "words": 1335,
+  "words": 1375,
   "kw": "bigcommerce product feed for every channel",
   "kw_title_front": true,
   "kw_h1": false,
@@ -446,10 +556,10 @@
  {
   "path": "blog/advertise-leisure-vehicles-online.html",
   "url": "/blog/advertise-leisure-vehicles-online",
-  "title": "Advertise Caravans & Motorhomes Online (UK) | Trajekt",
-  "tlen": 53,
-  "desc": "Where UK caravan, motorhome and campervan dealers can advertise online: Google and Meta eligibility, feed fields for berths and MTPLM, UK price rules, costs.",
-  "dlen": 157,
+  "title": "Advertise Caravans and Motorhomes Online: UK Guide | Trajekt",
+  "tlen": 60,
+  "desc": "Where UK caravan, motorhome and campervan dealers can advertise online: Google and Meta vehicle ads, feed fields for berths and MTPLM, UK price rules and costs.",
+  "dlen": 160,
   "h1": [
    "Advertising Caravans, Motorhomes and Campervans Online: A UK Dealer's Feed Guide"
   ],
@@ -468,8 +578,8 @@
    "Specialist portals and marketplaces: what they still do better",
    "Costs per channel, side by side"
   ],
-  "words": 5356,
-  "kw": "advertise caravans & motorhomes online (uk)",
+  "words": 5364,
+  "kw": "advertise caravans and motorhomes online",
   "kw_title_front": true,
   "kw_h1": false,
   "kw_desc": false,
@@ -791,56 +901,6 @@
   "faq_only_visible": [],
   "desc_has_cta": false,
   "desc_has_number": false,
-  "title_has_number": false
- },
- {
-  "path": "blog/awin-affiliate-feed-guide.html",
-  "url": "/blog/awin-affiliate-feed-guide",
-  "title": "Awin Product Feed Guide: Fields, Health & Publishers | Trajekt",
-  "tlen": 62,
-  "desc": "Awin product feed guide for UK advertisers: required fields, the 2026 Google format change, scheduling, Feed Health errors and which publishers use the feed.",
-  "dlen": 157,
-  "h1": [
-   "Awin Product Feed Guide: Fields, Formats, Feed Health and Publishers (UK)"
-  ],
-  "n_h1": 1,
-  "h2": [
-   "Two feed formats now run side by side",
-   "The Awin standard feed, column by column",
-   "Google-format feeds: what changes",
-   "Setting up a standard feed, step by step",
-   "Scheduling: how stale can a publisher's price get?",
-   "Feed Health: green, amber and red",
-   "How each publisher type uses your feed",
-   "Does feed quality change publisher uptake?",
-   "UK pricing rules that reach into your feed",
-   "Feed rules worth writing",
-   "Common Awin feed mistakes, and why they happen",
-   "The Awin feed checklist"
-  ],
-  "words": 5884,
-  "kw": "awin product feed guide",
-  "kw_title_front": true,
-  "kw_h1": true,
-  "kw_desc": true,
-  "kw_first100": true,
-  "kw_h2": false,
-  "kw_url": false,
-  "kw_count": 1,
-  "density": 0.07,
-  "schema_types": {
-   "BlogPosting": 1,
-   "BreadcrumbList": 1,
-   "FAQPage": 1
-  },
-  "schema_bad": [],
-  "schema_missing": [],
-  "faq_visible": 8,
-  "faq_schema": 8,
-  "faq_only_schema": [],
-  "faq_only_visible": [],
-  "desc_has_cta": false,
-  "desc_has_number": true,
   "title_has_number": false
  },
  {
@@ -1318,7 +1378,7 @@
    "How Trajekt handles schedules",
    "Related reading"
   ],
-  "words": 5213,
+  "words": 5209,
   "kw": "feed refresh schedules by channel (2026 guide)",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1494,60 +1554,10 @@
   "title_has_number": false
  },
  {
-  "path": "blog/google-vehicle-ads-uk-guide.html",
-  "url": "/blog/google-vehicle-ads-uk-guide",
-  "title": "Google Vehicle Ads UK: Dealer Setup Guide 2026 | Trajekt",
-  "tlen": 56,
-  "desc": "How UK dealers get Google Vehicle Ads live: open beta allowlisting, every feed attribute, store codes, UK price and finance rules, disapprovals and costs.",
-  "dlen": 154,
-  "h1": [
-   "Google Vehicle Ads UK: the complete dealer setup guide (2026)"
-  ],
-  "n_h1": 1,
-  "h2": [
-   "What Google Vehicle Ads are, and where they show in the UK",
-   "UK availability: what \"open beta\" actually means",
-   "Eligibility: who can advertise, and which vehicles",
-   "Setup, step by step: from empty account to live ads",
-   "The vehicle feed specification for UK stock",
-   "Dealership locations: store codes, link templates and multi-site groups",
-   "Vehicle description pages: what Google checks",
-   "UK pricing and finance rules",
-   "Images: the rules that cause warnings",
-   "Common disapprovals, by name, and the fix",
-   "Running the campaign: Performance Max or Standard Shopping",
-   "What Google Vehicle Ads cost"
-  ],
-  "words": 5465,
-  "kw": "google vehicle ads uk",
-  "kw_title_front": true,
-  "kw_h1": true,
-  "kw_desc": true,
-  "kw_first100": true,
-  "kw_h2": true,
-  "kw_url": true,
-  "kw_count": 1,
-  "density": 0.07,
-  "schema_types": {
-   "BlogPosting": 1,
-   "BreadcrumbList": 1,
-   "FAQPage": 1
-  },
-  "schema_bad": [],
-  "schema_missing": [],
-  "faq_visible": 8,
-  "faq_schema": 8,
-  "faq_only_schema": [],
-  "faq_only_visible": [],
-  "desc_has_cta": true,
-  "desc_has_number": false,
-  "title_has_number": true
- },
- {
   "path": "blog/gtin-mpn-ean-which-identifiers.html",
   "url": "/blog/gtin-mpn-ean-which-identifiers",
-  "title": "GTIN, MPN or EAN: Which Identifiers Your Feed Needs | Trajekt",
-  "tlen": 61,
+  "title": "GTIN, MPN or EAN? Which Identifiers You Need | Trajekt",
+  "tlen": 54,
   "desc": "Which identifiers each product needs: GTIN formats, MPN, brand, identifier_exists, GS1 UK costs, check digits, Merchant Center errors and channel rules.",
   "dlen": 152,
   "h1": [
@@ -1569,15 +1579,15 @@
    "Where to next"
   ],
   "words": 5821,
-  "kw": "gtin, mpn or ean",
+  "kw": "gtin, mpn or ean? which identifiers you need",
   "kw_title_front": true,
   "kw_h1": true,
   "kw_desc": false,
   "kw_first100": true,
   "kw_h2": false,
-  "kw_url": true,
-  "kw_count": 1,
-  "density": 0.07,
+  "kw_url": false,
+  "kw_count": 0,
+  "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
    "BreadcrumbList": 1,
@@ -1605,9 +1615,8 @@
   ],
   "n_h1": 1,
   "h2": [
-   "Google Vehicle Ads UK: the complete dealer setup guide (2026)",
+   "Google Vehicle Ads UK: the complete dealer guide to access, feeds and approval",
    "How to Optimise an Awin Product Data Feed for the Publishers Who Use It",
-   "Meta Automotive Inventory Ads in the UK: Setup, Vehicle Feed and Campaign Guide",
    "Demand Gen Product Feeds: What Your Merchant Center Data Needs (UK Guide)",
    "Google Shopping Keyword Research: Find Feed Gaps in Your Search Terms Data",
    "AI Shopping Feed Optimisation: Which Fields ChatGPT, Google and Copilot Use",
@@ -1616,9 +1625,10 @@
    "Seasonal Google Shopping Bidding: Using Your Feed for UK Peaks and Sales",
    "10 Product Feed Rules That Improve Shopping ROAS, and Why Each Works",
    "Bid by Margin in Google Shopping: Custom Labels, Target ROAS and COGS",
-   "Vehicle Ad Feeds: Why They Should Come From Your DMS, Not Your Website"
+   "Vehicle Ad Feeds: Why They Should Come From Your DMS, Not Your Website",
+   "What Trajekt Does for UK Car, Caravan and Motorhome Dealers, Stage by Stage"
   ],
-  "words": 3160,
+  "words": 3000,
   "kw": "product feed blog",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1668,7 +1678,7 @@
    "Common Kelkoo feed problems and how to avoid them",
    "How to test a CSS switch without risking your campaigns"
   ],
-  "words": 5797,
+  "words": 5800,
   "kw": "kelkoo vs google shopping",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1728,56 +1738,6 @@
   "kw_url": false,
   "kw_count": 0,
   "density": 0.0,
-  "schema_types": {
-   "BlogPosting": 1,
-   "BreadcrumbList": 1,
-   "FAQPage": 1
-  },
-  "schema_bad": [],
-  "schema_missing": [],
-  "faq_visible": 8,
-  "faq_schema": 8,
-  "faq_only_schema": [],
-  "faq_only_visible": [],
-  "desc_has_cta": false,
-  "desc_has_number": false,
-  "title_has_number": false
- },
- {
-  "path": "blog/meta-automotive-inventory-ads-uk-setup.html",
-  "url": "/blog/meta-automotive-inventory-ads-uk-setup",
-  "title": "Meta Automotive Inventory Ads: UK Setup Guide | Trajekt",
-  "tlen": 55,
-  "desc": "How to set up Meta Automotive Inventory Ads in the UK: business portfolio, vehicles catalogue, required feed fields, pixel events, campaign and UK rules.",
-  "dlen": 153,
-  "h1": [
-   "Meta Automotive Inventory Ads in the UK: Setup, Vehicle Feed and Campaign Guide"
-  ],
-  "n_h1": 1,
-  "h2": [
-   "What Automotive Inventory Ads are, and what they are not",
-   "Is it available in the UK?",
-   "Before you start: accounts and access",
-   "Step 1: create a vehicles catalogue",
-   "Step 2: build the vehicle feed",
-   "Step 3: load the feed and set a schedule",
-   "Step 4: pixel events and the catalogue connection",
-   "Step 5: build vehicle sets",
-   "Step 6: create the campaign",
-   "UK rules that shape the feed and the ads",
-   "Common problems, in the order they appear",
-   "A launch checklist"
-  ],
-  "words": 5573,
-  "kw": "meta automotive inventory ads",
-  "kw_title_front": true,
-  "kw_h1": true,
-  "kw_desc": true,
-  "kw_first100": true,
-  "kw_h2": false,
-  "kw_url": true,
-  "kw_count": 8,
-  "density": 0.57,
   "schema_types": {
    "BlogPosting": 1,
    "BreadcrumbList": 1,
@@ -1968,7 +1928,7 @@
    "Feed rules that fix the common gaps",
    "Mistakes that make publishers drop a feed"
   ],
-  "words": 5511,
+  "words": 5518,
   "kw": "optimise an awin product data feed for publishers",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2518,7 +2478,7 @@
    "A launch checklist for UK merchants",
    "Related reading"
   ],
-  "words": 5421,
+  "words": 5422,
   "kw": "tiktok shop uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2568,7 +2528,7 @@
    "What the dealer still does",
    "Caravans, motorhomes and campervans"
   ],
-  "words": 5590,
+  "words": 5591,
   "kw": "managed vehicle feeds for uk dealers explained",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2596,10 +2556,10 @@
  {
   "path": "blog/vehicle-ads-google-vs-meta.html",
   "url": "/blog/vehicle-ads-google-vs-meta",
-  "title": "Google vs Meta Vehicle Ads: UK Dealer Comparison | Trajekt",
-  "tlen": 58,
-  "desc": "Google Vehicle Ads vs Meta Automotive Inventory Ads for UK dealers: eligibility, exact feed attributes on each, costs, measurement and which to run first.",
-  "dlen": 154,
+  "title": "Google vs Meta Vehicle Ads: Which Should You Run? | Trajekt",
+  "tlen": 59,
+  "desc": "Google Vehicle Ads or Meta Automotive Inventory Ads? Eligibility, feed attributes, costs and measurement compared for UK dealers, and which one to launch first.",
+  "dlen": 160,
   "h1": [
    "Google Vehicle Ads vs Meta Automotive Inventory Ads: The UK Dealer Comparison"
   ],
@@ -2718,7 +2678,7 @@
    "Dealer groups and the split match rate",
    "Common issues, what they mean, and the fix"
   ],
-  "words": 5261,
+  "words": 5264,
   "kw": "meta vehicle ads not matching? fix the vehicle id",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2768,7 +2728,7 @@
    "Where to next",
    "Sources"
   ],
-  "words": 5296,
+  "words": 5294,
   "kw": "what is a product feed? formats, attributes, uses",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2818,7 +2778,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5148,
+  "words": 5147,
   "kw": "why a chatgpt product feed matters for uk stores",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3011,7 +2971,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Car Dealer 5 stock live on Google & Meta"
   ],
-  "words": 665,
+  "words": 703,
   "kw": "car dealer 5 vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3058,7 +3018,7 @@
    "Prefer a specialist to run your feeds?",
    "Start getting your products into ChatGPT Shopping today"
   ],
-  "words": 3293,
+  "words": 3333,
   "kw": "chatgpt shopping feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -3102,7 +3062,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your ClickDMS stock live on Google & Meta"
   ],
-  "words": 656,
+  "words": 694,
   "kw": "clickdms vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3169,8 +3129,8 @@
  {
   "path": "criteo-product-feed.html",
   "url": "/criteo-product-feed",
-  "title": "Criteo Product Feed for Dynamic Retargeting | Trajekt",
-  "tlen": 53,
+  "title": "Criteo Product Feed: Set Up Dynamic Retargeting | Trajekt",
+  "tlen": 57,
   "desc": "Build a Criteo product feed for dynamic retargeting: the fields Criteo needs, how to keep prices and stock in sync, and automatic updates from your store.",
   "dlen": 154,
   "h1": [
@@ -3183,16 +3143,16 @@
    "Prefer a specialist to run your feeds?",
    "Power your Criteo retargeting with a clean, complete product feed"
   ],
-  "words": 1007,
-  "kw": "criteo product feed for dynamic retargeting",
+  "words": 1047,
+  "kw": "criteo product feed",
   "kw_title_front": true,
   "kw_h1": false,
   "kw_desc": true,
   "kw_first100": true,
-  "kw_h2": false,
-  "kw_url": false,
-  "kw_count": 0,
-  "density": 0.0,
+  "kw_h2": true,
+  "kw_url": true,
+  "kw_count": 3,
+  "density": 0.86,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -3228,7 +3188,7 @@
    "Custom feeds, answered.",
    "Got a platform in mind?"
   ],
-  "words": 1113,
+  "words": 1121,
   "kw": "custom product feeds for any platform",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3272,7 +3232,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your DealerKit stock live on Google & Meta"
   ],
-  "words": 673,
+  "words": 711,
   "kw": "dealerkit vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3313,9 +3273,10 @@
    "From your DMS to live vehicle ads",
    "Common questions",
    "Rather we ran your vehicle feeds for you?",
+   "Look up the exact error you are seeing.",
    "Get your DMS stock on Google & Meta"
   ],
-  "words": 609,
+  "words": 732,
   "kw": "dms vehicle feeds for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3358,7 +3319,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your DragonDMS stock live on Google & Meta"
   ],
-  "words": 666,
+  "words": 704,
   "kw": "dragondms vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3401,7 +3362,7 @@
    "Prefer a specialist to run your feeds?",
    "List your products on eBay UK today"
   ],
-  "words": 1140,
+  "words": 1180,
   "kw": "ebay product feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3410,7 +3371,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 2,
-  "density": 0.53,
+  "density": 0.51,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -3488,7 +3449,7 @@
    "Look up the exact error you are seeing.",
    "Stop disapprovals costing you revenue"
   ],
-  "words": 1437,
+  "words": 1475,
   "kw": "fix google shopping feed disapprovals",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3497,7 +3458,7 @@
   "kw_h2": true,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.35,
+  "density": 0.34,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -3602,10 +3563,10 @@
  {
   "path": "for-automotive.html",
   "url": "/for-automotive",
-  "title": "Automotive Feed Management for UK Dealers | Trajekt",
-  "tlen": 51,
-  "desc": "Automotive feed management for UK dealers: we turn your DMS stock into accurate, approved vehicle feeds for Meta, Google and Microsoft ads. Free feed audit.",
-  "dlen": 156,
+  "title": "Automotive Feed Management: UK Dealers, Done for You | Trajekt",
+  "tlen": 62,
+  "desc": "We turn your DMS stock into accurate, approved vehicle feeds for Meta, Google and Microsoft, with sold stock removed automatically. From £300 a month.",
+  "dlen": 150,
   "h1": [
    "Automotive feed management, done for you."
   ],
@@ -3619,18 +3580,19 @@
    "Caravans, motorhomes and campervans.",
    "What dealers ask us.",
    "Related reading",
+   "Look up the exact error you are seeing.",
    "Find out what your stock feed is missing."
   ],
-  "words": 1513,
-  "kw": "automotive feed management for uk dealers",
+  "words": 1656,
+  "kw": "automotive feed management",
   "kw_title_front": true,
-  "kw_h1": false,
-  "kw_desc": true,
-  "kw_first100": false,
-  "kw_h2": false,
+  "kw_h1": true,
+  "kw_desc": false,
+  "kw_first100": true,
+  "kw_h2": true,
   "kw_url": false,
-  "kw_count": 0,
-  "density": 0.0,
+  "kw_count": 6,
+  "density": 1.09,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -3643,8 +3605,8 @@
   "faq_schema": 7,
   "faq_only_schema": [],
   "faq_only_visible": [],
-  "desc_has_cta": true,
-  "desc_has_number": false,
+  "desc_has_cta": false,
+  "desc_has_number": true,
   "title_has_number": false
  },
  {
@@ -3664,7 +3626,7 @@
    "Prefer a specialist to run your feeds?",
    "Start managing all your feeds in one place"
   ],
-  "words": 1203,
+  "words": 1241,
   "kw": "product feed management for ecommerce teams",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3798,7 +3760,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Gemini Evolution stock live on Google & Meta"
   ],
-  "words": 639,
+  "words": 677,
   "kw": "gemini evolution feed for google and meta vehicle ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3824,6 +3786,50 @@
   "title_has_number": false
  },
  {
+  "path": "google-ads-motorbike-dealers.html",
+  "url": "/google-ads-motorbike-dealers",
+  "title": "Google Ads for Motorbike Dealers: What Works | Trajekt",
+  "tlen": 54,
+  "desc": "Can UK motorbike dealers use Google Vehicle ads or Shopping? Motorcycles are excluded from both. What bike dealers can run on Google, and the alternatives.",
+  "dlen": 155,
+  "h1": [
+   "Google ads for motorbike dealers: what you can run."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "What each Google ad format accepts.",
+   "Category 919 exists. It does not make bikes eligible.",
+   "A Google plan that fits a bike dealer.",
+   "Google and motorbikes, answered.",
+   "Get bikes and kit onto the channels that take them."
+  ],
+  "words": 1004,
+  "kw": "google ads for motorbike dealers",
+  "kw_title_front": true,
+  "kw_h1": true,
+  "kw_desc": true,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": true,
+  "kw_count": 1,
+  "density": 0.5,
+  "schema_types": {
+   "Organization": 1,
+   "BreadcrumbList": 1,
+   "TechArticle": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 6,
+  "faq_schema": 6,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
   "path": "google-ai-mode-feed.html",
   "url": "/google-ai-mode-feed",
   "title": "Google AI Mode Shopping: Product Feed Guide (UK) | Trajekt",
@@ -3840,7 +3846,7 @@
    "Prefer a specialist to run your feeds?",
    "Optimise your product feed for Google AI Mode today"
   ],
-  "words": 1212,
+  "words": 1252,
   "kw": "google ai mode shopping",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3868,10 +3874,10 @@
  {
   "path": "google-merchant-center.html",
   "url": "/google-merchant-center",
-  "title": "Google Merchant Center Setup UK (2026 Guide) | Trajekt",
-  "tlen": 54,
-  "desc": "Set up Google Merchant Center in the UK, step by step, website checks, feed submission, fixing disapprovals and free listings. Get approved and selling faster.",
-  "dlen": 159,
+  "title": "Google Merchant Center Setup UK: Step-by-Step Guide | Trajekt",
+  "tlen": 61,
+  "desc": "Set up Google Merchant Center in the UK step by step: account and website checks, feed submission, free listings and fixing disapprovals before they cost sales.",
+  "dlen": 160,
   "h1": [
    "Google Merchant Center UK: setup guide"
   ],
@@ -3888,11 +3894,11 @@
    "Ready to automate your Merchant Center feed?"
   ],
   "words": 2056,
-  "kw": "google merchant center setup uk (2026 guide)",
+  "kw": "google merchant center setup uk",
   "kw_title_front": true,
-  "kw_h1": false,
+  "kw_h1": true,
   "kw_desc": false,
-  "kw_first100": false,
+  "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 0,
@@ -3912,7 +3918,7 @@
   "faq_only_visible": [],
   "desc_has_cta": true,
   "desc_has_number": false,
-  "title_has_number": true
+  "title_has_number": false
  },
  {
   "path": "google-product-category.html",
@@ -3983,7 +3989,7 @@
    "Look up the exact error you are seeing.",
    "Better Google Shopping performance starts with a better feed"
   ],
-  "words": 1841,
+  "words": 1881,
   "kw": "google shopping feed management for uk stores",
   "kw_title_front": true,
   "kw_h1": false,
@@ -4052,27 +4058,29 @@
  {
   "path": "google-vehicle-ads-feed.html",
   "url": "/google-vehicle-ads-feed",
-  "title": "Google Vehicle Ads UK: Feed Setup for Dealers | Trajekt",
-  "tlen": 55,
-  "desc": "How UK dealers set up a Google Vehicle ads feed: the open beta and allowlist, required attributes, price and mileage matching, and fixing disapprovals.",
-  "dlen": 151,
+  "title": "Google Vehicle Ads UK: The Complete Dealer Guide | Trajekt",
+  "tlen": 58,
+  "desc": "Google Vehicle Ads in the UK for dealers: open beta access, every feed attribute, the April 2026 page checks, disapprovals, costs and Google's provider list.",
+  "dlen": 157,
   "h1": [
-   "Google Vehicle ads in the UK: the feed, the allowlist and the rules."
+   "Google Vehicle Ads UK: the complete dealer guide to access, feeds and approval."
   ],
   "n_h1": 1,
   "h2": [
+   "What Google Vehicle Ads are, and where they show in the UK.",
+   "Open beta, the allowlist, and what has changed since 2024.",
    "Check these before you apply.",
    "From application to live vehicle ads.",
-   "Every Google Vehicle ads attribute a UK dealer needs.",
+   "Every Google Vehicle Ads attribute a UK dealer needs.",
+   "Store codes, link templates and multi-site groups.",
    "Your feed and your vehicle pages must say the same thing.",
-   "Common Google Vehicle ads disapprovals, and the fix.",
-   "Building the feed from what you already have.",
-   "One stock list, three different vehicle feeds.",
-   "Google Vehicle ads, handled by a specialist.",
-   "Google Vehicle ads questions, answered.",
-   "Find out what is stopping your vehicles going live on Google."
+   "The price in the feed: VAT, fees and monthly finance.",
+   "Image rules that cause warnings and disapprovals.",
+   "Common Google Vehicle Ads disapprovals, and the fix.",
+   "Performance Max or Standard Shopping.",
+   "What Google Vehicle Ads cost, and what UK dealers report."
   ],
-  "words": 2598,
+  "words": 12488,
   "kw": "google vehicle ads uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4081,7 +4089,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.15,
+  "density": 0.03,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -4091,12 +4099,12 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 8,
-  "faq_schema": 8,
+  "faq_visible": 14,
+  "faq_schema": 14,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
-  "desc_has_number": false,
+  "desc_has_number": true,
   "title_has_number": false
  },
  {
@@ -6170,7 +6178,7 @@
    "Prefer a specialist to run your feeds?",
    "Get your products listed on Idealo today"
   ],
-  "words": 996,
+  "words": 1036,
   "kw": "idealo product feed for uk price comparison",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6213,7 +6221,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Incadea stock live on Google & Meta"
   ],
-  "words": 677,
+  "words": 715,
   "kw": "incadea vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6243,8 +6251,8 @@
   "url": "/",
   "title": "Trajekt: Managed Product Feed Management for UK Brands",
   "tlen": 54,
-  "desc": "Specialist product and vehicle feed management for UK dealers, Awin brands and retailers. We run Google, Meta, Awin and AI shopping feeds for you. Free audit.",
-  "dlen": 158,
+  "desc": "UK specialists who run your product and vehicle feeds on Google, Meta, Awin and AI shopping. Fully managed from £300 a month, or self-serve free for 90 days.",
+  "dlen": 157,
   "h1": [
    "We run your product feeds. You run your business."
   ],
@@ -6258,7 +6266,7 @@
    "The short version.",
    "See what your feed is costing you."
   ],
-  "words": 873,
+  "words": 913,
   "kw": "trajekt",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6267,7 +6275,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 3,
-  "density": 0.34,
+  "density": 0.33,
   "schema_types": {
    "Organization": 1,
    "WebSite": 1,
@@ -6281,16 +6289,16 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
-  "desc_has_number": false,
+  "desc_has_number": true,
   "title_has_number": false
  },
  {
   "path": "instagram-shopping-feed.html",
   "url": "/instagram-shopping-feed",
-  "title": "Instagram Product Catalogue Feed for Shopping | Trajekt",
-  "tlen": 55,
-  "desc": "Set up an Instagram product catalogue feed to tag products in posts, Reels and Stories. Your Meta catalogue kept accurate automatically. Free for 90 days.",
-  "dlen": 154,
+  "title": "Instagram Product Catalogue Feed: Tag Your Products | Trajekt",
+  "tlen": 61,
+  "desc": "Set up the product catalogue feed Instagram needs to tag products in posts, Reels and Stories, kept accurate automatically from your store. Free for 90 days.",
+  "dlen": 157,
   "h1": [
    "Instagram product catalogue feed: tag products in posts, Reels and Stories"
   ],
@@ -6303,16 +6311,16 @@
    "Look up the exact error you are seeing.",
    "Connect your Instagram Shop to your product catalogue today"
   ],
-  "words": 1160,
-  "kw": "instagram product catalogue feed for shopping",
+  "words": 1200,
+  "kw": "instagram product catalogue feed",
   "kw_title_front": true,
-  "kw_h1": false,
-  "kw_desc": false,
+  "kw_h1": true,
+  "kw_desc": true,
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
-  "kw_count": 0,
-  "density": 0.0,
+  "kw_count": 1,
+  "density": 0.33,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -6389,7 +6397,7 @@
    "Prefer a specialist to run your feeds?",
    "Get your products listed on Kelkoo today"
   ],
-  "words": 1044,
+  "words": 1084,
   "kw": "kelkoo shopping feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6398,7 +6406,7 @@
   "kw_h2": true,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.29,
+  "density": 0.28,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -6432,7 +6440,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Keyloop stock live on Google & Meta"
   ],
-  "words": 649,
+  "words": 687,
   "kw": "keyloop vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6478,7 +6486,7 @@
    "Related reading",
    "Get your Magento products into Google Shopping."
   ],
-  "words": 1296,
+  "words": 1336,
   "kw": "magento google shopping feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -6487,7 +6495,7 @@
   "kw_h2": true,
   "kw_url": false,
   "kw_count": 3,
-  "density": 0.93,
+  "density": 0.9,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -6526,7 +6534,7 @@
    "Magento product feeds, answered.",
    "Got a Magento feed link?"
   ],
-  "words": 1766,
+  "words": 1806,
   "kw": "magento product feed for google, meta and awin",
   "kw_title_front": true,
   "kw_h1": true,
@@ -6558,8 +6566,8 @@
   "url": "/managed-feed-management",
   "title": "Managed Product Feed Management Service UK | Trajekt",
   "tlen": 52,
-  "desc": "Specialists who build, monitor and optimise your product and vehicle feeds across Google, Meta, Awin and AI shopping. A named contact, weekly reports, free audit.",
-  "dlen": 162,
+  "desc": "Fully managed from £300 a month. Specialists build, monitor and optimise your product and vehicle feeds on Google, Meta, Awin and AI shopping. Free audit.",
+  "dlen": 154,
   "h1": [
    "We run your feeds. You run your business."
   ],
@@ -6572,11 +6580,11 @@
    "Spend more where it pays.",
    "Your feed team, without the hiring.",
    "Managed, self-serve or a general agency.",
-   "Priced on your catalogue, not a guess.",
+   "From £300 a month, priced on your catalogue.",
    "What people ask us.",
    "See what your feed is costing you."
   ],
-  "words": 1220,
+  "words": 1292,
   "kw": "managed product feed management service uk",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6599,7 +6607,7 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
-  "desc_has_number": false,
+  "desc_has_number": true,
   "title_has_number": false
  },
  {
@@ -7071,13 +7079,14 @@
   ],
   "n_h1": 1,
   "h2": [
+   "Google Vehicle ads issues",
    "Account suspension",
    "Disapproved",
    "Limited performance",
    "Warning",
    "Would you rather not fix these yourself?"
   ],
-  "words": 799,
+  "words": 1107,
   "kw": "google merchant center errors",
   "kw_title_front": true,
   "kw_h1": true,
@@ -7086,7 +7095,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.5,
+  "density": 0.36,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -7975,6 +7984,511 @@
   "title_has_number": false
  },
  {
+  "path": "merchant-center-errors/vehicle-availability-mismatch.html",
+  "url": "/merchant-center-errors/vehicle-availability-mismatch",
+  "title": "Vehicle Availability Mismatch: How to Fix | Trajekt",
+  "tlen": 51,
+  "desc": "A vehicle is in your feed but its page shows it as sold, reserved or unavailable, or does not show its availability clearly.",
+  "dlen": 124,
+  "h1": [
+   "Vehicle availability mismatchWhat it means and how to fix it."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "Common causes.",
+   "How to fix it.",
+   "What triggers it, and the fix.",
+   "Prevent it.",
+   "Errors that often come with this one.",
+   "Frequently asked questions",
+   "Tired of chasing feed errors?"
+  ],
+  "words": 561,
+  "kw": "vehicle availability mismatch",
+  "kw_title_front": true,
+  "kw_h1": true,
+  "kw_desc": false,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": true,
+  "kw_count": 3,
+  "density": 1.6,
+  "schema_types": {
+   "Organization": 1,
+   "BreadcrumbList": 1,
+   "TechArticle": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 2,
+  "faq_schema": 2,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
+  "path": "merchant-center-errors/vehicle-condition-mismatch.html",
+  "url": "/merchant-center-errors/vehicle-condition-mismatch",
+  "title": "Vehicle Condition Mismatch: New or Used Fix | Trajekt",
+  "tlen": 53,
+  "desc": "The condition in your feed (New or Used) does not match the vehicle's page. Causes, step-by-step fixes and feed examples.",
+  "dlen": 121,
+  "h1": [
+   "Vehicle condition mismatchWhat it means and how to fix it."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "Common causes.",
+   "How to fix it.",
+   "What triggers it, and the fix.",
+   "Prevent it.",
+   "Errors that often come with this one.",
+   "Frequently asked questions",
+   "Tired of chasing feed errors?"
+  ],
+  "words": 521,
+  "kw": "vehicle condition mismatch",
+  "kw_title_front": true,
+  "kw_h1": true,
+  "kw_desc": false,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": true,
+  "kw_count": 3,
+  "density": 1.73,
+  "schema_types": {
+   "Organization": 1,
+   "BreadcrumbList": 1,
+   "TechArticle": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 2,
+  "faq_schema": 2,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
+  "path": "merchant-center-errors/vehicle-description-page-errors.html",
+  "url": "/merchant-center-errors/vehicle-description-page-errors",
+  "title": "Vehicle Description Page Errors: Google Fix | Trajekt",
+  "tlen": 53,
+  "desc": "Google could not load the vehicle's description page, or the link leads somewhere other than that specific vehicle. The vehicle is disapproved.",
+  "dlen": 143,
+  "h1": [
+   "Vehicle description page errorsWhat it means and how to fix it."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "Common causes.",
+   "How to fix it.",
+   "What triggers it, and the fix.",
+   "Prevent it.",
+   "Errors that often come with this one.",
+   "Frequently asked questions",
+   "Tired of chasing feed errors?"
+  ],
+  "words": 608,
+  "kw": "vehicle description page errors",
+  "kw_title_front": true,
+  "kw_h1": true,
+  "kw_desc": false,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": true,
+  "kw_count": 3,
+  "density": 1.97,
+  "schema_types": {
+   "Organization": 1,
+   "BreadcrumbList": 1,
+   "TechArticle": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 2,
+  "faq_schema": 2,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
+  "path": "merchant-center-errors/vehicle-duplicate-vin.html",
+  "url": "/merchant-center-errors/vehicle-duplicate-vin",
+  "title": "Duplicate Offer With Same VIN: How to Fix | Trajekt",
+  "tlen": 51,
+  "desc": "More than one vehicle in your feed shares the same VIN for the same country and language. Google says this causes serving problems and lost impressions.",
+  "dlen": 152,
+  "h1": [
+   "Duplicate offer with same VINWhat it means and how to fix it."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "Common causes.",
+   "How to fix it.",
+   "What triggers it, and the fix.",
+   "Prevent it.",
+   "Errors that often come with this one.",
+   "Frequently asked questions",
+   "Tired of chasing feed errors?"
+  ],
+  "words": 454,
+  "kw": "duplicate offer with same vin",
+  "kw_title_front": true,
+  "kw_h1": true,
+  "kw_desc": false,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 3,
+  "density": 3.3,
+  "schema_types": {
+   "Organization": 1,
+   "BreadcrumbList": 1,
+   "TechArticle": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 2,
+  "faq_schema": 2,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
+  "path": "merchant-center-errors/vehicle-image-issues.html",
+  "url": "/merchant-center-errors/vehicle-image-issues",
+  "title": "Invalid Vehicle Image or Overlay: How to Fix | Trajekt",
+  "tlen": 54,
+  "desc": "The main image is not a usable photo of this vehicle: it shows a different car, a placeholder or logo, or it carries a promotional overlay such as dealer…",
+  "dlen": 154,
+  "h1": [
+   "Invalid vehicle imageWhat it means and how to fix it."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "Common causes.",
+   "How to fix it.",
+   "What triggers it, and the fix.",
+   "Prevent it.",
+   "Errors that often come with this one.",
+   "Frequently asked questions",
+   "Tired of chasing feed errors?"
+  ],
+  "words": 564,
+  "kw": "invalid vehicle image or overlay",
+  "kw_title_front": true,
+  "kw_h1": false,
+  "kw_desc": false,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 0,
+  "density": 0.0,
+  "schema_types": {
+   "Organization": 1,
+   "BreadcrumbList": 1,
+   "TechArticle": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 2,
+  "faq_schema": 2,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
+  "path": "merchant-center-errors/vehicle-mileage-mismatch.html",
+  "url": "/merchant-center-errors/vehicle-mileage-mismatch",
+  "title": "Vehicle Mileage Mismatch: Google Vehicle Ads Fix | Trajekt",
+  "tlen": 58,
+  "desc": "The mileage in your feed differs from the mileage on the vehicle's page by more than 3% across several vehicles.",
+  "dlen": 112,
+  "h1": [
+   "Vehicle mileage mismatchWhat it means and how to fix it."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "Common causes.",
+   "How to fix it.",
+   "What triggers it, and the fix.",
+   "Prevent it.",
+   "Errors that often come with this one.",
+   "Frequently asked questions",
+   "Tired of chasing feed errors?"
+  ],
+  "words": 587,
+  "kw": "vehicle mileage mismatch",
+  "kw_title_front": true,
+  "kw_h1": true,
+  "kw_desc": false,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": true,
+  "kw_count": 3,
+  "density": 1.53,
+  "schema_types": {
+   "Organization": 1,
+   "BreadcrumbList": 1,
+   "TechArticle": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 2,
+  "faq_schema": 2,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": true,
+  "title_has_number": false
+ },
+ {
+  "path": "merchant-center-errors/vehicle-mismatch.html",
+  "url": "/merchant-center-errors/vehicle-mismatch",
+  "title": "Vehicle Mismatch (VIN, Brand, Model): How to Fix | Trajekt",
+  "tlen": 58,
+  "desc": "The VIN, brand (make) or model in your feed does not match what the vehicle's page says. Causes, step-by-step fixes and feed examples.",
+  "dlen": 134,
+  "h1": [
+   "Vehicle mismatchWhat it means and how to fix it."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "Common causes.",
+   "How to fix it.",
+   "What triggers it, and the fix.",
+   "Prevent it.",
+   "Errors that often come with this one.",
+   "Frequently asked questions",
+   "Tired of chasing feed errors?"
+  ],
+  "words": 613,
+  "kw": "vehicle mismatch (vin, brand, model)",
+  "kw_title_front": true,
+  "kw_h1": false,
+  "kw_desc": false,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 0,
+  "density": 0.0,
+  "schema_types": {
+   "Organization": 1,
+   "BreadcrumbList": 1,
+   "TechArticle": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 2,
+  "faq_schema": 2,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
+  "path": "merchant-center-errors/vehicle-missing-required-attribute.html",
+  "url": "/merchant-center-errors/vehicle-missing-required-attribute",
+  "title": "Vehicle Ads Missing Required Attribute: Fix | Trajekt",
+  "tlen": 53,
+  "desc": "A vehicle is missing a required attribute, or one has an invalid value, so the vehicle is disapproved. Causes, step-by-step fixes and feed examples.",
+  "dlen": 148,
+  "h1": [
+   "Item missing required attributeWhat it means and how to fix it."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "Common causes.",
+   "How to fix it.",
+   "What triggers it, and the fix.",
+   "Prevent it.",
+   "Errors that often come with this one.",
+   "Frequently asked questions",
+   "Tired of chasing feed errors?"
+  ],
+  "words": 598,
+  "kw": "vehicle ads missing required attribute",
+  "kw_title_front": true,
+  "kw_h1": false,
+  "kw_desc": false,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 0,
+  "density": 0.0,
+  "schema_types": {
+   "Organization": 1,
+   "BreadcrumbList": 1,
+   "TechArticle": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 2,
+  "faq_schema": 2,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
+  "path": "merchant-center-errors/vehicle-pending-data-quality-review.html",
+  "url": "/merchant-center-errors/vehicle-pending-data-quality-review",
+  "title": "Pending Initial Data Quality Review: Vehicle Ads | Trajekt",
+  "tlen": 58,
+  "desc": "Google is reviewing your website and feed before vehicle ads can serve. Causes, step-by-step fixes and feed examples.",
+  "dlen": 117,
+  "h1": [
+   "Pending initial data quality reviewWhat it means and how to fix it."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "Common causes.",
+   "How to fix it.",
+   "Prevent it.",
+   "Errors that often come with this one.",
+   "Frequently asked questions",
+   "Tired of chasing feed errors?"
+  ],
+  "words": 523,
+  "kw": "pending initial data quality review",
+  "kw_title_front": true,
+  "kw_h1": true,
+  "kw_desc": false,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 3,
+  "density": 2.87,
+  "schema_types": {
+   "Organization": 1,
+   "BreadcrumbList": 1,
+   "TechArticle": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 2,
+  "faq_schema": 2,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
+  "path": "merchant-center-errors/vehicle-price-mismatch.html",
+  "url": "/merchant-center-errors/vehicle-price-mismatch",
+  "title": "Vehicle Price Mismatch: Google Vehicle Ads Fix | Trajekt",
+  "tlen": 56,
+  "desc": "The price in your vehicle feed is different from the price on that vehicle's description page (VDP) for the same location.",
+  "dlen": 122,
+  "h1": [
+   "Vehicle price mismatchWhat it means and how to fix it."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "Common causes.",
+   "How to fix it.",
+   "What triggers it, and the fix.",
+   "Prevent it.",
+   "Errors that often come with this one.",
+   "Frequently asked questions",
+   "Tired of chasing feed errors?"
+  ],
+  "words": 796,
+  "kw": "vehicle price mismatch",
+  "kw_title_front": true,
+  "kw_h1": true,
+  "kw_desc": false,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": true,
+  "kw_count": 3,
+  "density": 1.13,
+  "schema_types": {
+   "Organization": 1,
+   "BreadcrumbList": 1,
+   "TechArticle": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 2,
+  "faq_schema": 2,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
+  "path": "merchant-center-errors/vehicle-store-code-issues.html",
+  "url": "/merchant-center-errors/vehicle-store-code-issues",
+  "title": "Vehicle Ads Store Code Issues: How to Fix | Trajekt",
+  "tlen": 51,
+  "desc": "Google cannot match the vehicle to a verified dealership location. Causes, step-by-step fixes and feed examples.",
+  "dlen": 112,
+  "h1": [
+   "Store code issuesWhat it means and how to fix it."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "Common causes.",
+   "How to fix it.",
+   "What triggers it, and the fix.",
+   "Prevent it.",
+   "Errors that often come with this one.",
+   "Frequently asked questions",
+   "Tired of chasing feed errors?"
+  ],
+  "words": 580,
+  "kw": "vehicle ads store code issues",
+  "kw_title_front": true,
+  "kw_h1": false,
+  "kw_desc": false,
+  "kw_first100": false,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 0,
+  "density": 0.0,
+  "schema_types": {
+   "Organization": 1,
+   "BreadcrumbList": 1,
+   "TechArticle": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 2,
+  "faq_schema": 2,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
   "path": "meta-catalogue-errors/advertising-restriction.html",
   "url": "/meta-catalogue-errors/advertising-restriction",
   "title": "Meta Commerce Account Disabled or Restricted | Trajekt",
@@ -8399,13 +8913,14 @@
   ],
   "n_h1": 1,
   "h2": [
+   "Vehicle catalogue issues (Automotive Inventory Ads)",
    "Account suspension",
    "Disapproved",
    "Limited performance",
    "Warning",
    "Would you rather not fix these yourself?"
   ],
-  "words": 758,
+  "words": 790,
   "kw": "meta catalogue errors",
   "kw_title_front": true,
   "kw_h1": true,
@@ -8414,7 +8929,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.4,
+  "density": 0.38,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -8863,7 +9378,7 @@
    "Frequently asked questions",
    "Tired of chasing feed errors?"
   ],
-  "words": 637,
+  "words": 648,
   "kw": "meta vehicle catalogue image errors",
   "kw_title_front": true,
   "kw_h1": false,
@@ -8909,7 +9424,7 @@
    "Frequently asked questions",
    "Tired of chasing feed errors?"
   ],
-  "words": 536,
+  "words": 547,
   "kw": "meta vehicle feed invalid body_style",
   "kw_title_front": true,
   "kw_h1": false,
@@ -8955,7 +9470,7 @@
    "Frequently asked questions",
    "Tired of chasing feed errors?"
   ],
-  "words": 546,
+  "words": 557,
   "kw": "meta invalid state_of_vehicle value",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9001,7 +9516,7 @@
    "Frequently asked questions",
    "Tired of chasing feed errors?"
   ],
-  "words": 635,
+  "words": 646,
   "kw": "meta vehicle ads vin missing or invalid",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9047,7 +9562,7 @@
    "Frequently asked questions",
    "Tired of chasing feed errors?"
   ],
-  "words": 499,
+  "words": 510,
   "kw": "meta vehicle feed missing mileage",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9093,7 +9608,7 @@
    "Frequently asked questions",
    "Tired of chasing feed errors?"
   ],
-  "words": 795,
+  "words": 806,
   "kw": "meta vehicle catalogue missing required field",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9139,7 +9654,7 @@
    "Frequently asked questions",
    "Tired of chasing feed errors?"
   ],
-  "words": 606,
+  "words": 617,
   "kw": "meta vehicle feed price errors",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9166,10 +9681,58 @@
   "title_has_number": false
  },
  {
+  "path": "meta-motorbike-inventory-ads.html",
+  "url": "/meta-motorbike-inventory-ads",
+  "title": "Meta Inventory Ads for Motorbike Dealers: Feed | Trajekt",
+  "tlen": 56,
+  "desc": "How UK motorbike dealers list bikes in Meta automotive inventory ads: vehicle_type motorcycle, body style, required fields, licence labels and ad rules.",
+  "dlen": 152,
+  "h1": [
+   "Meta automotive inventory ads for motorbike dealers."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "Every field a motorbike needs.",
+   "Group bikes the way riders shop: by licence.",
+   "Four steps to bikes in Meta ads.",
+   "Two bikes in a Meta CSV feed.",
+   "The Special Ad Category question.",
+   "What goes wrong in motorbike catalogues.",
+   "Meta motorbike ads, answered.",
+   "Is your bike stock reaching Meta properly?"
+  ],
+  "words": 1548,
+  "kw": "meta inventory ads for motorbike dealers",
+  "kw_title_front": true,
+  "kw_h1": true,
+  "kw_desc": true,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 0,
+  "density": 0.0,
+  "schema_types": {
+   "Organization": 1,
+   "BreadcrumbList": 1,
+   "TechArticle": 1,
+   "Service": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 6,
+  "faq_schema": 6,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
   "path": "meta-shopping-feed.html",
   "url": "/meta-shopping-feed",
-  "title": "Facebook Product Feed: Meta Catalogue Setup | Trajekt",
-  "tlen": 53,
+  "title": "Facebook Product Feed: Set Up Your Meta Catalogue | Trajekt",
+  "tlen": 59,
   "desc": "Build a Facebook product feed for your Meta catalogue: the fields Advantage+ catalogue ads and Shops need, updated daily from your store. Free for 90 days.",
   "dlen": 155,
   "h1": [
@@ -9184,7 +9747,7 @@
    "Look up the exact error you are seeing.",
    "Get your full catalogue live on Facebook and Instagram"
   ],
-  "words": 1125,
+  "words": 1165,
   "kw": "facebook product feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -9212,37 +9775,38 @@
  {
   "path": "meta-vehicle-ads-feed.html",
   "url": "/meta-vehicle-ads-feed",
-  "title": "Meta Automotive Inventory Ads: UK Feed Setup | Trajekt",
-  "tlen": 54,
-  "desc": "Meta (Facebook) Automotive Inventory Ads for UK dealers: every vehicle catalogue field with examples, pixel events, rejections and fixes. Free feed audit.",
-  "dlen": 154,
+  "title": "Meta Automotive Inventory Ads UK: Setup and Fixes | Trajekt",
+  "tlen": 59,
+  "desc": "How UK dealers get stock into Facebook and Instagram Automotive Inventory Ads: the vehicle fields Meta needs, common rejections and the fixes. Free feed audit.",
+  "dlen": 159,
   "h1": [
-   "Meta Automotive Inventory Ads: the UK dealer feed guide."
+   "Meta Automotive Inventory Ads in the UK: the complete dealer guide."
   ],
   "n_h1": 1,
   "h2": [
+   "What Meta Automotive Inventory Ads are, and what they are not.",
    "Three parts, and all three have to line up.",
+   "Are automotive inventory ads available in the UK?",
+   "Accounts and access you need first.",
+   "Create a vehicles catalogue.",
    "Every Meta vehicle feed field, with UK examples.",
-   "Setting up the catalogue and pixel.",
+   "Where UK stock data and Meta's values disagree.",
    "Your DMS, your website or a spreadsheet.",
-   "Why vehicles get rejected or go missing.",
-   "Same stock, two different feeds.",
-   "Motorhomes, campervans and caravans on Meta.",
-   "Your Meta vehicle feed, run by a specialist.",
-   "Meta vehicle feed questions, answered.",
-   "Look up the exact error you are seeing.",
-   "Find out what is holding your vehicles back on Meta."
+   "Load the feed and set a schedule.",
+   "Pixel events and the catalogue connection.",
+   "Build vehicle sets.",
+   "Build the campaign."
   ],
-  "words": 2702,
-  "kw": "meta automotive inventory ads",
+  "words": 8846,
+  "kw": "meta automotive inventory ads uk",
   "kw_title_front": true,
   "kw_h1": true,
   "kw_desc": true,
   "kw_first100": true,
-  "kw_h2": false,
+  "kw_h2": true,
   "kw_url": false,
-  "kw_count": 7,
-  "density": 1.04,
+  "kw_count": 0,
+  "density": 0.0,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -9252,8 +9816,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 8,
-  "faq_schema": 8,
+  "faq_visible": 13,
+  "faq_schema": 13,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -9263,10 +9827,10 @@
  {
   "path": "microsoft-shopping-feed.html",
   "url": "/microsoft-shopping-feed",
-  "title": "Bing Shopping Feed: Microsoft Shopping Setup | Trajekt",
-  "tlen": 54,
-  "desc": "Bing shopping feed requirements explained: build a Microsoft Shopping feed from Shopify or WooCommerce, import it to Microsoft Merchant Center, keep it current.",
-  "dlen": 160,
+  "title": "Microsoft Merchant Center: Bing Shopping Feed | Trajekt",
+  "tlen": 55,
+  "desc": "Set up a Microsoft Merchant Center store and a product feed for Microsoft Shopping: Bing shopping feed requirements, Google Import, free listings, UK tips.",
+  "dlen": 155,
   "h1": [
    "Bing Shopping feed: reach the searchers your Google campaigns miss"
   ],
@@ -9278,16 +9842,16 @@
    "Prefer a specialist to run your feeds?",
    "Capture the Bing audience your Google ads are missing"
   ],
-  "words": 1140,
-  "kw": "bing shopping feed",
+  "words": 1241,
+  "kw": "microsoft merchant center",
   "kw_title_front": true,
-  "kw_h1": true,
+  "kw_h1": false,
   "kw_desc": true,
   "kw_first100": true,
-  "kw_h2": true,
+  "kw_h2": false,
   "kw_url": false,
-  "kw_count": 2,
-  "density": 0.53,
+  "kw_count": 10,
+  "density": 2.42,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -9299,7 +9863,7 @@
   "faq_schema": 14,
   "faq_only_schema": [],
   "faq_only_visible": [],
-  "desc_has_cta": false,
+  "desc_has_cta": true,
   "desc_has_number": false,
   "title_has_number": false
  },
@@ -9320,7 +9884,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your vehicle inventory live on Microsoft Bing today"
   ],
-  "words": 1203,
+  "words": 1283,
   "kw": "microsoft vehicle ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9329,7 +9893,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 6,
-  "density": 1.5,
+  "density": 1.4,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -9339,6 +9903,99 @@
   "schema_missing": [],
   "faq_visible": 13,
   "faq_schema": 13,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
+  "path": "motorbike-dealers.html",
+  "url": "/motorbike-dealers",
+  "title": "Motorbike Dealer Feeds: Meta, Google and Parts | Trajekt",
+  "tlen": 56,
+  "desc": "Feeds for UK motorbike dealers: bikes in Meta automotive inventory ads, parts and riding gear in Google Shopping, and what Google Vehicle ads excludes.",
+  "dlen": 151,
+  "h1": [
+   "Motorbike dealer feeds, done for you."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "What each channel accepts from a motorbike dealer.",
+   "Six things car feed tools get wrong for bikes.",
+   "A used naked bike, the way Meta wants it.",
+   "Parts, helmets and riding kit in Google Shopping.",
+   "Your bike and kit feeds, run by specialists.",
+   "Whatever your bikes live in.",
+   "What bike dealers ask us.",
+   "Find out what your bike and kit feeds are missing."
+  ],
+  "words": 1474,
+  "kw": "motorbike dealer feeds",
+  "kw_title_front": true,
+  "kw_h1": true,
+  "kw_desc": true,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 1,
+  "density": 0.2,
+  "schema_types": {
+   "Organization": 1,
+   "BreadcrumbList": 1,
+   "Service": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 6,
+  "faq_schema": 6,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
+  "path": "motorcycle-parts-gear-feed.html",
+  "url": "/motorcycle-parts-gear-feed",
+  "title": "Motorcycle Parts and Gear Feeds for Google Shopping | Trajekt",
+  "tlen": 61,
+  "desc": "Google Shopping and Meta feeds for motorcycle parts, helmets and riding clothing: the right product categories, attributes for kit and parts, and fixes.",
+  "dlen": 152,
+  "h1": [
+   "Motorcycle parts and gear feeds for Google Shopping."
+  ],
+  "n_h1": 1,
+  "h2": [
+   "Google's motorcycle categories, with IDs.",
+   "What a good parts and gear feed carries.",
+   "A full-face helmet, ready for Shopping.",
+   "The same kit, on every channel that sells it.",
+   "Parts and gear feeds, answered.",
+   "See what is holding your parts and kit back."
+  ],
+  "words": 1162,
+  "kw": "motorcycle parts and gear feeds for google shopping",
+  "kw_title_front": true,
+  "kw_h1": true,
+  "kw_desc": false,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 1,
+  "density": 0.69,
+  "schema_types": {
+   "Organization": 1,
+   "BreadcrumbList": 1,
+   "TechArticle": 1,
+   "Service": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 6,
+  "faq_schema": 6,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -9363,7 +10020,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your MotorDesk stock live on Google & Meta"
   ],
-  "words": 704,
+  "words": 742,
   "kw": "motordesk vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9406,7 +10063,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your MyDealershipView stock live on Google & Meta"
   ],
-  "words": 642,
+  "words": 680,
   "kw": "mydealershipview feed for google and meta vehicle ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9451,7 +10108,7 @@
    "Prefer a specialist to run your feeds?",
    "Advertise straight from Navigator"
   ],
-  "words": 1376,
+  "words": 1416,
   "kw": "navigator dms vehicle feeds for google and meta",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9494,7 +10151,7 @@
    "Prefer a specialist to run your feeds?",
    "List your products on OnBuy today"
   ],
-  "words": 1170,
+  "words": 1210,
   "kw": "onbuy product feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9503,7 +10160,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 2,
-  "density": 0.51,
+  "density": 0.5,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -9568,10 +10225,10 @@
  {
   "path": "perplexity-product-feed.html",
   "url": "/perplexity-product-feed",
-  "title": "Perplexity Product Feed: Shopping Feed Setup | Trajekt",
-  "tlen": 54,
-  "desc": "Get your products into Perplexity shopping results: the product feed it reads, the fields that matter, and how to keep it accurate. Do it yourself or we run it.",
-  "dlen": 160,
+  "title": "Perplexity Product Feed: Get Your Products Listed | Trajekt",
+  "tlen": 59,
+  "desc": "How to get your products into Perplexity shopping results: the feed Perplexity reads, the fields that matter and how to keep it accurate. Free for 90 days.",
+  "dlen": 155,
   "h1": [
    "Perplexity product feed: get into Perplexity's AI shopping results"
   ],
@@ -9582,7 +10239,7 @@
    "Prefer a specialist to run your feeds?",
    "Get your products visible in Perplexity AI shopping"
   ],
-  "words": 1093,
+  "words": 1133,
   "kw": "perplexity product feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -9591,7 +10248,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.27,
+  "density": 0.26,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -9604,7 +10261,7 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
-  "desc_has_number": false,
+  "desc_has_number": true,
   "title_has_number": false
  },
  {
@@ -9625,7 +10282,7 @@
    "Prefer a specialist to run your feeds?",
    "Turn your product catalogue into shoppable Pinterest Pins"
   ],
-  "words": 1017,
+  "words": 1057,
   "kw": "pinterest product feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -9634,7 +10291,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 3,
-  "density": 0.88,
+  "density": 0.85,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -9714,7 +10371,7 @@
    "Prefer a specialist to run your feeds?",
    "Connect your PrestaShop store to every channel"
   ],
-  "words": 1362,
+  "words": 1402,
   "kw": "prestashop product feed for every channel",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9744,14 +10401,14 @@
   "url": "/pricing",
   "title": "Pricing: Managed Feed Management or Self-Serve | Trajekt",
   "tlen": 56,
-  "desc": "Managed feed management priced on scope after a free audit, or run it yourself: every platform plan free for 90 days, no card. Then from £19 a month.",
-  "dlen": 149,
+  "desc": "Fully managed from £300 a month after a free audit, or run it yourself: every platform plan free for 90 days, no card. Then from £19 a month.",
+  "dlen": 141,
   "h1": [
    "Managed or self-serve. Pick how you want your feeds run."
   ],
   "n_h1": 1,
   "h2": [
-   "We run your feeds. Priced on scope.",
+   "We run your feeds. From £300 a month.",
    "Prefer to run it yourself?",
    "Every plan includes",
    "Pricing FAQ",
@@ -9760,7 +10417,7 @@
    "Want it handled, or want to drive?",
    "Related reading"
   ],
-  "words": 1403,
+  "words": 1416,
   "kw": "pricing",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9769,7 +10426,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 6,
-  "density": 0.43,
+  "density": 0.42,
   "schema_types": {
    "WebPage": 1,
    "SoftwareApplication": 1,
@@ -9926,10 +10583,10 @@
  {
   "path": "product-feed-management-software.html",
   "url": "/product-feed-management-software",
-  "title": "Product Feed Management Software UK | Trajekt",
-  "tlen": 45,
-  "desc": "UK product feed management software for Shopify, WooCommerce, Magento and BigCommerce. Run Google, ChatGPT, Meta and TikTok from one place. Free to start.",
-  "dlen": 154,
+  "title": "Product Feed Management Software UK: Free 90 Days | Trajekt",
+  "tlen": 59,
+  "desc": "Feed management software for Shopify, WooCommerce, Magento and BigCommerce. Google, Meta, TikTok and AI shopping from one place. Every plan free for 90 days.",
+  "dlen": 157,
   "h1": [
    "Product feed management software for UK ecommerce"
   ],
@@ -9946,7 +10603,7 @@
   "kw": "product feed management software uk",
   "kw_title_front": true,
   "kw_h1": true,
-  "kw_desc": true,
+  "kw_desc": false,
   "kw_first100": true,
   "kw_h2": true,
   "kw_url": true,
@@ -9965,16 +10622,16 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
-  "desc_has_number": false,
-  "title_has_number": false
+  "desc_has_number": true,
+  "title_has_number": true
  },
  {
   "path": "product-feed-management.html",
   "url": "/product-feed-management",
   "title": "Product Feed Management Software and Service | Trajekt",
   "tlen": 54,
-  "desc": "Product feed management for UK brands: software you run yourself, or specialists who build, monitor and fix your Google, Meta, Awin and AI feeds. Free audit.",
-  "dlen": 157,
+  "desc": "Product feed management for UK brands: specialists run your Google, Meta, Awin and AI feeds from £300 a month, or run them yourself, free for 90 days.",
+  "dlen": 150,
   "h1": [
    "Product feed management, done properly."
   ],
@@ -9993,7 +10650,7 @@
    "Product feed management, answered.",
    "Related reading"
   ],
-  "words": 3004,
+  "words": 3044,
   "kw": "product feed management software and service",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10017,7 +10674,7 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
-  "desc_has_number": false,
+  "desc_has_number": true,
   "title_has_number": false
  },
  {
@@ -10037,7 +10694,7 @@
    "Prefer a specialist to run your feeds?",
    "Start optimising your product feeds today"
   ],
-  "words": 1292,
+  "words": 1330,
   "kw": "product feed optimisation",
   "kw_title_front": true,
   "kw_h1": true,
@@ -10046,7 +10703,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 5,
-  "density": 1.16,
+  "density": 1.13,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -10079,7 +10736,7 @@
    "Prefer a specialist to run your feeds?",
    "Start rewriting your product titles at scale"
   ],
-  "words": 1364,
+  "words": 1404,
   "kw": "product title optimisation",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10088,7 +10745,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.22,
+  "density": 0.21,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -10116,7 +10773,7 @@
   ],
   "n_h1": 1,
   "h2": [
-   "Three things only Gav can do this week",
+   "Two things only Gav can do this week",
    "The ranked plan: 26 owned tasks",
    "30/60/90: fix the base, earn the citations, then publish data",
    "Ready to ship on the branch",
@@ -10126,7 +10783,7 @@
    "The scorecard for 16 March",
    "What the research found"
   ],
-  "words": 1263,
+  "words": 1247,
   "kw": "trajekt seo and geo plan",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10159,7 +10816,7 @@
   ],
   "n_h1": 1,
   "h2": [
-   "Three things only Gav can do this week",
+   "Two things only Gav can do this week",
    "The ranked plan: 26 owned tasks",
    "30/60/90: fix the base, earn the citations, then publish data",
    "Ready to ship on the branch",
@@ -10169,7 +10826,7 @@
    "The scorecard for 16 March",
    "What the research found"
   ],
-  "words": 1263,
+  "words": 1247,
   "kw": "trajekt seo and geo plan",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10208,7 +10865,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Reynolds POWER stock live on Google & Meta"
   ],
-  "words": 667,
+  "words": 705,
   "kw": "reynolds power vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10299,7 +10956,7 @@
    "Prefer a specialist to run your feeds?",
    "Connect your Shopify store to every channel today"
   ],
-  "words": 1526,
+  "words": 1566,
   "kw": "shopify product feed for google, meta and chatgpt",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10341,7 +10998,7 @@
    "Prefer a specialist to run your feeds?",
    "Reach UK's youth market with Snapchat Dynamic Ads"
   ],
-  "words": 1061,
+  "words": 1101,
   "kw": "snapchat product feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10350,7 +11007,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 2,
-  "density": 0.57,
+  "density": 0.54,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -10369,8 +11026,8 @@
  {
   "path": "supplemental-feed.html",
   "url": "/supplemental-feed",
-  "title": "Supplemental Feeds in Merchant Center: UK Guide | Trajekt",
-  "tlen": 57,
+  "title": "Merchant Center Supplemental Feeds: How and When | Trajekt",
+  "tlen": 58,
   "desc": "What a Google Shopping supplemental feed is, when to use one, and how to set it up in Merchant Center to fix and enrich data without touching your primary feed.",
   "dlen": 160,
   "h1": [
@@ -10386,7 +11043,7 @@
    "Primary and supplemental feeds from one platform"
   ],
   "words": 1081,
-  "kw": "supplemental feeds in merchant center",
+  "kw": "merchant center supplemental feeds",
   "kw_title_front": true,
   "kw_h1": false,
   "kw_desc": false,
@@ -10429,7 +11086,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Tekion ARC stock live on Google & Meta"
   ],
-  "words": 657,
+  "words": 695,
   "kw": "tekion arc vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10472,7 +11129,7 @@
    "Prefer a specialist to run your feeds?",
    "Get your products discovered on TikTok Shop today"
   ],
-  "words": 1198,
+  "words": 1238,
   "kw": "tiktok shop product feed for uk sellers",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10515,7 +11172,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Titan DMS stock live on Google & Meta"
   ],
-  "words": 659,
+  "words": 697,
   "kw": "titan dms vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10602,9 +11259,10 @@
    "One feed, both channels",
    "Used cars Vehicle Ads: FAQs",
    "Rather we ran your vehicle feeds for you?",
+   "Look up the exact error you are seeing.",
    "Get your used car stock advertising today"
   ],
-  "words": 741,
+  "words": 840,
   "kw": "used car dealer feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -10613,7 +11271,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.54,
+  "density": 0.48,
   "schema_types": {
    "WebPage": 1,
    "BreadcrumbList": 1,
@@ -10632,22 +11290,29 @@
  {
   "path": "vehicle-ads-guide.html",
   "url": "/vehicle-ads-guide",
-  "title": "Vehicle Ads UK: Google, Meta and Bing for Dealers | Trajekt",
-  "tlen": 59,
-  "desc": "Vehicle ads for UK dealers compared: Google Vehicle ads, Meta Automotive Inventory Ads and Microsoft, with feed formats, required fields and where to start.",
-  "dlen": 156,
+  "title": "Vehicle Ads UK: Google, Meta and Microsoft Compared | Trajekt",
+  "tlen": 61,
+  "desc": "Vehicle ads for UK dealers compared: Google, Meta and Microsoft side by side, with UK status, feed fields, costs and which to launch first by dealer type.",
+  "dlen": 154,
   "h1": [
-   "Google vs Meta vehicle ads: the complete UK dealer guide"
+   "Vehicle ads for UK dealers: Google, Meta and Microsoft compared."
   ],
   "n_h1": 1,
   "h2": [
-   "Vehicle Ads Guide",
-   "Frequently asked questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Look up the exact error you are seeing.",
-   "Get both Google and Meta vehicle ads running today"
+   "What vehicle ads are, and what they are not.",
+   "Google, Meta and Microsoft side by side.",
+   "Google Vehicle ads: the buyer is already searching.",
+   "Meta Automotive Inventory Ads: reach and retargeting.",
+   "Microsoft automotive ads: the third channel on Bing.",
+   "Which vehicle ads to launch first, by dealer type.",
+   "One stock list, three feeds.",
+   "Vehicle ads versus Auto Trader and other marketplaces.",
+   "Where each platform falls short.",
+   "Measuring vehicle ads without fooling yourself.",
+   "Who each platform suits.",
+   "Run all three without learning three platforms."
   ],
-  "words": 1466,
+  "words": 6189,
   "kw": "vehicle ads uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -10655,20 +11320,21 @@
   "kw_first100": true,
   "kw_h2": true,
   "kw_url": true,
-  "kw_count": 1,
-  "density": 0.2,
+  "kw_count": 0,
+  "density": 0.0,
   "schema_types": {
+   "Organization": 1,
    "BreadcrumbList": 1,
-   "WebPage": 1,
+   "TechArticle": 1,
    "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 14,
-  "faq_schema": 14,
+  "faq_visible": 8,
+  "faq_schema": 8,
   "faq_only_schema": [],
   "faq_only_visible": [],
-  "desc_has_cta": true,
+  "desc_has_cta": false,
   "desc_has_number": false,
   "title_has_number": false
  },
@@ -10690,7 +11356,7 @@
    "Rather we ran your vehicle feeds for you?",
    "Get your Vehiso stock live on Google & Meta"
   ],
-  "words": 666,
+  "words": 704,
   "kw": "vehiso vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10720,8 +11386,8 @@
   "url": "/vs/channable",
   "title": "Channable Alternative: Trajekt vs Channable Compared | Trajekt",
   "tlen": 62,
-  "desc": "Looking for a Channable alternative? Compare Channable and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-  "dlen": 155,
+  "desc": "Comparing Channable alternatives? See how Trajekt compares on channels, pricing and support. Self-serve from £19 a month, or fully managed from £300.",
+  "dlen": 149,
   "h1": [
    "Channable alternative: Trajekt vs Channable"
   ],
@@ -10756,7 +11422,7 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
-  "desc_has_number": false,
+  "desc_has_number": true,
   "title_has_number": false
  },
  {
@@ -10764,8 +11430,8 @@
   "url": "/vs/channeladvisor",
   "title": "ChannelAdvisor Alternative: Trajekt vs Rithum | Trajekt",
   "tlen": 55,
-  "desc": "Looking for a ChannelAdvisor alternative? Compare ChannelAdvisor and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-  "dlen": 165,
+  "desc": "Comparing ChannelAdvisor (Rithum) alternatives? See how Trajekt compares on channels, pricing and support. Self-serve from £19 a month, or managed from £300.",
+  "dlen": 157,
   "h1": [
    "ChannelAdvisor alternative: Trajekt vs ChannelAdvisor (Rithum)"
   ],
@@ -10798,7 +11464,7 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
-  "desc_has_number": false,
+  "desc_has_number": true,
   "title_has_number": false
  },
  {
@@ -10848,10 +11514,10 @@
  {
   "path": "vs/feedonomics.html",
   "url": "/vs/feedonomics",
-  "title": "Feedonomics Alternative: Trajekt vs Feedonomics | Trajekt",
+  "title": "Feedonomics Alternative for UK Brands: Compared | Trajekt",
   "tlen": 57,
-  "desc": "Looking for a Feedonomics alternative? Compare Feedonomics and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-  "dlen": 159,
+  "desc": "Comparing Feedonomics alternatives? See how Trajekt compares on channels, pricing and support. Self-serve from £19 a month, or fully managed from £300.",
+  "dlen": 151,
   "h1": [
    "Feedonomics alternative: Trajekt vs Feedonomics"
   ],
@@ -10863,15 +11529,15 @@
    "Try the Feedonomics alternative built for UK merchants"
   ],
   "words": 879,
-  "kw": "feedonomics alternative",
+  "kw": "feedonomics alternative for uk brands",
   "kw_title_front": true,
-  "kw_h1": true,
-  "kw_desc": true,
-  "kw_first100": true,
-  "kw_h2": true,
+  "kw_h1": false,
+  "kw_desc": false,
+  "kw_first100": false,
+  "kw_h2": false,
   "kw_url": false,
-  "kw_count": 2,
-  "density": 0.46,
+  "kw_count": 0,
+  "density": 0.0,
   "schema_types": {
    "WebPage": 1,
    "BreadcrumbList": 1,
@@ -10885,7 +11551,7 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
-  "desc_has_number": false,
+  "desc_has_number": true,
   "title_has_number": false
  },
  {
@@ -11018,10 +11684,10 @@
  {
   "path": "vs/shoptimised.html",
   "url": "/vs/shoptimised",
-  "title": "Shoptimised Alternative: Trajekt vs Shoptimised | Trajekt",
+  "title": "Shoptimised Alternative for UK Brands: Compared | Trajekt",
   "tlen": 57,
-  "desc": "Looking for a Shoptimised alternative? Compare Shoptimised and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-  "dlen": 159,
+  "desc": "Comparing Shoptimised alternatives? See how Trajekt compares on channels, pricing and support. Self-serve from £19 a month, or fully managed from £300.",
+  "dlen": 151,
   "h1": [
    "Shoptimised alternative: Trajekt vs Shoptimised"
   ],
@@ -11035,15 +11701,15 @@
    "Ready to switch to Trajekt?"
   ],
   "words": 1209,
-  "kw": "shoptimised alternative",
+  "kw": "shoptimised alternative for uk brands",
   "kw_title_front": true,
-  "kw_h1": true,
-  "kw_desc": true,
-  "kw_first100": true,
+  "kw_h1": false,
+  "kw_desc": false,
+  "kw_first100": false,
   "kw_h2": false,
   "kw_url": false,
-  "kw_count": 1,
-  "density": 0.17,
+  "kw_count": 0,
+  "density": 0.0,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -11056,7 +11722,7 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
-  "desc_has_number": false,
+  "desc_has_number": true,
   "title_has_number": false
  },
  {
@@ -11064,8 +11730,8 @@
   "url": "/vs/simprosys",
   "title": "Simprosys Alternative: Trajekt vs Simprosys Compared | Trajekt",
   "tlen": 62,
-  "desc": "Looking for a Simprosys alternative? Compare Simprosys and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-  "dlen": 155,
+  "desc": "Comparing Simprosys alternatives? See how Trajekt compares on channels, pricing and support. Self-serve from £19 a month, or fully managed from £300.",
+  "dlen": 149,
   "h1": [
    "Simprosys alternative: Trajekt vs Simprosys"
   ],
@@ -11098,7 +11764,7 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
-  "desc_has_number": false,
+  "desc_has_number": true,
   "title_has_number": false
  },
  {
@@ -11166,7 +11832,7 @@
    "Prefer a specialist to run your feeds?",
    "Connect your WooCommerce store to every channel"
   ],
-  "words": 1406,
+  "words": 1446,
   "kw": "woocommerce product feed for every channel",
   "kw_title_front": true,
   "kw_h1": false,
