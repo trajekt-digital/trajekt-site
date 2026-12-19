@@ -237,7 +237,8 @@
 /* ── Instant feed checker (/feed-audit) ──
    POSTs the feed link to the app's /api/feed-check and shows the WHOLE report straight away (nothing is
    masked). An optional "help me fix this" form sends the sealed token back with a name and email so a
-   specialist can follow up. ?url= on the page pre-fills and runs a check (the site-wide promo uses it).
+   specialist can follow up. "Email me these results" (under the score and again at the end) sends the
+   token and an address; the server records the address and emails the report. ?url= on the page pre-fills and runs a check (the site-wide promo uses it).
    Events: tool_use (tool=feed_check) on a result, generate_lead on a help request. */
 (function () {
   var form = document.getElementById('feed-check');
@@ -372,6 +373,53 @@
       '<p class="fine">We use your details only to follow up about your feed. See our <a href="/privacy">privacy policy</a>.</p></div>';
   }
 
+  // "Email me these results": the same box under the score and at the end of the report.
+  var mailTo = '';
+  function emailBox(place) {
+    return '<div class="fc-send" data-place="' + place + '"><div class="fc-send-in">' +
+      '<div class="fc-send-t"><h4>' + (place === 'top' ? 'Email me these results' : 'Keep a copy of this report') + '</h4>' +
+      '<p>We will send the full report to your inbox, with every issue and examples from your feed.</p></div>' +
+      '<form novalidate><input name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@yourstore.co.uk" required maxlength="160" aria-label="Email address to send the report to" value="' + esc(mailTo) + '">' +
+      '<div class="hp" aria-hidden="true" style="position:absolute;left:-9999px"><input name="hp" tabindex="-1" autocomplete="off"></div>' +
+      '<button type="submit" class="btn btn-primary btn-lg">Email my results</button></form></div>' +
+      '<p class="form-status" role="status" aria-live="polite"></p>' +
+      '<p class="fine">We keep your address so we can follow up about your feed. See our <a href="/privacy">privacy policy</a>.</p></div>';
+  }
+  function bindEmail() {
+    out.querySelectorAll('.fc-send form').forEach(function (f) { f.addEventListener('submit', sendEmail); });
+  }
+  function emailSent(to) {
+    out.querySelectorAll('.fc-send').forEach(function (box) {
+      var place = box.getAttribute('data-place');
+      box.classList.add('is-sent');
+      box.innerHTML = '<div class="fc-send-t" tabindex="-1"><h4>Sent to ' + esc(to) + '</h4><p>It should arrive in a minute or two. If you cannot see it, check your spam folder.</p></div><button type="button" class="fc-send-again">Send to another address</button>';
+      box.querySelector('.fc-send-again').addEventListener('click', function () {
+        mailTo = '';
+        var d = document.createElement('div'); d.innerHTML = emailBox(place);
+        var fresh = d.firstChild; box.parentNode.replaceChild(fresh, box);
+        var f = fresh.querySelector('form'); f.addEventListener('submit', sendEmail); f.email.focus();
+      });
+    });
+    var g = out.querySelector('.fc-gate form');
+    if (g && !g.email.value) g.email.value = to;
+  }
+  function sendEmail(e) {
+    e.preventDefault();
+    var f = e.target, box = f.closest('.fc-send'), place = box.getAttribute('data-place'), st = box.querySelector('.form-status'), b = f.querySelector('button'), mine = token;
+    var email = f.email.value.trim();
+    if (!/^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]{2,}$/.test(email)) { st.textContent = 'Please add a valid email address.'; f.email.focus(); return; }
+    b.disabled = true; b.textContent = 'Sending...'; st.textContent = '';
+    var retry = function (msg) { b.disabled = false; b.textContent = 'Email my results'; st.textContent = msg; };
+    post({ action: 'email', token: token, email: email, placement: place, hp: f.hp.value }).then(function (res) {
+      if (mine !== token) return;                       // a new check was run while this one was sending
+      if (!res.ok) return retry(res.error || 'Something went wrong. Try again.');
+      mailTo = res.sent || email;
+      emailSent(mailTo);
+      box.querySelector('.fc-send-t').focus({ preventScroll: true });
+      track('tool_use', { tool: 'feed_check_email', placement: place, avg_score: teaser ? teaser.score : '' });
+    }).catch(function () { retry('Could not connect. Check your connection and try again.'); });
+  }
+
   function grouped(r) {
     var order = [], by = {};
     r.issues.forEach(function (i) { var a = i.area || 'Other'; if (!by[a]) { by[a] = []; order.push(a); } by[a].push(i); });
@@ -384,14 +432,14 @@
     var issuesHtml = !r.issues.length ? '<p style="margin-top:26px">No issues found for this channel.</p>'
       : isGoogle(r) ? '<div class="fc-sub">Every issue, by area</div>' + grouped(r)
       : '<div class="fc-sub">All issues</div><ul class="fc-issues">' + r.issues.map(function (i) { return issueRow(i, true, r); }).join('') + '</ul>';
-    out.innerHTML = head(r) + dims(r) + coverage(r) + issuesHtml +
+    out.innerHTML = head(r) + emailBox('top') + dims(r) + coverage(r) + issuesHtml +
       (fields.length ? '<div class="fc-sub">Required fields for ' + esc(r.source.channelLabel) + '</div><div class="fc-fields">' + fields.map(function (f) {
         return '<div><code>' + esc(f.key) + '</code><span style="color:' + tone(f.pct) + '">' + f.pct + '% filled</span></div>';
       }).join('') + '</div>' : '') +
       (r.titles ? '<div class="fc-sub">Titles</div><p style="color:var(--t2);font-size:14.5px">Average ' + r.titles.avg + ' characters (median ' + r.titles.median + '). ' + n(r.titles.short) + ' under 30 characters, ' + n(r.titles.long) + ' over 150, ' + n(r.titles.dupes) + ' sharing a title with another product.</p>' : '') +
-      (r.issues.length ? helpBox() : '') + cta(r);
+      emailBox('bottom') + (r.issues.length ? helpBox() : '') + cta(r);
     out.hidden = false;
-    animate(); bindCta(r);
+    animate(); bindCta(r); bindEmail();
     var g = out.querySelector('.fc-gate form');
     if (g) g.addEventListener('submit', askHelp);
   }

@@ -567,6 +567,20 @@ article.post header .crumbs{margin-bottom:14px}
 .fc-ex summary{cursor:pointer;font-size:13px;color:var(--accent2)}
 .fc-ex ul{list-style:none;padding:0;margin:8px 0 0}
 .fc-ex li{border:none!important;padding:4px 0!important;font-size:13px;color:var(--t2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fc-send{margin:28px 0 0;padding:clamp(20px,3vw,28px);border:1px solid var(--accent);border-radius:14px;background:linear-gradient(100deg,rgba(111,99,255,.24),rgba(111,99,255,.08))}
+.fc-send[data-place="top"]{margin-bottom:34px}
+.fc-send-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:16px clamp(20px,3vw,36px);align-items:center}
+.fc-send h4{font-size:clamp(19px,2vw,22px);color:var(--ink);word-break:break-word}
+.fc-send-t:focus{outline:none}
+.fc-send p{margin-bottom:0}
+.fc-send-t p{color:var(--t2);font-size:14.5px;margin-top:6px;line-height:1.55}
+.fc-send form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;position:relative}
+.fc-send input{min-height:52px;padding:12px 14px;font-size:16px;width:100%}
+.fc-send .fine{font-size:12.5px;color:var(--t3);margin-top:12px}
+.fc-send .form-status{font-size:13.5px;color:var(--amber);margin-top:10px}
+.fc-send .form-status:empty{display:none}
+.fc-send.is-sent{border-color:rgba(111,211,161,.5);background:rgba(111,211,161,.08);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 24px}
+.fc-send-again{background:none;border:0;padding:8px 0;min-height:44px;color:var(--accent2);font:inherit;font-size:14px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .fc-gate{margin-top:26px;padding:clamp(20px,3vw,28px);border:1px solid rgba(171,159,255,.3);border-radius:14px;background:rgba(111,99,255,.07)}
 .fc-gate h4{font-size:19px;color:var(--ink)}
 .fc-gate>p{color:var(--t2);font-size:14.5px;margin-top:6px;line-height:1.6}
@@ -582,10 +596,12 @@ article.post header .crumbs{margin-bottom:14px}
 @media (max-width:860px){
  .fc-bar{grid-template-columns:1fr}
  .fc-gate form{grid-template-columns:1fr}
+ .fc-send-in{grid-template-columns:1fr}
  .fc-dims{grid-template-columns:1fr}
 }
 @media (max-width:560px){
  .fc-head{grid-template-columns:1fr;justify-items:start}
+ .fc-send form{grid-template-columns:1fr}
  .fc-issue{grid-template-columns:1fr;gap:8px}
  .fc-issue .fc-sev{justify-self:start}
  .fc-issue .n{text-align:left}

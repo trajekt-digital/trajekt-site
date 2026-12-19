@@ -8,7 +8,10 @@ FIX = {
     "privacy.html": [
         ('<h2 style="font-size:20px;margin-bottom:12px">8. Cookies</h2>',
          '<h2 id="cookies" style="font-size:20px;margin-bottom:12px">8. Cookies</h2>'),
-        ("Last updated: 1 July 2026", "Last updated: 18 December 2026"),
+        ("Last updated: 1 July 2026", "Last updated: 19 December 2026"),
+        # Feed checker: "email me these results" records the address (19 Dec 2026).
+        ('<p style="margin-bottom:12px"><strong>Usage data:</strong>',
+         '<p style="margin-bottom:12px"><strong>Feed checker reports:</strong> If you ask us to email you your feed checker results, we keep the email address you enter, the feed link or store address you checked, and the score. We use them to send the report and to follow up with you about your feed. We delete them within 13 months, or sooner if you ask. We do not store the feed itself.</p>\n    <p style="margin-bottom:12px"><strong>Usage data:</strong>'),
         ("Trajekt uses the following third-party services: Google Tag Manager and Google Analytics (usage analytics), Stripe",
          "Trajekt uses the following third-party services: Google Tag Manager and Google Analytics (usage analytics, with your consent), Google Ads and Meta Platforms (advertising measurement, with your consent), Stripe"),
         ("Trajekt uses cookies for: session management (essential), analytics via Google Analytics (performance), and preference storage (functional). You can control cookies through your browser settings. Disabling analytics cookies does not affect your ability to use Trajekt.",
