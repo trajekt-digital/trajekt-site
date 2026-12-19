@@ -276,6 +276,11 @@
       (!hasAi ? '</div>' : '<div class="fc-covcard"><h4>Google AI readiness</h4><p>Optional attributes Google lists for conversational shopping such as AI Mode. They do not affect approval, but they give Google more to work with when shoppers ask questions.</p>' + (r.ai || []).map(function (c) { return row(c, true); }).join('') + '</div></div>');
   }
   function tone(p) { return p >= 90 ? 'var(--green)' : p >= 70 ? 'var(--amber)' : 'var(--red)'; }
+  // Our own test runs (same rules as the visitor counter below), so Admin can leave them out of the list.
+  function ownRun() {
+    try { if (/[?&]notrack=1\b/.test(location.search) || localStorage.getItem('tj_notrack') === '1') return true; } catch (e) {}
+    return /(?:^|; )tj_admin=1(?:;|$)/.test(document.cookie);
+  }
   function post(body) {
     return fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
       .then(function (r) { return r.json().catch(function () { return { ok: false, error: 'Something went wrong. Try again.' }; }); });
@@ -488,7 +493,7 @@
     btn.disabled = true; btn.textContent = 'Checking...';
     status.className = 'form-status'; status.textContent = 'Reading your feed. Large feeds can take up to 30 seconds.';
     out.hidden = true; token = null;
-    post({ url: url, channel: form.channel.value }).then(function (res) {
+    post({ url: url, channel: form.channel.value, own: ownRun() }).then(function (res) {
       btn.disabled = false; btn.textContent = 'Check my feed';
       if (!res.ok) { status.className = 'form-status warn'; status.textContent = res.error || 'Something went wrong. Try again.'; return; }
       status.textContent = '';
