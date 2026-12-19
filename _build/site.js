@@ -361,8 +361,10 @@
     });
   }
 
-  function helpBox() {
-    return '<div class="fc-gate"><h4>Want help fixing this?</h4>' +
+  // "Want help fixing this?": at the end of the report, and under the score once the report has been emailed.
+  var helpAsked = false;
+  function helpBox(place) {
+    return '<div class="fc-gate" data-place="' + place + '"><h4>Want help fixing this?</h4>' +
       '<p>Leave your details and a feed specialist will go through these results with you. Free, and no obligation. Or fix them yourself with Trajekt, free for 90 days.</p>' +
       '<form novalidate><input name="name" autocomplete="name" placeholder="Your name" required maxlength="120" aria-label="Your name">' +
       '<input name="email" type="email" autocomplete="email" placeholder="Work email" required maxlength="160" aria-label="Work email">' +
@@ -400,8 +402,12 @@
         var f = fresh.querySelector('form'); f.addEventListener('submit', sendEmail); f.email.focus();
       });
     });
-    var g = out.querySelector('.fc-gate form');
-    if (g && !g.email.value) g.email.value = to;
+    var top = out.querySelector('.fc-send[data-place="top"]');
+    if (top && !helpAsked && out.querySelector('.fc-gate') && !out.querySelector('.fc-gate[data-place="top"]')) {
+      top.insertAdjacentHTML('afterend', helpBox('top'));
+      top.nextSibling.querySelector('form').addEventListener('submit', askHelp);
+    }
+    out.querySelectorAll('.fc-gate form').forEach(function (g) { if (!g.email.value) g.email.value = to; });
   }
   function sendEmail(e) {
     e.preventDefault();
@@ -437,8 +443,8 @@
         return '<div><code>' + esc(f.key) + '</code><span style="color:' + tone(f.pct) + '">' + f.pct + '% filled</span></div>';
       }).join('') + '</div>' : '') +
       (r.titles ? '<div class="fc-sub">Titles</div><p style="color:var(--t2);font-size:14.5px">Average ' + r.titles.avg + ' characters (median ' + r.titles.median + '). ' + n(r.titles.short) + ' under 30 characters, ' + n(r.titles.long) + ' over 150, ' + n(r.titles.dupes) + ' sharing a title with another product.</p>' : '') +
-      emailBox('bottom') + (r.issues.length ? helpBox() : '') + cta(r);
-    out.hidden = false;
+      emailBox('bottom') + (r.issues.length ? helpBox('bottom') : '') + cta(r);
+    out.hidden = false; helpAsked = false;
     animate(); bindCta(r); bindEmail();
     var g = out.querySelector('.fc-gate form');
     if (g) g.addEventListener('submit', askHelp);
@@ -446,15 +452,19 @@
 
   function askHelp(e) {
     e.preventDefault();
-    var g = e.target, box = g.parentNode, st = box.querySelector('.form-status'), b = g.querySelector('button');
+    var g = e.target, box = g.parentNode, st = box.querySelector('.form-status'), b = g.querySelector('button'), mine = token;
     var body = { token: token, name: g.name.value.trim(), email: g.email.value.trim(), company: g.company.value.trim(), hp: g.hp.value };
     if (!body.name) { st.textContent = 'Please add your name.'; return; }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(body.email)) { st.textContent = 'Please add a valid work email.'; return; }
     b.disabled = true; b.textContent = 'Sending...'; st.textContent = '';
     post(body).then(function (res) {
+      if (mine !== token) return;                       // a new check was run while this one was sending
       if (!res.ok) { b.disabled = false; b.textContent = 'Get help with this'; st.textContent = res.error || 'Something went wrong. Try again.'; return; }
-      track('generate_lead', { service: 'Feed check', vertical: '', spend: '', tool: 'feed_check', avg_score: teaser ? teaser.score : '' });
-      box.innerHTML = '<h4>Thanks, ' + esc(body.name.split(' ')[0]) + '. We have your results.</h4><p>A feed specialist will be in touch within one working day. If you would rather pick a time now, <a href="https://calendar.app.google/1wCfDuNrQB5SVvS88" target="_blank" rel="noopener">book a walkthrough</a>.</p>';
+      track('generate_lead', { service: 'Feed check', vertical: '', spend: '', tool: 'feed_check', placement: box.getAttribute('data-place'), avg_score: teaser ? teaser.score : '' });
+      helpAsked = true;
+      var thanks = '<h4 tabindex="-1">Thanks, ' + esc(body.name.split(' ')[0]) + '. We have your results.</h4><p>A feed specialist will be in touch within one working day. If you would rather pick a time now, <a href="https://calendar.app.google/1wCfDuNrQB5SVvS88" target="_blank" rel="noopener">book a walkthrough</a>.</p>';
+      out.querySelectorAll('.fc-gate').forEach(function (x) { x.innerHTML = thanks; });   // both copies, so nobody is asked twice
+      box.querySelector('h4').focus({ preventScroll: true });
     }).catch(function () { b.disabled = false; b.textContent = 'Get help with this'; st.textContent = 'Could not connect. Check your connection and try again.'; });
   }
 

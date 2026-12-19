@@ -536,6 +536,11 @@ article.post header .crumbs{margin-bottom:14px}
 .fc-send-again{background:none;border:0;padding:8px 0;min-height:44px;color:var(--accent2);font:inherit;font-size:14px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .fc-gate{margin-top:26px;padding:clamp(20px,3vw,28px);border:1px solid rgba(171,159,255,.3);border-radius:14px;background:rgba(111,99,255,.07)}
 .fc-gate h4{font-size:19px;color:var(--ink)}
+.fc-gate h4:focus{outline:none}
+.fc-gate[data-place="top"]{margin:0 0 34px;animation:fcIn .35s ease both}
+.fc-send[data-place="top"].is-sent:has(+ .fc-gate){margin-bottom:14px}
+@keyframes fcIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.fc-gate[data-place="top"]{animation:none}}
 .fc-gate>p{color:var(--t2);font-size:14.5px;margin-top:6px;line-height:1.6}
 .fc-gate form{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:10px;margin-top:16px}
 .fc-gate input{min-height:48px;padding:11px 13px;font-size:15px;width:100%}
