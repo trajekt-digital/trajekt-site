@@ -14,9 +14,10 @@
    "What Trajekt does",
    "Who uses Trajekt",
    "Get in touch",
-   "Gav Lowther, founder"
+   "Gav Lowther, founder",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 474,
+  "words": 527,
   "kw": "about trajekt",
   "kw_title_front": true,
   "kw_h1": false,
@@ -25,7 +26,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.42,
+  "density": 0.38,
   "schema_types": {
    "WebPage": 1,
    "BreadcrumbList": 1,
@@ -44,43 +45,44 @@
  {
   "path": "advertise-campervans.html",
   "url": "/advertise-campervans",
-  "title": "Advertise Campervans Online with Vehicle Ads | Trajekt",
+  "title": "Advertise Campervans Online: UK Dealer Guide | Trajekt",
   "tlen": 54,
-  "desc": "Advertise campervans online through Google and Meta vehicle ads: the feed fields leisure dealers need, how to show van conversions properly, and who can run it.",
-  "dlen": 160,
+  "desc": "How UK dealers advertise campervans on Google and Meta: van or camper categories, titles that show the conversion, photo order and labels for campaigns.",
+  "dlen": 152,
   "h1": [
-   "Advertise your campervans on Google & Meta"
+   "Advertise campervans online and show the conversion."
   ],
   "n_h1": 1,
   "h2": [
-   "Reach camper buyers without the portal fees",
-   "How it works",
-   "Every campervan spec field, mapped correctly",
-   "We run camper feeds too",
-   "One feed, both channels",
-   "Campervans Vehicle Ads: FAQs",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your campervan stock advertising today"
+   "Is it a van or a camper?",
+   "Put the conversion in the title.",
+   "Four shots in this order.",
+   "Labels worth setting for campers.",
+   "Two ways to run it.",
+   "Advertising campervans, answered.",
+   "Check your campers are not listed as vans.",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 706,
-  "kw": "advertise campervans online with vehicle ads",
+  "words": 1038,
+  "kw": "advertise campervans online",
   "kw_title_front": true,
-  "kw_h1": false,
-  "kw_desc": true,
-  "kw_first100": false,
+  "kw_h1": true,
+  "kw_desc": false,
+  "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
-  "kw_count": 0,
-  "density": 0.0,
+  "kw_count": 1,
+  "density": 0.29,
   "schema_types": {
-   "WebPage": 1,
+   "Organization": 1,
    "BreadcrumbList": 1,
+   "Article": 1,
    "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 4,
-  "faq_schema": 4,
+  "faq_visible": 5,
+  "faq_schema": 5,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -90,44 +92,44 @@
  {
   "path": "advertise-caravans.html",
   "url": "/advertise-caravans",
-  "title": "Advertise Caravans on Google & Meta Vehicle Ads | Trajekt",
-  "tlen": 57,
-  "desc": "Get your touring caravan stock in front of UK buyers on Google and Meta Vehicle Ads. Auto-updating feed from your inventory, no per-listing portal fees.",
-  "dlen": 152,
+  "title": "Advertise Caravans Online: Options for UK Dealers | Trajekt",
+  "tlen": 59,
+  "desc": "Where UK dealers can advertise caravans online, the Meta fields that trip up touring caravans, what buyers check, and what to ask Google about eligibility.",
+  "dlen": 155,
   "h1": [
-   "Advertise your caravans on Google & Meta"
+   "Advertise caravans online: what works for UK dealers."
   ],
   "n_h1": 1,
   "h2": [
-   "The classified-site trap for caravan dealers",
-   "How it works",
-   "Every caravan spec field, mapped correctly",
-   "Built by someone who runs caravan feeds",
-   "One feed, both channels",
-   "Caravans Vehicle Ads: FAQs",
-   "Rather we ran your vehicle feeds for you?",
-   "Look up the exact error you are seeing.",
-   "Get your caravan stock advertising today"
+   "Where a UK dealer can advertise caravans.",
+   "Six fields to get right for a caravan.",
+   "Put these on the page and in the feed.",
+   "What to ask before you build a Google feed.",
+   "Two ways to run it.",
+   "Advertising caravans, answered.",
+   "Find out what your caravans need.",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 970,
-  "kw": "advertise caravans on google & meta vehicle ads",
+  "words": 1131,
+  "kw": "advertise caravans online",
   "kw_title_front": true,
-  "kw_h1": false,
-  "kw_desc": false,
+  "kw_h1": true,
+  "kw_desc": true,
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
-  "kw_count": 0,
-  "density": 0.0,
+  "kw_count": 1,
+  "density": 0.27,
   "schema_types": {
-   "WebPage": 1,
+   "Organization": 1,
    "BreadcrumbList": 1,
+   "Article": 1,
    "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 4,
-  "faq_schema": 4,
+  "faq_visible": 5,
+  "faq_schema": 5,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -137,44 +139,44 @@
  {
   "path": "advertise-motorhomes.html",
   "url": "/advertise-motorhomes",
-  "title": "Advertise Motorhomes Online with Vehicle Ads | Trajekt",
+  "title": "Advertise Motorhomes Online: UK Dealer Guide | Trajekt",
   "tlen": 54,
-  "desc": "Advertise motorhomes online through Google and Meta vehicle ads: the feed fields leisure dealers need, berths and layouts, and how to keep stock current.",
-  "dlen": 153,
+  "desc": "How UK dealers advertise motorhomes on Google and Meta: the right categories, where berths, layout and weight go, licence labels and a launch plan for spring.",
+  "dlen": 158,
   "h1": [
-   "Advertise your motorhomes on Google & Meta"
+   "Advertise motorhomes online beyond the portals."
   ],
   "n_h1": 1,
   "h2": [
-   "Stop paying per listing on the portals",
-   "How it works",
-   "Every motorhome spec field, mapped correctly",
-   "Leisure-vehicle feeds, done properly",
-   "One feed, both channels",
-   "Motorhomes Vehicle Ads: FAQs",
-   "Rather we ran your vehicle feeds for you?",
-   "Look up the exact error you are seeing.",
-   "Get your motorhome stock advertising today"
+   "How motorhome types translate.",
+   "The detail that decides who can buy.",
+   "Where berths and layout go.",
+   "A sensible order for a motorhome dealer.",
+   "Two ways to run it.",
+   "Advertising motorhomes, answered.",
+   "See how your motorhomes would look.",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 811,
-  "kw": "advertise motorhomes online with vehicle ads",
+  "words": 1091,
+  "kw": "advertise motorhomes online",
   "kw_title_front": true,
-  "kw_h1": false,
-  "kw_desc": true,
-  "kw_first100": false,
+  "kw_h1": true,
+  "kw_desc": false,
+  "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
-  "kw_count": 0,
-  "density": 0.0,
+  "kw_count": 1,
+  "density": 0.27,
   "schema_types": {
-   "WebPage": 1,
+   "Organization": 1,
    "BreadcrumbList": 1,
+   "Article": 1,
    "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 4,
-  "faq_schema": 4,
+  "faq_visible": 5,
+  "faq_schema": 5,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -206,7 +208,7 @@
    "Admitad product feed: Google XML or Admitad's CSV.",
    "Adtraction product feed, now including Affiliate Future."
   ],
-  "words": 10149,
+  "words": 10202,
   "kw": "affiliate product feeds",
   "kw_title_front": true,
   "kw_h1": true,
@@ -247,9 +249,10 @@
    "AI Product Feed Rules",
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
-   "Start enriching your product feed with AI today"
+   "Start enriching your product feed with AI today",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1249,
+  "words": 1307,
   "kw": "ai product feed rules",
   "kw_title_front": true,
   "kw_h1": false,
@@ -258,7 +261,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 3,
-  "density": 0.96,
+  "density": 0.92,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -290,9 +293,10 @@
    "Amazon UK feed format reference",
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
-   "Get your products onto Amazon UK today"
+   "Get your products onto Amazon UK today",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1205,
+  "words": 1265,
   "kw": "amazon product feed uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -331,11 +335,13 @@
   "h2": [
    "Autopromotor: what it is and what it already sends",
    "From Autopromotor to live vehicle ads",
+   "Where Autopromotor stock can go today",
+   "What to watch in a Autopromotor vehicle feed",
    "Autopromotor & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your Autopromotor stock live on Google & Meta"
+   "Get your Autopromotor stock live on Google & Meta",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 702,
+  "words": 794,
   "kw": "autopromotor vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -352,8 +358,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 4,
-  "faq_schema": 4,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -385,7 +391,7 @@
    "The verdict.",
    "Own more of your demand, without learning three ad platforms."
   ],
-  "words": 8637,
+  "words": 8685,
   "kw": "auto trader alternatives for dealers",
   "kw_title_front": true,
   "kw_h1": true,
@@ -437,7 +443,7 @@
    "How to optimise an Awin product data feed.",
    "UK pricing rules that reach into your feed."
   ],
-  "words": 11002,
+  "words": 11050,
   "kw": "awin product data feeds",
   "kw_title_front": true,
   "kw_h1": true,
@@ -481,9 +487,10 @@
    "Frequently asked questions",
    "Related reading",
    "Prefer a specialist to run your feeds?",
-   "Connect BigCommerce to Google Shopping today"
+   "Connect BigCommerce to Google Shopping today",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 907,
+  "words": 957,
   "kw": "bigcommerce google shopping",
   "kw_title_front": true,
   "kw_h1": true,
@@ -526,9 +533,10 @@
    "How BigCommerce data maps to feed attributes",
    "Common BigCommerce feed problems: and how Trajekt fixes them",
    "Prefer a specialist to run your feeds?",
-   "Connect your BigCommerce store to every channel today"
+   "Connect your BigCommerce store to every channel today",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1375,
+  "words": 1428,
   "kw": "bigcommerce product feed for every channel",
   "kw_title_front": true,
   "kw_h1": false,
@@ -573,12 +581,12 @@
    "Worked example: one motorhome and one caravan in both feeds",
    "Feed rules that keep leisure stock accurate and approved",
    "Weight, licences and speed: why MTPLM belongs in your segmentation",
-   "Prices, admin fees and finance-from figures: the UK rules",
+   "How to display leisure vehicle prices: forecourt, website and ads",
    "Seasonality and stock turnover",
    "Specialist portals and marketplaces: what they still do better",
    "Costs per channel, side by side"
   ],
-  "words": 5364,
+  "words": 5670,
   "kw": "advertise caravans and motorhomes online",
   "kw_title_front": true,
   "kw_h1": false,
@@ -628,7 +636,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5538,
+  "words": 5591,
   "kw": "agentic commerce protocol (acp) explained",
   "kw_title_front": true,
   "kw_h1": true,
@@ -678,7 +686,7 @@
    "A prioritised checklist",
    "Common errors and what they look like"
   ],
-  "words": 5107,
+  "words": 5160,
   "kw": "ai shopping feed optimisation, field by field",
   "kw_title_front": true,
   "kw_h1": true,
@@ -728,7 +736,7 @@
    "Where to next",
    "Sources"
   ],
-  "words": 5585,
+  "words": 5638,
   "kw": "conversational commerce uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -778,7 +786,7 @@
    "Step 7: size the human sample properly",
    "Step 8: label, release and monitor"
   ],
-  "words": 5479,
+  "words": 5532,
   "kw": "enrich 10,000 product descriptions with ai",
   "kw_title_front": true,
   "kw_h1": true,
@@ -828,7 +836,7 @@
    "The strongest case for using more AI",
    "Related reading"
   ],
-  "words": 5210,
+  "words": 5263,
   "kw": "ai feed rules vs manual rules",
   "kw_title_front": true,
   "kw_h1": true,
@@ -837,7 +845,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.12,
+  "density": 0.11,
   "schema_types": {
    "BlogPosting": 1,
    "BreadcrumbList": 1,
@@ -878,7 +886,7 @@
    "A step-by-step for fixing descriptions across a catalogue",
    "Where descriptions fit in the bigger AI picture"
   ],
-  "words": 5742,
+  "words": 5795,
   "kw": "product descriptions for google shopping and ai",
   "kw_title_front": true,
   "kw_h1": true,
@@ -928,7 +936,7 @@
    "Step-by-step setup checklist",
    "Related reading"
   ],
-  "words": 5530,
+  "words": 5583,
   "kw": "bid by margin in google shopping with custom labels",
   "kw_title_front": true,
   "kw_h1": true,
@@ -978,7 +986,7 @@
    "A BigCommerce feed setup checklist",
    "Related reading"
   ],
-  "words": 5542,
+  "words": 5595,
   "kw": "bigcommerce feed management guide for uk stores",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1028,7 +1036,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5122,
+  "words": 5175,
   "kw": "chatgpt instant checkout pivot",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1078,7 +1086,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5150,
+  "words": 5203,
   "kw": "how much shopping happens in chatgpt? the evidence",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1128,7 +1136,7 @@
    "Where to next",
    "Sources"
   ],
-  "words": 5415,
+  "words": 5468,
   "kw": "google custom labels",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1178,7 +1186,7 @@
    "Common Demand Gen feed errors and fixes",
    "UK Demand Gen feed checklist"
   ],
-  "words": 5437,
+  "words": 5490,
   "kw": "demand gen product feed guide for uk merchants",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1228,7 +1236,7 @@
    "Errors you will see, in the platforms' own words",
    "How to choose your feed source: a checklist"
   ],
-  "words": 5455,
+  "words": 5503,
   "kw": "uk dms to google and meta vehicle ads",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1278,7 +1286,7 @@
    "Area 9: landing pages",
    "Area 10: the other channels"
   ],
-  "words": 5601,
+  "words": 5654,
   "kw": "product feed audit checklist for uk merchants",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1328,7 +1336,7 @@
    "Common segmentation mistakes",
    "Related reading"
   ],
-  "words": 5211,
+  "words": 5264,
   "kw": "segment shopping and pmax campaigns with feed data",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1378,7 +1386,7 @@
    "How Trajekt handles schedules",
    "Related reading"
   ],
-  "words": 5209,
+  "words": 5262,
   "kw": "feed refresh schedules by channel (2026 guide)",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1428,7 +1436,7 @@
    "Two-tier, three-tier or none: choosing a structure",
    "Measuring whether the funnel is working"
   ],
-  "words": 5521,
+  "words": 5574,
   "kw": "ghost campaigns",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1478,7 +1486,7 @@
    "Sources",
    "Related reading"
   ],
-  "words": 5344,
+  "words": 5394,
   "kw": "google shopping disapprovals",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1528,7 +1536,7 @@
    "Where to next",
    "Sources"
   ],
-  "words": 5343,
+  "words": 5396,
   "kw": "google shopping title formula",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1578,7 +1586,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5821,
+  "words": 5874,
   "kw": "gtin, mpn or ean? which identifiers you need",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1628,7 +1636,7 @@
    "Vehicle Ad Feeds: Why They Should Come From Your DMS, Not Your Website",
    "What Trajekt Does for UK Car, Caravan and Motorhome Dealers, Stage by Stage"
   ],
-  "words": 3000,
+  "words": 3053,
   "kw": "product feed blog",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1678,7 +1686,7 @@
    "Common Kelkoo feed problems and how to avoid them",
    "How to test a CSS switch without risking your campaigns"
   ],
-  "words": 5800,
+  "words": 5853,
   "kw": "kelkoo vs google shopping",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1728,7 +1736,7 @@
    "Performance on large catalogues",
    "A Magento feed checklist"
   ],
-  "words": 5398,
+  "words": 5451,
   "kw": "magento product feed pitfalls and how to fix them",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1778,7 +1786,7 @@
    "Vehicle dealers: a different product",
    "Who Microsoft Shopping suits, and who should wait"
   ],
-  "words": 5576,
+  "words": 5626,
   "kw": "microsoft shopping uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1828,7 +1836,7 @@
    "Launch checklist",
    "Related reading"
   ],
-  "words": 5171,
+  "words": 5224,
   "kw": "onbuy for uk sellers",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1878,7 +1886,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5475,
+  "words": 5528,
   "kw": "chatgpt ads (openai ads) explained for uk merchants",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1928,7 +1936,7 @@
    "Feed rules that fix the common gaps",
    "Mistakes that make publishers drop a feed"
   ],
-  "words": 5518,
+  "words": 5566,
   "kw": "optimise an awin product data feed for publishers",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1978,7 +1986,7 @@
    "Feed problems that hit Performance Max harder",
    "A checklist before you launch or restructure"
   ],
-  "words": 5943,
+  "words": 5996,
   "kw": "performance max vs standard shopping feeds",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2028,7 +2036,7 @@
    "Measurement: the tag, the Conversions API and verified status",
    "Getting products in: app, plugin or feed tool"
   ],
-  "words": 5914,
+  "words": 5967,
   "kw": "pinterest shopping uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2078,7 +2086,7 @@
    "Common mistakes in Shopping keyword work",
    "A monthly checklist"
   ],
-  "words": 5141,
+  "words": 5194,
   "kw": "shopping keyword gaps",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2128,7 +2136,7 @@
    "Related reading",
    "Prefer a specialist to run your feeds?"
   ],
-  "words": 5386,
+  "words": 5439,
   "kw": "10 product feed rules that improve shopping roas",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2178,7 +2186,7 @@
    "Worked examples",
    "AI-generated and AI-edited images"
   ],
-  "words": 5800,
+  "words": 5853,
   "kw": "product feed image requirements by channel (2027)",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2228,7 +2236,7 @@
    "Where to next",
    "Sources"
   ],
-  "words": 5191,
+  "words": 5244,
   "kw": "product title limits by channel",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2278,7 +2286,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5515,
+  "words": 5568,
   "kw": "seasonal google shopping bidding with your feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2328,7 +2336,7 @@
    "Moving from the native app without losing history",
    "A Shopify feed checklist"
   ],
-  "words": 5425,
+  "words": 5478,
   "kw": "shopify product feed management",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2378,7 +2386,7 @@
    "Where to next",
    "Sources"
   ],
-  "words": 5363,
+  "words": 5416,
   "kw": "shopify to chatgpt feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2428,7 +2436,7 @@
    "Sources",
    "Related reading"
   ],
-  "words": 5133,
+  "words": 5186,
   "kw": "shopify to chatgpt",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2478,7 +2486,7 @@
    "A launch checklist for UK merchants",
    "Related reading"
   ],
-  "words": 5422,
+  "words": 5475,
   "kw": "tiktok shop uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2487,7 +2495,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 11,
-  "density": 0.61,
+  "density": 0.6,
   "schema_types": {
    "BlogPosting": 1,
    "BreadcrumbList": 1,
@@ -2528,7 +2536,7 @@
    "What the dealer still does",
    "Caravans, motorhomes and campervans"
   ],
-  "words": 5591,
+  "words": 5639,
   "kw": "managed vehicle feeds for uk dealers explained",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2578,7 +2586,7 @@
    "Which to run first: recommendation by dealer type",
    "A launch checklist for both channels"
   ],
-  "words": 5564,
+  "words": 5612,
   "kw": "google vs meta vehicle ads",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2628,7 +2636,7 @@
    "Where to next",
    "Sources"
   ],
-  "words": 5465,
+  "words": 5513,
   "kw": "vehicle feed from your dms or your website?",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2678,7 +2686,7 @@
    "Dealer groups and the split match rate",
    "Common issues, what they mean, and the fix"
   ],
-  "words": 5264,
+  "words": 5312,
   "kw": "meta vehicle ads not matching? fix the vehicle id",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2728,7 +2736,7 @@
    "Where to next",
    "Sources"
   ],
-  "words": 5294,
+  "words": 5347,
   "kw": "what is a product feed? formats, attributes, uses",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2778,7 +2786,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5147,
+  "words": 5200,
   "kw": "why a chatgpt product feed matters for uk stores",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2828,7 +2836,7 @@
    "A weekly accuracy check",
    "The counter-argument: \"Google fixes it for me\""
   ],
-  "words": 5847,
+  "words": 5900,
   "kw": "what incorrect product data costs uk retailers",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2878,7 +2886,7 @@
    "Setup checklist for a UK WooCommerce store",
    "Related reading"
   ],
-  "words": 5632,
+  "words": 5685,
   "kw": "woocommerce google shopping guide (2026)",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2928,7 +2936,7 @@
    "When zero impressions are not worth fixing",
    "Related reading"
   ],
-  "words": 5388,
+  "words": 5441,
   "kw": "zero impressions in google shopping",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2967,11 +2975,13 @@
   "h2": [
    "Car Dealer 5: what it is and what it already sends",
    "From Car Dealer 5 to live vehicle ads",
+   "Where Car Dealer 5 stock can go today",
+   "What to watch in a Car Dealer 5 vehicle feed",
    "Car Dealer 5 & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your Car Dealer 5 stock live on Google & Meta"
+   "Get your Car Dealer 5 stock live on Google & Meta",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 703,
+  "words": 808,
   "kw": "car dealer 5 vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2988,8 +2998,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 4,
-  "faq_schema": 4,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -3016,9 +3026,10 @@
    "Everything you need to know about the ChatGPT product feed",
    "OpenAI Ads: ChatGPT is becoming an advertising platform",
    "Prefer a specialist to run your feeds?",
-   "Start getting your products into ChatGPT Shopping today"
+   "Start getting your products into ChatGPT Shopping today",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 3333,
+  "words": 3395,
   "kw": "chatgpt shopping feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -3026,8 +3037,8 @@
   "kw_first100": true,
   "kw_h2": true,
   "kw_url": false,
-  "kw_count": 2,
-  "density": 0.18,
+  "kw_count": 3,
+  "density": 0.27,
   "schema_types": {
    "WebPage": 1,
    "BreadcrumbList": 1,
@@ -3058,11 +3069,13 @@
   "h2": [
    "ClickDMS: what it is and what it already sends",
    "From ClickDMS to live vehicle ads",
+   "Where ClickDMS stock can go today",
+   "What to watch in a ClickDMS vehicle feed",
    "ClickDMS & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your ClickDMS stock live on Google & Meta"
+   "Get your ClickDMS stock live on Google & Meta",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 694,
+  "words": 781,
   "kw": "clickdms vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3079,8 +3092,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 4,
-  "faq_schema": 4,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -3099,9 +3112,10 @@
   ],
   "n_h1": 1,
   "h2": [
+   "How healthy is your Google Shopping feed?",
    "Related reading"
   ],
-  "words": 143,
+  "words": 198,
   "kw": "contact trajekt",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3141,9 +3155,10 @@
    "Criteo Product Feed",
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
-   "Power your Criteo retargeting with a clean, complete product feed"
+   "Power your Criteo retargeting with a clean, complete product feed",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1047,
+  "words": 1100,
   "kw": "criteo product feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3152,7 +3167,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 3,
-  "density": 0.86,
+  "density": 0.82,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -3186,9 +3201,11 @@
    "From specification to live feed.",
    "One team for every feed you run.",
    "Custom feeds, answered.",
-   "Got a platform in mind?"
+   "Related reading",
+   "Got a platform in mind?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1121,
+  "words": 1179,
   "kw": "custom product feeds for any platform",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3228,11 +3245,13 @@
   "h2": [
    "DealerKit: what it is and what it already sends",
    "From DealerKit to live vehicle ads",
+   "Where DealerKit stock can go today",
+   "What to watch in a DealerKit vehicle feed",
    "DealerKit & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your DealerKit stock live on Google & Meta"
+   "Get your DealerKit stock live on Google & Meta",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 711,
+  "words": 776,
   "kw": "dealerkit vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3249,8 +3268,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 5,
-  "faq_schema": 5,
+  "faq_visible": 4,
+  "faq_schema": 4,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -3274,9 +3293,10 @@
    "Common questions",
    "Rather we ran your vehicle feeds for you?",
    "Look up the exact error you are seeing.",
-   "Get your DMS stock on Google & Meta"
+   "Get your DMS stock on Google & Meta",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 732,
+  "words": 780,
   "kw": "dms vehicle feeds for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3315,11 +3335,13 @@
   "h2": [
    "DragonDMS: what it is and what it already sends",
    "From DragonDMS to live vehicle ads",
+   "Where DragonDMS stock can go today",
+   "What to watch in a DragonDMS vehicle feed",
    "DragonDMS & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your DragonDMS stock live on Google & Meta"
+   "Get your DragonDMS stock live on Google & Meta",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 704,
+  "words": 792,
   "kw": "dragondms vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3336,8 +3358,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 4,
-  "faq_schema": 4,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -3360,9 +3382,10 @@
    "eBay UK feed format reference",
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
-   "List your products on eBay UK today"
+   "List your products on eBay UK today",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1180,
+  "words": 1245,
   "kw": "ebay product feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3371,7 +3394,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 2,
-  "density": 0.51,
+  "density": 0.48,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -3399,12 +3422,13 @@
   ],
   "n_h1": 1,
   "h2": [
+   "Over 150 rules, built on Google's specification.",
    "Prefer a specialist to go through it?",
    "The issues that quietly cost you sales.",
    "Four steps, no sales script.",
    "Before you run it."
   ],
-  "words": 774,
+  "words": 1331,
   "kw": "free google shopping feed checker and validator",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3423,8 +3447,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 7,
-  "faq_schema": 7,
+  "faq_visible": 9,
+  "faq_schema": 9,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -3447,9 +3471,10 @@
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
    "Look up the exact error you are seeing.",
-   "Stop disapprovals costing you revenue"
+   "Stop disapprovals costing you revenue",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1475,
+  "words": 1538,
   "kw": "fix google shopping feed disapprovals",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3458,7 +3483,7 @@
   "kw_h2": true,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.34,
+  "density": 0.33,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -3488,9 +3513,10 @@
   "h2": [
    "Every error, explained and fixed.",
    "Where to copy the error from.",
-   "Too many errors to fix one by one?"
+   "Too many errors to fix one by one?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 293,
+  "words": 346,
   "kw": "feed error decoder",
   "kw_title_front": true,
   "kw_h1": true,
@@ -3499,7 +3525,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 1.02,
+  "density": 0.87,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -3533,9 +3559,10 @@
    "Agency pricing",
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
-   "Manage all your clients' feeds in one place"
+   "Manage all your clients' feeds in one place",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1555,
+  "words": 1615,
   "kw": "feed management for ppc agencies, white-label",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3581,9 +3608,10 @@
    "What dealers ask us.",
    "Related reading",
    "Look up the exact error you are seeing.",
-   "Find out what your stock feed is missing."
+   "Find out what your stock feed is missing.",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 1656,
+  "words": 1716,
   "kw": "automotive feed management",
   "kw_title_front": true,
   "kw_h1": true,
@@ -3592,7 +3620,7 @@
   "kw_h2": true,
   "kw_url": false,
   "kw_count": 6,
-  "density": 1.09,
+  "density": 1.05,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -3624,9 +3652,10 @@
    "Trajekt for Ecommerce Teams",
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
-   "Start managing all your feeds in one place"
+   "Start managing all your feeds in one place",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1241,
+  "words": 1294,
   "kw": "product feed management for ecommerce teams",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3668,9 +3697,10 @@
    "Related guides",
    "Related reading",
    "Prefer a specialist to run your feeds?",
-   "Fashion feed management that handles the hard parts"
+   "Fashion feed management that handles the hard parts",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1059,
+  "words": 1112,
   "kw": "fashion product feed management",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3714,9 +3744,10 @@
    "Frequently asked questions",
    "Related guides",
    "Prefer a specialist to run your feeds?",
-   "Start for free: no card, no expiry, no catch"
+   "Start for free: no card, no expiry, no catch",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 905,
+  "words": 958,
   "kw": "free product feed tool",
   "kw_title_front": true,
   "kw_h1": true,
@@ -3725,7 +3756,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.44,
+  "density": 0.42,
   "schema_types": {
    "WebPage": 1,
    "BreadcrumbList": 1,
@@ -3747,8 +3778,8 @@
   "url": "/gemini-evolution-vehicle-feed",
   "title": "Gemini Evolution Feed for Google and Meta Vehicle Ads",
   "tlen": 53,
-  "desc": "Get your Gemini Evolution stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.",
-  "dlen": 164,
+  "desc": "Get your Gemini Evolution stock onto Google and Meta vehicle ads. We build UK-ready vehicle feeds from your system and drop sold stock automatically. Free audit.",
+  "dlen": 161,
   "h1": [
    "Gemini Evolution to Google & Meta Vehicle Ads"
   ],
@@ -3756,11 +3787,13 @@
   "h2": [
    "Gemini Evolution: what it is and what it already sends",
    "From Gemini Evolution to live vehicle ads",
+   "Where Gemini Evolution stock can go today",
+   "What to watch in a Gemini Evolution vehicle feed",
    "Gemini Evolution & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your Gemini Evolution stock live on Google & Meta"
+   "Get your Gemini Evolution stock live on Google & Meta",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 677,
+  "words": 741,
   "kw": "gemini evolution feed for google and meta vehicle ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3777,8 +3810,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 4,
-  "faq_schema": 4,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -3801,9 +3834,10 @@
    "Category 919 exists. It does not make bikes eligible.",
    "A Google plan that fits a bike dealer.",
    "Google and motorbikes, answered.",
-   "Get bikes and kit onto the channels that take them."
+   "Get bikes and kit onto the channels that take them.",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 1004,
+  "words": 1052,
   "kw": "google ads for motorbike dealers",
   "kw_title_front": true,
   "kw_h1": true,
@@ -3812,7 +3846,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.5,
+  "density": 0.48,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -3844,9 +3878,10 @@
    "Google AI Mode Feed",
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
-   "Optimise your product feed for Google AI Mode today"
+   "Optimise your product feed for Google AI Mode today",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1252,
+  "words": 1305,
   "kw": "google ai mode shopping",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3887,13 +3922,15 @@
    "Step-by-step: setting up Google Merchant Center",
    "Most common UK Merchant Center disapprovals",
    "Free product listings in Google Shopping",
+   "Google Merchant Center management in the UK",
    "Frequently asked questions",
    "Related reading",
    "Prefer a specialist to run your feeds?",
    "Look up the exact error you are seeing.",
-   "Ready to automate your Merchant Center feed?"
+   "Ready to automate your Merchant Center feed?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 2056,
+  "words": 2311,
   "kw": "google merchant center setup uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -3939,9 +3976,10 @@
    "Automating GPC mapping with Trajekt",
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
-   "Automate your Google product category mapping"
+   "Automate your Google product category mapping",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1418,
+  "words": 1471,
   "kw": "google product category finder",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3973,45 +4011,52 @@
  {
   "path": "google-shopping-feed.html",
   "url": "/google-shopping-feed",
-  "title": "Google Shopping Feed Management for UK Stores | Trajekt",
-  "tlen": 55,
-  "desc": "Google Shopping feed management for UK retailers: build your feed from Shopify, WooCommerce or Magento, fix disapprovals and keep it current. Free for 90 days.",
-  "dlen": 159,
+  "title": "Google Shopping Feed UK: Requirements and Setup | Trajekt",
+  "tlen": 57,
+  "desc": "How to create a Google Shopping feed in the UK: the fields Google requires, a worked XML example, how often to update it and how to fix the usual errors.",
+  "dlen": 153,
   "h1": [
-   "Google Shopping feed management that converts, not just validates"
+   "Google Shopping feed: what it needs and how to create one."
   ],
   "n_h1": 1,
   "h2": [
-   "Everything your Google Shopping feed needs",
-   "Google Shopping feed: required & recommended fields",
-   "Google Shopping feed: frequently asked questions",
-   "Prefer a specialist to run your feeds?",
+   "How to create a Google Shopping feed.",
+   "What each product needs.",
+   "One product, written correctly.",
+   "A correct feed goes out of date by lunchtime.",
+   "The messages most UK stores meet first.",
+   "Approved is the start.",
+   "Google Shopping feed management, two ways.",
+   "Google Shopping feeds, answered.",
+   "Related reading",
    "Look up the exact error you are seeing.",
-   "Better Google Shopping performance starts with a better feed"
+   "See what your feed is missing.",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1881,
-  "kw": "google shopping feed management for uk stores",
+  "words": 2126,
+  "kw": "google shopping feed uk",
   "kw_title_front": true,
-  "kw_h1": false,
-  "kw_desc": false,
-  "kw_first100": false,
-  "kw_h2": false,
-  "kw_url": false,
+  "kw_h1": true,
+  "kw_desc": true,
+  "kw_first100": true,
+  "kw_h2": true,
+  "kw_url": true,
   "kw_count": 0,
   "density": 0.0,
   "schema_types": {
-   "WebPage": 1,
+   "Organization": 1,
    "BreadcrumbList": 1,
+   "Article": 1,
    "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 12,
-  "faq_schema": 12,
+  "faq_visible": 8,
+  "faq_schema": 8,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
-  "desc_has_number": true,
+  "desc_has_number": false,
   "title_has_number": false
  },
  {
@@ -4028,9 +4073,10 @@
   "h2": [
    "What the checker looks for",
    "Title checker FAQs",
-   "Go deeper on feed titles"
+   "Go deeper on feed titles",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 444,
+  "words": 497,
   "kw": "free google shopping title checker",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4039,7 +4085,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 1.13,
+  "density": 1.01,
   "schema_types": {
    "WebApplication": 1,
    "BreadcrumbList": 1,
@@ -4080,7 +4126,7 @@
    "Performance Max or Standard Shopping.",
    "What Google Vehicle Ads cost, and what UK dealers report."
   ],
-  "words": 12488,
+  "words": 12536,
   "kw": "google vehicle ads uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4122,9 +4168,10 @@
    "The same checks Google runs, before you submit.",
    "How a GTIN check digit works.",
    "GTINs, answered.",
-   "Hundreds of barcodes to fix?"
+   "Hundreds of barcodes to fix?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 799,
+  "words": 852,
   "kw": "free gtin and ean checker",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4166,9 +4213,10 @@
    "What uses credits",
    "Keeping costs predictable",
    "Running low",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 367,
+  "words": 420,
   "kw": "managing ai credits and top-ups",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4177,7 +4225,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.36,
+  "density": 1.19,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4208,9 +4256,10 @@
    "When to use it",
    "Running an enrichment",
    "Keeping costs down",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 344,
+  "words": 397,
   "kw": "bulk-enrich product descriptions",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4219,7 +4268,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.87,
+  "density": 0.76,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4251,9 +4300,10 @@
    "How credits work",
    "Included on every plan",
    "It's still under your control",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 354,
+  "words": 407,
   "kw": "what ai enrichment does",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4262,7 +4312,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.13,
+  "density": 0.98,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4293,9 +4343,10 @@
    "Attributes AI can help with",
    "How it works",
    "Verify before you rely on it",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 336,
+  "words": 389,
   "kw": "fill missing attributes with ai",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4304,7 +4355,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.49,
+  "density": 1.29,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4335,9 +4386,10 @@
    "Use a manual rule when…",
    "Use an AI rule when…",
    "Combine them",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 330,
+  "words": 383,
   "kw": "ai rules vs manual rules",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4346,7 +4398,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 1.52,
+  "density": 1.31,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4378,9 +4430,10 @@
    "AI credits",
    "Invoices and receipts",
    "Failed payments",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 332,
+  "words": 385,
   "kw": "managing billing and ai credits",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4389,7 +4442,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.51,
+  "density": 1.3,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4420,9 +4473,10 @@
    "Why it matters",
    "Mapping in Trajekt",
    "Tips",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 346,
+  "words": 399,
   "kw": "map products to google categories",
   "kw_title_front": true,
   "kw_h1": false,
@@ -4459,13 +4513,13 @@
   ],
   "n_h1": 1,
   "h2": [
-   "Why it's different",
-   "Generate the feed",
-   "Delivery by SFTP",
-   "Make the most of it",
-   "Common questions"
+   "Before you start",
+   "Create the feed",
+   "If products do not appear",
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 242,
+  "words": 414,
   "kw": "set up a chatgpt shopping feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4474,7 +4528,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 2.48,
+  "density": 1.45,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4482,8 +4536,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 1,
-  "faq_schema": 1,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -4506,9 +4560,10 @@
    "BigCommerce",
    "PrestaShop",
    "Not listed?",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 512,
+  "words": 565,
   "kw": "connect magento, bigcommerce or prestashop",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4517,7 +4572,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.98,
+  "density": 0.88,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4549,9 +4604,10 @@
    "Connect with Shopify",
    "Manual API access, if you need it",
    "Do it later if you prefer",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 372,
+  "words": 425,
   "kw": "connect your shopify store",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4560,7 +4616,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.08,
+  "density": 0.94,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4592,9 +4648,10 @@
    "Generate your API keys",
    "Add the connection to Trajekt",
    "If your host blocks the API",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 357,
+  "words": 410,
   "kw": "connect your woocommerce store",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4603,7 +4660,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.12,
+  "density": 0.98,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4635,9 +4692,10 @@
    "What to label",
    "Set them with a rule",
    "Then use them in campaigns",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 357,
+  "words": 410,
   "kw": "set custom labels for smarter bidding",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4646,7 +4704,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.68,
+  "density": 1.46,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4677,9 +4735,10 @@
    "Feed URL (pull)",
    "SFTP (push)",
    "Which do I use?",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 346,
+  "words": 399,
   "kw": "delivery",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4688,7 +4747,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 2,
-  "density": 0.58,
+  "density": 0.5,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4721,9 +4780,10 @@
    "Delivery errors",
    "Still stuck?",
    "Common questions",
-   "Look up the exact error you are seeing."
+   "Look up the exact error you are seeing.",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 424,
+  "words": 477,
   "kw": "fixing feed errors",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4732,7 +4792,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.71,
+  "density": 0.63,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4764,9 +4824,10 @@
    "CSV",
    "JSONL",
    "You don't choose: the channel does",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 348,
+  "words": 401,
   "kw": "feed file formats explained (xml, csv, jsonl)",
   "kw_title_front": true,
   "kw_h1": false,
@@ -4806,9 +4867,10 @@
    "Choosing a frequency",
    "Match the channel",
    "Before a big moment",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 318,
+  "words": 371,
   "kw": "feed refresh schedules",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4817,7 +4879,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.94,
+  "density": 0.81,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4848,9 +4910,10 @@
    "Common filters",
    "Include vs exclude",
    "A word of caution",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 357,
+  "words": 410,
   "kw": "filter and exclude products",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4859,7 +4922,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.12,
+  "density": 0.98,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4890,9 +4953,10 @@
    "Find & replace",
    "Static values",
    "Combine with conditions",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 356,
+  "words": 409,
   "kw": "find & replace and static values",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4901,7 +4965,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.69,
+  "density": 1.47,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4934,9 +4998,10 @@
    "Get products approved",
    "Optimise once it's live",
    "Common questions",
-   "Look up the exact error you are seeing."
+   "Look up the exact error you are seeing.",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 466,
+  "words": 519,
   "kw": "set up google merchant center",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4978,9 +5043,10 @@
    "Low resolution",
    "Promotional overlays",
    "Missing images",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 356,
+  "words": 409,
   "kw": "fixing product image issues",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4989,7 +5055,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.12,
+  "density": 0.98,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5020,9 +5086,10 @@
    "Supported sources",
    "Mapping your columns",
    "Keeping it fresh",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 402,
+  "words": 455,
   "kw": "import from csv, xml or google sheet",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5031,7 +5098,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.74,
+  "density": 1.54,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5066,9 +5133,10 @@
    "Feeds, scheduling & delivery",
    "Troubleshooting & data quality",
    "Account, billing & team",
-   "Can’t find your answer?"
+   "Can’t find your answer?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1117,
+  "words": 1170,
   "kw": "help centre",
   "kw_title_front": true,
   "kw_h1": false,
@@ -5107,9 +5175,10 @@
    "Sending an invite",
    "Access",
    "For agencies",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 282,
+  "words": 335,
   "kw": "invite your team",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5118,7 +5187,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 1.06,
+  "density": 0.9,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5149,9 +5218,10 @@
    "Manual runs",
    "Partial / filtered runs",
    "Redo selected products",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 339,
+  "words": 392,
   "kw": "manual and partial re-runs",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5160,7 +5230,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.18,
+  "density": 1.02,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5179,25 +5249,26 @@
  {
   "path": "help/marketplace-feeds.html",
   "url": "/help/marketplace-feeds",
-  "title": "Set Up Amazon, eBay & OnBuy Feeds | Trajekt Help",
-  "tlen": 48,
-  "desc": "Use Trajekt to generate product data feeds for UK marketplaces, Amazon, eBay and OnBuy, from the same store connection.",
-  "dlen": 119,
+  "title": "Product Data for Amazon, eBay and OnBuy | Trajekt Help",
+  "tlen": 54,
+  "desc": "What marketplaces need from your product data, what Trajekt does and does not do for Amazon, eBay and OnBuy, and what to fix before you list.",
+  "dlen": 141,
   "h1": [
-   "Set up marketplace feeds (Amazon, eBay, OnBuy)"
+   "Product data for marketplaces: Amazon, eBay and OnBuy"
   ],
   "n_h1": 1,
   "h2": [
-   "How marketplace feeds differ",
-   "Amazon",
-   "eBay & OnBuy",
-   "Common questions"
+   "What Trajekt does and does not do",
+   "What to get right first",
+   "Amazon, eBay and OnBuy",
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 318,
-  "kw": "set up amazon, ebay & onbuy feeds",
+  "words": 420,
+  "kw": "product data for amazon, ebay and onbuy",
   "kw_title_front": true,
   "kw_h1": true,
-  "kw_desc": false,
+  "kw_desc": true,
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
@@ -5214,7 +5285,7 @@
   "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
-  "desc_has_cta": false,
+  "desc_has_cta": true,
   "desc_has_number": false,
   "title_has_number": false
  },
@@ -5236,9 +5307,10 @@
    "Missing required attributes",
    "Policy violations",
    "Common questions",
-   "Look up the exact error you are seeing."
+   "Look up the exact error you are seeing.",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 412,
+  "words": 465,
   "kw": "fixing merchant center disapprovals",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5247,7 +5319,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.97,
+  "density": 0.86,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5278,9 +5350,10 @@
    "Generate the Meta feed",
    "Add it in Commerce Manager",
    "Instagram Shopping",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 302,
+  "words": 355,
   "kw": "set up a meta (facebook & instagram) catalogue",
   "kw_title_front": true,
   "kw_h1": false,
@@ -5308,30 +5381,31 @@
  {
   "path": "help/microsoft-bing-setup.html",
   "url": "/help/microsoft-bing-setup",
-  "title": "Set Up a Microsoft/Bing Shopping Feed | Trajekt Help",
-  "tlen": 52,
-  "desc": "Connect a Trajekt feed to Microsoft Merchant Center for Bing Shopping and the Microsoft Audience Network. Step-by-step help from the Trajekt feed team.",
-  "dlen": 151,
+  "title": "Set Up a Microsoft Shopping Feed for Bing | Trajekt Help",
+  "tlen": 56,
+  "desc": "Get products into Microsoft Merchant Center with Google Import or a separate feed: claim your domain, create a store and check what was approved.",
+  "dlen": 145,
   "h1": [
-   "Set up a Microsoft/Bing Shopping feed"
+   "Set up a Microsoft Shopping feed"
   ],
   "n_h1": 1,
   "h2": [
-   "Generate the feed",
-   "Add it in Microsoft Merchant Center",
-   "Tip",
-   "Common questions"
+   "Choose how products get in",
+   "Create your store",
+   "Check it after the first week",
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 305,
-  "kw": "set up a microsoft/bing shopping feed",
+  "words": 428,
+  "kw": "set up a microsoft shopping feed for bing",
   "kw_title_front": true,
-  "kw_h1": true,
+  "kw_h1": false,
   "kw_desc": false,
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
-  "kw_count": 1,
-  "density": 1.97,
+  "kw_count": 0,
+  "density": 0.0,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5343,7 +5417,7 @@
   "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
-  "desc_has_cta": false,
+  "desc_has_cta": true,
   "desc_has_number": false,
   "title_has_number": false
  },
@@ -5363,9 +5437,10 @@
    "If a GTIN is invalid",
    "If a product genuinely has no GTIN",
    "Bulk approach",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 352,
+  "words": 405,
   "kw": "missing gtins and identifiers",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5374,7 +5449,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.14,
+  "density": 0.99,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5406,9 +5481,10 @@
    "Store allowances by plan",
    "Reusing rules across stores",
    "Agencies",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 320,
+  "words": 373,
   "kw": "managing multiple stores",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5417,7 +5493,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.94,
+  "density": 0.8,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5449,9 +5525,10 @@
    "Build it with a rule",
    "Channel differences",
    "Common mistakes to avoid",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 367,
+  "words": 420,
   "kw": "optimise your product titles",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5460,7 +5537,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.09,
+  "density": 0.95,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5491,9 +5568,10 @@
    "One catalogue, many feeds",
    "Where per-channel rules help",
    "Reusing work",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 329,
+  "words": 382,
   "kw": "different rules for different channels",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5502,7 +5580,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.52,
+  "density": 1.31,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5521,22 +5599,23 @@
  {
   "path": "help/pinterest-setup.html",
   "url": "/help/pinterest-setup",
-  "title": "Set Up a Pinterest Feed | Trajekt Help",
-  "tlen": 38,
-  "desc": "Publish your catalogue to Pinterest with Trajekt to enable Product Pins and Pinterest shopping ads. Step-by-step help from the Trajekt feed team.",
+  "title": "Connect a Pinterest Product Feed | Trajekt Help",
+  "tlen": 47,
+  "desc": "Claim your website, add a product feed to Pinterest Catalogues and fix the usual approval problems. Step-by-step help from the Trajekt feed team.",
   "dlen": 145,
   "h1": [
-   "Set up a Pinterest feed"
+   "Connect a Pinterest product feed"
   ],
   "n_h1": 1,
   "h2": [
-   "Generate the feed",
-   "Add it to Pinterest",
-   "Good to know",
-   "Common questions"
+   "Claim your website first",
+   "Add the feed to Pinterest",
+   "Get more from it",
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 288,
-  "kw": "set up a pinterest feed",
+  "words": 463,
+  "kw": "connect a pinterest product feed",
   "kw_title_front": true,
   "kw_h1": true,
   "kw_desc": false,
@@ -5544,7 +5623,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.74,
+  "density": 1.08,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5556,7 +5635,7 @@
   "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
-  "desc_has_cta": false,
+  "desc_has_cta": true,
   "desc_has_number": false,
   "title_has_number": false
  },
@@ -5576,9 +5655,10 @@
    "What counts toward your limit",
    "AI is separate",
    "Changing plan",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 301,
+  "words": 354,
   "kw": "plans and limits",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5587,7 +5667,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 1.0,
+  "density": 0.85,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5619,9 +5699,10 @@
    "The fix: refresh more often",
    "Currency and formatting",
    "Sale prices",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 371,
+  "words": 424,
   "kw": "price and availability mismatches",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5630,7 +5711,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.08,
+  "density": 0.94,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5662,9 +5743,10 @@
    "Zero products read",
    "Products read but dropping out",
    "Fix and confirm",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 377,
+  "words": 430,
   "kw": "products dropping out or zero products",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5673,7 +5755,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.59,
+  "density": 1.4,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5705,9 +5787,10 @@
    "Run it and check the output",
    "Submit to the channel",
    "Then let it run itself",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 433,
+  "words": 486,
   "kw": "publish your first feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5716,7 +5799,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.92,
+  "density": 0.82,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5748,9 +5831,10 @@
    "Before you start",
    "The five steps",
    "Tips for a clean first run",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 434,
+  "words": 487,
   "kw": "quick start",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5759,7 +5843,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.46,
+  "density": 0.41,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5791,9 +5875,10 @@
    "Why order matters",
    "A sensible sequence",
    "Testing",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 352,
+  "words": 405,
   "kw": "rule order and how rules combine",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5802,7 +5887,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.7,
+  "density": 1.48,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5834,9 +5919,10 @@
    "The shape of a rule",
    "What rules can do",
    "They stack",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 360,
+  "words": 413,
   "kw": "how the rules engine works",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5845,7 +5931,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.39,
+  "density": 1.21,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5876,9 +5962,10 @@
    "What the log shows",
    "The number to watch",
    "If a run fails",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 351,
+  "words": 404,
   "kw": "reading the run log",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5887,7 +5974,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.14,
+  "density": 0.99,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5919,9 +6006,10 @@
    "How credentials are stored",
    "Best practice on your side",
    "Your data",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 356,
+  "words": 409,
   "kw": "security and api credentials",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5930,7 +6018,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 1.12,
+  "density": 0.98,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5949,22 +6037,23 @@
  {
   "path": "help/tiktok-shop-setup.html",
   "url": "/help/tiktok-shop-setup",
-  "title": "Set Up a TikTok Shop Feed | Trajekt Help",
-  "tlen": 40,
-  "desc": "Generate a TikTok-format product feed with Trajekt for TikTok Shopping ads and catalogue listings. Step-by-step help from the Trajekt feed team.",
-  "dlen": 144,
+  "title": "Connect a TikTok Product Feed | Trajekt Help",
+  "tlen": 44,
+  "desc": "How to get a TikTok product feed built, add it to TikTok Catalogue Manager and keep it updating, plus the difference between a catalogue and a TikTok Shop.",
+  "dlen": 155,
   "h1": [
-   "Set up a TikTok Shop feed"
+   "Connect a TikTok product feed"
   ],
   "n_h1": 1,
   "h2": [
-   "Generate the feed",
-   "Connect it in TikTok",
-   "Tips",
-   "Common questions"
+   "Before you start",
+   "Add the feed to TikTok",
+   "Get more from it",
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 284,
-  "kw": "set up a tiktok shop feed",
+  "words": 474,
+  "kw": "connect a tiktok product feed",
   "kw_title_front": true,
   "kw_h1": true,
   "kw_desc": false,
@@ -5972,7 +6061,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 2.11,
+  "density": 1.05,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5984,7 +6073,7 @@
   "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
-  "desc_has_cta": false,
+  "desc_has_cta": true,
   "desc_has_number": false,
   "title_has_number": false
  },
@@ -6003,9 +6092,10 @@
    "Warnings vs errors",
    "Common warnings worth acting on",
    "Warnings you can usually ignore",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 361,
+  "words": 414,
   "kw": "understanding validation warnings",
   "kw_title_front": true,
   "kw_h1": true,
@@ -6014,7 +6104,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.83,
+  "density": 0.72,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -6038,16 +6128,18 @@
   "desc": "Generate Google Vehicle Ads XML and Meta Automotive Inventory Ads feeds with Trajekt, with UK-specific VIN and mileage handling.",
   "dlen": 128,
   "h1": [
-   "Set up Google & Meta Vehicle Ads"
+   "Set up Google and Meta Vehicle Ads"
   ],
   "n_h1": 1,
   "h2": [
-   "UK-specific handling",
-   "Google Vehicle Ads",
-   "Meta Vehicle Ads",
-   "Common questions"
+   "Before you start",
+   "Create the Google feed",
+   "Create the Meta feed",
+   "What gets vehicles rejected",
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 289,
+  "words": 416,
   "kw": "set up google & meta vehicle ads",
   "kw_title_front": true,
   "kw_h1": true,
@@ -6055,8 +6147,8 @@
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
-  "kw_count": 1,
-  "density": 2.42,
+  "kw_count": 0,
+  "density": 0.0,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -6087,9 +6179,10 @@
    "What white-label covers",
    "Sub-accounts",
    "Getting set up",
-   "Common questions"
+   "Common questions",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 266,
+  "words": 319,
   "kw": "white-label for agencies",
   "kw_title_front": true,
   "kw_h1": true,
@@ -6098,7 +6191,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 1.13,
+  "density": 0.94,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -6132,10 +6225,12 @@
    "Publish: and stay live",
    "What that gets you",
    "Questions people ask before starting",
+   "Related reading",
    "Prefer a specialist to run your feeds?",
-   "See it working on your own products"
+   "See it working on your own products",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 941,
+  "words": 1000,
   "kw": "how trajekt works",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6176,9 +6271,10 @@
    "Idealo Product Feed",
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
-   "Get your products listed on Idealo today"
+   "Get your products listed on Idealo today",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1036,
+  "words": 1089,
   "kw": "idealo product feed for uk price comparison",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6217,11 +6313,13 @@
   "h2": [
    "Incadea: what it is and what it already sends",
    "From Incadea to live vehicle ads",
+   "Where incadea stock can go today",
+   "What to watch in a incadea vehicle feed",
    "Incadea & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your Incadea stock live on Google & Meta"
+   "Get your Incadea stock live on Google & Meta",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 715,
+  "words": 788,
   "kw": "incadea vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6238,8 +6336,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 5,
-  "faq_schema": 5,
+  "faq_visible": 4,
+  "faq_schema": 4,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -6264,9 +6362,10 @@
    "The same engine, if you would rather run it yourself.",
    "One source of truth, every channel.",
    "The short version.",
-   "See what your feed is costing you."
+   "See what your feed is costing you.",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 913,
+  "words": 966,
   "kw": "trajekt",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6275,7 +6374,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 3,
-  "density": 0.33,
+  "density": 0.31,
   "schema_types": {
    "Organization": 1,
    "WebSite": 1,
@@ -6309,9 +6408,10 @@
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
    "Look up the exact error you are seeing.",
-   "Connect your Instagram Shop to your product catalogue today"
+   "Connect your Instagram Shop to your product catalogue today",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1200,
+  "words": 1261,
   "kw": "instagram product catalogue feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -6320,7 +6420,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.33,
+  "density": 0.32,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -6352,10 +6452,12 @@
    "Publish to 20+ channels",
    "One connection, not twenty",
    "Integration questions",
+   "Related reading",
    "Prefer a specialist to run your feeds?",
-   "Connect your store, reach every channel"
+   "Connect your store, reach every channel",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 890,
+  "words": 953,
   "kw": "integrations",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6364,7 +6466,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.11,
+  "density": 0.1,
   "schema_types": {
    "WebPage": 1,
    "BreadcrumbList": 1,
@@ -6395,9 +6497,10 @@
    "Kelkoo Shopping Feed",
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
-   "Get your products listed on Kelkoo today"
+   "Get your products listed on Kelkoo today",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1084,
+  "words": 1137,
   "kw": "kelkoo shopping feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6406,7 +6509,7 @@
   "kw_h2": true,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.28,
+  "density": 0.26,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -6436,11 +6539,13 @@
   "h2": [
    "Keyloop: what it is and what it already sends",
    "From Keyloop to live vehicle ads",
+   "Where Keyloop stock can go today",
+   "What to watch in a Keyloop vehicle feed",
    "Keyloop & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your Keyloop stock live on Google & Meta"
+   "Get your Keyloop stock live on Google & Meta",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 687,
+  "words": 758,
   "kw": "keyloop vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6457,8 +6562,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 4,
-  "faq_schema": 4,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -6484,9 +6589,10 @@
    "One configurable product, as Google should see it.",
    "Magento Google Shopping, answered.",
    "Related reading",
-   "Get your Magento products into Google Shopping."
+   "Get your Magento products into Google Shopping.",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1336,
+  "words": 1386,
   "kw": "magento google shopping feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -6495,7 +6601,7 @@
   "kw_h2": true,
   "kw_url": false,
   "kw_count": 3,
-  "density": 0.9,
+  "density": 0.87,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -6532,9 +6638,10 @@
    "Why Trajekt reads your feed instead of your database.",
    "Rather we set it up?",
    "Magento product feeds, answered.",
-   "Got a Magento feed link?"
+   "Got a Magento feed link?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1806,
+  "words": 1859,
   "kw": "magento product feed for google, meta and awin",
   "kw_title_front": true,
   "kw_h1": true,
@@ -6582,9 +6689,10 @@
    "Managed, self-serve or a general agency.",
    "From £300 a month, priced on your catalogue.",
    "What people ask us.",
-   "See what your feed is costing you."
+   "See what your feed is costing you.",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1292,
+  "words": 1345,
   "kw": "managed product feed management service uk",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6627,9 +6735,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 953,
+  "words": 1006,
   "kw": "merchant center account suspended? uk fix checklist",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6672,9 +6781,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 686,
+  "words": 739,
   "kw": "automatic item updates mismatched price",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6718,9 +6828,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 566,
+  "words": 619,
   "kw": "broken image link in merchant center",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6764,9 +6875,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 535,
+  "words": 588,
   "kw": "duplicate variant in merchant center",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6810,9 +6922,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 457,
+  "words": 510,
   "kw": "excessive capitalization",
   "kw_title_front": true,
   "kw_h1": true,
@@ -6821,7 +6934,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 5,
-  "density": 2.19,
+  "density": 1.96,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -6856,9 +6969,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 489,
+  "words": 542,
   "kw": "generic placeholder image",
   "kw_title_front": true,
   "kw_h1": true,
@@ -6867,7 +6981,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 5,
-  "density": 3.07,
+  "density": 2.77,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -6902,9 +7016,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 587,
+  "words": 640,
   "kw": "gtin not related to brand",
   "kw_title_front": true,
   "kw_h1": true,
@@ -6913,7 +7028,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 5,
-  "density": 4.26,
+  "density": 3.91,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -6948,9 +7063,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 655,
+  "words": 708,
   "kw": "image too small in merchant center",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6993,9 +7109,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 607,
+  "words": 660,
   "kw": "inconsistent language error in merchant center",
   "kw_title_front": true,
   "kw_h1": false,
@@ -7039,9 +7156,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 632,
+  "words": 685,
   "kw": "incorrect gtin in merchant center",
   "kw_title_front": true,
   "kw_h1": false,
@@ -7084,9 +7202,10 @@
    "Disapproved",
    "Limited performance",
    "Warning",
-   "Would you rather not fix these yourself?"
+   "Would you rather not fix these yourself?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1107,
+  "words": 1160,
   "kw": "google merchant center errors",
   "kw_title_front": true,
   "kw_h1": true,
@@ -7095,7 +7214,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.36,
+  "density": 0.34,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -7129,9 +7248,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 746,
+  "words": 799,
   "kw": "invalid value [gtin] in merchant center",
   "kw_title_front": true,
   "kw_h1": false,
@@ -7175,9 +7295,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 624,
+  "words": 677,
   "kw": "invalid product price in merchant center",
   "kw_title_front": true,
   "kw_h1": false,
@@ -7221,9 +7342,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 555,
+  "words": 608,
   "kw": "invalid product category",
   "kw_title_front": true,
   "kw_h1": true,
@@ -7232,7 +7354,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 5,
-  "density": 2.7,
+  "density": 2.47,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -7267,9 +7389,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 674,
+  "words": 727,
   "kw": "mismatched product availability",
   "kw_title_front": true,
   "kw_h1": true,
@@ -7278,7 +7401,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 5,
-  "density": 2.23,
+  "density": 2.06,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -7313,9 +7436,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 922,
+  "words": 975,
   "kw": "mismatched product price",
   "kw_title_front": true,
   "kw_h1": true,
@@ -7324,7 +7448,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 5,
-  "density": 1.63,
+  "density": 1.54,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -7358,9 +7482,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 669,
+  "words": 722,
   "kw": "misrepresentation in merchant center",
   "kw_title_front": true,
   "kw_h1": false,
@@ -7404,9 +7529,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 744,
+  "words": 797,
   "kw": "missing size, color, gender, age group",
   "kw_title_front": true,
   "kw_h1": true,
@@ -7450,9 +7576,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 578,
+  "words": 631,
   "kw": "missing brand in merchant center",
   "kw_title_front": true,
   "kw_h1": false,
@@ -7496,9 +7623,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 921,
+  "words": 974,
   "kw": "missing or incorrect gtin",
   "kw_title_front": true,
   "kw_h1": true,
@@ -7507,7 +7635,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 3,
-  "density": 1.3,
+  "density": 1.23,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -7542,9 +7670,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 525,
+  "words": 578,
   "kw": "missing product image in merchant center",
   "kw_title_front": true,
   "kw_h1": false,
@@ -7588,9 +7717,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 660,
+  "words": 713,
   "kw": "missing shipping costs",
   "kw_title_front": true,
   "kw_h1": true,
@@ -7599,7 +7729,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 3,
-  "density": 1.36,
+  "density": 1.26,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -7634,9 +7764,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 532,
+  "words": 585,
   "kw": "missing variant attribute value",
   "kw_title_front": true,
   "kw_h1": true,
@@ -7679,9 +7810,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 521,
+  "words": 574,
   "kw": "not submitted due to product limit",
   "kw_title_front": true,
   "kw_h1": true,
@@ -7690,7 +7822,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 3,
-  "density": 3.45,
+  "density": 3.14,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -7725,9 +7857,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 697,
+  "words": 750,
   "kw": "product page unavailable",
   "kw_title_front": true,
   "kw_h1": true,
@@ -7736,7 +7869,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 3,
-  "density": 1.29,
+  "density": 1.2,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -7771,9 +7904,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 542,
+  "words": 595,
   "kw": "text on image in merchant center",
   "kw_title_front": true,
   "kw_h1": false,
@@ -7817,9 +7951,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 520,
+  "words": 573,
   "kw": "text too long in merchant center",
   "kw_title_front": true,
   "kw_h1": false,
@@ -7863,9 +7998,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 486,
+  "words": 539,
   "kw": "unable to check product pages",
   "kw_title_front": true,
   "kw_h1": true,
@@ -7874,7 +8010,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 3,
-  "density": 3.09,
+  "density": 2.78,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -7909,9 +8045,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 620,
+  "words": 673,
   "kw": "unable to show image in merchant center",
   "kw_title_front": true,
   "kw_h1": false,
@@ -7955,9 +8092,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 687,
+  "words": 740,
   "kw": "unsupported gtin in merchant center",
   "kw_title_front": true,
   "kw_h1": false,
@@ -8001,9 +8139,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 561,
+  "words": 609,
   "kw": "vehicle availability mismatch",
   "kw_title_front": true,
   "kw_h1": true,
@@ -8012,7 +8151,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 3,
-  "density": 1.6,
+  "density": 1.48,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -8047,9 +8186,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 521,
+  "words": 569,
   "kw": "vehicle condition mismatch",
   "kw_title_front": true,
   "kw_h1": true,
@@ -8058,7 +8198,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 3,
-  "density": 1.73,
+  "density": 1.58,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -8093,9 +8233,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 608,
+  "words": 656,
   "kw": "vehicle description page errors",
   "kw_title_front": true,
   "kw_h1": true,
@@ -8104,7 +8245,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 3,
-  "density": 1.97,
+  "density": 1.83,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -8139,9 +8280,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 454,
+  "words": 502,
   "kw": "duplicate offer with same vin",
   "kw_title_front": true,
   "kw_h1": true,
@@ -8150,7 +8292,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 3,
-  "density": 3.3,
+  "density": 2.99,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -8185,9 +8327,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 564,
+  "words": 612,
   "kw": "invalid vehicle image or overlay",
   "kw_title_front": true,
   "kw_h1": false,
@@ -8231,9 +8374,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 587,
+  "words": 635,
   "kw": "vehicle mileage mismatch",
   "kw_title_front": true,
   "kw_h1": true,
@@ -8242,7 +8386,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 3,
-  "density": 1.53,
+  "density": 1.42,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -8277,9 +8421,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 613,
+  "words": 661,
   "kw": "vehicle mismatch (vin, brand, model)",
   "kw_title_front": true,
   "kw_h1": false,
@@ -8323,9 +8468,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 598,
+  "words": 646,
   "kw": "vehicle ads missing required attribute",
   "kw_title_front": true,
   "kw_h1": false,
@@ -8368,9 +8514,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 523,
+  "words": 571,
   "kw": "pending initial data quality review",
   "kw_title_front": true,
   "kw_h1": true,
@@ -8379,7 +8526,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 3,
-  "density": 2.87,
+  "density": 2.63,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -8414,9 +8561,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 796,
+  "words": 844,
   "kw": "vehicle price mismatch",
   "kw_title_front": true,
   "kw_h1": true,
@@ -8425,7 +8573,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 3,
-  "density": 1.13,
+  "density": 1.07,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -8460,9 +8608,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 580,
+  "words": 628,
   "kw": "vehicle ads store code issues",
   "kw_title_front": true,
   "kw_h1": false,
@@ -8505,9 +8654,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 631,
+  "words": 684,
   "kw": "meta commerce account disabled or restricted",
   "kw_title_front": true,
   "kw_h1": false,
@@ -8551,9 +8701,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 614,
+  "words": 667,
   "kw": "broken links in meta catalogue",
   "kw_title_front": true,
   "kw_h1": false,
@@ -8597,9 +8748,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 674,
+  "words": 727,
   "kw": "meta description uppercase or same as title",
   "kw_title_front": true,
   "kw_h1": false,
@@ -8643,9 +8795,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 738,
+  "words": 791,
   "kw": "meta catalogue duplicate ids",
   "kw_title_front": true,
   "kw_h1": false,
@@ -8689,9 +8842,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 709,
+  "words": 762,
   "kw": "meta data feed file couldn't be accessed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -8735,9 +8889,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 620,
+  "words": 673,
   "kw": "meta id conflicts with group id",
   "kw_title_front": true,
   "kw_h1": false,
@@ -8781,9 +8936,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 562,
+  "words": 615,
   "kw": "meta catalogue image too small",
   "kw_title_front": true,
   "kw_h1": false,
@@ -8827,9 +8983,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 625,
+  "words": 678,
   "kw": "meta feed incorrect number of columns",
   "kw_title_front": true,
   "kw_h1": false,
@@ -8873,9 +9030,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 787,
+  "words": 840,
   "kw": "meta ads showing wrong product data",
   "kw_title_front": true,
   "kw_h1": false,
@@ -8918,9 +9076,10 @@
    "Disapproved",
    "Limited performance",
    "Warning",
-   "Would you rather not fix these yourself?"
+   "Would you rather not fix these yourself?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 790,
+  "words": 843,
   "kw": "meta catalogue errors",
   "kw_title_front": true,
   "kw_h1": true,
@@ -8929,7 +9088,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.38,
+  "density": 0.36,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -8963,9 +9122,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 586,
+  "words": 639,
   "kw": "invalid gtin in meta catalogue",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9009,9 +9169,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 642,
+  "words": 695,
   "kw": "meta invalid product category",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9055,9 +9216,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 793,
+  "words": 846,
   "kw": "low meta catalogue match rate",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9101,9 +9263,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 811,
+  "words": 864,
   "kw": "meta catalogue missing or invalid images",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9147,9 +9310,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 855,
+  "words": 908,
   "kw": "meta catalogue price or currency errors",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9193,9 +9357,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 964,
+  "words": 1017,
   "kw": "meta catalogue",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9204,7 +9369,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 2,
-  "density": 0.41,
+  "density": 0.39,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -9238,9 +9403,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 695,
+  "words": 748,
   "kw": "meta catalogue policy violations",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9284,9 +9450,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 625,
+  "words": 678,
   "kw": "meta universal identifier missing",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9330,9 +9497,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 627,
+  "words": 680,
   "kw": "meta feed html format isn't supported",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9376,9 +9544,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 648,
+  "words": 696,
   "kw": "meta vehicle catalogue image errors",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9422,9 +9591,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 547,
+  "words": 595,
   "kw": "meta vehicle feed invalid body_style",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9468,9 +9638,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 557,
+  "words": 605,
   "kw": "meta invalid state_of_vehicle value",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9514,9 +9685,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 646,
+  "words": 694,
   "kw": "meta vehicle ads vin missing or invalid",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9560,9 +9732,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 510,
+  "words": 558,
   "kw": "meta vehicle feed missing mileage",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9606,9 +9779,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 806,
+  "words": 854,
   "kw": "meta vehicle catalogue missing required field",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9652,9 +9826,10 @@
    "Prevent it.",
    "Errors that often come with this one.",
    "Frequently asked questions",
-   "Tired of chasing feed errors?"
+   "Tired of chasing feed errors?",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 617,
+  "words": 665,
   "kw": "meta vehicle feed price errors",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9699,9 +9874,10 @@
    "The Special Ad Category question.",
    "What goes wrong in motorbike catalogues.",
    "Meta motorbike ads, answered.",
-   "Is your bike stock reaching Meta properly?"
+   "Is your bike stock reaching Meta properly?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1548,
+  "words": 1601,
   "kw": "meta inventory ads for motorbike dealers",
   "kw_title_front": true,
   "kw_h1": true,
@@ -9745,9 +9921,10 @@
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
    "Look up the exact error you are seeing.",
-   "Get your full catalogue live on Facebook and Instagram"
+   "Get your full catalogue live on Facebook and Instagram",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1165,
+  "words": 1226,
   "kw": "facebook product feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -9797,7 +9974,7 @@
    "Build vehicle sets.",
    "Build the campaign."
   ],
-  "words": 8846,
+  "words": 8894,
   "kw": "meta automotive inventory ads uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -9840,9 +10017,10 @@
    "Microsoft / Bing Shopping feed format reference",
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
-   "Capture the Bing audience your Google ads are missing"
+   "Capture the Bing audience your Google ads are missing",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1241,
+  "words": 1302,
   "kw": "microsoft merchant center",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9851,7 +10029,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 10,
-  "density": 2.42,
+  "density": 2.3,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -9882,9 +10060,10 @@
    "Microsoft Vehicle Ads",
    "Frequently asked questions",
    "Rather we ran your vehicle feeds for you?",
-   "Get your vehicle inventory live on Microsoft Bing today"
+   "Get your vehicle inventory live on Microsoft Bing today",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 1283,
+  "words": 1331,
   "kw": "microsoft vehicle ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -9893,7 +10072,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 6,
-  "density": 1.4,
+  "density": 1.35,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -9928,9 +10107,10 @@
    "Your bike and kit feeds, run by specialists.",
    "Whatever your bikes live in.",
    "What bike dealers ask us.",
-   "Find out what your bike and kit feeds are missing."
+   "Find out what your bike and kit feeds are missing.",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 1474,
+  "words": 1522,
   "kw": "motorbike dealer feeds",
   "kw_title_front": true,
   "kw_h1": true,
@@ -9973,9 +10153,10 @@
    "A full-face helmet, ready for Shopping.",
    "The same kit, on every channel that sells it.",
    "Parts and gear feeds, answered.",
-   "See what is holding your parts and kit back."
+   "See what is holding your parts and kit back.",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1162,
+  "words": 1215,
   "kw": "motorcycle parts and gear feeds for google shopping",
   "kw_title_front": true,
   "kw_h1": true,
@@ -9984,7 +10165,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.69,
+  "density": 0.66,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
@@ -10016,11 +10197,13 @@
   "h2": [
    "MotorDesk: what it is and what it already sends",
    "From MotorDesk to live vehicle ads",
+   "Where MotorDesk stock can go today",
+   "What to watch in a MotorDesk vehicle feed",
    "MotorDesk & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your MotorDesk stock live on Google & Meta"
+   "Get your MotorDesk stock live on Google & Meta",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 742,
+  "words": 883,
   "kw": "motordesk vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10037,8 +10220,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 4,
-  "faq_schema": 4,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -10050,8 +10233,8 @@
   "url": "/mydealershipview-vehicle-feed",
   "title": "MyDealershipView Feed for Google and Meta Vehicle Ads",
   "tlen": 53,
-  "desc": "Get your MyDealershipView stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.",
-  "dlen": 164,
+  "desc": "Get your MyDealershipView stock onto Google and Meta vehicle ads. We build UK-ready vehicle feeds from your system and drop sold stock automatically. Free audit.",
+  "dlen": 161,
   "h1": [
    "MyDealershipView to Google & Meta Vehicle Ads"
   ],
@@ -10059,11 +10242,13 @@
   "h2": [
    "MyDealershipView: what it is and what it already sends",
    "From MyDealershipView to live vehicle ads",
+   "Where MyDealershipView stock can go today",
+   "What to watch in a MyDealershipView vehicle feed",
    "MyDealershipView & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your MyDealershipView stock live on Google & Meta"
+   "Get your MyDealershipView stock live on Google & Meta",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 680,
+  "words": 759,
   "kw": "mydealershipview feed for google and meta vehicle ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10080,8 +10265,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 4,
-  "faq_schema": 4,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -10105,10 +10290,10 @@
    "A direct link beats the usual chain",
    "How Navigator fields become your feed",
    "Navigator feed questions",
-   "Prefer a specialist to run your feeds?",
-   "Advertise straight from Navigator"
+   "Advertise straight from Navigator",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1416,
+  "words": 1362,
   "kw": "navigator dms vehicle feeds for google and meta",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10149,9 +10334,10 @@
    "OnBuy feed format reference",
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
-   "List your products on OnBuy today"
+   "List your products on OnBuy today",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1210,
+  "words": 1275,
   "kw": "onbuy product feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10160,7 +10346,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 2,
-  "density": 0.5,
+  "density": 0.47,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -10195,9 +10381,10 @@
    "OpenAI Ads: frequently asked questions",
    "Related guides",
    "Get your feed ready for ChatGPT ads",
-   "Prefer a specialist to run your feeds?"
+   "Prefer a specialist to run your feeds?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 2084,
+  "words": 2137,
   "kw": "chatgpt ads (openai ads)",
   "kw_title_front": true,
   "kw_h1": true,
@@ -10237,9 +10424,10 @@
    "Perplexity Shopping Feed",
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
-   "Get your products visible in Perplexity AI shopping"
+   "Get your products visible in Perplexity AI shopping",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1133,
+  "words": 1186,
   "kw": "perplexity product feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -10248,7 +10436,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.26,
+  "density": 0.25,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -10280,9 +10468,10 @@
    "Pinterest Shopping feed format reference",
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
-   "Turn your product catalogue into shoppable Pinterest Pins"
+   "Turn your product catalogue into shoppable Pinterest Pins",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1057,
+  "words": 1115,
   "kw": "pinterest product feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -10290,8 +10479,8 @@
   "kw_first100": true,
   "kw_h2": true,
   "kw_url": true,
-  "kw_count": 3,
-  "density": 0.85,
+  "kw_count": 4,
+  "density": 1.08,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -10324,9 +10513,10 @@
    "Frequently asked questions",
    "Related reading",
    "Prefer a specialist to run your feeds?",
-   "Connect PrestaShop to Google Shopping today"
+   "Connect PrestaShop to Google Shopping today",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 888,
+  "words": 938,
   "kw": "prestashop google shopping feed setup",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10369,9 +10559,10 @@
    "How PrestaShop data maps to feed attributes",
    "Common PrestaShop feed problems: and how Trajekt fixes them",
    "Prefer a specialist to run your feeds?",
-   "Connect your PrestaShop store to every channel"
+   "Connect your PrestaShop store to every channel",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1402,
+  "words": 1455,
   "kw": "prestashop product feed for every channel",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10415,9 +10606,10 @@
    "What’s included in each plan",
    "Learn more",
    "Want it handled, or want to drive?",
+   "How healthy is your Google Shopping feed?",
    "Related reading"
   ],
-  "words": 1416,
+  "words": 1468,
   "kw": "pricing",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10426,7 +10618,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 6,
-  "density": 0.42,
+  "density": 0.41,
   "schema_types": {
    "WebPage": 1,
    "SoftwareApplication": 1,
@@ -10446,41 +10638,46 @@
  {
   "path": "product-feed-automation.html",
   "url": "/product-feed-automation",
-  "title": "Automated Product Feed Management: Set It Once | Trajekt",
-  "tlen": 56,
-  "desc": "Automate the whole feed lifecycle, extract, transform, validate, convert and deliver to Google, ChatGPT, Meta and more. Set it once and it updates forever.",
-  "dlen": 155,
+  "title": "Product Feed Automation: How It Works in Practice | Trajekt",
+  "tlen": 59,
+  "desc": "Product feed automation explained: the five steps, how often to run, seven rules worth having, the safety checks that stop a bad feed, and what needs a person.",
+  "dlen": 159,
   "h1": [
-   "Set it once. Every channel, updated forever."
+   "Product feed automation: what to automate, what to check."
   ],
   "n_h1": 1,
   "h2": [
-   "What Trajekt automates for you",
-   "Frequently asked questions",
-   "Related guides",
-   "Prefer a specialist to run your feeds?",
-   "Automate your product feeds today"
+   "What runs while you are asleep.",
+   "How often should a feed update?",
+   "Seven rules most shops should have.",
+   "Six checks that stop a bad feed going out.",
+   "Three jobs to keep for a person.",
+   "How we automate it.",
+   "Product feed automation, answered.",
+   "Related reading",
+   "Stop exporting spreadsheets.",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 954,
-  "kw": "automated product feed management",
+  "words": 1343,
+  "kw": "product feed automation",
   "kw_title_front": true,
-  "kw_h1": false,
-  "kw_desc": false,
-  "kw_first100": false,
-  "kw_h2": false,
-  "kw_url": false,
-  "kw_count": 2,
-  "density": 0.84,
+  "kw_h1": true,
+  "kw_desc": true,
+  "kw_first100": true,
+  "kw_h2": true,
+  "kw_url": true,
+  "kw_count": 4,
+  "density": 0.89,
   "schema_types": {
-   "WebPage": 1,
+   "Organization": 1,
    "BreadcrumbList": 1,
-   "SoftwareApplication": 1,
+   "Article": 1,
    "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 8,
-  "faq_schema": 8,
+  "faq_visible": 6,
+  "faq_schema": 6,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -10502,9 +10699,10 @@
    "Frequently asked questions",
    "Related guides",
    "Prefer a specialist to run your feeds?",
-   "Get every field right, automatically"
+   "Get every field right, automatically",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1300,
+  "words": 1353,
   "kw": "google shopping feed specification",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10555,7 +10753,7 @@
    "M",
    "P"
   ],
-  "words": 1854,
+  "words": 1907,
   "kw": "product feed glossary",
   "kw_title_front": true,
   "kw_h1": true,
@@ -10583,47 +10781,51 @@
  {
   "path": "product-feed-management-software.html",
   "url": "/product-feed-management-software",
-  "title": "Product Feed Management Software UK: Free 90 Days | Trajekt",
-  "tlen": 59,
-  "desc": "Feed management software for Shopify, WooCommerce, Magento and BigCommerce. Google, Meta, TikTok and AI shopping from one place. Every plan free for 90 days.",
-  "dlen": 157,
+  "title": "Product Feed Management Software: UK Tools Compared | Trajekt",
+  "tlen": 61,
+  "desc": "Compare 10 product feed management tools on published price, ChatGPT and Awin support, and who does the work. With a worked cost example for 5,000 products.",
+  "dlen": 156,
   "h1": [
-   "Product feed management software for UK ecommerce"
+   "Product feed management software, compared for UK stores."
   ],
   "n_h1": 1,
   "h2": [
-   "What makes Trajekt different from other feed management software",
-   "Frequently asked questions",
-   "Related guides",
+   "Ten feed management tools at a glance.",
+   "One example: 5,000 products on Google, Meta and Awin.",
+   "Start with who will do the work.",
+   "What to test in a free trial.",
+   "When we are the right choice, and when we are not.",
+   "Product feed management software, answered.",
+   "Keep comparing.",
    "Related reading",
-   "Prefer a specialist to run your feeds?",
-   "The product feed management software built for UK merchants"
+   "Not sure a tool is the answer?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 890,
-  "kw": "product feed management software uk",
+  "words": 1806,
+  "kw": "product feed management software",
   "kw_title_front": true,
   "kw_h1": true,
   "kw_desc": false,
   "kw_first100": true,
   "kw_h2": true,
   "kw_url": true,
-  "kw_count": 0,
-  "density": 0.0,
+  "kw_count": 7,
+  "density": 1.55,
   "schema_types": {
-   "WebPage": 1,
+   "Organization": 1,
    "BreadcrumbList": 1,
-   "SoftwareApplication": 1,
+   "Article": 1,
    "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 8,
-  "faq_schema": 8,
+  "faq_visible": 6,
+  "faq_schema": 6,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
   "desc_has_number": true,
-  "title_has_number": true
+  "title_has_number": false
  },
  {
   "path": "product-feed-management.html",
@@ -10650,7 +10852,7 @@
    "Product feed management, answered.",
    "Related reading"
   ],
-  "words": 3044,
+  "words": 3085,
   "kw": "product feed management software and service",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10680,39 +10882,48 @@
  {
   "path": "product-feed-optimisation.html",
   "url": "/product-feed-optimisation",
-  "title": "Product Feed Optimisation: The Complete UK Guide | Trajekt",
-  "tlen": 58,
-  "desc": "The complete UK guide to feed optimisation, titles, descriptions, GTINs, custom labels, images and AI enrichment. Turn a valid feed into one that wins.",
-  "dlen": 151,
+  "title": "Product Feed Optimisation: What to Fix First | Trajekt",
+  "tlen": 54,
+  "desc": "Product feed optimisation in the order that pays: identifiers, titles, images, categories and labels, with before and after examples and how to test each one.",
+  "dlen": 158,
   "h1": [
-   "Product feed optimisation: the complete UK guide"
+   "Product feed optimisation, in the order that pays."
   ],
   "n_h1": 1,
   "h2": [
-   "Product Feed Optimisation",
-   "Frequently asked questions",
-   "Prefer a specialist to run your feeds?",
-   "Start optimising your product feeds today"
+   "Six steps, biggest effect first.",
+   "Six titles, before and after.",
+   "Barcodes tell Google exactly what you sell.",
+   "The photo does most of the selling.",
+   "Fill the gaps shoppers filter by.",
+   "Put your budget where the profit is.",
+   "Optimising for assistants as well as searches.",
+   "How to know it worked.",
+   "Product feed optimisation, answered.",
+   "Related reading",
+   "Find the six fixes your feed needs first.",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1330,
+  "words": 1907,
   "kw": "product feed optimisation",
   "kw_title_front": true,
   "kw_h1": true,
-  "kw_desc": false,
+  "kw_desc": true,
   "kw_first100": true,
   "kw_h2": true,
   "kw_url": true,
-  "kw_count": 5,
-  "density": 1.13,
+  "kw_count": 4,
+  "density": 0.63,
   "schema_types": {
+   "Organization": 1,
    "BreadcrumbList": 1,
-   "WebPage": 1,
+   "Article": 1,
    "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 14,
-  "faq_schema": 14,
+  "faq_visible": 7,
+  "faq_schema": 7,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -10734,9 +10945,10 @@
    "Product Title Optimisation",
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
-   "Start rewriting your product titles at scale"
+   "Start rewriting your product titles at scale",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1404,
+  "words": 1457,
   "kw": "product title optimisation",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10762,92 +10974,6 @@
   "title_has_number": false
  },
  {
-  "path": "reports/seo-review-2026-12/plan.html",
-  "url": "/reports/seo-review-2026-12/plan",
-  "title": "Trajekt SEO and GEO plan",
-  "tlen": 24,
-  "desc": "",
-  "dlen": 0,
-  "h1": [
-   "Trajekt is seen but not chosen. Win where the demand and the AI citations are."
-  ],
-  "n_h1": 1,
-  "h2": [
-   "Two things only Gav can do this week",
-   "The ranked plan: 26 owned tasks",
-   "30/60/90: fix the base, earn the citations, then publish data",
-   "Ready to ship on the branch",
-   "Content calendar: 26 posts to 11 March",
-   "Links, PR and listings: proposals for Gav",
-   "AI answers: cited in 3 of 12, all automotive or ChatGPT feeds",
-   "The scorecard for 16 March",
-   "What the research found"
-  ],
-  "words": 1247,
-  "kw": "trajekt seo and geo plan",
-  "kw_title_front": true,
-  "kw_h1": false,
-  "kw_desc": false,
-  "kw_first100": false,
-  "kw_h2": false,
-  "kw_url": false,
-  "kw_count": 0,
-  "density": 0.0,
-  "schema_types": {},
-  "schema_bad": [],
-  "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
-  "faq_only_schema": [],
-  "faq_only_visible": [],
-  "desc_has_cta": false,
-  "desc_has_number": false,
-  "title_has_number": false
- },
- {
-  "path": "reports/seo-review-2026-12/plan.template.html",
-  "url": "/reports/seo-review-2026-12/plan.template",
-  "title": "Trajekt SEO and GEO plan",
-  "tlen": 24,
-  "desc": "",
-  "dlen": 0,
-  "h1": [
-   "Trajekt is seen but not chosen. Win where the demand and the AI citations are."
-  ],
-  "n_h1": 1,
-  "h2": [
-   "Two things only Gav can do this week",
-   "The ranked plan: 26 owned tasks",
-   "30/60/90: fix the base, earn the citations, then publish data",
-   "Ready to ship on the branch",
-   "Content calendar: 26 posts to 11 March",
-   "Links, PR and listings: proposals for Gav",
-   "AI answers: cited in 3 of 12, all automotive or ChatGPT feeds",
-   "The scorecard for 16 March",
-   "What the research found"
-  ],
-  "words": 1247,
-  "kw": "trajekt seo and geo plan",
-  "kw_title_front": true,
-  "kw_h1": false,
-  "kw_desc": false,
-  "kw_first100": false,
-  "kw_h2": false,
-  "kw_url": false,
-  "kw_count": 0,
-  "density": 0.0,
-  "schema_types": {},
-  "schema_bad": [],
-  "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
-  "faq_only_schema": [],
-  "faq_only_visible": [],
-  "desc_has_cta": false,
-  "desc_has_number": false,
-  "title_has_number": false
- },
- {
   "path": "reynolds-power-vehicle-feed.html",
   "url": "/reynolds-power-vehicle-feed",
   "title": "Reynolds POWER Vehicle Feed for Google and Meta Ads | Trajekt",
@@ -10861,11 +10987,13 @@
   "h2": [
    "Reynolds POWER: what it is and what it already sends",
    "From Reynolds POWER to live vehicle ads",
+   "Where Reynolds POWER stock can go today",
+   "What to watch in a Reynolds POWER vehicle feed",
    "Reynolds POWER & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your Reynolds POWER stock live on Google & Meta"
+   "Get your Reynolds POWER stock live on Google & Meta",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 705,
+  "words": 775,
   "kw": "reynolds power vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10882,8 +11010,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 5,
-  "faq_schema": 5,
+  "faq_visible": 4,
+  "faq_schema": 4,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -10908,9 +11036,10 @@
    "Related guides",
    "Related reading",
    "Prefer a specialist to run your feeds?",
-   "Connect your Shopify store to Google Shopping today"
+   "Connect your Shopify store to Google Shopping today",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1239,
+  "words": 1294,
   "kw": "shopify google shopping feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10954,9 +11083,10 @@
    "How Shopify data maps to feed attributes",
    "Common Shopify feed problems: and how Trajekt fixes them",
    "Prefer a specialist to run your feeds?",
-   "Connect your Shopify store to every channel today"
+   "Connect your Shopify store to every channel today",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1566,
+  "words": 1623,
   "kw": "shopify product feed for google, meta and chatgpt",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10996,9 +11126,10 @@
    "Snapchat Product Feed",
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
-   "Reach UK's youth market with Snapchat Dynamic Ads"
+   "Reach UK's youth market with Snapchat Dynamic Ads",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1101,
+  "words": 1154,
   "kw": "snapchat product feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -11007,7 +11138,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 2,
-  "density": 0.54,
+  "density": 0.52,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -11040,9 +11171,10 @@
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
    "Look up the exact error you are seeing.",
-   "Primary and supplemental feeds from one platform"
+   "Primary and supplemental feeds from one platform",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1081,
+  "words": 1134,
   "kw": "merchant center supplemental feeds",
   "kw_title_front": true,
   "kw_h1": false,
@@ -11082,11 +11214,13 @@
   "h2": [
    "Tekion ARC: what it is and what it already sends",
    "From Tekion ARC to live vehicle ads",
+   "Where Tekion stock can go today",
+   "What to watch in a Tekion vehicle feed",
    "Tekion ARC & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your Tekion ARC stock live on Google & Meta"
+   "Get your Tekion ARC stock live on Google & Meta",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 695,
+  "words": 772,
   "kw": "tekion arc vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -11103,8 +11237,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 4,
-  "faq_schema": 4,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -11127,9 +11261,10 @@
    "TikTok Shop feed format reference",
    "Frequently asked questions",
    "Prefer a specialist to run your feeds?",
-   "Get your products discovered on TikTok Shop today"
+   "Get your products discovered on TikTok Shop today",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1238,
+  "words": 1296,
   "kw": "tiktok shop product feed for uk sellers",
   "kw_title_front": true,
   "kw_h1": false,
@@ -11168,11 +11303,13 @@
   "h2": [
    "Titan DMS: what it is and what it already sends",
    "From Titan DMS to live vehicle ads",
+   "Where Titan DMS stock can go today",
+   "What to watch in a Titan DMS vehicle feed",
    "Titan DMS & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your Titan DMS stock live on Google & Meta"
+   "Get your Titan DMS stock live on Google & Meta",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 697,
+  "words": 763,
   "kw": "titan dms vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -11189,8 +11326,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 5,
-  "faq_schema": 5,
+  "faq_visible": 4,
+  "faq_schema": 4,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -11213,9 +11350,10 @@
    "Reference libraries.",
    "When a tool is not enough.",
    "Related reading",
-   "Rather we fixed it for you?"
+   "Rather we fixed it for you?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 350,
+  "words": 402,
   "kw": "free product feed tools",
   "kw_title_front": true,
   "kw_h1": true,
@@ -11260,9 +11398,10 @@
    "Used cars Vehicle Ads: FAQs",
    "Rather we ran your vehicle feeds for you?",
    "Look up the exact error you are seeing.",
-   "Get your used car stock advertising today"
+   "Get your used car stock advertising today",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 840,
+  "words": 888,
   "kw": "used car dealer feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -11271,7 +11410,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.48,
+  "density": 0.45,
   "schema_types": {
    "WebPage": 1,
    "BreadcrumbList": 1,
@@ -11312,7 +11451,7 @@
    "Who each platform suits.",
    "Run all three without learning three platforms."
   ],
-  "words": 6189,
+  "words": 6237,
   "kw": "vehicle ads uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -11352,11 +11491,13 @@
   "h2": [
    "Vehiso: what it is and what it already sends",
    "From Vehiso to live vehicle ads",
+   "Where Vehiso stock can go today",
+   "What to watch in a Vehiso vehicle feed",
    "Vehiso & vehicle ads: questions",
-   "Rather we ran your vehicle feeds for you?",
-   "Get your Vehiso stock live on Google & Meta"
+   "Get your Vehiso stock live on Google & Meta",
+   "How healthy is your vehicle feed?"
   ],
-  "words": 704,
+  "words": 791,
   "kw": "vehiso vehicle feed for google and meta ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -11373,8 +11514,8 @@
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 4,
-  "faq_schema": 4,
+  "faq_visible": 3,
+  "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
@@ -11384,87 +11525,93 @@
  {
   "path": "vs/channable.html",
   "url": "/vs/channable",
-  "title": "Channable Alternative: Trajekt vs Channable Compared | Trajekt",
-  "tlen": 62,
-  "desc": "Comparing Channable alternatives? See how Trajekt compares on channels, pricing and support. Self-serve from £19 a month, or fully managed from £300.",
-  "dlen": 149,
+  "title": "Channable Alternative: Trajekt vs Channable | Trajekt",
+  "tlen": 53,
+  "desc": "Channable vs Trajekt on plans, channels, ChatGPT ads, Awin and managed service, checked December 2026, with an honest view of which suits which UK store.",
+  "dlen": 153,
   "h1": [
-   "Channable alternative: Trajekt vs Channable"
+   "Channable alternative: Trajekt vs Channable."
   ],
   "n_h1": 1,
   "h2": [
-   "Trajekt vs Channable: head to head",
-   "Trajekt vs Channable: common questions",
-   "Frequently asked questions",
-   "When Channable is the right choice",
-   "Prefer a specialist to run your feeds?",
-   "Ready to switch to Trajekt?"
+   "Trajekt vs Channable.",
+   "Pick Channable if this sounds like you.",
+   "Pick Trajekt if this does.",
+   "Moving from Channable to Trajekt.",
+   "Channable and Trajekt, answered.",
+   "Not sure which fits?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1298,
+  "words": 879,
   "kw": "channable alternative",
   "kw_title_front": true,
   "kw_h1": true,
-  "kw_desc": true,
+  "kw_desc": false,
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.15,
+  "density": 0.23,
   "schema_types": {
+   "Organization": 1,
    "BreadcrumbList": 1,
-   "WebPage": 1,
+   "Article": 1,
    "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 8,
-  "faq_schema": 8,
+  "faq_visible": 4,
+  "faq_schema": 4,
   "faq_only_schema": [],
   "faq_only_visible": [],
-  "desc_has_cta": true,
+  "desc_has_cta": false,
   "desc_has_number": true,
   "title_has_number": false
  },
  {
   "path": "vs/channeladvisor.html",
   "url": "/vs/channeladvisor",
-  "title": "ChannelAdvisor Alternative: Trajekt vs Rithum | Trajekt",
-  "tlen": 55,
-  "desc": "Comparing ChannelAdvisor (Rithum) alternatives? See how Trajekt compares on channels, pricing and support. Self-serve from £19 a month, or managed from £300.",
-  "dlen": 157,
+  "title": "ChannelAdvisor Alternative for Product Feeds | Trajekt",
+  "tlen": 54,
+  "desc": "ChannelAdvisor is now Rithum, a marketplace and commerce platform. See where it fits, when a feed service is enough, and how Trajekt compares on price.",
+  "dlen": 151,
   "h1": [
-   "ChannelAdvisor alternative: Trajekt vs ChannelAdvisor (Rithum)"
+   "ChannelAdvisor alternative: for the feed part."
   ],
   "n_h1": 1,
   "h2": [
-   "Frequently asked questions",
-   "Prefer a specialist to run your feeds?",
-   "Feed management without the enterprise price tag"
+   "Trajekt vs ChannelAdvisor.",
+   "Pick ChannelAdvisor if this sounds like you.",
+   "Pick Trajekt if this does.",
+   "Moving from ChannelAdvisor to Trajekt.",
+   "ChannelAdvisor and Trajekt, answered.",
+   "Not sure which fits?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 797,
-  "kw": "channeladvisor alternative",
+  "words": 745,
+  "kw": "channeladvisor alternative for product feeds",
   "kw_title_front": true,
-  "kw_h1": true,
-  "kw_desc": true,
+  "kw_h1": false,
+  "kw_desc": false,
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
-  "kw_count": 1,
-  "density": 0.25,
+  "kw_count": 0,
+  "density": 0.0,
   "schema_types": {
-   "WebPage": 1,
+   "Organization": 1,
    "BreadcrumbList": 1,
-   "SoftwareApplication": 1,
+   "Article": 1,
    "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 6,
-  "faq_schema": 6,
+  "faq_visible": 4,
+  "faq_schema": 4,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
-  "desc_has_number": true,
+  "desc_has_number": false,
   "title_has_number": false
  },
  {
@@ -11472,119 +11619,82 @@
   "url": "/vs/datafeedwatch",
   "title": "DataFeedWatch Alternative: Trajekt vs DataFeedWatch | Trajekt",
   "tlen": 61,
-  "desc": "Looking for a DataFeedWatch alternative? Compare DataFeedWatch and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-  "dlen": 163,
+  "desc": "DataFeedWatch vs Trajekt on price, channels, managed service, ChatGPT and vehicle feeds. Facts checked December 2026, with when each is the better choice.",
+  "dlen": 154,
   "h1": [
-   "DataFeedWatch alternative: Trajekt vs DataFeedWatch"
+   "DataFeedWatch alternative: Trajekt vs DataFeedWatch."
   ],
   "n_h1": 1,
   "h2": [
-   "Trajekt vs DataFeedWatch: head to head",
-   "Trajekt vs DataFeedWatch: common questions",
-   "Frequently asked questions",
-   "When DataFeedWatch is the right choice",
-   "Prefer a specialist to run your feeds?",
-   "Ready to switch to Trajekt?"
+   "Trajekt vs DataFeedWatch.",
+   "Pick DataFeedWatch if this sounds like you.",
+   "Pick Trajekt if this does.",
+   "Moving from DataFeedWatch to Trajekt.",
+   "DataFeedWatch and Trajekt, answered.",
+   "Not sure which fits?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1288,
+  "words": 886,
   "kw": "datafeedwatch alternative",
   "kw_title_front": true,
   "kw_h1": true,
-  "kw_desc": true,
+  "kw_desc": false,
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.16,
+  "density": 0.23,
   "schema_types": {
+   "Organization": 1,
    "BreadcrumbList": 1,
-   "WebPage": 1,
+   "Article": 1,
    "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 6,
-  "faq_schema": 6,
+  "faq_visible": 4,
+  "faq_schema": 4,
   "faq_only_schema": [],
   "faq_only_visible": [],
-  "desc_has_cta": true,
-  "desc_has_number": false,
+  "desc_has_cta": false,
+  "desc_has_number": true,
   "title_has_number": false
  },
  {
   "path": "vs/feedonomics.html",
   "url": "/vs/feedonomics",
-  "title": "Feedonomics Alternative for UK Brands: Compared | Trajekt",
-  "tlen": 57,
-  "desc": "Comparing Feedonomics alternatives? See how Trajekt compares on channels, pricing and support. Self-serve from £19 a month, or fully managed from £300.",
-  "dlen": 151,
+  "title": "Feedonomics Alternatives: 7 Options for the UK | Trajekt",
+  "tlen": 56,
+  "desc": "Seven Feedonomics alternatives compared for UK brands: managed services, self-serve tools and enterprise platforms, with published prices and how to switch.",
+  "dlen": 156,
   "h1": [
-   "Feedonomics alternative: Trajekt vs Feedonomics"
+   "Feedonomics alternatives for UK brands."
   ],
   "n_h1": 1,
   "h2": [
-   "Feature comparison",
-   "Frequently asked questions",
-   "Prefer a specialist to run your feeds?",
-   "Try the Feedonomics alternative built for UK merchants"
+   "What Feedonomics offers today.",
+   "Trajekt vs Feedonomics.",
+   "Seven Feedonomics alternatives.",
+   "Three good reasons not to switch.",
+   "How to leave without losing ground.",
+   "Feedonomics alternatives, answered.",
+   "Get a second opinion on your feeds.",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 879,
-  "kw": "feedonomics alternative for uk brands",
-  "kw_title_front": true,
-  "kw_h1": false,
-  "kw_desc": false,
-  "kw_first100": false,
-  "kw_h2": false,
-  "kw_url": false,
-  "kw_count": 0,
-  "density": 0.0,
-  "schema_types": {
-   "WebPage": 1,
-   "BreadcrumbList": 1,
-   "SoftwareApplication": 1,
-   "FAQPage": 1
-  },
-  "schema_bad": [],
-  "schema_missing": [],
-  "faq_visible": 8,
-  "faq_schema": 8,
-  "faq_only_schema": [],
-  "faq_only_visible": [],
-  "desc_has_cta": true,
-  "desc_has_number": true,
-  "title_has_number": false
- },
- {
-  "path": "vs/feedoptimise.html",
-  "url": "/vs/feedoptimise",
-  "title": "Feedoptimise Alternative: Trajekt vs Feedoptimise | Trajekt",
-  "tlen": 59,
-  "desc": "Looking for a Feedoptimise alternative? Compare Feedoptimise and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-  "dlen": 161,
-  "h1": [
-   "Feedoptimise alternative: Trajekt vs Feedoptimise"
-  ],
-  "n_h1": 1,
-  "h2": [
-   "Where Trajekt goes further",
-   "Frequently asked questions",
-   "Prefer a specialist to run your feeds?",
-   "The Feedoptimise alternative with ChatGPT Shopping"
-  ],
-  "words": 716,
-  "kw": "feedoptimise alternative",
+  "words": 1454,
+  "kw": "feedonomics alternatives",
   "kw_title_front": true,
   "kw_h1": true,
   "kw_desc": true,
   "kw_first100": true,
   "kw_h2": true,
   "kw_url": false,
-  "kw_count": 2,
-  "density": 0.56,
+  "kw_count": 3,
+  "density": 0.41,
   "schema_types": {
-   "WebPage": 1,
+   "Organization": 1,
    "BreadcrumbList": 1,
-   "SoftwareApplication": 1,
+   "Article": 1,
    "FAQPage": 1
   },
   "schema_bad": [],
@@ -11593,50 +11703,54 @@
   "faq_schema": 6,
   "faq_only_schema": [],
   "faq_only_visible": [],
-  "desc_has_cta": true,
+  "desc_has_cta": false,
   "desc_has_number": false,
-  "title_has_number": false
+  "title_has_number": true
  },
  {
-  "path": "vs/feedseo.html",
-  "url": "/vs/feedseo",
-  "title": "FeedSEO Alternative: Trajekt vs FeedSEO Compared | Trajekt",
-  "tlen": 58,
-  "desc": "Looking for a FeedSEO alternative? Compare FeedSEO and Trajekt on features, channels, pricing and support, plus a managed option where UK specialists run your feeds.",
-  "dlen": 165,
+  "path": "vs/feedoptimise.html",
+  "url": "/vs/feedoptimise",
+  "title": "Feedoptimise Alternative: Trajekt vs Feedoptimise | Trajekt",
+  "tlen": 59,
+  "desc": "Feedoptimise vs Trajekt on price, managed help, ChatGPT, Awin and vehicle feeds, checked December 2026. Two UK options compared with a worked price example.",
+  "dlen": 156,
   "h1": [
-   "FeedSEO alternative: Trajekt vs FeedSEO"
+   "Feedoptimise alternative: Trajekt vs Feedoptimise."
   ],
   "n_h1": 1,
   "h2": [
-   "Frequently asked questions",
-   "Prefer a specialist to run your feeds?",
-   "Feed optimisation plus everything else"
+   "Trajekt vs Feedoptimise.",
+   "Pick Feedoptimise if this sounds like you.",
+   "Pick Trajekt if this does.",
+   "Moving from Feedoptimise to Trajekt.",
+   "Feedoptimise and Trajekt, answered.",
+   "Not sure which fits?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 713,
-  "kw": "feedseo alternative",
+  "words": 863,
+  "kw": "feedoptimise alternative",
   "kw_title_front": true,
   "kw_h1": true,
-  "kw_desc": true,
+  "kw_desc": false,
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.28,
+  "density": 0.23,
   "schema_types": {
-   "WebPage": 1,
+   "Organization": 1,
    "BreadcrumbList": 1,
-   "SoftwareApplication": 1,
+   "Article": 1,
    "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 6,
-  "faq_schema": 6,
+  "faq_visible": 4,
+  "faq_schema": 4,
   "faq_only_schema": [],
   "faq_only_visible": [],
-  "desc_has_cta": true,
-  "desc_has_number": false,
+  "desc_has_cta": false,
+  "desc_has_number": true,
   "title_has_number": false
  },
  {
@@ -11644,8 +11758,8 @@
   "url": "/vs/",
   "title": "Trajekt vs Other Feed Tools: Comparisons | Trajekt",
   "tlen": 50,
-  "desc": "Compare Trajekt with Feedonomics, Channable, DataFeedWatch, Shoptimised and other feed tools on channels, pricing and support, or let us run your feeds for you.",
-  "dlen": 160,
+  "desc": "Compare Trajekt with Feedonomics, Channable, DataFeedWatch and other feed tools on channels, pricing and support, or let us run your feeds for you.",
+  "dlen": 147,
   "h1": [
    "Trajekt compared with other feed tools."
   ],
@@ -11654,9 +11768,10 @@
    "Choose a comparison.",
    "The comparison most people skip.",
    "Related reading",
-   "Not sure which route fits?"
+   "Not sure which route fits?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 423,
+  "words": 413,
   "kw": "trajekt vs other feed tools",
   "kw_title_front": true,
   "kw_h1": true,
@@ -11682,88 +11797,48 @@
   "title_has_number": false
  },
  {
-  "path": "vs/shoptimised.html",
-  "url": "/vs/shoptimised",
-  "title": "Shoptimised Alternative for UK Brands: Compared | Trajekt",
-  "tlen": 57,
-  "desc": "Comparing Shoptimised alternatives? See how Trajekt compares on channels, pricing and support. Self-serve from £19 a month, or fully managed from £300.",
-  "dlen": 151,
-  "h1": [
-   "Shoptimised alternative: Trajekt vs Shoptimised"
-  ],
-  "n_h1": 1,
-  "h2": [
-   "Trajekt vs Shoptimised: head to head",
-   "Trajekt vs Shoptimised: common questions",
-   "Frequently asked questions",
-   "When Shoptimised is the right choice",
-   "Prefer a specialist to run your feeds?",
-   "Ready to switch to Trajekt?"
-  ],
-  "words": 1209,
-  "kw": "shoptimised alternative for uk brands",
-  "kw_title_front": true,
-  "kw_h1": false,
-  "kw_desc": false,
-  "kw_first100": false,
-  "kw_h2": false,
-  "kw_url": false,
-  "kw_count": 0,
-  "density": 0.0,
-  "schema_types": {
-   "BreadcrumbList": 1,
-   "WebPage": 1,
-   "FAQPage": 1
-  },
-  "schema_bad": [],
-  "schema_missing": [],
-  "faq_visible": 6,
-  "faq_schema": 6,
-  "faq_only_schema": [],
-  "faq_only_visible": [],
-  "desc_has_cta": true,
-  "desc_has_number": true,
-  "title_has_number": false
- },
- {
   "path": "vs/simprosys.html",
   "url": "/vs/simprosys",
-  "title": "Simprosys Alternative: Trajekt vs Simprosys Compared | Trajekt",
-  "tlen": 62,
-  "desc": "Comparing Simprosys alternatives? See how Trajekt compares on channels, pricing and support. Self-serve from £19 a month, or fully managed from £300.",
-  "dlen": 149,
+  "title": "Simprosys Alternative: Trajekt vs Simprosys | Trajekt",
+  "tlen": 53,
+  "desc": "Simprosys vs Trajekt on price, store platforms, channels, Awin and managed help, checked December 2026. When the cheaper app is enough, and when it is not.",
+  "dlen": 155,
   "h1": [
-   "Simprosys alternative: Trajekt vs Simprosys"
+   "Simprosys alternative: Trajekt vs Simprosys."
   ],
   "n_h1": 1,
   "h2": [
-   "Frequently asked questions",
-   "Prefer a specialist to run your feeds?",
-   "More channels than Simprosys. Free to start."
+   "Trajekt vs Simprosys.",
+   "Pick Simprosys if this sounds like you.",
+   "Pick Trajekt if this does.",
+   "Moving from Simprosys to Trajekt.",
+   "Simprosys and Trajekt, answered.",
+   "Not sure which fits?",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 808,
+  "words": 829,
   "kw": "simprosys alternative",
   "kw_title_front": true,
   "kw_h1": true,
-  "kw_desc": true,
+  "kw_desc": false,
   "kw_first100": true,
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.25,
+  "density": 0.24,
   "schema_types": {
-   "WebPage": 1,
+   "Organization": 1,
    "BreadcrumbList": 1,
-   "SoftwareApplication": 1,
+   "Article": 1,
    "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 7,
-  "faq_schema": 7,
+  "faq_visible": 4,
+  "faq_schema": 4,
   "faq_only_schema": [],
   "faq_only_visible": [],
-  "desc_has_cta": true,
+  "desc_has_cta": false,
   "desc_has_number": true,
   "title_has_number": false
  },
@@ -11784,9 +11859,10 @@
    "Related guides",
    "Related reading",
    "Prefer a specialist to run your feeds?",
-   "Connect WooCommerce to Google Shopping today"
+   "Connect WooCommerce to Google Shopping today",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1011,
+  "words": 1068,
   "kw": "woocommerce google shopping",
   "kw_title_front": true,
   "kw_h1": true,
@@ -11795,7 +11871,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 2,
-  "density": 0.59,
+  "density": 0.56,
   "schema_types": {
    "WebPage": 1,
    "BreadcrumbList": 1,
@@ -11830,9 +11906,10 @@
    "How WooCommerce data maps to feed attributes",
    "Common WooCommerce feed problems: and how Trajekt fixes them",
    "Prefer a specialist to run your feeds?",
-   "Connect your WooCommerce store to every channel"
+   "Connect your WooCommerce store to every channel",
+   "How healthy is your Google Shopping feed?"
   ],
-  "words": 1446,
+  "words": 1503,
   "kw": "woocommerce product feed for every channel",
   "kw_title_front": true,
   "kw_h1": false,

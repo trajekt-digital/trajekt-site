@@ -217,6 +217,29 @@ def fix_breadcrumbs(h, path):
                         it["itemListElement"] = els
                 h = h[:m.start(1)] + _dump(d) + h[m.end(1):]
                 break
+    # Google (20 Dec 2026 email): "Invalid URL in field 'id' (in 'itemListElement.item')". Old templates left the
+    # last item empty or wrote a bare path, so every item becomes an absolute URL; the last one is this page.
+    canon = (re.search(r'<link rel="canonical" href="([^"]+)"', h) or [None, None])[1]
+    urls_fixed = False
+    for i, el in enumerate(els):
+        v = el.get("item")
+        v = (v.get("@id") or v.get("url") or "") if isinstance(v, dict) else (v or "")
+        want = v if v.startswith("http") else (f"{SITE}{v}" if v.startswith("/") else (canon if i == len(els) - 1 else f"{SITE}/"))
+        if want == SITE:
+            want = f"{SITE}/"
+        if want and el.get("item") != want:
+            el["item"] = want
+            urls_fixed = True
+    if urls_fixed:
+        for m, d in _blocks(h):
+            hit = False
+            for it in _items(d) if d else []:
+                if "BreadcrumbList" in _types(it):
+                    it["itemListElement"] = els
+                    hit = True
+            if hit:
+                h = h[:m.start(1)] + _dump(d) + h[m.end(1):]
+                break
     parts = []
     for i, el in enumerate(els):
         item = el.get("item")

@@ -26,7 +26,7 @@
    "awin product feed api"
   ],
   "supports": "/awin-product-feed",
-  "status": "blocked: origin/main moved during the 17 Dec run (3 new commits); post built and committed locally on growth-exec, not pushed"
+  "status": "published"
  },
  {
   "date": "2026-12-22",

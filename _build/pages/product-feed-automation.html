@@ -1,0 +1,231 @@
+<!--META
+{
+ "title": "Product Feed Automation: How It Works in Practice | Trajekt",
+ "description": "Product feed automation explained: the five steps, how often to run, seven rules worth having, the safety checks that stop a bad feed, and what needs a person.",
+ "path": "/product-feed-automation",
+ "breadcrumb": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Product feed management",
+   "/product-feed-management"
+  ],
+  [
+   "Product feed automation",
+   "/product-feed-automation"
+  ]
+ ],
+ "schema": [
+  {
+   "@type": "Article",
+   "@id": "https://www.trajekt.co.uk/product-feed-automation#article",
+   "headline": "Product feed automation: what to automate and what to check",
+   "description": "Product feed automation explained: the five steps, how often to run, seven rules worth having, the safety checks that stop a bad feed, and what needs a person.",
+   "author": {
+    "@id": "https://www.trajekt.co.uk/#organization"
+   },
+   "publisher": {
+    "@id": "https://www.trajekt.co.uk/#organization"
+   },
+   "datePublished": "2026-07-01",
+   "dateModified": "2026-12-20",
+   "inLanguage": "en-GB",
+   "mainEntityOfPage": "https://www.trajekt.co.uk/product-feed-automation"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is product feed automation?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is software collecting your product data on a schedule, applying your rules, checking the result and delivering it to each shopping channel. Nobody has to export or upload files. New products, price changes and sold-out items flow through on the next run."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I automate a product feed?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Connect a tool to your store or to a product file that updates itself. Map your fields to the channel, write rules for titles, categories and labels, and set a schedule. Then give the channel a fixed link to fetch, timed for shortly after each rebuild."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How often should an automated feed run?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "At least daily. Twice a day suits shops whose prices or stock move during the day, and fast-moving sales may need more. Set each channel's fetch time just after your feed rebuilds, or it will always be reading the previous version."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I automate a feed from a spreadsheet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Google can read a Google Sheet directly, and most feed tools can read a CSV at a fixed address. The weak point is the person updating the sheet. If your shop system can export on a schedule, use that instead."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is automation safe for my Merchant Center account?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, if it has checks. The main risk is a fault sent at full speed, such as empty prices or half the products missing. Use a tool that stops on a big drop in products, tests prices and images, and emails you when a run fails."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between feed automation and feed management?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Automation is the machinery. Management is the whole job, including deciding rules, reading errors, fixing causes and improving results. A shop can automate a feed in a day, but it still needs managing every week."
+     }
+    }
+   ]
+  }
+ ]
+}
+-->
+<section class="x-hero">
+ <div class="x-wrap">
+  {{BREADCRUMB}}
+  <span class="pill"><span class="d"></span>How it works in practice</span>
+  <h1 class="x-h1">Product feed automation: <span class="soft">what to automate, what to check.</span></h1>
+  <p class="x-lead">Product feed automation means your product data is collected, corrected, checked and delivered to every channel on a schedule, with nobody exporting a spreadsheet. Done well, a price you change this morning is right on Google tomorrow without anyone touching it. Done badly, it sends your mistakes out faster.</p>
+  {{TWO_WAYS}}
+ </div>
+</section>
+
+<section class="x-sec tight">
+ <div class="x-wrap x-narrow">
+  <div class="x-callout" style="margin-top:0">{{ICON:bulb}}<div><strong>In short:</strong> automate the repeated steps, which are collecting, mapping, rules, checks and delivery. Keep a person on three things: new errors from channels, odd changes in product count, and anything written by AI. Run at least daily, and more often if stock or prices move during the day.</div></div>
+  <div class="x-chips" aria-label="On this page"><a href="#steps">The five steps</a><a href="#schedule">How often to run</a><a href="#rules">Rules worth having</a><a href="#guards">Safety checks</a><a href="#person">What needs a person</a><a href="#faq">Questions</a></div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="steps">
+ <div class="x-wrap">
+  <span class="x-eyebrow">The five steps</span>
+  <h2 class="x-h2">What runs while you are asleep.</h2>
+  <p class="x-sub">Every automated feed follows the same path, whichever tool runs it.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col">Step</th><th scope="col">What happens on every run</th><th scope="col">What goes wrong without it</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">1. Collect</th><td>The latest products, prices and stock are read from your store or file</td><td>Yesterday's price is advertised today</td></tr>
+    <tr><th scope="row">2. Map</th><td>Your fields are matched to each channel's names and formats</td><td>Google gets Awin's columns, and rejects them</td></tr>
+    <tr><th scope="row">3. Apply rules</th><td>Titles, categories, labels and exclusions are rebuilt</td><td>New products go live with raw titles</td></tr>
+    <tr><th scope="row">4. Check</th><td>Required fields, price format, images and barcodes are tested</td><td>The channel finds the error first</td></tr>
+    <tr><th scope="row">5. Deliver</th><td>Each channel fetches its file or receives it by SFTP</td><td>Someone forgets to upload on a Friday</td></tr>
+   </tbody>
+  </table></div>
+ </div>
+</section>
+
+<section class="x-sec" id="schedule">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Schedule</span>
+  <h2 class="x-h2">How often should a feed update?</h2>
+  <p class="x-sub">As often as your prices and stock change. More than that adds nothing.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col">Your shop</th><th scope="col">Sensible schedule</th><th scope="col">Why</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">Steady prices, deep stock</th><td>Once a day, early morning</td><td>Google fetches a file link every 24 hours by default</td></tr>
+    <tr><th scope="row">Prices or stock change daily</th><td>Twice a day</td><td>Cuts the time your ad and your page can disagree</td></tr>
+    <tr><th scope="row">Flash sales or fast-selling lines</th><td>Every few hours, or an API</td><td>A sold-out product keeps spending until the feed catches up</td></tr>
+    <tr><th scope="row">Vehicles and one-off items</th><td>At least daily, and on every sale</td><td>Each item is unique, so a sold one is always a wasted click</td></tr>
+   </tbody>
+  </table></div>
+  <div class="x-callout">{{ICON:clock}}<div><strong>Match the times.</strong> If your feed rebuilds at 6am and Google fetches at 5am, Google is always a day behind. Set the fetch about an hour after the rebuild. On Trajekt, Starter refreshes daily, and Growth and above refresh twice a day.</div></div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="rules">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Rules</span>
+  <h2 class="x-h2">Seven rules most shops should have.</h2>
+  <p class="x-sub">Rules are what make automation worth having. Each one is a fix you make once.</p>
+  <pre class="x-pre"><code>IF title contains "SALE"          THEN remove it
+IF color is empty                 THEN take it from the variant name
+IF price &lt; 5.00                   THEN exclude from paid ads
+IF stock &lt; 3                      THEN custom_label_2 = "last few"
+IF margin &gt;= 40%                  THEN custom_label_0 = "high"
+IF brand is yours AND no barcode  THEN identifier_exists = "no"
+IF product type starts "Clearance" THEN custom_label_3 = "clearance"</code></pre>
+  <p class="x-note">Order matters. Put clean-up rules first, then title building, then labels and exclusions. More examples, with the thinking behind each: <a href="/blog/product-feed-rules-that-improve-roas">feed rules that improve return on ad spend</a>.</p>
+ </div>
+</section>
+
+<section class="x-sec" id="guards">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Safety checks</span>
+  <h2 class="x-h2">Six checks that stop a bad feed going out.</h2>
+  <p class="x-sub">Automation has no common sense. These give it some.</p>
+  <div class="x-grid3">
+   <div class="x-card">{{ICON:alert}}<h3>Product count drops</h3><p>If today's feed has 20% fewer products than yesterday's, stop and ask. A broken source looks exactly like a clear-out.</p></div>
+   <div class="x-card">{{ICON:pound}}<h3>Prices that jump</h3><p>Flag anything that moved more than 50%, or is below a floor you set. It is often a missing decimal point.</p></div>
+   <div class="x-card">{{ICON:image}}<h3>Images that fail</h3><p>Test that image addresses load. One moved folder can take out a whole catalogue.</p></div>
+   <div class="x-card">{{ICON:refresh}}<h3>Runs that do not happen</h3><p>A failed run should send an email. Silence for 30 days means expired products on Google.</p></div>
+   <div class="x-card">{{ICON:hash}}<h3>IDs that change</h3><p>A new platform or plugin can rewrite product IDs. Channels then treat everything as new.</p></div>
+   <div class="x-card">{{ICON:shield}}<h3>Keep the last good file</h3><p>If a run fails its checks, the previous file should stay in place until someone has looked.</p></div>
+  </div>
+  <p class="x-note">The percentages are sensible starting points. Set your own from a normal month. Ask any provider, including us, which of these their system does for you and which are checked by a person.</p>
+ </div>
+</section>
+
+<section class="x-sec alt" id="person">
+ <div class="x-wrap">
+  <span class="x-eyebrow">People</span>
+  <h2 class="x-h2">Three jobs to keep for a person.</h2>
+  <div class="x-grid3">
+   <div class="x-card">{{ICON:eye}}<h3>Reading the channel's verdict</h3><p>A feed can pass every check and still be rejected on policy. Someone has to open Merchant Center, read the reason and decide.</p></div>
+   <div class="x-card">{{ICON:sparkles}}<h3>Approving AI-written copy</h3><p>AI can describe a thousand products overnight and get forty wrong. Check a sample before each new batch.</p></div>
+   <div class="x-card">{{ICON:target}}<h3>Deciding what to advertise</h3><p>Software can label products by margin. It cannot decide that you would rather clear coats than sell more hats.</p></div>
+  </div>
+  <div class="x-callout">{{ICON:user}}<div><strong>No one free to do it?</strong> That is what our <a href="/managed-feed-management">managed service</a> is for: the same automation, with a named specialist watching it, from &pound;300 a month.</div></div>
+ </div>
+</section>
+
+<section class="x-sec">
+ <div class="x-wrap">
+  <span class="x-eyebrow">With Trajekt</span>
+  <h2 class="x-h2">How we automate it.</h2>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col">What you need</th><th scope="col">What Trajekt does</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">Sources</th><td>A direct Shopify connection, or a product feed link or file (XML or CSV) from any other store</td></tr>
+    <tr><th scope="row">Formats</th><td>XML for Google and Meta catalogues, CSV for Awin and Meta vehicles, JSONL for ChatGPT</td></tr>
+    <tr><th scope="row">Delivery</th><td>A fixed link for channels to fetch, and SFTP on Growth and above</td></tr>
+    <tr><th scope="row">Other channels</th><td>Built to order as a <a href="/custom-product-feed">custom feed</a></td></tr>
+    <tr><th scope="row">Cost</th><td>Free for 50 products run by hand. Automatic refresh from &pound;19 a month, free for the first 90 days</td></tr>
+   </tbody>
+  </table></div>
+ </div>
+</section>
+
+<section class="x-sec" id="faq">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Questions</span>
+  <h2 class="x-h2">Product feed automation, answered.</h2>
+  <div class="x-faq">
+   <details open><summary>What is product feed automation?</summary><div class="a"><p>It is software collecting your product data on a schedule, applying your rules, checking the result and delivering it to each shopping channel. Nobody has to export or upload files. New products, price changes and sold-out items flow through on the next run.</p></div></details>
+   <details><summary>How do I automate a product feed?</summary><div class="a"><p>Connect a tool to your store or to a product file that updates itself. Map your fields to the channel, write rules for titles, categories and labels, and set a schedule. Then give the channel a fixed link to fetch, timed for shortly after each rebuild.</p></div></details>
+   <details><summary>How often should an automated feed run?</summary><div class="a"><p>At least daily. Twice a day suits shops whose prices or stock move during the day, and fast-moving sales may need more. Set each channel's fetch time just after your feed rebuilds, or it will always be reading the previous version.</p></div></details>
+   <details><summary>Can I automate a feed from a spreadsheet?</summary><div class="a"><p>Yes. Google can read a Google Sheet directly, and most feed tools can read a CSV at a fixed address. The weak point is the person updating the sheet. If your shop system can export on a schedule, use that instead.</p></div></details>
+   <details><summary>Is automation safe for my Merchant Center account?</summary><div class="a"><p>Yes, if it has checks. The main risk is a fault sent at full speed, such as empty prices or half the products missing. Use a tool that stops on a big drop in products, tests prices and images, and emails you when a run fails.</p></div></details>
+   <details><summary>What is the difference between feed automation and feed management?</summary><div class="a"><p>Automation is the machinery. Management is the whole job, including deciding rules, reading errors, fixing causes and improving results. A shop can automate a feed in a day, but it still needs managing every week.</p></div></details>
+  </div>
+ </div>
+</section>
+
+<section class="x-band">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Free feed audit</span>
+  <h2>Stop exporting spreadsheets.</h2>
+  <p>Tell us where your products live and where they need to go. We will show you what can run by itself, and what it would take to set up.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=product-feed-automation" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="https://app.trajekt.co.uk">Start free</a></div>
+ </div>
+</section>

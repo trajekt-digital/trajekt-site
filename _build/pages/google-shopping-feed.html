@@ -1,0 +1,297 @@
+<!--META
+{
+ "title": "Google Shopping Feed UK: Requirements and Setup | Trajekt",
+ "description": "How to create a Google Shopping feed in the UK: the fields Google requires, a worked XML example, how often to update it and how to fix the usual errors.",
+ "path": "/google-shopping-feed",
+ "breadcrumb": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Google Shopping feed",
+   "/google-shopping-feed"
+  ]
+ ],
+ "schema": [
+  {
+   "@type": "Article",
+   "@id": "https://www.trajekt.co.uk/google-shopping-feed#article",
+   "headline": "Google Shopping feed: what it needs and how to create one",
+   "description": "How to create a Google Shopping feed in the UK: the fields Google requires, a worked XML example, how often to update it and how to fix the usual errors.",
+   "author": {
+    "@id": "https://www.trajekt.co.uk/#organization"
+   },
+   "publisher": {
+    "@id": "https://www.trajekt.co.uk/#organization"
+   },
+   "datePublished": "2026-07-01",
+   "dateModified": "2026-12-20",
+   "inLanguage": "en-GB",
+   "mainEntityOfPage": "https://www.trajekt.co.uk/google-shopping-feed"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I create a Google Shopping feed?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Open a Merchant Center account and verify your website. Then add your products through your store platform's Google app, a file link that Google fetches, a Google Sheet or the Merchant API. Each product needs an id, title, description, link, image, availability and price. Fix any issues shown, then keep the data refreshed daily."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I activate Google Shopping in the UK?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Set up Merchant Center, add shipping and returns details, and submit your products. Eligible products can then show in free listings. To run paid Shopping ads, link Merchant Center to a Google Ads account and create a Shopping or Performance Max campaign. Approval of new products can take a few days."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Google Shopping still available?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The Shopping tab, paid Shopping ads and free product listings all run in the UK. Google lists Search, Images, Lens, YouTube, Gemini, Maps and the Shopping tab as places free listings can appear. All of them draw on the product data you send to Merchant Center."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a Google Shopping feed free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Merchant Center and free listings cost nothing. You pay for clicks on Shopping ads, and for a feed tool if you use one. Store platforms offer free Google apps, and Trajekt has a free plan for up to 50 products."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What file format does Google Shopping use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google accepts XML, plain text and TSV files up to 4 GB, plus Google Sheets and the Merchant API. It does not accept a raw Excel file. XML suits feeds made by software, while tab-separated files are easier to check by eye."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need GTINs for Google Shopping?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Send one wherever the manufacturer has assigned it. Google calls the GTIN strongly recommended, and products submitted without one they should have may get limited visibility. If there is none, as with own-brand or handmade items, send brand and part number, or set identifier_exists to no."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How often should a Google Shopping feed update?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "At least daily. Google fetches a file link every 24 hours by default, and products expire if not refreshed for 30 days. If prices or stock change during the day, update more often, because a price that differs from your page can get the product disapproved."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why are my products not showing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Check in this order: the product is approved in Merchant Center, it has shipping set for the UK, the feed ran in the last day, and the campaign is live with budget. If all four are fine, the title may not match what people search for, or bids may be too low to win."
+     }
+    }
+   ]
+  }
+ ]
+}
+-->
+<section class="x-hero">
+ <div class="x-wrap">
+  {{BREADCRUMB}}
+  <span class="pill"><span class="d"></span>UK guide, checked December 2026</span>
+  <h1 class="x-h1">Google Shopping feed: what it needs <span class="soft">and how to create one.</span></h1>
+  <p class="x-lead">A Google Shopping feed is a file or live connection that lists your products for Google, with a title, price, image, stock status and other details for each one. Google Merchant Center reads it, checks it, and uses it to decide which searches your products can appear for, in Shopping ads and in free listings.</p>
+  {{TWO_WAYS}}
+ </div>
+</section>
+
+<section class="x-sec tight">
+ <div class="x-wrap x-narrow">
+  <div class="x-callout" style="margin-top:0">{{ICON:bulb}}<div><strong>To create one:</strong> open a Merchant Center account, confirm your website, then choose how Google gets your products: your store platform's app, a file it fetches by link, a Google Sheet or an API. Each product needs at least an id, title, description, link, image, availability and price. Fix what Merchant Center flags, then keep price and stock current every day.</div></div>
+  <div class="x-chips" aria-label="On this page"><a href="#create">How to create one</a><a href="#fields">Required fields</a><a href="#example">Example file</a><a href="#updates">Keeping it current</a><a href="#errors">Common problems</a><a href="#better">Making it sell</a><a href="#faq">Questions</a></div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="create">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Step by step</span>
+  <h2 class="x-h2">How to create a Google Shopping feed.</h2>
+  <p class="x-sub">Four steps, and the second one decides how much work the other three are.</p>
+  <div class="x-steps">
+   <div class="x-step"><span class="n">01</span><h3>Open Merchant Center</h3><p>Create a free account, add your business details, and verify and claim your website. Our <a href="/google-merchant-center">setup guide</a> covers the policy pages Google checks first.</p></div>
+   <div class="x-step"><span class="n">02</span><h3>Choose how products get in</h3><p>Pick one main source from the table below. You can add a second file later to fix or enrich it.</p></div>
+   <div class="x-step"><span class="n">03</span><h3>Map your fields</h3><p>Match your store's data to Google's field names and add what is missing, such as barcodes or colour.</p></div>
+   <div class="x-step"><span class="n">04</span><h3>Submit, read, fix</h3><p>Add the source, wait for Google to process it, then work through the issues under Products. Start with errors that stop products showing.</p></div>
+  </div>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col">Way in</th><th scope="col">Best for</th><th scope="col">The catch</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">Your platform's Google app</th><td>One store, one channel, few changes</td><td>Little control over titles, and your store data goes as it is</td></tr>
+    <tr><th scope="row">A file Google fetches by link</th><td>Most stores using a feed tool</td><td>Google fetches every 24 hours by default; the file must stay at one address</td></tr>
+    <tr><th scope="row">File upload or SFTP</th><td>Large catalogues and scheduled exports</td><td>Manual uploads go stale. Text, TSV and XML are accepted, raw Excel files are not</td></tr>
+    <tr><th scope="row">Google Sheets</th><td>Small catalogues and testing</td><td>Someone has to keep the sheet right. It syncs every 24 hours</td></tr>
+    <tr><th scope="row">Website crawl</th><td>Sites with clean product markup</td><td>Google only sees what your markup says. Not available for vehicle ads</td></tr>
+    <tr><th scope="row">Merchant API</th><td>Developers and large retailers</td><td>Needs building and upkeep. The older Content API is being shut down</td></tr>
+   </tbody>
+  </table></div>
+ </div>
+</section>
+
+<section class="x-sec" id="fields">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Required fields</span>
+  <h2 class="x-h2">What each product needs.</h2>
+  <p class="x-sub">Many lists online mark barcodes and condition as required for everything. Google's own specification is more precise, and this table follows it.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col">Field</th><th scope="col">Status in the UK</th><th scope="col">The rule</th><th scope="col">Example</th></tr></thead>
+   <tbody>
+    <tr><th scope="row"><code>id</code></th><td>Required</td><td>Up to 50 characters. Never reuse or change it: Google links history to it.</td><td>JKT-NVY-XL</td></tr>
+    <tr><th scope="row"><code>title</code></th><td>Required</td><td>Up to 150 characters. Shoppers often see 70 or fewer, so lead with what matters.</td><td>Northfield Men's Waxed Jacket, Navy, XL</td></tr>
+    <tr><th scope="row"><code>description</code></th><td>Required</td><td>Up to 5,000 characters. Put key details in the first 160 to 500.</td><td>Waxed cotton jacket with a corduroy collar</td></tr>
+    <tr><th scope="row"><code>link</code></th><td>Required</td><td>The product's own page on your verified domain.</td><td>https://mystore.co.uk/waxed-jacket</td></tr>
+    <tr><th scope="row"><code>image_link</code></th><td>Required</td><td>At least 500 x 500 pixels from 31 January 2027. About 1500 x 1500 is recommended.</td><td>https://mystore.co.uk/img/jacket.jpg</td></tr>
+    <tr><th scope="row"><code>availability</code></th><td>Required</td><td><code>in_stock</code>, <code>out_of_stock</code>, <code>preorder</code> or <code>backorder</code>.</td><td>in_stock</td></tr>
+    <tr><th scope="row"><code>price</code></th><td>Required</td><td>Including VAT, in pounds, matching the page and the checkout.</td><td>149.00 GBP</td></tr>
+    <tr><th scope="row">Shipping</th><td>Required in the UK</td><td>Set it once for the account in Merchant Center, or per product with <code>shipping</code>.</td><td>GB:::3.95 GBP</td></tr>
+    <tr><th scope="row"><code>brand</code></th><td>Required for new products</td><td>Films, books and music are exempt.</td><td>Northfield</td></tr>
+    <tr><th scope="row"><code>gtin</code></th><td>Send it if one exists</td><td>In the UK this is usually the 13-digit EAN. A wrong one gets the product disapproved.</td><td>EAN from the packaging</td></tr>
+    <tr><th scope="row"><code>mpn</code></th><td>Only without a GTIN</td><td>The manufacturer's part number, sent with the brand.</td><td>NF-4471</td></tr>
+    <tr><th scope="row"><code>condition</code></th><td>Used and refurbished only</td><td>New products can leave it out.</td><td>refurbished</td></tr>
+    <tr><th scope="row"><code>color</code>, <code>size</code></th><td>Clothing, and variants</td><td>Size also applies to shoes. Both apply wherever products differ by them.</td><td>Navy, XL</td></tr>
+    <tr><th scope="row"><code>gender</code>, <code>age_group</code></th><td>Clothing</td><td>Also where a product is made for one gender or age.</td><td>male, adult</td></tr>
+    <tr><th scope="row"><code>item_group_id</code></th><td>Variants</td><td>The same value on every size and colour of one product.</td><td>JKT-4471</td></tr>
+    <tr><th scope="row"><code>google_product_category</code></th><td>Optional</td><td>Google assigns one. Send your own when it gets it wrong.</td><td>Coats and jackets category</td></tr>
+    <tr><th scope="row"><code>product_type</code></th><td>Optional</td><td>Your own category path. Only the first value is used for Ads bidding and reports.</td><td>Men > Jackets > Waxed</td></tr>
+    <tr><th scope="row"><code>custom_label_0</code> to <code>4</code></th><td>Optional</td><td>Five labels for campaigns, such as margin or season. Shoppers never see them.</td><td>high-margin</td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-note">Clothing also needs these where they apply: <code>material</code> and <code>pattern</code> when they separate variants. For products with no barcode and no brand plus part number, send <code>identifier_exists</code> as <code>no</code>. Every field explained: <a href="/product-feed-fields">product feed fields</a>.</p>
+  <p class="x-note"><strong>Sources.</strong> <a href="https://support.google.com/merchants/answer/7052112?hl=en-GB" rel="nofollow noopener" target="_blank">Product data specification</a>; <a href="https://support.google.com/merchants/answer/16989427?hl=en-GB" rel="nofollow noopener" target="_blank">Image size change</a>; <a href="https://support.google.com/merchants/answer/6324350?hl=en-GB" rel="nofollow noopener" target="_blank">Image requirements</a>; <a href="https://support.google.com/merchants/answer/6324415?hl=en-GB" rel="nofollow noopener" target="_blank">Title rules</a>; <a href="https://support.google.com/merchants/answer/160161?hl=en-GB" rel="nofollow noopener" target="_blank">Unique product identifiers</a>. All opened 20 December 2026.</p>
+ </div>
+</section>
+
+<section class="x-sec alt" id="example">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Example</span>
+  <h2 class="x-h2">One product, written correctly.</h2>
+  <p class="x-sub">This is what a single jacket looks like in a Google Shopping XML file.</p>
+  <pre class="x-pre"><code>&lt;item&gt;
+  &lt;g:id&gt;JKT-4471-NVY-XL&lt;/g:id&gt;
+  &lt;g:title&gt;Northfield Men's Waxed Field Jacket, Navy, XL&lt;/g:title&gt;
+  &lt;g:description&gt;Waxed cotton field jacket with a corduroy collar.&lt;/g:description&gt;
+  &lt;g:link&gt;https://mystore.co.uk/waxed-field-jacket?size=xl&lt;/g:link&gt;
+  &lt;g:image_link&gt;https://mystore.co.uk/img/waxed-jacket-navy.jpg&lt;/g:image_link&gt;
+  &lt;g:availability&gt;in_stock&lt;/g:availability&gt;
+  &lt;g:price&gt;149.00 GBP&lt;/g:price&gt;
+  &lt;g:sale_price&gt;119.00 GBP&lt;/g:sale_price&gt;
+  &lt;g:brand&gt;Northfield&lt;/g:brand&gt;
+  &lt;g:mpn&gt;NF-4471&lt;/g:mpn&gt;
+  &lt;g:color&gt;Navy&lt;/g:color&gt;
+  &lt;g:size&gt;XL&lt;/g:size&gt;
+  &lt;g:gender&gt;male&lt;/g:gender&gt;
+  &lt;g:age_group&gt;adult&lt;/g:age_group&gt;
+  &lt;g:item_group_id&gt;JKT-4471&lt;/g:item_group_id&gt;
+&lt;/item&gt;</code></pre>
+  <p class="x-note">One product variant in XML. Repeat the block for every size and colour, keeping <code>item_group_id</code> the same and everything else specific to that variant. A CSV or TSV carries the same data, with field names as column headings.</p>
+ </div>
+</section>
+
+<section class="x-sec" id="updates">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Keeping it current</span>
+  <h2 class="x-h2">A correct feed goes out of date by lunchtime.</h2>
+  <p class="x-sub">Most disapprovals on established accounts come from change, not from the original setup.</p>
+  <div class="x-grid3">
+   <div class="x-card">{{ICON:refresh}}<h3>Daily is the minimum</h3><p>Google fetches a file link every 24 hours by default. If you change prices or sell out during the day, send updates more often.</p></div>
+   <div class="x-card">{{ICON:calendar}}<h3>Products expire after 30 days</h3><p>An item that is not refreshed for 30 days drops out. A feed that quietly stopped is a common cause of vanished products.</p></div>
+   <div class="x-card">{{ICON:shield}}<h3>Automatic updates are a safety net</h3><p>Google can correct price, stock and condition from your page. It says this is not a replacement for regular updates.</p></div>
+   <div class="x-card">{{ICON:pound}}<h3>Sale prices need both fields</h3><p>Keep <code>price</code> as the normal price and put the offer in <code>sale_price</code>. Change the page at the same time.</p></div>
+   <div class="x-card">{{ICON:tag}}<h3>VAT is always included</h3><p>UK prices in the feed include VAT, even if you also sell to trade customers.</p></div>
+   <div class="x-card">{{ICON:swap}}<h3>The Content API is closing</h3><p>Google set its end date as 18 August 2026 and expects a full shutdown in early 2027. If a plugin still uses it, ask when it moves to the Merchant API.</p></div>
+  </div>
+  <p class="x-note"><strong>Sources.</strong> <a href="https://support.google.com/merchants/answer/6324499?hl=en-GB" rel="nofollow noopener" target="_blank">Expiry</a>; <a href="https://support.google.com/merchants/answer/12157888?hl=en-GB" rel="nofollow noopener" target="_blank">Automatic updates</a>; <a href="https://developers.google.com/shopping-content/guides/deprecation-and-sunset" rel="nofollow noopener" target="_blank">Content API shutdown</a>. All opened 20 December 2026.</p>
+ </div>
+</section>
+
+<section class="x-sec alt" id="errors">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Common problems</span>
+  <h2 class="x-h2">The messages most UK stores meet first.</h2>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col">What Merchant Center says</th><th scope="col">Usual cause</th><th scope="col">Where to fix it</th></tr></thead>
+   <tbody>
+    <tr><th scope="row"><a href="/merchant-center-errors/mismatched-price">Mismatched product price</a></th><td>The page changed before the feed did, or VAT is missing</td><td>Refresh more often and send the VAT-inclusive price</td></tr>
+    <tr><th scope="row"><a href="/merchant-center-errors/incorrect-gtin">Incorrect GTIN</a></th><td>A made-up, reused or mistyped barcode</td><td>Check it with the <a href="/gtin-checker">GTIN checker</a>, or leave it out and send brand and MPN</td></tr>
+    <tr><th scope="row"><a href="/merchant-center-errors/text-on-image">Promotional overlay on image</a></th><td>Text, a badge or a watermark on the main photo</td><td>Point <code>image_link</code> at a clean photo</td></tr>
+    <tr><th scope="row"><a href="/merchant-center-errors">Everything else</a></th><td>Each message explained with a fix for each</td><td>Paste yours into the <a href="/feed-error-decoder">error decoder</a></td></tr>
+   </tbody>
+  </table></div>
+ </div>
+</section>
+
+<section class="x-sec" id="better">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Making it sell</span>
+  <h2 class="x-h2">Approved is the start.</h2>
+  <p class="x-sub">Two stores can send valid feeds for the same product and get very different results. These are the parts that separate them.</p>
+  <div class="x-grid3">
+   <a class="x-card" href="/product-title-optimisation">{{ICON:pen}}<h3>Write titles for searches</h3><p>Product type, brand and the detail people compare on, within 70 characters where you can.</p></a>
+   <a class="x-card" href="/blog/gtin-mpn-ean-which-identifiers">{{ICON:hash}}<h3>Send every real barcode</h3><p>Google says products with correct GTINs see 20% more clicks on average.</p></a>
+   <a class="x-card" href="/blog/custom-labels-advanced-guide">{{ICON:tag}}<h3>Label by margin</h3><p>Tell campaigns which products deserve more budget.</p></a>
+   <a class="x-card" href="/supplemental-feed">{{ICON:layers}}<h3>Add a supplemental feed</h3><p>Fix or enrich products without touching your main source.</p></a>
+   <a class="x-card" href="/product-feed-optimisation">{{ICON:chart}}<h3>Optimise in order</h3><p>The full method, from titles to testing.</p></a>
+   <a class="x-card" href="/google-vehicle-ads-feed">{{ICON:car}}<h3>Selling vehicles?</h3><p>Vehicle ads use a different file with its own fields.</p></a>
+  </div>
+  <p class="x-note">The click figure is Google's own, from its <a href="https://support.google.com/merchants/answer/7380908?hl=en-GB" rel="nofollow noopener" target="_blank">best practice page</a>. It gives no date or method, so treat it as a direction and not a promise.</p>
+ </div>
+</section>
+
+<section class="x-sec alt">
+ <div class="x-wrap">
+  <span class="x-eyebrow">With Trajekt</span>
+  <h2 class="x-h2">Google Shopping feed management, two ways.</h2>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col"></th><th scope="col">Run it yourself</th><th scope="col">We run it</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">Who builds and fixes it</th><td>You, with rules and checks in the platform</td><td>A named specialist</td></tr>
+    <tr><th scope="row">Where products come from</th><td>A Shopify connection, or a product feed link or file from any store</td><td>The same, plus custom sources</td></tr>
+    <tr><th scope="row">Refresh</th><td>Daily or twice daily, depending on plan</td><td>Agreed with you</td></tr>
+    <tr><th scope="row">Price</th><td>Free for 50 products, then from &pound;19 a month</td><td>From &pound;300 a month, after a free audit</td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-note">Guides for your platform: <a href="/shopify-product-feed">Shopify</a>, <a href="/woocommerce-product-feed">WooCommerce</a>, <a href="/magento-product-feed">Magento</a>, <a href="/bigcommerce-product-feed">BigCommerce</a> and <a href="/prestashop-product-feed">PrestaShop</a>.</p>
+ </div>
+</section>
+
+<section class="x-sec" id="faq">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Questions</span>
+  <h2 class="x-h2">Google Shopping feeds, answered.</h2>
+  <div class="x-faq">
+   <details open><summary>How do I create a Google Shopping feed?</summary><div class="a"><p>Open a Merchant Center account and verify your website. Then add your products through your store platform's Google app, a file link that Google fetches, a Google Sheet or the Merchant API. Each product needs an id, title, description, link, image, availability and price. Fix any issues shown, then keep the data refreshed daily.</p></div></details>
+   <details><summary>How do I activate Google Shopping in the UK?</summary><div class="a"><p>Set up Merchant Center, add shipping and returns details, and submit your products. Eligible products can then show in free listings. To run paid Shopping ads, link Merchant Center to a Google Ads account and create a Shopping or Performance Max campaign. Approval of new products can take a few days.</p></div></details>
+   <details><summary>Is Google Shopping still available?</summary><div class="a"><p>Yes. The Shopping tab, paid Shopping ads and free product listings all run in the UK. Google lists Search, Images, Lens, YouTube, Gemini, Maps and the Shopping tab as places free listings can appear. All of them draw on the product data you send to Merchant Center.</p></div></details>
+   <details><summary>Is a Google Shopping feed free?</summary><div class="a"><p>Merchant Center and free listings cost nothing. You pay for clicks on Shopping ads, and for a feed tool if you use one. Store platforms offer free Google apps, and Trajekt has a free plan for up to 50 products.</p></div></details>
+   <details><summary>What file format does Google Shopping use?</summary><div class="a"><p>Google accepts XML, plain text and TSV files up to 4 GB, plus Google Sheets and the Merchant API. It does not accept a raw Excel file. XML suits feeds made by software, while tab-separated files are easier to check by eye.</p></div></details>
+   <details><summary>Do I need GTINs for Google Shopping?</summary><div class="a"><p>Send one wherever the manufacturer has assigned it. Google calls the GTIN strongly recommended, and products submitted without one they should have may get limited visibility. If there is none, as with own-brand or handmade items, send brand and part number, or set identifier_exists to no.</p></div></details>
+   <details><summary>How often should a Google Shopping feed update?</summary><div class="a"><p>At least daily. Google fetches a file link every 24 hours by default, and products expire if not refreshed for 30 days. If prices or stock change during the day, update more often, because a price that differs from your page can get the product disapproved.</p></div></details>
+   <details><summary>Why are my products not showing?</summary><div class="a"><p>Check in this order: the product is approved in Merchant Center, it has shipping set for the UK, the feed ran in the last day, and the campaign is live with budget. If all four are fine, the title may not match what people search for, or bids may be too low to win.</p></div></details>
+  </div>
+ </div>
+</section>
+
+<section class="x-band">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Free feed audit</span>
+  <h2>See what your feed is missing.</h2>
+  <p>A specialist checks your live feed against Google's specification and shows you what to fix first. Free, whether or not you work with us.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=google-shopping-feed" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="https://app.trajekt.co.uk">Start free</a></div>
+ </div>
+</section>

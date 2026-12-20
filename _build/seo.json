@@ -37,7 +37,7 @@
   },
   "gemini-evolution-vehicle-feed.html": {
     "title": "Gemini Evolution Feed for Google and Meta Vehicle Ads",
-    "description": "Get your Gemini Evolution stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+    "description": "Get your Gemini Evolution stock onto Google and Meta vehicle ads. We build UK-ready vehicle feeds from your system and drop sold stock automatically. Free audit."
   },
   "goxee-vehicle-feed.html": {
     "title": "Goxee Dealer Vehicle Feed for Google and Meta Ads | Trajekt",
@@ -57,7 +57,7 @@
   },
   "mydealershipview-vehicle-feed.html": {
     "title": "MyDealershipView Feed for Google and Meta Vehicle Ads",
-    "description": "Get your MyDealershipView stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit."
+    "description": "Get your MyDealershipView stock onto Google and Meta vehicle ads. We build UK-ready vehicle feeds from your system and drop sold stock automatically. Free audit."
   },
   "reynolds-power-vehicle-feed.html": {
     "title": "Reynolds POWER Vehicle Feed for Google and Meta Ads | Trajekt",
@@ -150,13 +150,15 @@
     "description": "The most common reasons Google disapproves products and how to fix each one from your Trajekt feed. Step-by-step help from the Trajekt feed team."
   },
   "help/microsoft-bing-setup.html": {
-    "description": "Connect a Trajekt feed to Microsoft Merchant Center for Bing Shopping and the Microsoft Audience Network. Step-by-step help from the Trajekt feed team."
+    "title": "Set Up a Microsoft Shopping Feed for Bing | Trajekt Help",
+    "description": "Get products into Microsoft Merchant Center with Google Import or a separate feed: claim your domain, create a store and check what was approved."
   },
   "help/multi-store.html": {
     "description": "Run feeds for several stores from one Trajekt account, ideal for multi-brand retailers and agencies. Step-by-step help from the Trajekt feed team."
   },
   "help/pinterest-setup.html": {
-    "description": "Publish your catalogue to Pinterest with Trajekt to enable Product Pins and Pinterest shopping ads. Step-by-step help from the Trajekt feed team."
+    "title": "Connect a Pinterest Product Feed | Trajekt Help",
+    "description": "Claim your website, add a product feed to Pinterest Catalogues and fix the usual approval problems. Step-by-step help from the Trajekt feed team."
   },
   "help/products-dropping-out.html": {
     "description": "Why a Trajekt feed shows fewer products than expected, or none at all, and how to diagnose it fast. Step-by-step help from the Trajekt feed team."
@@ -165,45 +167,11 @@
     "description": "Understand how Trajekt applies rules in sequence so you can layer several transformations without conflicts. Step-by-step help from the Trajekt feed team."
   },
   "help/tiktok-shop-setup.html": {
-    "description": "Generate a TikTok-format product feed with Trajekt for TikTok Shopping ads and catalogue listings. Step-by-step help from the Trajekt feed team."
+    "title": "Connect a TikTok Product Feed | Trajekt Help",
+    "description": "How to get a TikTok product feed built, add it to TikTok Catalogue Manager and keep it updating, plus the difference between a catalogue and a TikTok Shop."
   },
   "help/white-label.html": {
     "description": "Present Trajekt under your own agency branding on the Agency plan, with sub-accounts for each client. Step-by-step help from the Trajekt feed team."
-  },
-  "vs/channable.html": {
-    "title": "Channable Alternative: Trajekt vs Channable Compared | Trajekt",
-    "description": "Looking for a Channable alternative? Compare Channable and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-    "h1": "Channable alternative: Trajekt vs Channable"
-  },
-  "vs/channeladvisor.html": {
-    "title": "ChannelAdvisor Alternative: Trajekt vs Rithum | Trajekt",
-    "description": "Looking for a ChannelAdvisor alternative? Compare ChannelAdvisor and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-    "h1": "ChannelAdvisor alternative: Trajekt vs ChannelAdvisor (Rithum)"
-  },
-  "vs/datafeedwatch.html": {
-    "title": "DataFeedWatch Alternative: Trajekt vs DataFeedWatch | Trajekt",
-    "description": "Looking for a DataFeedWatch alternative? Compare DataFeedWatch and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-    "h1": "DataFeedWatch alternative: Trajekt vs DataFeedWatch"
-  },
-  "vs/feedonomics.html": {
-    "title": "Feedonomics Alternative: Trajekt vs Feedonomics | Trajekt",
-    "description": "Looking for a Feedonomics alternative? Compare Feedonomics and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-    "h1": "Feedonomics alternative: Trajekt vs Feedonomics"
-  },
-  "vs/feedoptimise.html": {
-    "title": "Feedoptimise Alternative: Trajekt vs Feedoptimise | Trajekt",
-    "description": "Looking for a Feedoptimise alternative? Compare Feedoptimise and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-    "h1": "Feedoptimise alternative: Trajekt vs Feedoptimise"
-  },
-  "vs/feedseo.html": {
-    "title": "FeedSEO Alternative: Trajekt vs FeedSEO Compared | Trajekt",
-    "description": "Looking for a FeedSEO alternative? Compare FeedSEO and Trajekt on features, channels, pricing and support, plus a managed option where UK specialists run your feeds.",
-    "h1": "FeedSEO alternative: Trajekt vs FeedSEO"
-  },
-  "vs/simprosys.html": {
-    "title": "Simprosys Alternative: Trajekt vs Simprosys Compared | Trajekt",
-    "description": "Looking for a Simprosys alternative? Compare Simprosys and Trajekt on features, channels, pricing and support, plus a managed option run by UK specialists.",
-    "h1": "Simprosys alternative: Trajekt vs Simprosys"
   },
   "perplexity-product-feed.html": {
     "title": "Perplexity Product Feed: Shopping Feed Setup | Trajekt",
@@ -217,11 +185,6 @@
   "free-product-feed-tool.html": {
     "title": "Free Product Feed Tool: A Free Plan, Not a Trial | Trajekt",
     "description": "A genuinely free product feed tool: 50 products, 1 store and 2 feeds on any channel, with no expiry and no card. Every paid plan is also free for 90 days."
-  },
-  "google-shopping-feed.html": {
-    "title": "Google Shopping Feed Management for UK Stores | Trajekt",
-    "description": "Google Shopping feed management for UK retailers: build your feed from Shopify, WooCommerce or Magento, fix disapprovals and keep it current. Free for 90 days.",
-    "h1": "Google Shopping feed management that converts, not just validates"
   },
   "for-automotive.html": {
     "title": "Automotive Feed Management for UK Dealers | Trajekt",
@@ -286,14 +249,6 @@
   "idealo-feed.html": {
     "title": "Idealo Product Feed for UK Price Comparison | Trajekt",
     "description": "Build an Idealo product feed to list on the UK price comparison site: required fields, delivery costs and keeping prices accurate automatically."
-  },
-  "advertise-campervans.html": {
-    "title": "Advertise Campervans Online with Vehicle Ads | Trajekt",
-    "description": "Advertise campervans online through Google and Meta vehicle ads: the feed fields leisure dealers need, how to show van conversions properly, and who can run it."
-  },
-  "advertise-motorhomes.html": {
-    "title": "Advertise Motorhomes Online with Vehicle Ads | Trajekt",
-    "description": "Advertise motorhomes online through Google and Meta vehicle ads: the feed fields leisure dealers need, berths and layouts, and how to keep stock current."
   },
   "feed-disapprovals.html": {
     "title": "Fix Google Shopping Feed Disapprovals | Trajekt",
@@ -390,5 +345,9 @@
   "gtin-checker.html": {
     "title": "Free GTIN and EAN Checker: Check Digit Validator | Trajekt",
     "h1": "GTIN and EAN checker: find the barcodes Google will reject."
+  },
+  "help/marketplace-feeds.html": {
+    "title": "Product Data for Amazon, eBay and OnBuy | Trajekt Help",
+    "description": "What marketplaces need from your product data, what Trajekt does and does not do for Amazon, eBay and OnBuy, and what to fix before you list."
   }
 }

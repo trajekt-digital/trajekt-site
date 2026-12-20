@@ -1,0 +1,290 @@
+<!--META
+{
+ "title": "Product Feed Optimisation: What to Fix First | Trajekt",
+ "description": "Product feed optimisation in the order that pays: identifiers, titles, images, categories and labels, with before and after examples and how to test each one.",
+ "path": "/product-feed-optimisation",
+ "breadcrumb": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Product feed management",
+   "/product-feed-management"
+  ],
+  [
+   "Product feed optimisation",
+   "/product-feed-optimisation"
+  ]
+ ],
+ "schema": [
+  {
+   "@type": "Article",
+   "@id": "https://www.trajekt.co.uk/product-feed-optimisation#article",
+   "headline": "Product feed optimisation: what to fix first",
+   "description": "Product feed optimisation in the order that pays: identifiers, titles, images, categories and labels, with before and after examples and how to test each one.",
+   "author": {
+    "@id": "https://www.trajekt.co.uk/#organization"
+   },
+   "publisher": {
+    "@id": "https://www.trajekt.co.uk/#organization"
+   },
+   "datePublished": "2026-07-01",
+   "dateModified": "2026-12-20",
+   "inLanguage": "en-GB",
+   "mainEntityOfPage": "https://www.trajekt.co.uk/product-feed-optimisation"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is product feed optimisation?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is improving the product data you send to Google, Meta and other channels so your products appear for more relevant searches and earn more clicks. It covers titles, identifiers, images, categories, missing details and the labels campaigns use. The work is done in the feed, so your website does not have to change."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is product feed management?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Feed management is the wider job: creating the feed, delivering it on schedule, fixing errors and keeping price and stock current. Optimisation is the part that makes valid data perform better. You need the first before the second is worth doing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How can I optimise my product data?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fix disapproved products first. Then add missing barcodes, rewrite titles by rule, replace small or marked images, fill in colour, size and material, and add custom labels. Change one thing at a time, and compare against products you left alone."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which field makes the biggest difference?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually the title, because it holds the words Google matches to searches and the words shoppers read. The exception is a product that is disapproved or missing its barcode. Fix those first, since a good title cannot help a product that is not showing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does feed optimisation take to work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google normally picks up changes within a day or so of the next fetch. Judging the effect takes three to four weeks, as traffic moves around from week to week. Larger catalogues give a clear answer sooner because there are more clicks to compare."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I use AI to write product titles?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It helps at scale, with limits. Give it only facts from your product data, ban claims it cannot support and check a sample. Send the result in structured_title so Google knows AI wrote it. Rules built from your own fields are cheaper and more predictable for simple products."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is feed optimisation different for Meta or Awin?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The method is the same, but the priorities change. Meta ads are not matched to search words, so images and accurate categories count for more than keyword order. Awin publishers need correct prices, deep links and categories they can filter. Use separate rules for each channel."
+     }
+    }
+   ]
+  }
+ ]
+}
+-->
+<section class="x-hero">
+ <div class="x-wrap">
+  {{BREADCRUMB}}
+  <span class="pill"><span class="d"></span>UK guide, checked December 2026</span>
+  <h1 class="x-h1">Product feed optimisation, <span class="soft">in the order that pays.</span></h1>
+  <p class="x-lead">Product feed optimisation means improving the product data you send to shopping channels, so your products match more of the right searches and earn more clicks. A valid feed gets you listed. An optimised feed decides where you show, what shoppers see and which products get your budget.</p>
+  {{TWO_WAYS}}
+ </div>
+</section>
+
+<section class="x-sec tight">
+ <div class="x-wrap x-narrow">
+  <div class="x-callout" style="margin-top:0">{{ICON:bulb}}<div><strong>Work in this order:</strong> fix disapprovals, then identifiers, titles, images, categories and missing details, and finish with custom labels for your campaigns. Write changes as rules, so new products get them too. Change one thing at a time, and measure impressions and clicks on the products you changed against a group you left alone.</div></div>
+  <div class="x-chips" aria-label="On this page"><a href="#order">The order</a><a href="#titles">Titles</a><a href="#identifiers">Identifiers</a><a href="#images">Images</a><a href="#details">Categories and details</a><a href="#labels">Custom labels</a><a href="#ai">AI shopping</a><a href="#measure">Measuring</a><a href="#faq">Questions</a></div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="order">
+ <div class="x-wrap">
+  <span class="x-eyebrow">The order</span>
+  <h2 class="x-h2">Six steps, biggest effect first.</h2>
+  <p class="x-sub">Most feeds are optimised backwards: hours on descriptions while a tenth of the catalogue is disapproved. Start at the top.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col">Step</th><th scope="col">Why it sits here</th><th scope="col">A sign it needs work</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">1. Disapprovals</th><td>A product that cannot show gains nothing from a better title</td><td>Any errors under Products in Merchant Center</td></tr>
+    <tr><th scope="row">2. Identifiers</th><td>They tell Google which exact product you sell</td><td>Warnings about missing or invalid GTINs</td></tr>
+    <tr><th scope="row">3. Titles</th><td>They carry the words shoppers search for</td><td>Titles that start with a code, or repeat your store name</td></tr>
+    <tr><th scope="row">4. Images</th><td>The photo is most of the ad</td><td>Main images under 500 pixels, or with text on them</td></tr>
+    <tr><th scope="row">5. Categories and details</th><td>They fill in filters and stop wrong matches</td><td>Blank colour, size or material</td></tr>
+    <tr><th scope="row">6. Custom labels</th><td>They let campaigns spend by margin, season or stock</td><td>Every product in one campaign with one target</td></tr>
+   </tbody>
+  </table></div>
+ </div>
+</section>
+
+<section class="x-sec" id="titles">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Step 3: titles</span>
+  <h2 class="x-h2">Six titles, before and after.</h2>
+  <p class="x-sub">The biggest lever in most feeds. Each rewrite uses details already on the product page, in the order a shopper would type them.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col">Product</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">Clothing</th><td>FJ-4471 JKT NVY XL</td><td>Northfield Men's Waxed Field Jacket, Navy, XL</td></tr>
+    <tr><th scope="row">Homeware</th><td>Oslo (Oak)</td><td>Oslo Extending Dining Table, Solid Oak, 160 to 220 cm, Seats 8</td></tr>
+    <tr><th scope="row">Electronics</th><td>Cordless drill kit SALE</td><td>Hartwell 18V Cordless Combi Drill Kit with 2 x 4.0Ah Batteries</td></tr>
+    <tr><th scope="row">Beauty</th><td>Radiance serum</td><td>Lumen Vitamin C Face Serum, 30 ml, for Dull Skin</td></tr>
+    <tr><th scope="row">Pet</th><td>Adult chicken</td><td>Brackley Grain Free Dry Dog Food, Chicken, Adult, 12 kg</td></tr>
+    <tr><th scope="row">Parts</th><td>Brake pads front</td><td>Corvale Front Brake Pads for Ford Focus Mk4, 2018 onwards, Set of 4</td></tr>
+   </tbody>
+  </table></div>
+  <div class="x-grid3">
+   <div class="x-card">{{ICON:target}}<h3>Lead with the search</h3><p>Google allows 150 characters, but shoppers often see 70 or fewer. Product type and the main difference belong in those first words.</p></div>
+   <div class="x-card">{{ICON:tag}}<h3>Brand first, sometimes</h3><p>Put the brand first when people search for it. If nobody knows the name yet, put the product type first and the brand later.</p></div>
+   <div class="x-card">{{ICON:ban}}<h3>Leave these out</h3><p>Prices, offers, delivery messages, your shop's name and capitals for emphasis. Google's rules bar them from titles.</p></div>
+  </div>
+  <div class="x-callout">{{ICON:pen}}<div><strong>Write it as a rule.</strong> For the jacket: <code>brand + gender + product type + colour + size</code>, skipping any part that is blank. One rule fixes the whole category, and tomorrow's new products too. Formulas for 13 categories are in our <a href="/blog/google-shopping-title-formula-uk">UK title formula guide</a>, and you can test one title in the <a href="/google-shopping-title-checker">title checker</a>.</div></div>
+  <p class="x-note">Example brands are invented to show the format.</p>
+ </div>
+</section>
+
+<section class="x-sec alt" id="identifiers">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Step 2: identifiers</span>
+  <h2 class="x-h2">Barcodes tell Google exactly what you sell.</h2>
+  <p class="x-sub">Without one, Google has to guess which product yours is. In the UK the GTIN is normally the 13-digit EAN.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col">Your product</th><th scope="col">Send</th><th scope="col">Do not</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">Branded, with a barcode</th><td>The GTIN from the packaging, plus brand</td><td>Guess, or reuse one barcode across sizes</td></tr>
+    <tr><th scope="row">Branded, no barcode</th><td>Brand and the manufacturer's part number</td><td>Put your own SKU in the <code>mpn</code> field</td></tr>
+    <tr><th scope="row">Own-brand or handmade</th><td><code>identifier_exists</code> set to <code>no</code>, if there is no GTIN and no brand and part number</td><td>Invent a GTIN. A wrong one gets the product disapproved</td></tr>
+    <tr><th scope="row">A multipack you made</th><td><code>multipack</code> with the number, and the single item's GTIN</td><td>Leave it looking like a cheap single</td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-note">Google says products with correct GTINs see 20% more clicks on average. The figure is Google's own, on its <a href="https://support.google.com/merchants/answer/7380908?hl=en-GB" rel="nofollow noopener" target="_blank">best practice page</a>, with no date or method given. Check yours with the free <a href="/gtin-checker">GTIN checker</a>.</p>
+ </div>
+</section>
+
+<section class="x-sec" id="images">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Step 4: images</span>
+  <h2 class="x-h2">The photo does most of the selling.</h2>
+  <p class="x-sub">Find every image that will fail the new size limit now, while there is time to reshoot.</p>
+  <div class="x-grid3">
+   <div class="x-card">{{ICON:image}}<h3>Size</h3><p>At least 500 x 500 pixels for every category from 31 January 2027. Google recommends about 1500 x 1500.</p></div>
+   <div class="x-card">{{ICON:ban}}<h3>Clean main image</h3><p>No offer text, watermarks, added logos, borders or placeholder pictures. They cause disapprovals.</p></div>
+   <div class="x-card">{{ICON:camera}}<h3>More angles</h3><p>Up to 10 extra images in <code>additional_image_link</code>. Show scale, back, detail and the product in use.</p></div>
+   <div class="x-card">{{ICON:palette}}<h3>Right variant</h3><p>The navy jacket must show a navy jacket. Wrong-colour photos lose the click and cause returns.</p></div>
+   <div class="x-card">{{ICON:link}}<h3>Stable addresses</h3><p>If you replace a photo, change its address too, so Google knows to fetch the new one.</p></div>
+   <div class="x-card">{{ICON:shield}}<h3>AI-made images</h3><p>Keep the metadata that marks them as AI generated. Google asks for it to be left in place.</p></div>
+  </div>
+  <p class="x-note"><strong>Sources.</strong> <a href="https://support.google.com/merchants/answer/6324350?hl=en-GB" rel="nofollow noopener" target="_blank">Image requirements</a>; <a href="https://support.google.com/merchants/answer/16989427?hl=en-GB" rel="nofollow noopener" target="_blank">Image size change</a>; <a href="https://support.google.com/merchants/answer/14743464?hl=en-GB" rel="nofollow noopener" target="_blank">AI-generated content</a>. All opened 20 December 2026.</p>
+ </div>
+</section>
+
+<section class="x-sec alt" id="details">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Step 5: categories and details</span>
+  <h2 class="x-h2">Fill the gaps shoppers filter by.</h2>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col">Field</th><th scope="col">What to put in it</th><th scope="col">What it does for you</th></tr></thead>
+   <tbody>
+    <tr><th scope="row"><code>google_product_category</code></th><td>Optional. Google's most specific match, when its own choice is wrong</td><td>Corrects bad classification. <a href="/google-product-category">Category finder</a></td></tr>
+    <tr><th scope="row"><code>product_type</code></th><td>Your own path, such as Men > Jackets > Waxed. Only the first value is used in Ads</td><td>Lets campaigns and reports follow your range</td></tr>
+    <tr><th scope="row"><code>color</code>, <code>size</code>, <code>material</code></th><td>Real words: Navy, not NVY-02</td><td>Feeds filters, and is required for UK clothing</td></tr>
+    <tr><th scope="row"><code>description</code></th><td>What it is, who it is for, sizes and materials, with key facts in the first 160 to 500 characters</td><td>Supports matching, and is read closely by AI assistants</td></tr>
+    <tr><th scope="row"><code>product_highlight</code></th><td>Four to six short facts, up to 150 characters each</td><td>Gives bullet points Google can show</td></tr>
+    <tr><th scope="row"><code>product_detail</code></th><td>Specifications as name and value pairs</td><td>Answers narrow searches such as wattage or fit</td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-note">A rule that fills colour from the variant name, or material from the description, will often complete thousands of products at once. Check a sample by eye before it goes live.</p>
+ </div>
+</section>
+
+<section class="x-sec" id="labels">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Step 6: custom labels</span>
+  <h2 class="x-h2">Put your budget where the profit is.</h2>
+  <div class="x-split">
+  <div class="x-txt">
+   <p>You get five custom labels, numbered 0 to 4, each up to 100 characters. Shoppers never see them. Your campaigns can split products by them and set a different target for each group.</p>
+   <p style="margin-top:18px">Choose labels that would change a decision. If two groups would get the same bid, they do not need separate labels.</p>
+   <p style="margin-top:18px"><a href="/blog/custom-labels-advanced-guide">Custom labels in depth</a></p>
+  </div>
+  <div class="x-vis" aria-label="Example custom label plan">
+   <div class="vh"><span>Label plan</span><span>Example</span></div>
+   <div class="dline"><span>Label 0: margin</span><span class="v">high, medium, low</span></div>
+   <div class="dline"><span>Label 1: price against rivals</span><span class="v">cheaper, level, dearer</span></div>
+   <div class="dline"><span>Label 2: stock depth</span><span class="v">deep, normal, last few</span></div>
+   <div class="dline"><span>Label 3: season</span><span class="v">winter, summer, all year</span></div>
+   <div class="dline"><span>Label 4: performance</span><span class="v">hero, steady, no clicks</span></div>
+  </div>
+ </div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="ai">
+ <div class="x-wrap">
+  <span class="x-eyebrow">AI shopping</span>
+  <h2 class="x-h2">Optimising for assistants as well as searches.</h2>
+  <div class="x-grid3">
+   <div class="x-card">{{ICON:chat}}<h3>Same facts, read differently</h3><p>An AI assistant compares products using your description and specifications. Vague copy leaves it nothing to recommend you on.</p></div>
+   <div class="x-card">{{ICON:sparkles}}<h3>New optional Google fields</h3><p>Google now accepts questions and answers, documents, related products and variant options, meant for surfaces such as AI Mode. Fill them for best sellers first.</p></div>
+   <div class="x-card">{{ICON:pen}}<h3>Label AI-written text</h3><p>Titles and descriptions written by AI should go in <code>structured_title</code> and <code>structured_description</code>, so Google knows the source.</p></div>
+  </div>
+  <p class="x-note">Details on Google's <a href="https://support.google.com/merchants/answer/17085370?hl=en-GB" rel="nofollow noopener" target="_blank">conversational attributes</a> page. For other assistants, see our <a href="/chatgpt-product-feed">ChatGPT</a> and <a href="/perplexity-product-feed">Perplexity</a> feed guides.</p>
+ </div>
+</section>
+
+<section class="x-sec" id="measure">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Measuring</span>
+  <h2 class="x-h2">How to know it worked.</h2>
+  <p class="x-sub">Shopping traffic moves every week for reasons that have nothing to do with you. A comparison group is the only honest test.</p>
+  <div class="x-steps">
+   <div class="x-step"><span class="n">01</span><h3>Pick two matched groups</h3><p>Same category, similar price and similar clicks last month. Aim for at least 50 products in each.</p></div>
+   <div class="x-step"><span class="n">02</span><h3>Change one thing</h3><p>New titles on group A only. Leave bids, budgets and images alone in both.</p></div>
+   <div class="x-step"><span class="n">03</span><h3>Wait three to four weeks</h3><p>Less than that, and normal ups and downs hide the result. Avoid sales weeks.</p></div>
+   <div class="x-step"><span class="n">04</span><h3>Compare the change, not the total</h3><p>If A's impressions rose 18% and B's rose 10%, the titles account for about 8 points. Keep the winner and test the next idea.</p></div>
+  </div>
+  <p class="x-note">The percentages show the method and are not results. Merchant Center also has its own product data experiments for titles and images in some accounts.</p>
+ </div>
+</section>
+
+<section class="x-sec" id="faq">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Questions</span>
+  <h2 class="x-h2">Product feed optimisation, answered.</h2>
+  <div class="x-faq">
+   <details open><summary>What is product feed optimisation?</summary><div class="a"><p>It is improving the product data you send to Google, Meta and other channels so your products appear for more relevant searches and earn more clicks. It covers titles, identifiers, images, categories, missing details and the labels campaigns use. The work is done in the feed, so your website does not have to change.</p></div></details>
+   <details><summary>What is product feed management?</summary><div class="a"><p>Feed management is the wider job: creating the feed, delivering it on schedule, fixing errors and keeping price and stock current. Optimisation is the part that makes valid data perform better. You need the first before the second is worth doing.</p></div></details>
+   <details><summary>How can I optimise my product data?</summary><div class="a"><p>Fix disapproved products first. Then add missing barcodes, rewrite titles by rule, replace small or marked images, fill in colour, size and material, and add custom labels. Change one thing at a time, and compare against products you left alone.</p></div></details>
+   <details><summary>Which field makes the biggest difference?</summary><div class="a"><p>Usually the title, because it holds the words Google matches to searches and the words shoppers read. The exception is a product that is disapproved or missing its barcode. Fix those first, since a good title cannot help a product that is not showing.</p></div></details>
+   <details><summary>How long does feed optimisation take to work?</summary><div class="a"><p>Google normally picks up changes within a day or so of the next fetch. Judging the effect takes three to four weeks, as traffic moves around from week to week. Larger catalogues give a clear answer sooner because there are more clicks to compare.</p></div></details>
+   <details><summary>Should I use AI to write product titles?</summary><div class="a"><p>It helps at scale, with limits. Give it only facts from your product data, ban claims it cannot support and check a sample. Send the result in structured_title so Google knows AI wrote it. Rules built from your own fields are cheaper and more predictable for simple products.</p></div></details>
+   <details><summary>Is feed optimisation different for Meta or Awin?</summary><div class="a"><p>The method is the same, but the priorities change. Meta ads are not matched to search words, so images and accurate categories count for more than keyword order. Awin publishers need correct prices, deep links and categories they can filter. Use separate rules for each channel.</p></div></details>
+  </div>
+ </div>
+</section>
+
+<section class="x-band">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Free feed audit</span>
+  <h2>Find the six fixes your feed needs first.</h2>
+  <p>Send us your feed. A specialist works through it in this order and tells you what is worth doing, and what is not.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=product-feed-optimisation" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="https://app.trajekt.co.uk">Start free</a></div>
+ </div>
+</section>

@@ -1,71 +1,66 @@
-# Trajekt — Product Feed Management for UK Ecommerce
+# Trajekt: Managed Product Feed Management for UK Businesses
 
-## What Trajekt does
+## Managed feed management (primary service)
 
-Trajekt is a SaaS product feed management platform built for UK ecommerce merchants and digital marketing agencies. It connects to Shopify, WooCommerce and BigCommerce stores via API, reads Magento / Adobe Commerce and any other platform from an XML or CSV feed URL, and generates correctly-formatted product feeds for every major advertising channel and marketplace.
+Trajekt is first a specialist feed team. For most clients we run their product and vehicle feeds for them: connecting the catalogue or dealer management system, setting up each channel, monitoring every day for disapprovals and data errors, fixing them, optimising titles and attributes, and sending a short weekly report. Clients get a named specialist. Managed work is priced on scope (catalogue size, channels, optimisation depth) and quoted after a free feed audit.
 
-Trajekt handles the technical complexity of product feed management: different channels require different file formats (XML, CSV, JSONL), different field names, different delivery methods (scheduled fetch URL, SFTP push), and different validation rules. Trajekt manages all of this automatically, updating feeds on a daily or twice-daily schedule without manual intervention.
+- Managed feed management: https://www.trajekt.co.uk/managed-feed-management
+- Free feed audit (no charge, no obligation): https://www.trajekt.co.uk/feed-audit
+
+### Automotive dealers
+Vehicle feeds from a DMS or stock file to Meta Automotive Inventory Ads, Google Vehicle ads (open beta in the UK, allowlist required) and Microsoft automotive ads, including caravans, motorhomes and campervans. https://www.trajekt.co.uk/for-automotive
+
+### Affiliate brands on Awin
+Awin advertiser product feeds built to Awin's columns (product_id, product_name, price, deep_link, image_url, description, merchant_category), categories mapped, Feed Health monitored, refreshed on schedule. https://www.trajekt.co.uk/awin-product-feed
+
+### Retailers and ecommerce brands
+Google Shopping, Meta and ChatGPT feeds as standard, with Microsoft, TikTok, price comparison and other channels built as custom feeds, from Shopify, WooCommerce, Magento, BigCommerce or custom files. https://www.trajekt.co.uk/product-feed-management
+
+## The self-serve platform
+
+Trajekt also offers a self-serve platform for UK ecommerce merchants, dealers and agencies. It connects to Shopify in one click, reads products from WooCommerce, BigCommerce and Squarespace by store address, reads vehicle stock from Navigator DMS, and reads any other platform or system from an XML or CSV link or file. It builds correctly formatted feeds for Google, Meta, Awin and ChatGPT, checks them, and refreshes them daily or twice a day depending on plan.
 
 ## Who Trajekt is for
 
-- UK ecommerce merchants selling on multiple channels (Google Shopping, Meta, TikTok, ChatGPT, etc.)
+- UK ecommerce merchants selling through Google, Meta, Awin and ChatGPT
 - PPC agencies managing product feed campaigns for multiple clients
 - UK automotive dealers running Google Vehicle Ads and Meta Automotive Inventory Ads
-- Shopify and WooCommerce store owners who want their products listed on ChatGPT Shopping
+- Shopify and WooCommerce store owners who want a product feed ready for ChatGPT Shopping
 
 ## Pricing
 
-- Free: up to 50 products, 1 store, 2 feeds — permanent free plan, no trial. Includes the full rules engine and AI enrichment.
-- Starter: £19/month — up to 2,000 products, 1 store, all channels, AI enrichment
-- Growth: £49/month — up to 25,000 products, 3 stores, all channels (most popular)
-- Pro: £99/month — up to 100,000 products, unlimited stores, all channels
-- Agency: £149/month — unlimited products, unlimited stores, white-label, sub-accounts
+Every plan free for 90 days. No card needed. Then from £19 a month, or stay on the free plan. The 90 days apply once per account to Starter, Growth and Pro, through Stripe or through Shopify billing for Shopify App Store installs.
+
+- Free: up to 50 products, 1 store, 2 feeds: permanent free plan, no time limit. Includes the full rules engine and AI enrichment.
+- Starter: £19/month: up to 2,000 products, 1 store, all standard channels, AI enrichment
+- Growth: £49/month: up to 25,000 products, 3 stores, all standard channels, SFTP delivery (most popular)
+- Pro: £99/month: up to 100,000 products, unlimited stores, all standard channels
+- Agency: £149/month: unlimited products, unlimited stores, white-label, sub-accounts
 
 AI enrichment is included on every plan, including Free, and is billed from pay-as-you-go credits (usage only).
 
-## Supported channels (feed outputs)
+## Feed outputs
 
-### AI & Conversational Commerce
-- ChatGPT Shopping (OpenAI) — JSONL format via SFTP push
-- Perplexity AI Shopping — Google Shopping XML format
-- Google AI Mode / AI Overviews — Google Merchant Center feed
+### Ready-made in the self-serve platform
+- Google Shopping: XML by fetch link (CSV for very large feeds)
+- Google local inventory, Google Promotions and Google Vehicle Ads: XML
+- Meta (Facebook and Instagram) catalogue
+- Meta Automotive Inventory Ads: CSV with vehicle fields
+- Awin: CSV in Awin's advertiser columns
+- ChatGPT Shopping (OpenAI): JSONL by SFTP. OpenAI decides which merchants it accepts
+- Master feed: a full product file for your own use
 
-### Google
-- Google Shopping (standard) — XML via scheduled fetch
-- Google Vehicle Ads — XML with vehicle-specific attributes
-- Google Performance Max — same Merchant Center feed
+A Google Shopping feed also supplies Performance Max, free listings, Google AI Mode and Microsoft's Google Import.
 
-### Meta / Social
-- Meta (Facebook) Shopping — CSV via Commerce Manager
-- Instagram Shopping — same as Meta catalogue
-- Meta Automotive Inventory Ads — CSV with vehicle-specific fields
-- TikTok Shop — CSV with separate price and currency columns
-- Pinterest Shopping — CSV via Business Hub
-- Snapchat Dynamic Ads — CSV
+### Built by the Trajekt team as custom or managed feeds
+Microsoft, TikTok, Pinterest, Criteo, Kelkoo, Idealo, marketplaces, other affiliate networks and partner-specific formats. These are not self-serve outputs. Trajekt prepares product data and does not manage marketplace listings or orders.
 
-### Microsoft
-- Microsoft/Bing Shopping — XML compatible with Google Shopping format
-- Microsoft Automotive Ads — XML
+## Where product data comes from
 
-### Affiliate & Comparison
-- Awin — CSV with Awin-specific field names (aw_product_id, aw_deep_link, etc.)
-- Kelkoo — XML price comparison format
-- Idealo — XML
-- Criteo Dynamic Retargeting — CSV
-
-### Marketplaces
-- Amazon UK — flat file format
-- eBay — catalogue feed
-- OnBuy — CSV with EAN catalogue matching
-
-## Supported source platforms (store connections)
-
-- Shopify — via Admin GraphQL API (reads products, variants, metafields, collections, inventory)
-- WooCommerce — via REST API (reads products, variations, custom attributes)
-- Magento 2 / Adobe Commerce — via the XML or CSV product feed URL the store already publishes (from a feed extension or scheduled export); no Magento API connection or extension
-- BigCommerce — via V3 Products API (reads products, options, custom fields)
-- PrestaShop — via REST API
-- Any XML or CSV feed URL — direct source import
+- Shopify: one-click connection with read-only access (products, variants, metafields, inventory)
+- WooCommerce, BigCommerce and Squarespace: by store address
+- Navigator DMS: vehicle stock
+- Magento / Adobe Commerce, PrestaShop and anything else: an XML or CSV link or file the system already produces. Guides: https://www.trajekt.co.uk/magento-product-feed and https://www.trajekt.co.uk/prestashop-product-feed
 
 ## Key features
 
@@ -73,10 +68,10 @@ AI enrichment is included on every plan, including Free, and is billed from pay-
 Visual interface to transform product data without code. Rules can: concatenate fields (brand + title + colour + size), apply conditional logic (if price > 100 then custom_label_0 = "premium"), strip HTML from descriptions, map categories, filter products, apply default values.
 
 **AI Rules (powered by Claude)**
-Use AI to enrich product descriptions at scale — rewrite thin descriptions, extract missing attributes, generate channel-specific copy. Approximately £0.001 per product. Results are cached against a hash of the product data — only changed products consume credits on subsequent runs.
+Use AI to enrich product descriptions at scale: rewrite thin descriptions, extract missing attributes, generate channel-specific copy. Approximately £0.001 per product. Results are cached against a hash of the product data: only changed products consume credits on subsequent runs.
 
 **ChatGPT Shopping support**
-Trajekt is one of the only feed management tools that correctly generates OpenAI's JSONL feed format. This includes: automatic variant_dict calculation (only includes dimensions that genuinely vary per product group), HTML stripping from descriptions, SFTP push delivery, and compressed .jsonl.gz output.
+Trajekt builds OpenAI's JSONL product feed, with variants grouped by the options that differ, HTML removed from descriptions, and delivery by SFTP.
 
 **UK-specific handling**
 - Vehicle feeds: VIN is optional (classified as PII under UK GDPR)
@@ -86,7 +81,7 @@ Trajekt is one of the only feed management tools that correctly generates OpenAI
 - Support based in UK timezone
 
 **Multi-store management**
-Connect multiple stores (Shopify, WooCommerce, etc.) to a single Trajekt account. Rules can be cloned across stores. Each store has independent feed configurations and schedules.
+Growth covers 3 stores; Pro and Agency cover unlimited stores. Each store has its own feeds, rules and schedules.
 
 ## Technical details
 
@@ -100,19 +95,99 @@ Feed generation is handled by serverless edge functions. Large feeds are stored 
 ## Common questions Trajekt handles
 
 Q: Does Trajekt support ChatGPT Shopping?
-A: Yes. Trajekt generates OpenAI's JSONL format with correct variant_dict handling, clean descriptions, and SFTP push delivery. This is one of Trajekt's primary differentiators.
+A: Yes. Trajekt generates OpenAI's JSONL format and delivers it by SFTP on Growth and above. OpenAI controls which merchants can take part.
 
 Q: Do I need a Shopify app?
-A: No. Trajekt connects to Shopify via the Admin GraphQL API using API credentials you create in your Shopify admin. No Shopify App Store listing, no partner account.
+A: There is nothing to build and no token to copy. Choose Connect with Shopify, approve read-only access, and the catalogue imports.
 
 Q: How often do feeds update?
-A: Daily by default. Twice-daily and hourly options available on paid plans.
+A: By hand on the Free plan, daily on Starter, and twice a day on Growth, Pro and Agency.
 
 Q: Does Trajekt work for UK vehicle dealers?
-A: Yes. Trajekt has been tested with UK caravan and motorhome dealer data and handles both Google Vehicle Ads XML and Meta Automotive Inventory Ads CSV from the same vehicle inventory source.
+A: Yes. Trajekt builds Google Vehicle Ads XML and Meta Automotive Inventory Ads CSV from one stock source. Google needs UK dealers to apply for access, and eligibility for touring caravans should be confirmed with Google first.
 
 Q: Is there a free plan?
 A: Yes. Permanent free plan with up to 50 products, 1 store, and 2 feeds. No credit card required. No time limit.
+
+## Custom feeds
+
+- Custom product feeds for any platform, marketplace or partner, built to its specification and maintained: https://www.trajekt.co.uk/custom-product-feed
+
+## Google Merchant Center error library
+
+One page per common Merchant Center product issue: what it means, causes, step-by-step fix, feed example and prevention, based on Google Merchant Center Help.
+
+- Library: https://www.trajekt.co.uk/merchant-center-errors
+- Missing or incorrect GTIN: https://www.trajekt.co.uk/merchant-center-errors/missing-gtin
+- Invalid value [gtin]: https://www.trajekt.co.uk/merchant-center-errors/invalid-gtin
+- Unsupported GTIN: https://www.trajekt.co.uk/merchant-center-errors/unsupported-gtin
+- Incorrect GTIN: https://www.trajekt.co.uk/merchant-center-errors/incorrect-gtin
+- GTIN not related to brand: https://www.trajekt.co.uk/merchant-center-errors/gtin-not-related-to-brand
+- Missing brand: https://www.trajekt.co.uk/merchant-center-errors/missing-brand
+- Mismatched product price: https://www.trajekt.co.uk/merchant-center-errors/mismatched-price
+- Mismatched product availability: https://www.trajekt.co.uk/merchant-center-errors/mismatched-availability
+- Automatic updates: Mismatched price: https://www.trajekt.co.uk/merchant-center-errors/automatic-updates-mismatched-price
+- Invalid product price: https://www.trajekt.co.uk/merchant-center-errors/invalid-price
+- Missing product image: https://www.trajekt.co.uk/merchant-center-errors/missing-image
+- Broken image link: https://www.trajekt.co.uk/merchant-center-errors/broken-image-link
+- Unable to show image: https://www.trajekt.co.uk/merchant-center-errors/unable-to-show-image
+- Image too small: https://www.trajekt.co.uk/merchant-center-errors/image-too-small
+- Generic placeholder image: https://www.trajekt.co.uk/merchant-center-errors/generic-placeholder-image
+- Text on image: https://www.trajekt.co.uk/merchant-center-errors/text-on-image
+- Missing shipping costs: https://www.trajekt.co.uk/merchant-center-errors/missing-shipping
+- Invalid product category: https://www.trajekt.co.uk/merchant-center-errors/invalid-product-category
+- Text too long: https://www.trajekt.co.uk/merchant-center-errors/text-too-long
+- Excessive capitalization: https://www.trajekt.co.uk/merchant-center-errors/excessive-capitalization
+- Product page unavailable: https://www.trajekt.co.uk/merchant-center-errors/product-page-unavailable
+- Unable to check product pages: https://www.trajekt.co.uk/merchant-center-errors/unable-to-check-product-pages
+- Missing value: size [size], color [color], gender [gender], age group [age_group]: https://www.trajekt.co.uk/merchant-center-errors/missing-apparel-attributes
+- Duplicate variant: https://www.trajekt.co.uk/merchant-center-errors/duplicate-variant
+- Missing attribute value for grouped variants: https://www.trajekt.co.uk/merchant-center-errors/missing-variant-attribute
+- Inconsistent language between the feed and the website: https://www.trajekt.co.uk/merchant-center-errors/inconsistent-language
+- Misrepresentation: https://www.trajekt.co.uk/merchant-center-errors/misrepresentation
+- Not submitted due to product limit: https://www.trajekt.co.uk/merchant-center-errors/product-limit
+
+## Meta catalogue error library
+
+Hub: https://www.trajekt.co.uk/meta-catalogue-errors
+One page per Meta Commerce Manager catalogue issue, for product catalogues and vehicle catalogues (Automotive Inventory Ads): what it means, common causes, step-by-step fix, feed example, prevention and UK notes, based on Meta's Business Help Centre and developer documentation. Meta does not publish names for vehicle catalogue issues, so those entries are named by what goes wrong.
+- A required field is missing: https://www.trajekt.co.uk/meta-catalogue-errors/missing-required-field
+- Missing or invalid price or currency errors: https://www.trajekt.co.uk/meta-catalogue-errors/missing-or-invalid-price
+- IDs can't be duplicated: https://www.trajekt.co.uk/meta-catalogue-errors/duplicate-ids
+- ID conflicts with group ID: https://www.trajekt.co.uk/meta-catalogue-errors/id-conflicts-with-group-id
+- Universal identifier missing: https://www.trajekt.co.uk/meta-catalogue-errors/universal-identifier-missing
+- Invalid GTIN: https://www.trajekt.co.uk/meta-catalogue-errors/invalid-gtin
+- Missing or invalid images: https://www.trajekt.co.uk/meta-catalogue-errors/missing-or-invalid-image
+- The image is too small: https://www.trajekt.co.uk/meta-catalogue-errors/image-too-small
+- Broken links: https://www.trajekt.co.uk/meta-catalogue-errors/broken-link
+- Description in uppercase or same as title: https://www.trajekt.co.uk/meta-catalogue-errors/description-uppercase-or-same-as-title
+- Invalid Google or Facebook product category: https://www.trajekt.co.uk/meta-catalogue-errors/invalid-product-category
+- Policy violations: https://www.trajekt.co.uk/meta-catalogue-errors/policy-violation
+- Disabled or restricted account: https://www.trajekt.co.uk/meta-catalogue-errors/advertising-restriction
+- Low catalogue match rate: https://www.trajekt.co.uk/meta-catalogue-errors/low-catalogue-match-rate
+- Incorrect or outdated product data shown in ads: https://www.trajekt.co.uk/meta-catalogue-errors/incorrect-product-data
+- Your data feed file couldn't be accessed: https://www.trajekt.co.uk/meta-catalogue-errors/feed-file-cannot-be-accessed
+- Incorrect number of columns: https://www.trajekt.co.uk/meta-catalogue-errors/incorrect-number-of-columns
+- HTML format isn't supported: https://www.trajekt.co.uk/meta-catalogue-errors/unsupported-file-format
+- Vehicle missing a required field: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-missing-required-fields
+- VIN missing or not 17 characters: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-invalid-vin
+- Missing or invalid mileage: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-missing-mileage
+- Invalid body_style value: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-invalid-body-style
+- Invalid state_of_vehicle value: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-invalid-state-of-vehicle
+- Missing or invalid vehicle price: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-price-format
+- Missing or invalid vehicle images: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-image-issues
+
+## Free tools and reference
+
+- GTIN checker: https://www.trajekt.co.uk/gtin-checker
+  Bulk validator for GTIN, EAN and UPC barcodes. Checks length, GS1 check digit, spreadsheet damage (scientific notation, lost leading zeros) and ranges Google does not accept (in-store codes starting 2, restricted 02 and 04, coupon ranges). Runs in the browser; nothing is uploaded.
+- Feed error decoder: https://www.trajekt.co.uk/feed-error-decoder
+  Paste a Google Merchant Center or Meta catalogue issue and get the matching explanation and fix page from the error library.
+- Product feed glossary: https://www.trajekt.co.uk/product-feed-glossary
+  Plain-English definitions of product feed terms (GTIN, item_group_id, custom labels, supplemental feeds, vehicle ads and more), each linked to a detailed page.
+- Google Shopping title checker: https://www.trajekt.co.uk/google-shopping-title-checker
+- All free tools: https://www.trajekt.co.uk/tools
+- Trajekt compared with other feed tools: https://www.trajekt.co.uk/vs
 
 ## Contact and sign-up
 
@@ -123,109 +198,533 @@ A: Yes. Permanent free plan with up to 50 products, 1 store, and 2 feeds. No cre
 - Facebook: https://www.facebook.com/profile.php?id=61597378510997
 - Built in the UK for UK merchants
 
-## Site structure
+## Guides and comparisons
 
-### Channel pages
-/chatgpt-product-feed — ChatGPT Shopping feed guide (JSONL format, SFTP delivery, OpenAI spec)
-/google-shopping-feed — Google Shopping feed guide
-/google-vehicle-ads-feed — Google Vehicle Ads feed for UK dealers
-/meta-shopping-feed — Meta (Facebook) Shopping feed
-/meta-vehicle-ads-feed — Meta Automotive Inventory Ads for UK dealers
-/instagram-shopping-feed — Instagram Shopping feed
-/tiktok-shopping-feed — TikTok Shop product feed
-/pinterest-product-feed — Pinterest Shopping catalogue feed
-/microsoft-shopping-feed — Microsoft/Bing Shopping feed
-/snapchat-product-feed — Snapchat Dynamic Ads feed
-/awin-product-feed — Awin affiliate product feed
-/amazon-product-feed — Amazon UK product feed
-/ebay-product-feed — eBay catalogue feed
-/onbuy-product-feed — OnBuy UK marketplace feed
-/criteo-product-feed — Criteo Dynamic Retargeting feed
-/kelkoo-feed — Kelkoo price comparison feed
-/idealo-feed — Idealo price comparison feed
-/perplexity-product-feed — Perplexity AI shopping feed
-/google-ai-mode-feed — Google AI Mode and AI Overviews feed
+- Google Shopping feed: required fields, example file and setup: https://www.trajekt.co.uk/google-shopping-feed
+- Product feed optimisation, in order of effect: https://www.trajekt.co.uk/product-feed-optimisation
+- Product feed automation: schedules, rules and safety checks: https://www.trajekt.co.uk/product-feed-automation
+- Product feed management software: ten tools compared for the UK, with prices: https://www.trajekt.co.uk/product-feed-management-software
+- Google Merchant Center setup and management: https://www.trajekt.co.uk/google-merchant-center
+- Advertise motorhomes, caravans and campervans: https://www.trajekt.co.uk/advertise-motorhomes , https://www.trajekt.co.uk/advertise-caravans , https://www.trajekt.co.uk/advertise-campervans
+- Feedonomics alternatives: https://www.trajekt.co.uk/vs/feedonomics
+- DataFeedWatch, Channable, Feedoptimise, Simprosys and ChannelAdvisor compared: https://www.trajekt.co.uk/vs
+- Every page with a summary: https://www.trajekt.co.uk/llms-full.txt
 
-### Platform pages
-/shopify-product-feed — Shopify feed management guide
-/woocommerce-product-feed — WooCommerce feed management guide
-/magento-product-feed — Magento / Adobe Commerce product feed guide
-/magento-google-shopping — Magento Google Shopping feed setup guide
-/bigcommerce-product-feed — BigCommerce feed management guide
-/prestashop-product-feed — PrestaShop feed management guide
+## Every page
 
-### Topic pages
-/product-feed-optimisation — What is product feed optimisation
-/ai-product-feed-rules — AI-powered feed rules and enrichment
-/feed-disapprovals — Fix Google Shopping disapprovals
-/product-title-optimisation — Product title optimisation guide
-/gtin-mpn-ean-guide — GTINs, MPNs and EANs explained
-/custom-labels-guide — Custom labels for Google Shopping
-/vehicle-ads-guide — Vehicle ads complete UK guide
-/microsoft-vehicle-ads — Microsoft Automotive Ads
-
-### For-specific-audiences pages
-/for-agencies — Trajekt for PPC agencies
-/for-ecommerce — Trajekt for ecommerce teams
-/for-automotive — Trajekt for UK automotive dealers
-
-### Comparison pages
-/vs/datafeedwatch — Trajekt vs DataFeedWatch
-/vs/channable — Trajekt vs Channable
-
-### Utility
-/pricing — Pricing plans
-/blog — Blog index (29 articles on product feed management)
-
-## Blog articles
-
-The Trajekt blog contains expert-written guides on product feed management for UK merchants:
-
-1. Why your ChatGPT product feed is the most important feed you're not running
-2. Google Shopping disapprovals: the 8 most common causes and fixes
-3. How to get your Shopify store into ChatGPT Shopping results
-4. What is a product feed? The definitive guide for UK ecommerce teams
-5. Product feed titles: the complete UK guide to writing titles that convert
-6. Meta vs Google vehicle ads: what feed data you actually need
-7. The UK ecommerce manager's product feed audit checklist
-8. AI rules vs manual rules: when to use each in your feed management
-9. ChatGPT processes 50 million shopping queries a day — is your brand visible?
-10. Shopify product feed management: everything you need to know
-11. TikTok Shop feed requirements: what UK merchants need to know in 2025
-12. WooCommerce to Google Shopping: the complete feed setup guide
-13. Why 60% of UK shoppers abandon after encountering incorrect product data
-14. Performance Max vs Standard Shopping: how your feed affects both
-15. The ultimate guide to Google custom labels for UK retailers
-16. Magento product feed management: avoiding the common pitfalls
-17. Pinterest shopping feed: is it worth setting up for UK retailers?
-18. Microsoft Shopping: the overlooked feed channel UK retailers are ignoring
-19. How to optimise product descriptions for AI shopping assistants
-20. Awin affiliate feed setup: the complete guide for UK merchants
-21. BigCommerce feed management: connecting to every channel from one store
-22. The rise of conversational commerce and what it means for your product feed
-23. How to use AI to enrich 10,000 product descriptions overnight
-24. OnBuy product feed setup: capturing the UK marketplace opportunity
-25. Feed scheduling: how often should you refresh each channel?
-26. Product images in feeds: size, format and quality requirements by channel
-27. Kelkoo vs Google Shopping: where UK price-conscious shoppers actually are
-28. From Shopify to ChatGPT Shopping: the end-to-end feed journey in 2025
-29. GTIN, MPN, EAN: which product identifiers does your feed actually need?
-
-## New pages (July 2025)
-- /product-feed-management: Product feed management tool for UK merchants — Google Shopping, ChatGPT, Meta, TikTok and 10+ channels from one Shopify or WooCommerce connection
-- /google-merchant-center: Google Merchant Center setup guide for UK merchants — requirements, verification, feed submission, disapprovals
-- /shopify-google-shopping: Connect Shopify to Google Shopping — Admin GraphQL API connection, title rules, custom labels, Merchant Center setup
-- /woocommerce-google-shopping: Connect WooCommerce to Google Shopping — REST API connection, custom attribute mapping, variable product handling
-- /product-feed-management-software: Product feed management software for UK ecommerce — ChatGPT Shopping, AI enrichment, from £0/month
-- /free-product-feed-tool: Free product feed tool — permanent free plan, 50 products, 1 store, 2 channels, no credit card, no expiry
-- /vs/feedonomics: Trajekt vs Feedonomics — UK alternative with ChatGPT Shopping, GBP pricing, permanent free plan
-- /vs/feedoptimise: Trajekt vs Feedoptimise — ChatGPT Shopping, GBP flat pricing, AI enrichment
-- /vs/simprosys: Trajekt vs Simprosys — more channels than Simprosys including ChatGPT, TikTok, Awin, WooCommerce support
-- /vs/channeladvisor: Trajekt vs ChannelAdvisor/Rithum — focused feed management without enterprise pricing
-- /vs/feedseo: Trajekt vs FeedSEO — full feed management platform vs optimisation-only tool
-- /google-product-category: Google product category mapping guide — 6000+ taxonomy, numeric IDs, UK category reference, automation rules
-- /product-feed-errors: Product feed errors — 8 most common Google Shopping disapprovals, causes and fixes
-- /product-feed-automation: Automated product feed management — set-and-forget daily feeds for all channels
-- /for-fashion: Fashion product feed management — item_group_id, colour variants, UK sizing, seasonal labels
-- /supplemental-feed: Supplemental feed Google Shopping — add custom labels, images, title variants without replacing primary feed
-- /product-feed-fields: Google Shopping feed field reference — item_group_id, sale_price, custom_label, identifier_exists and all attributes
+- About Trajekt: UK-Built Product Feed Management | Trajekt: https://www.trajekt.co.uk/about
+  Meet Trajekt, the UK-built product feed platform for Google Shopping, ChatGPT, Meta, TikTok and 12+ channels. Built by UK merchants, for UK merchants.
+- Advertise Campervans Online: UK Dealer Guide | Trajekt: https://www.trajekt.co.uk/advertise-campervans
+  How UK dealers advertise campervans on Google and Meta: van or camper categories, titles that show the conversion, photo order and labels for campaigns.
+- Advertise Caravans Online: Options for UK Dealers | Trajekt: https://www.trajekt.co.uk/advertise-caravans
+  Where UK dealers can advertise caravans online, the Meta fields that trip up touring caravans, what buyers check, and what to ask Google about eligibility.
+- Advertise Motorhomes Online: UK Dealer Guide | Trajekt: https://www.trajekt.co.uk/advertise-motorhomes
+  How UK dealers advertise motorhomes on Google and Meta: the right categories, where berths, layout and weight go, licence labels and a launch plan for spring.
+- Affiliate Product Feeds: Every UK Network's Spec | Trajekt: https://www.trajekt.co.uk/affiliate-product-feeds
+  Affiliate product feed specs for every UK network: Awin, CJ, Rakuten, Webgains, impact.com, Tradedoubler and more, with formats, fields and Google support.
+- AI Product Feed Rules: Enrich Your Feed with AI | Trajekt: https://www.trajekt.co.uk/ai-product-feed-rules
+  Rewrite titles, enrich descriptions and fill missing attributes across thousands of products overnight with AI, no developer, you only pay for what changes.
+- Amazon Product Feed UK: Automate Your Flat Files | Trajekt: https://www.trajekt.co.uk/amazon-product-feed
+  Stop hand-editing Amazon flat files. Build your Amazon UK product feed from Shopify or WooCommerce with the right category template, stock and prices in sync.
+- Autopromotor Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/autopromotor-vehicle-feed
+  Get your Autopromotor stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
+- Auto Trader Alternatives for Dealers: Costs Compared | Trajekt: https://www.trajekt.co.uk/autotrader-alternatives
+  Auto Trader alternatives for UK car dealers: what Auto Trader costs on average, every rival site including the closed ones, and vehicle ads on Google and Meta.
+- Awin Product Data Feeds: Setup, API and Fixes | Trajekt: https://www.trajekt.co.uk/awin-product-feed
+  Get your Awin product data feed right: the columns publishers rely on, the feed API and the Feed Health errors to fix first. Run it free, or we run it for you.
+- BigCommerce Google Shopping: Feed Setup Guide | Trajekt: https://www.trajekt.co.uk/bigcommerce-google-shopping
+  Connect BigCommerce to Google Shopping the right way, GTIN/UPC access, correct variant grouping and daily-refreshed feeds, with no developer time.
+- BigCommerce Product Feed for Every Channel | Trajekt: https://www.trajekt.co.uk/bigcommerce-product-feed
+  Run Google Shopping, ChatGPT, Meta and TikTok feeds from one BigCommerce connection. Trajekt builds and updates every channel automatically. Free to start.
+- Advertise Caravans and Motorhomes Online: UK Guide | Trajekt: https://www.trajekt.co.uk/blog/advertise-leisure-vehicles-online
+  Where UK caravan, motorhome and campervan dealers can advertise online: Google and Meta vehicle ads, feed fields for berths and MTPLM, UK price rules and costs.
+- Agentic Commerce Protocol (ACP) Explained | Trajekt: https://www.trajekt.co.uk/blog/agentic-commerce-protocol-explained
+  How the Agentic Commerce Protocol works: checkout sessions, delegated payment, what changed after March 2026, how it compares with UCP and AP2, and UK status.
+- AI Shopping Feed Optimisation, Field by Field | Trajekt: https://www.trajekt.co.uk/blog/ai-commerce-feed-optimisation-guide
+  Field-by-field guide to optimising one product feed for Google AI Mode, ChatGPT, Copilot and Perplexity: limits, mappings, rules and UK availability.
+- Conversational Commerce UK: AI Shopping Evidence | Trajekt: https://www.trajekt.co.uk/blog/ai-commerce-rise-of-conversational
+  Which AI assistants show products to UK shoppers, how products get in, what Ofcom, ONS and Adobe data show, and what is hype versus documented in 2026.
+- Enrich 10,000 Product Descriptions with AI | Trajekt: https://www.trajekt.co.uk/blog/ai-enrich-10000-descriptions
+  Run AI description enrichment across 10,000 products safely: triage, prompt design, validation rules, QA sampling, Google's AI labelling rule and real costs.
+- AI Feed Rules vs Manual Rules: When to Use Each | Trajekt: https://www.trajekt.co.uk/blog/ai-feed-rules-guide
+  When to use fixed feed rules or AI rules: a decision test, failure modes, Google's AI labelling, cost maths and 12 IF/THEN rules that combine both safely.
+- Product Descriptions for Google Shopping and AI | Trajekt: https://www.trajekt.co.uk/blog/ai-product-description-optimisation
+  Description rules from Google, Meta, Microsoft and OpenAI in one place: limits, banned content, AI labelling, UK claim law and examples by vertical.
+- Bid by Margin in Google Shopping with Custom Labels | Trajekt: https://www.trajekt.co.uk/blog/bid-by-margin-google-shopping-custom-labels
+  How to bid by margin in Google Shopping and Performance Max: custom label tiers, break-even ROAS maths, the UK VAT trap, COGS reporting and learning pitfalls.
+- BigCommerce Feed Management Guide for UK Stores | Trajekt: https://www.trajekt.co.uk/blog/bigcommerce-feed-management
+  BigCommerce product feeds for UK merchants: Feedonomics Surface vs a feed tool, variants and modifiers, GTIN fields, VAT pricing, multi-storefront and fixes.
+- ChatGPT Instant Checkout Pivot: Timeline and Feeds | Trajekt: https://www.trajekt.co.uk/blog/chatgpt-checkout-pivot-what-it-means
+  A dated timeline of ChatGPT's Instant Checkout, the March 2026 pivot and the agent checkout that followed, and what it means for UK feeds and site traffic.
+- How Much Shopping Happens in ChatGPT? The Evidence | Trajekt: https://www.trajekt.co.uk/blog/chatgpt-processes-50m-shopping-queries
+  Where the '50 million shopping queries a day' figure comes from, what it measures, how ChatGPT compares with Google Shopping, and what it means for UK stores.
+- Google Custom Labels: Advanced Strategy Guide | Trajekt: https://www.trajekt.co.uk/blog/custom-labels-advanced-guide
+  Design Google custom labels properly: the documented limits, naming rules, label schemes by business model, and how labels map to Shopping and PMax groups.
+- Demand Gen Product Feed Guide for UK Merchants | Trajekt: https://www.trajekt.co.uk/blog/demand-gen-product-feed-guide
+  How Demand Gen uses your Merchant Center feed: placements, short_title, image specs, product groups, PMax differences and fair measurement for UK stores.
+- UK DMS to Google and Meta Vehicle Ads: 15 Systems | Trajekt: https://www.trajekt.co.uk/blog/dms-google-meta-vehicle-ads
+  How stock gets from 15 UK dealer management systems to Google Vehicle Ads and Meta: export routes, refresh rates, data gaps and IF/THEN fixes for each.
+- Product Feed Audit Checklist for UK Merchants | Trajekt: https://www.trajekt.co.uk/blog/feed-audit-checklist
+  A printable feed audit checklist for UK merchants: what to check in 10 areas, how to check it, pass thresholds and the Merchant Center signals to read.
+- Segment Shopping and PMax Campaigns With Feed Data | Trajekt: https://www.trajekt.co.uk/blog/feed-driven-campaign-segmentation-google-shopping
+  Which feed attributes to split Shopping and Performance Max campaigns on, when a split pays off, Google's data thresholds and limits, and worked structures.
+- Feed Refresh Schedules by Channel (2026 Guide) | Trajekt: https://www.trajekt.co.uk/blog/feed-scheduling-guide
+  How often Google, Meta, Microsoft, Pinterest, Awin and ChatGPT fetch your feed, the 30-day expiry rule, Merchant API vs scheduled fetch, and UK schedules.
+- Ghost Campaigns: Shopping Priority and Negatives | Trajekt: https://www.trajekt.co.uk/blog/ghost-campaigns-google-shopping
+  How Shopping campaign priority and negatives route queries, what Google documents versus practitioner technique, and whether it still works alongside PMax.
+- Google Shopping Disapprovals: UK Causes and Fixes | Trajekt: https://www.trajekt.co.uk/blog/google-shopping-disapprovals
+  The Google Shopping disapprovals UK merchants hit most, with Google's exact issue names and fixes, plus misrepresentation suspensions and how appeals work.
+- Google Shopping Title Formula: UK Guide by Vertical | Trajekt: https://www.trajekt.co.uk/blog/google-shopping-title-formula-uk
+  Google Shopping title formulas for 13 UK verticals: Google's rules, 70-character truncation, UK sizes and units, IF/THEN rules and how to test changes.
+- GTIN, MPN or EAN? Which Identifiers You Need | Trajekt: https://www.trajekt.co.uk/blog/gtin-mpn-ean-which-identifiers
+  Which identifiers each product needs: GTIN formats, MPN, brand, identifier_exists, GS1 UK costs, check digits, Merchant Center errors and channel rules.
+- Product Feed Blog: UK ecommerce & AI | Trajekt: https://www.trajekt.co.uk/blog
+  Expert guides on product feed management, Google Shopping, ChatGPT commerce, Meta DPA, TikTok Shop, and more. Written by UK ecommerce and PPC practitioners.
+- Kelkoo vs Google Shopping: UK CSS and Feed Guide | Trajekt: https://www.trajekt.co.uk/blog/kelkoo-vs-google-shopping
+  Kelkoo vs Google Shopping for UK retailers in 2026: Kelkoo as a Google CSS and as a network, how clicks are charged, feed fields compared and how to test.
+- Magento Product Feed Pitfalls and How to Fix Them | Trajekt: https://www.trajekt.co.uk/blog/magento-product-feed-pitfalls
+  Magento and Adobe Commerce feed pitfalls explained: configurable and bundle products, VAT, price rules, store views, URLs, image roles, stock and API limits.
+- Microsoft Shopping UK: Reach, Costs and Feed Setup | Trajekt: https://www.trajekt.co.uk/blog/microsoft-shopping-overlooked
+  Is Microsoft Shopping worth it for UK retailers? Sourced UK reach, real costs in GBP, Merchant Center setup, Google import pitfalls and feed differences.
+- OnBuy for UK Sellers: Listing, Fees and Feeds | Trajekt: https://www.trajekt.co.uk/blog/onbuy-uk-marketplace-guide
+  How OnBuy listing works in 2026: barcode catalogue matching, CSV, integration and API routes, the 15% fee schedule, and a comparison with Amazon and eBay UK.
+- ChatGPT Ads (OpenAI Ads) Explained for UK Merchants | Trajekt: https://www.trajekt.co.uk/blog/openai-ads-explained
+  How ChatGPT Ads work: placement below answers, labels, plans, UK self-serve status, product feed campaigns, what is still US-only and what UK stores do now.
+- Optimise an Awin Product Data Feed for Publishers | Trajekt: https://www.trajekt.co.uk/blog/optimise-awin-product-data-feed
+  What Awin publishers see and filter on in your product data feed: categories, search_price, stock, savings, delivery, images, custom fields and the feed APIs.
+- Performance Max vs Standard Shopping Feeds | Trajekt: https://www.trajekt.co.uk/blog/performance-max-feed-guide
+  How Performance Max and Standard Shopping use your feed: listing groups, asset groups, brand exclusions, key attributes, migration and when Shopping wins.
+- Pinterest Shopping UK: Catalogue, Ads and Costs | Trajekt: https://www.trajekt.co.uk/blog/pinterest-shopping-uk-guide
+  Pinterest catalogues and shopping ads for UK retailers: required fields, the 1000x1500 image rule, ad formats, budgets, VAT pricing and which stores it suits.
+- Shopping Keyword Gaps: Search Terms to Feed | Trajekt: https://www.trajekt.co.uk/blog/product-feed-keyword-research-google-shopping
+  Use Shopping and Performance Max search terms data to find keyword gaps in your feed, map each one to the right attribute, and fix it with feed rules.
+- 10 Product Feed Rules That Improve Shopping ROAS | Trajekt: https://www.trajekt.co.uk/blog/product-feed-rules-that-improve-roas
+  Ten feed rules that improve Google Shopping ROAS, each with its mechanism, Google's documentation, an IF/THEN example and the risk. No invented uplifts.
+- Product Feed Image Requirements by Channel (2027) | Trajekt: https://www.trajekt.co.uk/blog/product-images-feed-guide
+  Image sizes, formats, overlay rules and extra image limits for Google, Meta, Microsoft, TikTok, Pinterest and ChatGPT feeds, plus Google's 500 x 500 change.
+- Product Title Limits by Channel: UK Guide | Trajekt: https://www.trajekt.co.uk/blog/product-titles-guide
+  Title limits and rules for Google, Microsoft, Meta, Amazon, eBay, TikTok, Pinterest and ChatGPT in one table, plus how to build each from one source.
+- Seasonal Google Shopping Bidding With Your Feed | Trajekt: https://www.trajekt.co.uk/blog/seasonal-feed-bidding-strategy-google-shopping
+  Seasonal custom labels, sale_price_effective_date, Christmas cut-offs and Smart Bidding seasonality adjustments for UK Google Shopping, with limits and dates.
+- Shopify Product Feed Management: UK Guide | Trajekt: https://www.trajekt.co.uk/blog/shopify-feed-management
+  Shopify's Google and Meta apps versus a feed tool, how variants, barcodes, metafields and Markets map to feed attributes, and fixes for common UK errors.
+- Shopify to ChatGPT Feed: The Field-by-Field Build | Trajekt: https://www.trajekt.co.uk/blog/shopify-to-chatgpt-end-to-end
+  Map Shopify products and variants to OpenAI's product feed schema: every field, variant grouping, validation, delivery and the UK position in December 2026.
+- Shopify to ChatGPT: How UK Stores Get Listed | Trajekt: https://www.trajekt.co.uk/blog/shopify-to-chatgpt
+  How a Shopify store gets into ChatGPT in December 2026: Shopify Catalog, OpenAI's direct feed and ChatGPT search compared, with UK eligibility checked.
+- TikTok Shop UK: Seller Fees, Rules and Feeds | Trajekt: https://www.trajekt.co.uk/blog/tiktok-shop-uk-guide
+  TikTok Shop UK for sellers: who can register, the 9% commission, restricted categories, how listings get in, and how the TikTok ads catalogue feed differs.
+- Managed Vehicle Feeds for UK Dealers Explained | Trajekt: https://www.trajekt.co.uk/blog/trajekt-for-automotive-what-it-does
+  How a managed vehicle feed works for UK dealers: DMS connection, Google and Meta mapping, VAT-inclusive prices, sold stock removal and the dealer's own role.
+- Google vs Meta Vehicle Ads: Which Should You Run? | Trajekt: https://www.trajekt.co.uk/blog/vehicle-ads-google-vs-meta
+  Google Vehicle Ads or Meta Automotive Inventory Ads? Eligibility, feed attributes, costs and measurement compared for UK dealers, and which one to launch first.
+- Vehicle Feed From Your DMS or Your Website? | Trajekt: https://www.trajekt.co.uk/blog/vehicle-feed-direct-vs-website
+  Why UK dealers should build Google and Meta vehicle feeds from the DMS, not a scraped website: Google's 2026 landing page checks, sold stock, pricing, images.
+- Meta Vehicle Ads Not Matching? Fix the Vehicle ID | Trajekt: https://www.trajekt.co.uk/blog/vehicle-id-url-matching-meta
+  Why Meta Automotive Inventory Ads miss the cars shoppers viewed: vehicle_id vs pixel content_ids, match rate checks, URL-based IDs and Conversions API fixes.
+- What Is a Product Feed? Formats, Attributes, Uses | Trajekt: https://www.trajekt.co.uk/blog/what-is-a-product-feed
+  What a product feed is, how XML, CSV, TSV, JSONL and API feeds differ, which attributes Google, Meta and ChatGPT require, and how UK teams build one.
+- Why a ChatGPT Product Feed Matters for UK Stores | Trajekt: https://www.trajekt.co.uk/blog/why-chatgpt-product-feed-matters
+  The UK business case for a ChatGPT product feed: how products reach ChatGPT, feeds vs crawling, UK availability, set-up costs and the risks of waiting.
+- What Incorrect Product Data Costs UK Retailers | Trajekt: https://www.trajekt.co.uk/blog/why-incorrect-product-data-costs-you
+  The five costs of wrong prices, stock and descriptions in your feed: disapprovals, wasted clicks, returns, chargebacks and CMA fines, with UK evidence.
+- WooCommerce Google Shopping Guide (2026) | Trajekt: https://www.trajekt.co.uk/blog/woocommerce-google-shopping-guide
+  What the Google for WooCommerce plugin sends and misses, the core GTIN field, variants, UK VAT and delivery settings, and when a feed tool beats the plugin.
+- Zero Impressions in Google Shopping: Causes & Fixes | Trajekt: https://www.trajekt.co.uk/blog/zero-impression-products-google-shopping
+  Why approved products get zero impressions in Google Shopping and Performance Max, and a four-gate diagnostic flow using Merchant Center and Ads reports.
+- Car Dealer 5 Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/cardealer5-vehicle-feed
+  Get your Car Dealer 5 stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
+- ChatGPT Shopping Feed: Submit Products to ChatGPT | Trajekt: https://www.trajekt.co.uk/chatgpt-product-feed
+  How to submit your products to ChatGPT Shopping: the product feed format OpenAI reads, required fields, and automatic delivery from Shopify or WooCommerce.
+- ClickDMS Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/clickdms-vehicle-feed
+  Get your ClickDMS stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
+- Contact Trajekt: Get in Touch | Trajekt: https://www.trajekt.co.uk/contact
+  Contact the Trajekt team. Questions about feed management, agency partnerships, enterprise pricing, or technical support, we respond personally.
+- Criteo Product Feed: Set Up Dynamic Retargeting | Trajekt: https://www.trajekt.co.uk/criteo-product-feed
+  Build a Criteo product feed for dynamic retargeting: the fields Criteo needs, how to keep prices and stock in sync, and automatic updates from your store.
+- Custom Product Feeds for Any Platform | Trajekt: https://www.trajekt.co.uk/custom-product-feed
+  Need your product data in a format nobody else supports? We build custom product feeds for any platform, marketplace or partner, then run and maintain them.
+- DealerKit Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/dealerkit-vehicle-feed
+  Get your DealerKit stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
+- DMS Vehicle Feeds for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/dms-vehicle-feeds
+  Turn stock from any UK dealer management system, from Keyloop to Reynolds POWER, into Google Vehicle ads and Meta feeds. Sold stock removed automatically.
+- DragonDMS Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/dragondms-vehicle-feed
+  Get your DragonDMS stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
+- eBay Product Feed: List Your Catalogue on eBay | Trajekt: https://www.trajekt.co.uk/ebay-product-feed
+  Build an eBay product feed from Shopify or WooCommerce: the fields eBay UK needs, category mapping, and keeping stock and prices in sync automatically.
+- Free Google Shopping Feed Checker and Validator | Trajekt: https://www.trajekt.co.uk/feed-audit
+  Free product feed checker and validator for Google Shopping, Meta and Awin. Paste a feed URL to score titles, GTINs, prices, images and required fields.
+- Fix Google Shopping Feed Disapprovals | Trajekt: https://www.trajekt.co.uk/feed-disapprovals
+  Why Google Shopping disapproves products and how to fix each cause: GTINs, prices, availability, images and policy. Look up your error or get a free audit.
+- Feed Error Decoder: Paste an Error, Get the Fix | Trajekt: https://www.trajekt.co.uk/feed-error-decoder
+  Paste a Google Merchant Center or Meta catalogue error and get a plain-English explanation and step-by-step fix. Free, instant and runs in your browser.
+- Feed Management for PPC Agencies, White-Label | Trajekt: https://www.trajekt.co.uk/for-agencies
+  Product feed management for PPC agencies: run every client's Google, Meta and Awin feeds from one account, white-label options, and specialist support.
+- Automotive Feed Management: UK Dealers, Done for You | Trajekt: https://www.trajekt.co.uk/for-automotive
+  We turn your DMS stock into accurate, approved vehicle feeds for Meta, Google and Microsoft, with sold stock removed automatically. From £300 a month.
+- Product Feed Management for Ecommerce Teams | Trajekt: https://www.trajekt.co.uk/for-ecommerce
+  Manage every channel feed without a developer. Connect Shopify, WooCommerce or Magento and run Google, ChatGPT, Meta and TikTok from one place. Free to start.
+- Fashion Product Feed Management: Apparel Feeds | Trajekt: https://www.trajekt.co.uk/for-fashion
+  Product feeds built for fashion, colour variants, item_group_id, UK sizing and seasonal labels handled right for Google, Meta, Pinterest and TikTok.
+- Free Product Feed Tool: A Free Plan, Not a Trial | Trajekt: https://www.trajekt.co.uk/free-product-feed-tool
+  A genuinely free product feed tool: 50 products, 1 store and 2 feeds on any channel, with no expiry and no card. Every paid plan is also free for 90 days.
+- Gemini Evolution Feed for Google and Meta Vehicle Ads: https://www.trajekt.co.uk/gemini-evolution-vehicle-feed
+  Get your Gemini Evolution stock onto Google and Meta vehicle ads. We build UK-ready vehicle feeds from your system and drop sold stock automatically. Free audit.
+- Google Ads for Motorbike Dealers: What Works | Trajekt: https://www.trajekt.co.uk/google-ads-motorbike-dealers
+  Can UK motorbike dealers use Google Vehicle ads or Shopping? Motorcycles are excluded from both. What bike dealers can run on Google, and the alternatives.
+- Google AI Mode Shopping: Product Feed Guide (UK) | Trajekt: https://www.trajekt.co.uk/google-ai-mode-feed
+  Be visible in Google's AI Mode and AI Overviews. Trajekt structures your product data so Google's AI search can find, understand and recommend your products.
+- Google Merchant Center Setup UK: Step-by-Step Guide | Trajekt: https://www.trajekt.co.uk/google-merchant-center
+  Set up Google Merchant Center in the UK step by step: account and website checks, feed submission, free listings and fixing disapprovals before they cost sales.
+- Google Product Category Finder: Search Every ID | Trajekt: https://www.trajekt.co.uk/google-product-category
+  Search all 5,595 Google product categories in UK English and copy the ID. Plus how to map google_product_category correctly, with checked UK examples.
+- Google Shopping Feed UK: Requirements and Setup | Trajekt: https://www.trajekt.co.uk/google-shopping-feed
+  How to create a Google Shopping feed in the UK: the fields Google requires, a worked XML example, how often to update it and how to fix the usual errors.
+- Free Google Shopping Title Checker | Trajekt: https://www.trajekt.co.uk/google-shopping-title-checker
+  Free Google Shopping title checker, paste your product titles and instantly grade length, ALL-CAPS, promo text, structure and missing attributes. No signup.
+- Google Vehicle Ads UK: The Complete Dealer Guide | Trajekt: https://www.trajekt.co.uk/google-vehicle-ads-feed
+  Google Vehicle Ads in the UK for dealers: open beta access, every feed attribute, the April 2026 page checks, disapprovals, costs and Google's provider list.
+- Free GTIN and EAN Checker: Check Digit Validator | Trajekt: https://www.trajekt.co.uk/gtin-checker
+  Check GTIN, EAN and UPC barcodes in bulk before Google rejects them. Validates length, check digit and ranges Google does not accept. Free, runs in your browser.
+- Managing AI Credits and Top-Ups | Trajekt Help: https://www.trajekt.co.uk/help/ai-credits
+  How AI credits work in Trajekt, topping up, tracking usage, and keeping enrichment costs predictable. Step-by-step help from the Trajekt feed team.
+- Bulk-Enrich Product Descriptions | Trajekt Help: https://www.trajekt.co.uk/help/ai-enrich-descriptions
+  Rewrite thin or missing product descriptions across your whole catalogue with Trajekt's AI enrichment. Step-by-step help from the Trajekt feed team.
+- What AI Enrichment Does | Trajekt Help: https://www.trajekt.co.uk/help/ai-enrichment-overview
+  An overview of AI enrichment in Trajekt, how it improves descriptions and fills missing data, and how credits work.
+- Fill Missing Attributes With AI | Trajekt Help: https://www.trajekt.co.uk/help/ai-fill-attributes
+  Use Trajekt's AI to infer and fill missing product attributes like colour, material, gender and size from your existing data.
+- AI Rules vs Manual Rules | Trajekt Help: https://www.trajekt.co.uk/help/ai-vs-manual-rules
+  When to use AI enrichment and when a plain rule is better in Trajekt, and how to combine them. Step-by-step help from the Trajekt feed team.
+- Managing Billing and AI Credits | Trajekt Help: https://www.trajekt.co.uk/help/billing-and-credits
+  How to manage your Trajekt subscription and AI credits, payment, invoices, upgrades and top-ups. Step-by-step help from the Trajekt feed team.
+- Map Products to Google Categories | Trajekt Help: https://www.trajekt.co.uk/help/category-mapping
+  Map your store categories to Google's product taxonomy in Trajekt to improve relevance and reduce disapprovals.
+- Set Up a ChatGPT Shopping Feed | Trajekt Help: https://www.trajekt.co.uk/help/chatgpt-shopping-setup
+  Publish your catalogue to ChatGPT Shopping with Trajekt, an OpenAI-compliant JSONL feed delivered by SFTP. Step-by-step help from the Trajekt feed team.
+- Connect Magento, BigCommerce or PrestaShop | Trajekt Help: https://www.trajekt.co.uk/help/connect-magento-bigcommerce-prestashop
+  How to connect Magento (Adobe Commerce), BigCommerce and PrestaShop stores to Trajekt so your full catalogue syncs automatically.
+- Connect Your Shopify Store | Trajekt Help: https://www.trajekt.co.uk/help/connect-shopify
+  How to connect a Shopify store to Trajekt in one click: approve read-only access in Shopify and your catalogue imports.
+- Connect Your WooCommerce Store | Trajekt Help: https://www.trajekt.co.uk/help/connect-woocommerce
+  Connect a WooCommerce (WordPress) store to Trajekt using REST API keys so your products, variations and categories flow through automatically.
+- Set Custom Labels for Smarter Bidding | Trajekt Help: https://www.trajekt.co.uk/help/custom-labels
+  Use custom labels in Trajekt to segment your feed by margin, season, bestseller status and more, so you can bid on what matters.
+- Delivery: Feed URL vs SFTP | Trajekt Help: https://www.trajekt.co.uk/help/feed-delivery
+  Understand the two ways Trajekt delivers feeds, a hosted feed URL and SFTP push, and which channels use each. Step-by-step help from the Trajekt feed team.
+- Fixing Feed Errors | Trajekt Help: https://www.trajekt.co.uk/help/feed-errors
+  Diagnose and fix common feed run errors in Trajekt, connection failures, source problems and delivery issues. Step-by-step help from the Trajekt feed team.
+- Feed File Formats Explained (XML, CSV, JSONL) | Trajekt Help: https://www.trajekt.co.uk/help/feed-formats
+  A plain-English guide to the feed formats Trajekt generates, XML, CSV and JSONL, and which channels use each. Step-by-step help from the Trajekt feed team.
+- Feed Refresh Schedules | Trajekt Help: https://www.trajekt.co.uk/help/feed-schedules
+  Set how often Trajekt refreshes your feeds so prices, stock and new products stay current on every channel. Step-by-step help from the Trajekt feed team.
+- Filter and Exclude Products | Trajekt Help: https://www.trajekt.co.uk/help/filtering-products
+  Control exactly which products appear in a feed with Trajekt's filter rules, exclude out-of-stock, low-price or unprofitable lines.
+- Find & Replace and Static Values | Trajekt Help: https://www.trajekt.co.uk/help/find-replace-static
+  Clean up feed data in Trajekt with find & replace rules and set fixed values for fields that are missing or inconsistent.
+- Set Up Google Merchant Center | Trajekt Help: https://www.trajekt.co.uk/help/google-merchant-center-setup
+  Connect a Trajekt feed to Google Merchant Center: create the feed, add it as a scheduled fetch, and get products approved.
+- Fixing Product Image Issues | Trajekt Help: https://www.trajekt.co.uk/help/image-issues
+  Resolve image-related feed problems in Trajekt, broken links, low resolution, promotional overlays and missing images.
+- Import From CSV, XML or Google Sheet | Trajekt Help: https://www.trajekt.co.uk/help/import-from-file
+  Use any CSV, XML file or Google Sheet as a product source in Trajekt, ideal for supplier feeds, dropshipping and custom exports.
+- Help Centre: Guides & Support | Trajekt: https://www.trajekt.co.uk/help
+  Trajekt help centre: guides for connecting your store, building feed rules, AI enrichment, fixing feed errors, and managing billing and your team.
+- Invite Your Team | Trajekt Help: https://www.trajekt.co.uk/help/invite-team
+  Add colleagues to your Trajekt account, manage access and collaborate on feeds without sharing a login. Step-by-step help from the Trajekt feed team.
+- Manual and Partial Re-Runs | Trajekt Help: https://www.trajekt.co.uk/help/manual-reruns
+  Trigger a manual feed run in Trajekt, or re-run a filtered subset of products, useful before sales and for targeted AI enrichment.
+- Product Data for Amazon, eBay and OnBuy | Trajekt Help: https://www.trajekt.co.uk/help/marketplace-feeds
+  What marketplaces need from your product data, what Trajekt does and does not do for Amazon, eBay and OnBuy, and what to fix before you list.
+- Fixing Merchant Center Disapprovals | Trajekt Help: https://www.trajekt.co.uk/help/merchant-center-disapprovals
+  The most common reasons Google disapproves products and how to fix each one from your Trajekt feed. Step-by-step help from the Trajekt feed team.
+- Set Up a Meta (Facebook & Instagram) Catalogue | Trajekt Help: https://www.trajekt.co.uk/help/meta-catalogue-setup
+  Connect a Trajekt feed to Meta Commerce Manager so your catalogue powers Facebook and Instagram Shopping and dynamic ads.
+- Set Up a Microsoft Shopping Feed for Bing | Trajekt Help: https://www.trajekt.co.uk/help/microsoft-bing-setup
+  Get products into Microsoft Merchant Center with Google Import or a separate feed: claim your domain, create a store and check what was approved.
+- Missing GTINs and Identifiers | Trajekt Help: https://www.trajekt.co.uk/help/missing-gtins
+  What to do when products lack GTINs, EANs or MPNs, how to add them or correctly flag products that don't have one.
+- Managing Multiple Stores | Trajekt Help: https://www.trajekt.co.uk/help/multi-store
+  Run feeds for several stores from one Trajekt account, ideal for multi-brand retailers and agencies. Step-by-step help from the Trajekt feed team.
+- Optimise Your Product Titles | Trajekt Help: https://www.trajekt.co.uk/help/optimise-titles
+  Restructure product titles in Trajekt to match what each channel rewards, brand, attributes and keywords in the right order.
+- Different Rules for Different Channels | Trajekt Help: https://www.trajekt.co.uk/help/per-channel-rules
+  Run channel-specific rules in Trajekt, optimise a Google feed and a ChatGPT feed differently from one catalogue.
+- Connect a Pinterest Product Feed | Trajekt Help: https://www.trajekt.co.uk/help/pinterest-setup
+  Claim your website, add a product feed to Pinterest Catalogues and fix the usual approval problems. Step-by-step help from the Trajekt feed team.
+- Plans and Limits | Trajekt Help: https://www.trajekt.co.uk/help/plans-and-limits
+  A clear breakdown of Trajekt's plans, Free, Starter, Growth, Pro and Agency, including product limits, stores and what's included.
+- Price and Availability Mismatches | Trajekt Help: https://www.trajekt.co.uk/help/price-stock-mismatches
+  Fix the mismatch errors that occur when feed price or stock differs from your website, using Trajekt's scheduling and rules.
+- Products Dropping Out or Zero Products | Trajekt Help: https://www.trajekt.co.uk/help/products-dropping-out
+  Why a Trajekt feed shows fewer products than expected, or none at all, and how to diagnose it fast. Step-by-step help from the Trajekt feed team.
+- Publish Your First Feed | Trajekt Help: https://www.trajekt.co.uk/help/publish-first-feed
+  Turn a connected source into a live feed on your chosen channel, run it, get the feed URL, and submit it to the platform.
+- Quick Start: Your First Feed in 15 Minutes | Trajekt Help: https://www.trajekt.co.uk/help/quick-start
+  The fastest path from signing up to a live product feed in Trajekt, connect a store, pick a channel, and publish.
+- Rule Order and How Rules Combine | Trajekt Help: https://www.trajekt.co.uk/help/rule-order
+  Understand how Trajekt applies rules in sequence so you can layer several transformations without conflicts. Step-by-step help from the Trajekt feed team.
+- How the Rules Engine Works | Trajekt Help: https://www.trajekt.co.uk/help/rules-engine-overview
+  An overview of Trajekt's no-code rules engine, how conditions and actions transform your feed without touching your store.
+- Reading the Run Log | Trajekt Help: https://www.trajekt.co.uk/help/run-log
+  Understand what Trajekt's run log tells you, product counts, conversions, warnings and errors, so you can trust every feed.
+- Security and API Credentials | Trajekt Help: https://www.trajekt.co.uk/help/security-api-credentials
+  How Trajekt handles your store API credentials and data, and best practice for keeping your connections secure.
+- Connect a TikTok Product Feed | Trajekt Help: https://www.trajekt.co.uk/help/tiktok-shop-setup
+  How to get a TikTok product feed built, add it to TikTok Catalogue Manager and keep it updating, plus the difference between a catalogue and a TikTok Shop.
+- Understanding Validation Warnings | Trajekt Help: https://www.trajekt.co.uk/help/validation-warnings
+  What Trajekt's validation warnings mean, which to act on, and which are safe to leave, so your feeds stay healthy.
+- Set Up Google & Meta Vehicle Ads | Trajekt Help: https://www.trajekt.co.uk/help/vehicle-ads-setup
+  Generate Google Vehicle Ads XML and Meta Automotive Inventory Ads feeds with Trajekt, with UK-specific VIN and mileage handling.
+- White-Label for Agencies | Trajekt Help: https://www.trajekt.co.uk/help/white-label
+  Present Trajekt under your own agency branding on the Agency plan, with sub-accounts for each client. Step-by-step help from the Trajekt feed team.
+- How Trajekt Works: Store to Every Channel | Trajekt: https://www.trajekt.co.uk/how-it-works
+  See how Trajekt works: connect your store once, build no-code optimisation rules, enrich with AI, and go live on Google, ChatGPT, Meta and more automatically.
+- Idealo Product Feed for UK Price Comparison | Trajekt: https://www.trajekt.co.uk/idealo-feed
+  Build an Idealo product feed to list on the UK price comparison site: required fields, delivery costs and keeping prices accurate automatically.
+- Incadea Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/incadea-vehicle-feed
+  Get your Incadea stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
+- Trajekt: Managed Product Feed Management for UK Brands: https://www.trajekt.co.uk
+  UK specialists who run your product and vehicle feeds on Google, Meta, Awin and AI shopping. Fully managed from £300 a month, or self-serve free for 90 days.
+- Instagram Product Catalogue Feed: Tag Your Products | Trajekt: https://www.trajekt.co.uk/instagram-shopping-feed
+  Set up the product catalogue feed Instagram needs to tag products in posts, Reels and Stories, kept accurate automatically from your store. Free for 90 days.
+- Integrations: Every Store & Channel | Trajekt: https://www.trajekt.co.uk/integrations
+  Connect Shopify, WooCommerce, Magento or any file, and publish to Google, ChatGPT, Meta, TikTok, Amazon and 20+ more. Every Trajekt integration in one place.
+- Kelkoo Shopping Feed: Price Comparison Feed UK | | Trajekt: https://www.trajekt.co.uk/kelkoo-feed
+  Get listed on Kelkoo, a leading UK price-comparison engine. Trajekt builds the Kelkoo XML from your Shopify or WooCommerce catalogue and refreshes it daily.
+- Keyloop Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/keyloop-vehicle-feed
+  Get your Keyloop stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
+- Magento Google Shopping Feed: Setup Guide | Trajekt: https://www.trajekt.co.uk/magento-google-shopping
+  Set up a Magento or Adobe Commerce Google Shopping feed: paste your store's XML or CSV feed link, fix variants, VAT and GTINs, then send it to Merchant Center.
+- Magento Product Feed for Google, Meta and Awin | Trajekt: https://www.trajekt.co.uk/magento-product-feed
+  Magento and Adobe Commerce product feeds for Google Shopping, Meta and Awin, built from the XML or CSV feed your store already makes. Nothing to install.
+- Managed Product Feed Management Service UK | Trajekt: https://www.trajekt.co.uk/managed-feed-management
+  Fully managed from £300 a month. Specialists build, monitor and optimise your product and vehicle feeds on Google, Meta, Awin and AI shopping. Free audit.
+- Merchant Center Account Suspended? UK Fix Checklist | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/account-suspended
+  A setup and policy issue that affects your whole account, not one product. Causes, step-by-step fixes and feed examples.
+- Automatic Item Updates Mismatched Price: Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/automatic-updates-mismatched-price
+  Your feed price differed from the landing page, and because automatic item updates are on, Google changed the price it shows to match the page.
+- Broken image link in Merchant Center: How to Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/broken-image-link
+  The image URL does not lead to a valid image in an accepted format. Causes, step-by-step fixes and feed examples.
+- Duplicate variant in Merchant Center: How to Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/duplicate-variant
+  Two or more products share an item_group_id but have the same values for variant attributes such as size and colour, so Google cannot tell them apart.
+- Excessive capitalization: How to Fix It | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/excessive-capitalization
+  Product titles use capital letters for emphasis. Google's editorial standards do not allow this, as shoppers associate it with spam.
+- Generic placeholder image: How to Fix It | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/generic-placeholder-image
+  The main image is a placeholder or logo rather than a picture of the product. Google requires the main image to clearly show the product being sold.
+- GTIN not related to brand: How to Fix It | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/gtin-not-related-to-brand
+  The brand you submitted does not match the brand associated with the GTIN. Either the brand value or the GTIN is wrong for the product.
+- Image too small in Merchant Center: How to Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/image-too-small
+  The image is below Google's minimum size. Causes, step-by-step fixes and feed examples. Fix it in Merchant Center and stop it coming back.
+- Inconsistent Language Error in Merchant Center | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/inconsistent-language
+  The language of your product data does not match the language of your landing pages and checkout. Causes, step-by-step fixes and feed examples.
+- Incorrect GTIN in Merchant Center: How to Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/incorrect-gtin
+  The GTIN is correctly formatted but belongs to a different product. Google says this usually happens when another product's GTIN is reused by mistake.
+- Google Merchant Center Errors: Fix Guide Library | Trajekt: https://www.trajekt.co.uk/merchant-center-errors
+  Every common Google Merchant Center product issue explained: what each error means, why it happens and step-by-step fixes, with feed examples. UK focused.
+- Invalid value [gtin] in Merchant Center: How to Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/invalid-gtin
+  The value in gtin is not a valid GTIN. Google accepts numbers only, 8, 12, 13 or 14 digits long, with a correct GS1 check digit.
+- Invalid product price in Merchant Center: How to Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/invalid-price
+  The product's price is 0 or below. Google needs a price greater than zero, written as a number plus an ISO 4217 currency code, such as 15.00 GBP.
+- Invalid product category: How to Fix It | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/invalid-product-category
+  The value in google_product_category does not match any category in Google's product taxonomy, so Google rejects it.
+- Mismatched product availability: How to Fix It | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/mismatched-availability
+  The availability in your product data (in_stock, out_of_stock, preorder or backorder) differs from what the landing page shows.
+- Mismatched product price: How to Fix It | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/mismatched-price
+  Googlebot crawled the landing page and found a price, or a structured data price, that differs from the price in your product data.
+- Misrepresentation in Merchant Center: How to Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/misrepresentation
+  An account-level policy issue, not a product error: Google has judged that your business or offers are not presented honestly or completely.
+- Missing Size, Color, Gender, Age Group: Fix It | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/missing-apparel-attributes
+  Clothing and accessories products are missing attributes Google requires. Causes, step-by-step fixes and feed examples.
+- Missing brand in Merchant Center: How to Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/missing-brand
+  The product needs a brand value and none was submitted. Causes, step-by-step fixes and feed examples. Fix it in Merchant Center and stop it coming back.
+- Missing or incorrect GTIN: How to Fix It | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/missing-gtin
+  Google could not find a usable unique product identifier for the item: there is no GTIN, no MPN and brand pair, or the value is not recognised.
+- Missing product image in Merchant Center: How to Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/missing-image
+  The product has no valid image URL in image_link. Google says products without valid image URLs will not be approved.
+- Missing shipping costs: How to Fix It | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/missing-shipping
+  Google has no delivery cost for the product in a country you target. Causes, step-by-step fixes and feed examples.
+- Missing Variant Attribute Value: How to Fix It | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/missing-variant-attribute
+  Products share an item_group_id but do not all carry the same set of variant attributes, such as size, colour, condition or gender, so Google cannot…
+- Not submitted due to product limit: How to Fix It | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/product-limit
+  The account has reached its maximum number of products, so products over the limit are not uploaded or shown on Google.
+- Product page unavailable: How to Fix It | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/product-page-unavailable
+  Google could not load the landing page in link, link_template or mobile_link. Causes, step-by-step fixes and feed examples.
+- Text on image in Merchant Center: How to Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/text-on-image
+  The main image contains promotional or added elements such as sale badges, prices, calls to action, watermarks or logos that are not physically on the…
+- Text too long in Merchant Center: How to Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/text-too-long
+  The title is over 150 characters or the description is over 5,000 characters. Google truncates the text and shows a warning.
+- Unable to check product pages: How to Fix It | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/unable-to-check-product-pages
+  Google cannot crawl the landing pages because robots.txt blocks its crawler or the page returns an HTTP error.
+- Unable to show image in Merchant Center: How to Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/unable-to-show-image
+  Google has not yet been able to retrieve the image. Causes, step-by-step fixes and feed examples. Fix it in Merchant Center and stop it coming back.
+- Unsupported GTIN in Merchant Center: How to Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/unsupported-gtin
+  The GTIN is in a GS1 range that does not identify a product globally, such as coupon numbers or codes reserved for use inside a single business.
+- Vehicle Availability Mismatch: How to Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/vehicle-availability-mismatch
+  A vehicle is in your feed but its page shows it as sold, reserved or unavailable, or does not show its availability clearly.
+- Vehicle Condition Mismatch: New or Used Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/vehicle-condition-mismatch
+  The condition in your feed (New or Used) does not match the vehicle's page. Causes, step-by-step fixes and feed examples.
+- Vehicle Description Page Errors: Google Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/vehicle-description-page-errors
+  Google could not load the vehicle's description page, or the link leads somewhere other than that specific vehicle. The vehicle is disapproved.
+- Duplicate Offer With Same VIN: How to Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/vehicle-duplicate-vin
+  More than one vehicle in your feed shares the same VIN for the same country and language. Google says this causes serving problems and lost impressions.
+- Invalid Vehicle Image or Overlay: How to Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/vehicle-image-issues
+  The main image is not a usable photo of this vehicle: it shows a different car, a placeholder or logo, or it carries a promotional overlay such as dealer…
+- Vehicle Mileage Mismatch: Google Vehicle Ads Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/vehicle-mileage-mismatch
+  The mileage in your feed differs from the mileage on the vehicle's page by more than 3% across several vehicles.
+- Vehicle Mismatch (VIN, Brand, Model): How to Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/vehicle-mismatch
+  The VIN, brand (make) or model in your feed does not match what the vehicle's page says. Causes, step-by-step fixes and feed examples.
+- Vehicle Ads Missing Required Attribute: Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/vehicle-missing-required-attribute
+  A vehicle is missing a required attribute, or one has an invalid value, so the vehicle is disapproved. Causes, step-by-step fixes and feed examples.
+- Pending Initial Data Quality Review: Vehicle Ads | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/vehicle-pending-data-quality-review
+  Google is reviewing your website and feed before vehicle ads can serve. Causes, step-by-step fixes and feed examples.
+- Vehicle Price Mismatch: Google Vehicle Ads Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/vehicle-price-mismatch
+  The price in your vehicle feed is different from the price on that vehicle's description page (VDP) for the same location.
+- Vehicle Ads Store Code Issues: How to Fix | Trajekt: https://www.trajekt.co.uk/merchant-center-errors/vehicle-store-code-issues
+  Google cannot match the vehicle to a verified dealership location. Causes, step-by-step fixes and feed examples.
+- Meta Commerce Account Disabled or Restricted | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/advertising-restriction
+  An account-level restriction, not a product error. Causes, step-by-step fixes and feed examples. Fix it in Meta catalogue and stop it coming back.
+- Broken Links in Meta Catalogue: How to Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/broken-link
+  The product's link to its page on your website is broken or not valid. Causes, step-by-step fixes and feed examples.
+- Meta Description Uppercase or Same as Title | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/description-uppercase-or-same-as-title
+  The description is written in all capital letters, or is identical to the title. Causes, step-by-step fixes and feed examples.
+- Meta Catalogue Duplicate IDs: How to Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/duplicate-ids
+  Two or more items share the same content ID. Every id must be used only once in the catalogue and must also differ from every item_group_id.
+- Meta Data Feed File Couldn't Be Accessed: Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/feed-file-cannot-be-accessed
+  Meta could not fetch the data feed from its URL, so the upload failed and the products in that feed were not added or updated.
+- Meta ID Conflicts With Group ID: How to Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/id-conflicts-with-group-id
+  A product's content ID (id) is also being used as the group ID (item_group_id) of one or more other products. Causes, step-by-step fixes and feed examples.
+- Meta Catalogue Image Too Small: How to Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/image-too-small
+  The main image is below Meta's minimum size or above its file size limit. Causes, step-by-step fixes and feed examples.
+- Meta Feed Incorrect Number of Columns: Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/incorrect-number-of-columns
+  Some rows in a CSV or TSV feed have a different number of fields from the header row, so values land in the wrong columns.
+- Meta Ads Showing Wrong Product Data: Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/incorrect-product-data
+  Ads or a shop show the wrong price, availability or image for a product. Causes, step-by-step fixes and feed examples.
+- Meta Catalogue Errors: Commerce Manager Fix Guide | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors
+  Every common Meta Commerce Manager catalogue issue explained, for product and vehicle catalogues: what it means, why it happens and how to fix it.
+- Invalid GTIN in Meta Catalogue: How to Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/invalid-gtin
+  The gtin value is not in a format Meta accepts. Causes, step-by-step fixes and feed examples. Fix it in Meta catalogue and stop it coming back.
+- Meta Invalid Product Category: How to Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/invalid-product-category
+  The google_product_category or fb_product_category value is not on Meta's supported list. Causes, step-by-step fixes and feed examples.
+- Low Meta Catalogue Match Rate: How to Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/low-catalogue-match-rate
+  Catalogue match rate is the share of content IDs sent by your pixel or app events that match products in your catalogue.
+- Meta Catalogue Missing or Invalid Images: Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/missing-or-invalid-image
+  Meta could not download or use the product's main image, so the product cannot be displayed. Meta's catalogue error list gives this a high priority.
+- Meta Catalogue Price or Currency Errors: Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/missing-or-invalid-price
+  The price field is empty or not in the format Meta accepts: a number, a space, then the three-letter ISO 4217 currency code, with a full stop as the decimal…
+- Meta Catalogue: A Required Field Is Missing | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/missing-required-field
+  One or more of the fields Meta requires for every product is empty or absent. Causes, step-by-step fixes and feed examples.
+- Meta Catalogue Policy Violations: How to Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/policy-violation
+  The product failed Meta's automatic policy review and is rejected. Causes, step-by-step fixes and feed examples.
+- Meta Universal Identifier Missing: Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/universal-identifier-missing
+  The product has none of brand, gtin or mpn. Causes, step-by-step fixes and feed examples. Fix it in Meta catalogue and stop it coming back.
+- Meta Feed HTML Format Isn't Supported: Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/unsupported-file-format
+  The file Meta fetched is not a supported data feed format. Meta accepts CSV, TSV, XLSX, XML (RSS or ATOM) and Google Sheets.
+- Meta Vehicle Catalogue Image Errors: Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-image-issues
+  Every vehicle needs at least one image, sent as image[0].url, image[1].url and so on, up to 20 images of up to 4 MB each.
+- Meta Vehicle Feed Invalid body_style: Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-invalid-body-style
+  body_style is required and must be one of Meta's values: CONVERTIBLE, COUPE, HATCHBACK, MINIVAN, TRUCK, SUV, SEDAN, VAN, WAGON, CROSSOVER, SMALL_CAR or OTHER.
+- Meta Invalid state_of_vehicle Value: Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-invalid-state-of-vehicle
+  state_of_vehicle is required and must be New, Used or CPO (certified pre-owned). Causes, step-by-step fixes and feed examples.
+- Meta Vehicle Ads VIN Missing or Invalid: Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-invalid-vin
+  The vin field holds something other than a 17-character Vehicle Identification Number. Causes, step-by-step fixes and feed examples.
+- Meta Vehicle Feed Missing Mileage: How to Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-missing-mileage
+  Both mileage fields are required for every vehicle. mileage.value is a whole number: the current mileage for used vehicles and 0 for new ones.
+- Meta Vehicle Catalogue Missing Required Field | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-missing-required-fields
+  A vehicle in an automotive catalogue is missing one of the fields Meta's vehicle specification marks as required.
+- Meta Vehicle Feed Price Errors: How to Fix | Trajekt: https://www.trajekt.co.uk/meta-catalogue-errors/vehicle-price-format
+  price is required for every vehicle and must be the cost followed by a space and the ISO currency code, for example 18000 USD.
+- Meta Inventory Ads for Motorbike Dealers: Feed | Trajekt: https://www.trajekt.co.uk/meta-motorbike-inventory-ads
+  How UK motorbike dealers list bikes in Meta automotive inventory ads: vehicle_type motorcycle, body style, required fields, licence labels and ad rules.
+- Facebook Product Feed: Set Up Your Meta Catalogue | Trajekt: https://www.trajekt.co.uk/meta-shopping-feed
+  Build a Facebook product feed for your Meta catalogue: the fields Advantage+ catalogue ads and Shops need, updated daily from your store. Free for 90 days.
+- Meta Automotive Inventory Ads UK: Setup and Fixes | Trajekt: https://www.trajekt.co.uk/meta-vehicle-ads-feed
+  How UK dealers get stock into Facebook and Instagram Automotive Inventory Ads: the vehicle fields Meta needs, common rejections and the fixes. Free feed audit.
+- Microsoft Merchant Center: Bing Shopping Feed | Trajekt: https://www.trajekt.co.uk/microsoft-shopping-feed
+  Set up a Microsoft Merchant Center store and a product feed for Microsoft Shopping: Bing shopping feed requirements, Google Import, free listings, UK tips.
+- Microsoft Vehicle Ads: Bing Automotive Feed Setup | Trajekt: https://www.trajekt.co.uk/microsoft-vehicle-ads
+  Microsoft Vehicle Ads for UK dealers: the automotive feed Bing needs, how it differs from Google Vehicle ads, and how to run both from your DMS stock.
+- Motorbike Dealer Feeds: Meta, Google and Parts | Trajekt: https://www.trajekt.co.uk/motorbike-dealers
+  Feeds for UK motorbike dealers: bikes in Meta automotive inventory ads, parts and riding gear in Google Shopping, and what Google Vehicle ads excludes.
+- Motorcycle Parts and Gear Feeds for Google Shopping | Trajekt: https://www.trajekt.co.uk/motorcycle-parts-gear-feed
+  Google Shopping and Meta feeds for motorcycle parts, helmets and riding clothing: the right product categories, attributes for kit and parts, and fixes.
+- MotorDesk Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/motordesk-vehicle-feed
+  Get your MotorDesk stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
+- MyDealershipView Feed for Google and Meta Vehicle Ads: https://www.trajekt.co.uk/mydealershipview-vehicle-feed
+  Get your MyDealershipView stock onto Google and Meta vehicle ads. We build UK-ready vehicle feeds from your system and drop sold stock automatically. Free audit.
+- Navigator DMS Vehicle Feeds for Google and Meta | Trajekt: https://www.trajekt.co.uk/navigator-feed
+  Turn your Navigator DMS stock list into Google Vehicle ads, Meta and other feeds directly, with no website in the middle. Sold stock removed automatically.
+- OnBuy Product Feed: UK Marketplace Setup | Trajekt: https://www.trajekt.co.uk/onbuy-product-feed
+  List your products on OnBuy with a correctly formatted product feed: the fields OnBuy needs, category mapping and automatic stock and price updates.
+- ChatGPT Ads (OpenAI Ads): UK Merchant Guide | Trajekt: https://www.trajekt.co.uk/openai-ads
+  ChatGPT ads for UK merchants: where they appear, UK self-serve status, product feed campaigns, budgets and what your feed needs before you spend.
+- Perplexity Product Feed: Get Your Products Listed | Trajekt: https://www.trajekt.co.uk/perplexity-product-feed
+  How to get your products into Perplexity shopping results: the feed Perplexity reads, the fields that matter and how to keep it accurate. Free for 90 days.
+- Pinterest Product Feed: Catalogue Setup Guide | Trajekt: https://www.trajekt.co.uk/pinterest-product-feed
+  Set up a Pinterest product feed and turn your catalogue into shoppable Pins. Built from Shopify or WooCommerce and updated automatically. Free for 90 days.
+- PrestaShop Google Shopping Feed Setup | Trajekt: https://www.trajekt.co.uk/prestashop-google-shopping
+  Connect PrestaShop to Google Shopping the right way, correct combinations, attribute mapping and daily-refreshed Merchant Center feeds, with no developer time.
+- PrestaShop Product Feed for Every Channel | Trajekt: https://www.trajekt.co.uk/prestashop-product-feed
+  Run Google Shopping, Meta and ChatGPT feeds from PrestaShop automatically. Trajekt connects via the API and keeps every channel current. Free to start.
+- Pricing: Managed Feed Management or Self-Serve | Trajekt: https://www.trajekt.co.uk/pricing
+  Fully managed from £300 a month after a free audit, or run it yourself: every platform plan free for 90 days, no card. Then from £19 a month.
+- Privacy Policy | Trajekt Product Feed Management: https://www.trajekt.co.uk/privacy
+  Trajekt privacy policy. How we collect, use, and protect your data in compliance with UK GDPR and the Data Protection Act 2018.
+- Product Feed Automation: How It Works in Practice | Trajekt: https://www.trajekt.co.uk/product-feed-automation
+  Product feed automation explained: the five steps, how often to run, seven rules worth having, the safety checks that stop a bad feed, and what needs a person.
+- Google Shopping Feed Specification: All Attributes | Trajekt: https://www.trajekt.co.uk/product-feed-fields
+  The Google Shopping feed specification in plain English: every attribute, what UK shops must send, formats and limits, and the fields behind most disapprovals.
+- Product Feed Glossary: Feed Terms Explained A to Z | Trajekt: https://www.trajekt.co.uk/product-feed-glossary
+  54 product feed terms explained in plain English, from GTIN and item_group_id to custom labels, supplemental feeds and vehicle ads. UK focused.
+- Product Feed Management Software: UK Tools Compared | Trajekt: https://www.trajekt.co.uk/product-feed-management-software
+  Compare 10 product feed management tools on published price, ChatGPT and Awin support, and who does the work. With a worked cost example for 5,000 products.
+- Product Feed Management Software and Service | Trajekt: https://www.trajekt.co.uk/product-feed-management
+  Product feed management for UK brands: specialists run your Google, Meta, Awin and AI feeds from £300 a month, or run them yourself, free for 90 days.
+- Product Feed Optimisation: What to Fix First | Trajekt: https://www.trajekt.co.uk/product-feed-optimisation
+  Product feed optimisation in the order that pays: identifiers, titles, images, categories and labels, with before and after examples and how to test each one.
+- Product Title Optimisation: Google Shopping | Trajekt: https://www.trajekt.co.uk/product-title-optimisation
+  Write Google Shopping titles that get clicked. The optimal structure for every UK product category, the mistakes to avoid, and how to apply it at scale.
+- Reynolds POWER Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/reynolds-power-vehicle-feed
+  Get your Reynolds POWER stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
+- Shopify Google Shopping Feed: Easy Setup | Trajekt: https://www.trajekt.co.uk/shopify-google-shopping
+  Connect Shopify to Google Shopping the right way, full metafield access, title rules and custom labels. Get a feed that converts, not just one that validates.
+- Shopify Product Feed for Google, Meta and ChatGPT | Trajekt: https://www.trajekt.co.uk/shopify-product-feed
+  One Shopify connection, every feed: Google Shopping, Meta, ChatGPT, TikTok and more, built from the Admin API and refreshed daily. Free for 90 days, no card.
+- Snapchat Product Feed: Dynamic Ads Catalogue UK | Trajekt: https://www.trajekt.co.uk/snapchat-product-feed
+  Reach 18-34s on Snapchat with Dynamic Product Ads. Trajekt builds the Snapchat catalogue feed from your Shopify or WooCommerce store and keeps it current.
+- Merchant Center Supplemental Feeds: How and When | Trajekt: https://www.trajekt.co.uk/supplemental-feed
+  What a Google Shopping supplemental feed is, when to use one, and how to set it up in Merchant Center to fix and enrich data without touching your primary feed.
+- Tekion ARC Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/tekion-vehicle-feed
+  Get your Tekion ARC stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
+- Terms of Service | Trajekt Product Feed Management: https://www.trajekt.co.uk/terms
+  The terms that govern your use of Trajekt's product feed platform and managed feed services, including accounts, billing, acceptable use and liability.
+- TikTok Shop Product Feed for UK Sellers | Trajekt: https://www.trajekt.co.uk/tiktok-shopping-feed
+  Build your TikTok Shop UK product feed in the right CSV format from Shopify or WooCommerce, and keep stock and prices updated daily. Free for 90 days.
+- Titan DMS Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/titan-dms-vehicle-feed
+  Get your Titan DMS stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
+- Free Product Feed Tools: Checkers and Error Guides | Trajekt: https://www.trajekt.co.uk/tools
+  Free tools for product feeds: score your feed in seconds, decode Merchant Center and Meta errors, validate GTINs in bulk and check Shopping titles.
+- Used Car Dealer Feed: Google & Meta Vehicle Ads | Trajekt: https://www.trajekt.co.uk/used-car-dealer-feed
+  Independent used car dealer? Get your forecourt into Google and Meta Vehicle Ads with an auto-updating feed, UK VIN handling and sold-stock removal.
+- Vehicle Ads UK: Google, Meta and Microsoft Compared | Trajekt: https://www.trajekt.co.uk/vehicle-ads-guide
+  Vehicle ads for UK dealers compared: Google, Meta and Microsoft side by side, with UK status, feed fields, costs and which to launch first by dealer type.
+- Vehiso Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/vehiso-vehicle-feed
+  Get your Vehiso stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
+- Channable Alternative: Trajekt vs Channable | Trajekt: https://www.trajekt.co.uk/vs/channable
+  Channable vs Trajekt on plans, channels, ChatGPT ads, Awin and managed service, checked December 2026, with an honest view of which suits which UK store.
+- ChannelAdvisor Alternative for Product Feeds | Trajekt: https://www.trajekt.co.uk/vs/channeladvisor
+  ChannelAdvisor is now Rithum, a marketplace and commerce platform. See where it fits, when a feed service is enough, and how Trajekt compares on price.
+- DataFeedWatch Alternative: Trajekt vs DataFeedWatch | Trajekt: https://www.trajekt.co.uk/vs/datafeedwatch
+  DataFeedWatch vs Trajekt on price, channels, managed service, ChatGPT and vehicle feeds. Facts checked December 2026, with when each is the better choice.
+- Feedonomics Alternatives: 7 Options for the UK | Trajekt: https://www.trajekt.co.uk/vs/feedonomics
+  Seven Feedonomics alternatives compared for UK brands: managed services, self-serve tools and enterprise platforms, with published prices and how to switch.
+- Feedoptimise Alternative: Trajekt vs Feedoptimise | Trajekt: https://www.trajekt.co.uk/vs/feedoptimise
+  Feedoptimise vs Trajekt on price, managed help, ChatGPT, Awin and vehicle feeds, checked December 2026. Two UK options compared with a worked price example.
+- Trajekt vs Other Feed Tools: Comparisons | Trajekt: https://www.trajekt.co.uk/vs
+  Compare Trajekt with Feedonomics, Channable, DataFeedWatch and other feed tools on channels, pricing and support, or let us run your feeds for you.
+- Simprosys Alternative: Trajekt vs Simprosys | Trajekt: https://www.trajekt.co.uk/vs/simprosys
+  Simprosys vs Trajekt on price, store platforms, channels, Awin and managed help, checked December 2026. When the cheaper app is enough, and when it is not.
+- WooCommerce Google Shopping: Connect Your Store | Trajekt: https://www.trajekt.co.uk/woocommerce-google-shopping
+  Connect WooCommerce to Google Merchant Center with full custom-attribute access, correct variable-product handling and title rules. Keep your feed current.
+- WooCommerce Product Feed for Every Channel | Trajekt: https://www.trajekt.co.uk/woocommerce-product-feed
+  Run Google Shopping, ChatGPT, Meta and TikTok feeds from one WooCommerce connection. Trajekt builds and updates every channel automatically. Free to start.

@@ -24,6 +24,8 @@ import related  # noqa: E402
 import faqx  # noqa: E402
 import corrections  # noqa: E402
 import claims  # noqa: E402
+import helpfix  # noqa: E402
+import llms  # noqa: E402
 CORR_MISS = []
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -289,6 +291,8 @@ def rework_ctas(h, path):
 
 def insert_panel(h, path):
     kind = cluster(path)
+    if path in dms.DMS:  # these pages already carry the managed/self-serve choice at the top; the panel repeated on all 14
+        return h
     if not kind or 'data-panel="' in h:
         return h
     panel = chrome.panel_html(kind, path)
@@ -436,7 +440,7 @@ META_ERRLIB_PICK = ["vehicle-missing-required-fields", "vehicle-invalid-vin", "v
 
 
 GVA_ERRLIB_PAGES = {"google-vehicle-ads-feed.html", "used-car-dealer-feed.html", "dms-vehicle-feeds.html", "for-automotive.html",
-                    "advertise-caravans.html", "advertise-motorhomes.html", "autotrader-alternatives.html"}
+                    "autotrader-alternatives.html"}
 GVA_ERRLIB_PICK = ["vehicle-price-mismatch", "vehicle-mileage-mismatch", "vehicle-availability-mismatch", "vehicle-mismatch",
                    "vehicle-description-page-errors", "vehicle-image-issues", "vehicle-store-code-issues",
                    "vehicle-missing-required-attribute", "vehicle-pending-data-quality-review"]
@@ -758,6 +762,7 @@ REMOVED = {"automanager-vehicle-feed", "dealercenter-vehicle-feed", "goxee-vehic
 # Thin duplicates merged into the stronger page (15 Dec 2026 quality review, content-plan-2027.md section 5).
 # The source page stops being built, links to it are rewritten to the target, and vercel.json 301s it.
 MERGED = {
+    "vs/feedseo": "vs",  # 20 Dec 2026: no working site or current information could be found for FeedSEO
     "vs/shoptimised": "vs",  # 18 Dec 2026: owner wants no mention of Shoptimised anywhere on the site
     "gtin-mpn-ean-guide": "blog/gtin-mpn-ean-which-identifiers",
     "custom-labels-guide": "blog/custom-labels-advanced-guide",
@@ -1181,6 +1186,7 @@ def build_page(path):
     h = apply_author(h, path)
     h = strip_removed(h, path)
     h = apply_shopify_connect(h, path)
+    h = helpfix.apply(h, path, CORR_MISS)
     h = apply_blog_rewrite(h, path)
     h = apply_seo(h, path, SEO_CTR)  # CTR pass (seo-ctr.json) wins over every earlier title/description
     h = apply_blog_index(h, path)
@@ -1192,7 +1198,7 @@ def build_page(path):
     # audit form endpoint
     h = h.replace('data-endpoint=""', f'data-endpoint="{AUDIT_API}"')
     # Sourced-claims sweep (claims.py): written against the final built page, so it runs last.
-    for _old, _new in claims.CLAIMS.get(path, []):
+    for _old, _new in ([] if path in corrections.REWRITTEN else claims.CLAIMS.get(path, [])):
         if _old in h:
             h = h.replace(_old, _new)
         elif _new not in h:
@@ -1264,9 +1270,34 @@ def autolink(h, path):
 TODAY = "2026-12-14"
 
 
+# Real "last changed" dates. The sitemap used to stamp one fixed date on 183 pages, which gives Google no reason
+# to recrawl a page we have just improved. The ledger keeps a hash of each page's own words (title, description
+# and body copy, not the nav, footer or related links); the date moves only when those words change.
+LASTMOD = BUILD / "data" / "lastmod.json"
+
+
+def content_hash(h):
+    import hashlib
+    a = h.find("<h1")
+    ends = [x for x in (h.find('class="fcp"'), h.find('class="related'), h.rfind("<footer")) if x > a]
+    body = re.sub(r"<(script|style|svg)\b.*?</\1>", "", h[a:min(ends)], flags=re.S)
+    text = re.sub(r"\W+", " ", htmllib.unescape(re.sub(r"<[^>]+>", " ", body)))
+    t = (re.search(r"<title>(.*?)</title>", h, re.S) or ["", ""])[1]
+    d = (re.search(r'<meta name="description" content="([^"]*)', h) or ["", ""])[1]
+    return hashlib.sha256(f"{t}|{d}|{text}".encode()).hexdigest()[:16]
+
+
+def content_date(ledger, p, h, fallback):
+    import datetime
+    k = content_hash(h)
+    if p not in ledger or ledger[p][0] != k:
+        ledger[p] = [k, datetime.date.today().isoformat()]
+    return ledger[p][1]
+
+
 def write_sitemap(pages):
-    """Regenerate sitemap.xml from the built pages: canonical URL of every indexable page.
-    Keeps main's lastmod unless the page is bespoke, SEO-overridden or new."""
+    """Regenerate sitemap.xml from the built pages: canonical URL of every indexable page, with its real change date."""
+    ledger = json.loads(LASTMOD.read_text()) if LASTMOD.exists() else {}
     old = {}
     try:
         for m in re.finditer(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", base_file("sitemap.xml")):
@@ -1282,8 +1313,8 @@ def write_sitemap(pages):
         if not c:
             continue
         url = c.group(1)
-        changed = (BUILD / "pages" / p).exists() or p in SEO or url not in old or p in GENERATED
-        rows.append((url, TODAY if changed else old[url]))
+        rows.append((url, content_date(ledger, p, h, old.get(url))))
+    LASTMOD.write_text(json.dumps(dict(sorted(ledger.items())), indent=0) + "\n")
     rows.sort(key=lambda r: (r[0] != "https://www.trajekt.co.uk/", r[0]))
     body = "".join(f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{d}</lastmod>\n  </url>\n" for u, d in rows)
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -1330,6 +1361,27 @@ def consent_default(h):
     return h[:i] + CONSENT_DEFAULT + "\n" + h[i:]
 
 
+def technical(h, path):
+    """Last pass on every page: the sitewide faults found by techaudit.py on 20 Dec 2026."""
+    if 'id="main-content"' not in h:  # skip link went nowhere on 14 rebuilt posts
+        h = h.replace('<article class="post">', '<article class="post" id="main-content">', 1)
+    h = re.sub(r'(<iframe src="https://www\.googletagmanager\.com/ns\.html[^"]*")(?![^>]*title=)', r'\1 title="Google Tag Manager"', h)
+    if 'property="og:site_name"' not in h:
+        h = re.sub(r'(<meta property="og:type"[^>]*>)', r'\1\n<meta property="og:site_name" content="Trajekt">', h, count=1)
+    # Heading outline: a jump such as h2 to h4 confuses screen readers and parsers. Keep the look, state the true level.
+    a, b = h.find("<h1"), h.rfind("<footer")
+    prev = [1]
+
+    def level(m):
+        n = int(m.group(1))
+        want = min(n, prev[0] + 1)
+        prev[0] = want
+        return m.group(0) if want == n or "aria-level" in m.group(2) else f'<h{n}{m.group(2)} role="heading" aria-level="{want}">'
+    if 0 <= a < b:
+        h = h[:a] + re.sub(r"<h([1-6])\b([^>]*)>", level, h[a:b]) + h[b:]
+    return h
+
+
 def main():
     global CSS_PATH, JS_PATH
     (ROOT / "assets").mkdir(exist_ok=True)
@@ -1359,6 +1411,9 @@ def main():
             miss.append((p, n1, n2))
         h = app_link_intent(h)
         h = consent_default(h)
+        # Source tracking goes after a #, so each page does not create its own crawlable /feed-audit?ref=... URL (site.js reads it)
+        h = technical(h, p)
+        h = re.sub(r'href="(?:https://www\.trajekt\.co\.uk)?/feed-audit\?ref=', 'href="/feed-audit#ref=', h)
         out = ROOT / p
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(h)
@@ -1369,6 +1424,7 @@ def main():
             cards.append(og_card((ROOT / p).read_text(), p))
     (BUILD / "og-cards.json").write_text(json.dumps(cards, indent=1))
     n = write_sitemap(pages)
+    llms.write(ROOT, pages)
     print(f"related links added on {n_rel} pages")
     if CORR_MISS:
         print("CORRECTIONS NOT APPLIED (source text changed):", CORR_MISS)

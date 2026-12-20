@@ -138,7 +138,7 @@ def audit_page(p):
 
 def main():
     pages = sorted(str(p.relative_to(ROOT)) for p in ROOT.rglob("*.html")
-                   if not any(x.startswith(("_", ".")) for x in p.relative_to(ROOT).parts) and p.name not in SKIP
+                   if not any(x.startswith(("_", ".")) or x == "reports" for x in p.relative_to(ROOT).parts) and p.name not in SKIP
                    and "node_modules" not in p.parts)
     rows = [r for r in (audit_page(p) for p in pages) if r]
     (Path(__file__).parent / "audit.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False))
@@ -175,7 +175,7 @@ if __name__ == "__main__":
 def structure():
     """Duplicate content, breadcrumbs, alt text and internal linking across the whole site."""
     pages = sorted(str(p.relative_to(ROOT)) for p in ROOT.rglob("*.html")
-                   if not any(x.startswith(("_", ".")) for x in p.relative_to(ROOT).parts) and p.name != "404.html")
+                   if not any(x.startswith(("_", ".")) or x == "reports" for x in p.relative_to(ROOT).parts) and p.name != "404.html")
     url = lambda p: "/" + p.replace("index.html", "").replace(".html", "").rstrip("/") if p != "index.html" else "/"
     urls = {url(p): p for p in pages}
     raw = {p: (ROOT / p).read_text(errors="ignore") for p in pages}

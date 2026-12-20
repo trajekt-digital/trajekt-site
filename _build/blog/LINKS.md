@@ -242,7 +242,6 @@
 /vs/datafeedwatch | DataFeedWatch Alternative: Trajekt vs DataFeedWatch
 /vs/feedonomics | Feedonomics Alternative: Trajekt vs Feedonomics
 /vs/feedoptimise | Feedoptimise Alternative: Trajekt vs Feedoptimise
-/vs/feedseo | FeedSEO Alternative: Trajekt vs FeedSEO Compared
 /vs | Trajekt vs Other Feed Tools: Comparisons
 /vs/shoptimised | Shoptimised Alternative: Trajekt vs Shoptimised
 /vs/simprosys | Simprosys Alternative: Trajekt vs Simprosys Compared

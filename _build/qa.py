@@ -25,6 +25,8 @@ def exists(href):
     cands = [ROOT / p, ROOT / (p + ".html"), ROOT / p / "index.html"]
     return any(c.exists() for c in cands)
 
+from schemacheck import schema_faults  # noqa: E402
+
 titles = Counter()
 for path in pages:
     h = (ROOT / path).read_text()
@@ -47,9 +49,12 @@ for path in pages:
         hard.append(f"{path}: nav/footer count {n_nav}/{n_foot}")
     for blk in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
         try:
-            json.loads(blk)
+            ld = json.loads(blk)
         except Exception as ex:
             hard.append(f"{path}: bad JSON-LD ({ex})")
+            continue
+        for why in schema_faults(ld):
+            hard.append(f"{path}: schema {why}")
     for href in re.findall(r'href="(/[^"]*)"', h):
         stats["links"] += 1
         if not exists(href):

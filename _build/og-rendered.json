@@ -7,19 +7,19 @@
 },
 "advertise-campervans": {
 "slug": "advertise-campervans",
-"title": "Advertise Campervans Online with Vehicle Ads",
+"title": "Advertise Campervans Online: UK Dealer Guide",
 "eyebrow": "Leisure vehicles",
 "photo": "1779293167665-a85241552daa"
 },
 "advertise-caravans": {
 "slug": "advertise-caravans",
-"title": "Advertise Caravans Online: Google & Meta Vehicle Ads",
+"title": "Advertise Caravans Online: Options for UK Dealers",
 "eyebrow": "Leisure vehicles",
 "photo": "1775641080262-1a4e3978a4b5"
 },
 "advertise-motorhomes": {
 "slug": "advertise-motorhomes",
-"title": "Advertise Motorhomes Online with Vehicle Ads",
+"title": "Advertise Motorhomes Online: UK Dealer Guide",
 "eyebrow": "Leisure vehicles",
 "photo": "1511533910568-be3ffdc229bb"
 },
@@ -99,7 +99,7 @@
 "slug": "blog-ai-enrich-10000-descriptions",
 "title": "How to Enrich 10,000 Product Descriptions with AI: Workflow, QA, Costs and Rules",
 "eyebrow": "Trajekt blog",
-"photo": "1460925895917-afdab827c52f"
+"photo": ""
 },
 "blog-ai-feed-rules-guide": {
 "slug": "blog-ai-feed-rules-guide",
@@ -423,7 +423,7 @@
 "slug": "feed-audit",
 "title": "Free Google Shopping Feed Checker and Validator",
 "eyebrow": "Managed feed management",
-"photo": "1551288049-bebda4e38f71"
+"photo": ""
 },
 "feed-disapprovals": {
 "slug": "feed-disapprovals",
@@ -499,7 +499,7 @@
 },
 "google-shopping-feed": {
 "slug": "google-shopping-feed",
-"title": "Google Shopping Feed Management for UK Stores",
+"title": "Google Shopping Feed UK: Requirements and Setup",
 "eyebrow": "Product feed management",
 "photo": "1483104879057-379b6c2fe5a2"
 },
@@ -543,7 +543,7 @@
 "slug": "help-ai-fill-attributes",
 "title": "Fill Missing Attributes With AI",
 "eyebrow": "Help centre",
-"photo": "1460925895917-afdab827c52f"
+"photo": ""
 },
 "help-ai-vs-manual-rules": {
 "slug": "help-ai-vs-manual-rules",
@@ -667,7 +667,7 @@
 },
 "help-marketplace-feeds": {
 "slug": "help-marketplace-feeds",
-"title": "Set Up Amazon, eBay & OnBuy Feeds",
+"title": "Product Data for Amazon, eBay and OnBuy",
 "eyebrow": "Help centre",
 "photo": "1441986300917-64674bd600d8"
 },
@@ -685,7 +685,7 @@
 },
 "help-microsoft-bing-setup": {
 "slug": "help-microsoft-bing-setup",
-"title": "Set Up a Microsoft/Bing Shopping Feed",
+"title": "Set Up a Microsoft Shopping Feed for Bing",
 "eyebrow": "Help centre",
 "photo": "1618143416214-16501f28d943"
 },
@@ -715,7 +715,7 @@
 },
 "help-pinterest-setup": {
 "slug": "help-pinterest-setup",
-"title": "Set Up a Pinterest Feed",
+"title": "Connect a Pinterest Product Feed",
 "eyebrow": "Help centre",
 "photo": "1631856954913-c751a44490ec"
 },
@@ -775,7 +775,7 @@
 },
 "help-tiktok-shop-setup": {
 "slug": "help-tiktok-shop-setup",
-"title": "Set Up a TikTok Shop Feed",
+"title": "Connect a TikTok Product Feed",
 "eyebrow": "Help centre",
 "photo": "1513884923967-4b182ef167ab"
 },
@@ -1285,7 +1285,7 @@
 },
 "microsoft-shopping-feed": {
 "slug": "microsoft-shopping-feed",
-"title": "Bing Shopping Feed: Microsoft Shopping Setup",
+"title": "Microsoft Merchant Center: Bing Shopping Feed",
 "eyebrow": "Product feed management",
 "photo": "1612817159576-986a0b7a4165"
 },
@@ -1375,7 +1375,7 @@
 },
 "product-feed-automation": {
 "slug": "product-feed-automation",
-"title": "Automated Product Feed Management: Set It Once, Every Channel",
+"title": "Product Feed Automation: How It Works in Practice",
 "eyebrow": "Product feed management",
 "photo": "1633218388467-539651dcf81f"
 },
@@ -1393,7 +1393,7 @@
 },
 "product-feed-management-software": {
 "slug": "product-feed-management-software",
-"title": "Product Feed Management Software UK: Free 90 Days",
+"title": "Product Feed Management Software: UK Tools Compared",
 "eyebrow": "Product feed management",
 "photo": "1772214832215-5597cc76876e"
 },
@@ -1405,7 +1405,7 @@
 },
 "product-feed-optimisation": {
 "slug": "product-feed-optimisation",
-"title": "Product Feed Optimisation: The Complete UK Guide",
+"title": "Product Feed Optimisation: What to Fix First",
 "eyebrow": "Product feed management",
 "photo": "1760344594784-60ff14035eb0"
 },
@@ -1495,13 +1495,13 @@
 },
 "vs-channable": {
 "slug": "vs-channable",
-"title": "Channable Alternative: Trajekt vs Channable Compared",
+"title": "Channable Alternative: Trajekt vs Channable",
 "eyebrow": "Compare",
 "photo": "1503945438517-f65904a52ce6"
 },
 "vs-channeladvisor": {
 "slug": "vs-channeladvisor",
-"title": "ChannelAdvisor Alternative: Trajekt vs Rithum",
+"title": "ChannelAdvisor Alternative for Product Feeds",
 "eyebrow": "Compare",
 "photo": "1621111848501-8d3634f82336"
 },
@@ -1513,7 +1513,7 @@
 },
 "vs-feedonomics": {
 "slug": "vs-feedonomics",
-"title": "Feedonomics Alternative for UK Brands: Compared",
+"title": "Feedonomics Alternatives: 7 Options for the UK",
 "eyebrow": "Compare",
 "photo": "1522071820081-009f0129c71c"
 },
@@ -1523,12 +1523,6 @@
 "eyebrow": "Compare",
 "photo": "1521737604893-d14cc237f11d"
 },
-"vs-feedseo": {
-"slug": "vs-feedseo",
-"title": "FeedSEO Alternative: Trajekt vs FeedSEO Compared",
-"eyebrow": "Compare",
-"photo": "1516321318423-f06f85e504b3"
-},
 "vs": {
 "slug": "vs",
 "title": "Trajekt vs Other Feed Tools: Comparisons",
@@ -1537,7 +1531,7 @@
 },
 "vs-simprosys": {
 "slug": "vs-simprosys",
-"title": "Simprosys Alternative: Trajekt vs Simprosys Compared",
+"title": "Simprosys Alternative: Trajekt vs Simprosys",
 "eyebrow": "Compare",
 "photo": "1630487656049-6db93a53a7e9"
 },

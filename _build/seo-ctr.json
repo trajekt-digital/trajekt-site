@@ -38,10 +38,6 @@
   "title": "Google Merchant Center Setup UK: Step-by-Step Guide | Trajekt",
   "description": "Set up Google Merchant Center in the UK step by step: account and website checks, feed submission, free listings and fixing disapprovals before they cost sales."
  },
- "product-feed-management-software.html": {
-  "title": "Product Feed Management Software UK: Free 90 Days | Trajekt",
-  "description": "Feed management software for Shopify, WooCommerce, Magento and BigCommerce. Google, Meta, TikTok and AI shopping from one place. Every plan free for 90 days."
- },
  "amazon-product-feed.html": {
   "title": "Amazon Product Feed UK: Automate Your Flat Files | Trajekt",
   "description": "Stop hand-editing Amazon flat files. Build your Amazon UK product feed from Shopify or WooCommerce with the right category template, stock and prices in sync."
@@ -57,18 +53,5 @@
  },
  "blog/gtin-mpn-ean-which-identifiers.html": {
   "title": "GTIN, MPN or EAN? Which Identifiers You Need | Trajekt"
- },
- "vs/feedonomics.html": {
-  "title": "Feedonomics Alternative for UK Brands: Compared | Trajekt",
-  "description": "Comparing Feedonomics alternatives? See how Trajekt compares on channels, pricing and support. Self-serve from £19 a month, or fully managed from £300."
- },
- "vs/channeladvisor.html": {
-  "description": "Comparing ChannelAdvisor (Rithum) alternatives? See how Trajekt compares on channels, pricing and support. Self-serve from £19 a month, or managed from £300."
- },
- "vs/channable.html": {
-  "description": "Comparing Channable alternatives? See how Trajekt compares on channels, pricing and support. Self-serve from £19 a month, or fully managed from £300."
- },
- "vs/simprosys.html": {
-  "description": "Comparing Simprosys alternatives? See how Trajekt compares on channels, pricing and support. Self-serve from £19 a month, or fully managed from £300."
  }
 }

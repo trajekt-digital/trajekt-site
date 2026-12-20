@@ -167,7 +167,10 @@
   var form = document.getElementById('audit-form');
   if (!form) return;
   var started = Date.now();
-  var q = new URLSearchParams(location.search);
+  /* Audit links carry their source page after a # (/feed-audit#ref=pricing), not in the query string:
+     Search Console showed Google crawling 57 copies of /feed-audit?ref=... (20 Dec 2026). Old ?ref= links still work. */
+  var qs = new URLSearchParams(location.search), hs = new URLSearchParams(/^#ref=/.test(location.hash) ? location.hash.slice(1) : '');
+  var q = { get: function (k) { return qs.get(k) || hs.get(k); } };
   var refField = form.querySelector('[name="page"]');
   if (refField) refField.value = q.get('ref') ? '/' + q.get('ref').replace(/^\//, '') : (document.referrer || '').replace(/^https?:\/\/[^/]+/, '') || location.pathname;
   var vertical = form.querySelector('[name="vertical"]');

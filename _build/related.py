@@ -52,6 +52,114 @@ EXTRA = {
     "pricing.html": ["/vs", "/about", "/for-ecommerce", "/product-feed-management-software"],
     "google-merchant-center.html": ["/merchant-center-errors/product-limit", "/feed-error-decoder"],
 }
+# 20 Dec 2026: pages the technical audit found with fewer than three content links pointing at them.
+for _p, _us in {
+    "blog/optimise-awin-product-data-feed.html": ["/affiliate-product-feeds"],
+    "shopify-google-shopping.html": ["/vs/simprosys"],
+    "awin-product-feed.html": [
+        "/affiliate-product-feeds"
+    ],
+    "motorbike-dealers.html": [
+        "/google-ads-motorbike-dealers"
+    ],
+    "for-automotive.html": [
+        "/google-ads-motorbike-dealers",
+        "/advertise-motorhomes",
+        "/advertise-caravans",
+        "/advertise-campervans",
+        "/help/vehicle-ads-setup"
+    ],
+    "tools.html": [
+        "/free-product-feed-tool"
+    ],
+    "product-feed-management-software.html": [
+        "/free-product-feed-tool",
+        "/product-feed-automation"
+    ],
+    "product-feed-automation.html": [
+        "/free-product-feed-tool",
+        "/help/ai-vs-manual-rules",
+        "/help/quick-start"
+    ],
+    "ai-product-feed-rules.html": [
+        "/help/ai-vs-manual-rules"
+    ],
+    "woocommerce-product-feed.html": [
+        "/help/connect-woocommerce"
+    ],
+    "woocommerce-google-shopping.html": [
+        "/help/connect-woocommerce"
+    ],
+    "amazon-product-feed.html": [
+        "/help/marketplace-feeds"
+    ],
+    "ebay-product-feed.html": [
+        "/vs/channeladvisor", "/help/marketplace-feeds"
+    ],
+    "onbuy-product-feed.html": [
+        "/vs/channeladvisor", "/help/marketplace-feeds"
+    ],
+    "meta-shopping-feed.html": [
+        "/help/meta-catalogue-setup"
+    ],
+    "instagram-shopping-feed.html": [
+        "/help/meta-catalogue-setup"
+    ],
+    "microsoft-shopping-feed.html": [
+        "/help/microsoft-bing-setup"
+    ],
+    "pinterest-product-feed.html": [
+        "/help/pinterest-setup"
+    ],
+    "tiktok-shopping-feed.html": [
+        "/help/tiktok-shop-setup"
+    ],
+    "integrations.html": [
+        "/help/quick-start",
+        "/help/security-api-credentials",
+        "/help"
+    ],
+    "how-it-works.html": [
+        "/help/quick-start",
+        "/help"
+    ],
+    "shopify-product-feed.html": [
+        "/help/security-api-credentials"
+    ],
+    "for-agencies.html": [
+        "/help/white-label",
+        "/product-feed-management-software"
+    ],
+    "feed-disapprovals.html": [
+        "/help/validation-warnings",
+        "/merchant-center-errors/account-suspended"
+    ],
+    "google-merchant-center.html": [
+        "/merchant-center-errors/account-suspended"
+    ],
+    "contact.html": [
+        "/help"
+    ],
+    "chatgpt-product-feed.html": [
+        "/perplexity-product-feed",
+        "/help/chatgpt-shopping-setup"
+    ],
+    "google-ai-mode-feed.html": [
+        "/perplexity-product-feed"
+    ],
+    "google-shopping-feed.html": [
+        "/product-feed-automation"
+    ],
+    "product-feed-optimisation.html": [
+        "/product-feed-automation",
+        "/product-feed-management-software"
+    ],
+    "custom-product-feed.html": [
+        "/criteo-product-feed",
+        "/affiliate-product-feeds"
+    ]
+}.items():
+    EXTRA.setdefault(_p, []).extend(_us)
 # Money page a blog post should point back to, by topic word.
 TOPIC = [("vehicle", "/for-automotive"), ("dealer", "/for-automotive"), ("caravan", "/for-automotive"), ("awin", "/awin-product-feed"),
          ("chatgpt", "/chatgpt-product-feed"), ("openai", "/chatgpt-product-feed"), ("ai", "/ai-product-feed-rules"),

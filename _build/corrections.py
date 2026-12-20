@@ -99,7 +99,16 @@ FIX = {
 }
 
 
+# Pages rebuilt from scratch on 20 Dec 2026 (_build/pages/): fixes written for their old copy no longer apply.
+REWRITTEN = {"product-feed-management-software.html", "product-feed-optimisation.html", "product-feed-automation.html",
+             "google-shopping-feed.html", "vs/feedonomics.html", "vs/datafeedwatch.html", "vs/channable.html",
+             "vs/feedoptimise.html", "vs/simprosys.html", "vs/channeladvisor.html",
+             "advertise-caravans.html", "advertise-motorhomes.html", "advertise-campervans.html"}
+
+
 def apply(h, path, warn):
+    if path in REWRITTEN:
+        return h
     for old, new in FIX.get(path, []):
         if old in h:
             h = h.replace(old, new)
@@ -202,4 +211,22 @@ FIX["privacy.html"].append((_H + "7. Your rights</h2>", _GOOGLE_PRIVACY + _NEXT 
 FIX.setdefault("terms.html", []).extend([
     ("Last updated: 1 July 2026", "Last updated: 18 December 2026"),
     (_H + "7. Limitation of liability</h2>", _CONNECTED_TERMS + _NEXT + _H + "7. Limitation of liability</h2>"),
+])
+
+
+# 20 Dec 2026: the contents list linked to #feed, which did not exist, and the page never said who can run the account.
+FIX.setdefault("google-merchant-center.html", []).extend([
+    ('<div class="step-card">\n <div class="step-num">6</div>', '<div class="step-card" id="feed">\n <div class="step-num">6</div>'),
+    ('<h2 id="faq" style="margin-bottom:32px">Frequently asked questions</h2>',
+     '''<h2 id="management" style="margin-bottom:16px">Google Merchant Center management in the UK</h2>
+<p style="margin-bottom:14px">Setting up takes an afternoon. Keeping an account healthy is a weekly job, and it usually goes wrong after a price change, a website update or a new product range. Whoever manages it, yourself or an agency, should do these things:</p>
+<ul style="margin:0 0 18px 20px;line-height:1.9">
+<li><strong>Every day:</strong> check that the feed ran, and that the number of approved products has not dropped.</li>
+<li><strong>Every week:</strong> read new issues, fix the cause in the feed, and check that prices and stock match the website.</li>
+<li><strong>Every month:</strong> review titles and images on products with views but few clicks, and check shipping and returns settings.</li>
+<li><strong>When something changes:</strong> test the feed after a new theme, platform, plugin or domain.</li>
+</ul>
+<p style="margin-bottom:14px"><strong>Choosing an agency.</strong> Ask whether you keep ownership of the account, whether they fix the feed or only report on it, how quickly they act on a warning, and what it costs. Nobody can promise that Google will lift a suspension, so be wary of anyone who does.</p>
+<p style="margin-bottom:40px">Trajekt\'s <a href="/managed-feed-management">managed service</a> covers the feed and Merchant Center from &pound;300 a month. Whoever runs it, keep the account in your own name and give them user access only.</p>
+<h2 id="faq" style="margin-bottom:32px">Frequently asked questions</h2>'''),
 ])

@@ -227,7 +227,7 @@ FOOTER_COLS = [
     ("Compare", [("vs Feedonomics", "/vs/feedonomics"), ("vs Channable", "/vs/channable"),
                  ("vs DataFeedWatch", "/vs/datafeedwatch"),
                  ("vs ChannelAdvisor", "/vs/channeladvisor"), ("vs Feedoptimise", "/vs/feedoptimise"),
-                 ("vs Simprosys", "/vs/simprosys"), ("vs FeedSEO", "/vs/feedseo")]),
+                 ("vs Simprosys", "/vs/simprosys")]),
     ("Company", [("About", "/about"), ("How it works", "/how-it-works"), ("Integrations", "/integrations"),
                  ("Help centre", "/help"), ("Blog", "/blog"), ("Contact", "/contact"), ("Sign in", APP_URL)]),
 ]

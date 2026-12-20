@@ -10,6 +10,7 @@ could not source; where the research found nothing, the copy says so.
 import html
 import re
 
+import dms_detail
 import structured
 
 E = html.escape
@@ -292,6 +293,15 @@ def apply(h, path):
     h = re.sub(r'(<button class="faq-q">Does it do Meta as well\?</button><div class="faq-a">).*?(</div>)',
                lambda m: m.group(1) + E(META_A.get(path, "Yes. We found no Meta vehicle catalogue feed from this system, so we build one from the same stock and run it alongside Google.")) + m.group(2), h, count=1, flags=re.S)
     h = re.sub(r'<div class="faq-item"><button class="faq-q">Where do I start\?</button><div class="faq-a">.*?</div></div>\s*', "", h, count=1, flags=re.S)
+    # 20 Dec 2026: system-specific stock routes and feed advice (dms_detail.py), placed before the FAQ. The two
+    # answers that were word for word the same on every system page come off: the hub answers them once.
+    more = dms_detail.section(path)
+    if more:
+        for q in (r"Is it UK-ready\?", r"Can you get my [^<]*\?"):
+            h = re.sub(r'<div class="faq-item"><button class="faq-q">' + q + r'</button><div class="faq-a">.*?</div></div>\s*', "", h, count=1, flags=re.S)
+        i = h.find('<div class="faq-list"')
+        i = h.rfind("<section", 0, i) if i > 0 else h.find("<footer")
+        h = h[:i] + more + h[i:]
     # one system-specific FAQ, in the page's own FAQ markup
     h = structured.append_faq(h, [(DMS[path][6], DMS[path][7])] + ([FAQ2[path]] if path in FAQ2 else []))
     return h
