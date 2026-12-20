@@ -4,8 +4,8 @@
 "2026-12-14"
 ],
 "about.html": [
-"9a0900e150d798cd",
-"2026-12-18"
+"2ed74e51b44ea232",
+"2026-12-20"
 ],
 "advertise-campervans.html": [
 "aabdedcd9baed2bb",
@@ -28,8 +28,8 @@
 "2026-12-16"
 ],
 "amazon-product-feed.html": [
-"6902cb9187248f12",
-"2026-12-16"
+"a929b3d477c1b8d6",
+"2026-12-20"
 ],
 "autopromotor-vehicle-feed.html": [
 "16e70d948bd107db",
@@ -44,12 +44,12 @@
 "2026-12-18"
 ],
 "bigcommerce-google-shopping.html": [
-"a1995e3bc7f16590",
-"2026-12-14"
+"33b0772bd36c7f8c",
+"2026-12-20"
 ],
 "bigcommerce-product-feed.html": [
-"ec71756b362a806e",
-"2026-12-16"
+"5dc321d8d5f084be",
+"2026-12-20"
 ],
 "blog/advertise-leisure-vehicles-online.html": [
 "9c5ca86dc7b727ce",
@@ -84,8 +84,8 @@
 "2026-12-14"
 ],
 "blog/bigcommerce-feed-management.html": [
-"eb32de8afc327e57",
-"2026-12-14"
+"ad08f56a074b77d3",
+"2026-12-20"
 ],
 "blog/chatgpt-checkout-pivot-what-it-means.html": [
 "71ad6b6b0bc761d2",
@@ -236,8 +236,8 @@
 "2026-12-14"
 ],
 "blog/woocommerce-google-shopping-guide.html": [
-"bbcd6f075eafb576",
-"2026-12-14"
+"a64ee68ce2876bdf",
+"2026-12-20"
 ],
 "blog/zero-impression-products-google-shopping.html": [
 "07bc8f7c3601b8bd",
@@ -260,8 +260,8 @@
 "2026-12-18"
 ],
 "criteo-product-feed.html": [
-"b51674645af481a8",
-"2026-12-16"
+"4070304dc5da3fd4",
+"2026-12-20"
 ],
 "custom-product-feed.html": [
 "2e2c305fbc82717a",
@@ -280,8 +280,8 @@
 "2026-12-20"
 ],
 "ebay-product-feed.html": [
-"740289e083fcce81",
-"2026-12-16"
+"7b81ec2cf54fb50b",
+"2026-12-20"
 ],
 "feed-audit.html": [
 "8cf929579ae14361",
@@ -296,24 +296,24 @@
 "2026-12-18"
 ],
 "for-agencies.html": [
-"063b3cc26db8ddf9",
-"2026-12-14"
+"712b2a2ff9690a34",
+"2026-12-20"
 ],
 "for-automotive.html": [
 "ea6932ea3b74d7a5",
 "2026-12-16"
 ],
 "for-ecommerce.html": [
-"45396111854b746d",
-"2026-12-16"
+"062d2518a7730acd",
+"2026-12-20"
 ],
 "for-fashion.html": [
-"b8e7f3a95eba194b",
-"2026-12-14"
+"3938a9408ef14312",
+"2026-12-20"
 ],
 "free-product-feed-tool.html": [
-"c26486faf99526bc",
-"2026-12-18"
+"b8bb5017c66ed562",
+"2026-12-20"
 ],
 "gemini-evolution-vehicle-feed.html": [
 "88c3e27f4022386f",
@@ -324,8 +324,8 @@
 "2026-12-18"
 ],
 "google-ai-mode-feed.html": [
-"2b6c0c2192065db9",
-"2026-12-16"
+"ce8aa862fe840c8e",
+"2026-12-20"
 ],
 "google-merchant-center.html": [
 "ed49452cfddf0494",
@@ -384,16 +384,16 @@
 "2026-12-20"
 ],
 "help/connect-magento-bigcommerce-prestashop.html": [
-"2837ec3ab46007c7",
-"2026-12-18"
+"58117601175059c5",
+"2026-12-20"
 ],
 "help/connect-shopify.html": [
 "c009e06dbeac3001",
 "2026-12-18"
 ],
 "help/connect-woocommerce.html": [
-"b6ec8e7ef860a511",
-"2026-12-18"
+"caa4a0df0c352bde",
+"2026-12-20"
 ],
 "help/custom-labels.html": [
 "30022f000a781776",
@@ -436,8 +436,8 @@
 "2026-12-18"
 ],
 "help/index.html": [
-"70989048e00804e8",
-"2026-12-18"
+"e082ce333bf3a9b9",
+"2026-12-20"
 ],
 "help/invite-team.html": [
 "71eca768d13e2433",
@@ -484,8 +484,8 @@
 "2026-12-20"
 ],
 "help/plans-and-limits.html": [
-"ff2fc10528dd774a",
-"2026-12-18"
+"5cc4727ed47c6173",
+"2026-12-20"
 ],
 "help/price-stock-mismatches.html": [
 "fd39d34fe2c9a3d5",
@@ -500,8 +500,8 @@
 "2026-12-18"
 ],
 "help/quick-start.html": [
-"a57991a6f2947e2a",
-"2026-12-18"
+"67cd4a68a5f11199",
+"2026-12-20"
 ],
 "help/rule-order.html": [
 "2f4249de965c64b6",
@@ -536,12 +536,12 @@
 "2026-12-18"
 ],
 "how-it-works.html": [
-"166650f1ca98920e",
+"d66adb518229fb14",
 "2026-12-20"
 ],
 "idealo-feed.html": [
-"c06460bad3ba1ec9",
-"2026-12-16"
+"05f4f51c18c442ed",
+"2026-12-20"
 ],
 "incadea-vehicle-feed.html": [
 "379578057bb3329a",
@@ -552,16 +552,16 @@
 "2026-12-18"
 ],
 "instagram-shopping-feed.html": [
-"b637af990916826d",
-"2026-12-16"
+"de81895e2db4b3f8",
+"2026-12-20"
 ],
 "integrations.html": [
-"7f2cb2cc1be06edb",
+"be36968fe17c9729",
 "2026-12-20"
 ],
 "kelkoo-feed.html": [
-"56d1960e7206a4e8",
-"2026-12-16"
+"058dd5248d8fb543",
+"2026-12-20"
 ],
 "keyloop-vehicle-feed.html": [
 "c52372b2d6b14525",
@@ -860,12 +860,12 @@
 "2026-12-18"
 ],
 "microsoft-shopping-feed.html": [
-"262faa60fb8fc768",
-"2026-12-18"
+"be716a64e84d79a1",
+"2026-12-20"
 ],
 "microsoft-vehicle-ads.html": [
-"946cc4e1218043e3",
-"2026-12-16"
+"f9214ce9663d1ab3",
+"2026-12-20"
 ],
 "motorbike-dealers.html": [
 "f16de17d547e1d54",
@@ -888,44 +888,44 @@
 "2026-12-16"
 ],
 "onbuy-product-feed.html": [
-"2ea95f1b1c388366",
-"2026-12-16"
+"8473bd449f34808a",
+"2026-12-20"
 ],
 "openai-ads.html": [
-"d0410b7a741877f0",
-"2026-12-18"
+"335e104b3f598ac3",
+"2026-12-20"
 ],
 "perplexity-product-feed.html": [
-"fca05a823b49ab29",
-"2026-12-16"
+"0c126b99c56f9628",
+"2026-12-20"
 ],
 "pinterest-product-feed.html": [
-"cbf00b36dd4f4c65",
-"2026-12-16"
+"b2560bda45c0e796",
+"2026-12-20"
 ],
 "prestashop-google-shopping.html": [
-"712926c56496cb60",
-"2026-12-14"
+"af506a9d0fbce64f",
+"2026-12-20"
 ],
 "prestashop-product-feed.html": [
-"b669c0b2a8032344",
-"2026-12-16"
+"a3fb5c9792ff85b8",
+"2026-12-20"
 ],
 "pricing.html": [
-"03f5553fa5298d40",
-"2026-12-18"
+"3d663243f9c47ce9",
+"2026-12-20"
 ],
 "privacy.html": [
-"56bb668e22e0360c",
-"2026-12-19"
+"eabb716f48bc49ca",
+"2026-12-20"
 ],
 "product-feed-automation.html": [
 "ed6727ab446f8224",
 "2026-12-20"
 ],
 "product-feed-fields.html": [
-"d4bacbba2e950042",
-"2026-12-18"
+"926c0c3384898aa2",
+"2026-12-20"
 ],
 "product-feed-glossary.html": [
 "c0e40907216da52d",
@@ -936,7 +936,7 @@
 "2026-12-20"
 ],
 "product-feed-management.html": [
-"3e780eda3717f2d3",
+"2df3dc1989934bc3",
 "2026-12-20"
 ],
 "product-feed-optimisation.html": [
@@ -952,16 +952,16 @@
 "2026-12-20"
 ],
 "shopify-google-shopping.html": [
-"56a2ae3251c7618b",
-"2026-12-14"
+"af5f684ebbc8b5a9",
+"2026-12-20"
 ],
 "shopify-product-feed.html": [
-"87c5e57d6993aebe",
-"2026-12-16"
+"3bd2be0f82c2f70c",
+"2026-12-20"
 ],
 "snapchat-product-feed.html": [
-"de548b4d82eb744d",
-"2026-12-16"
+"a8d0ed6b59934b20",
+"2026-12-20"
 ],
 "supplemental-feed.html": [
 "559c2d2a182ef6f9",
@@ -976,8 +976,8 @@
 "2026-12-18"
 ],
 "tiktok-shopping-feed.html": [
-"47c300e0651004e5",
-"2026-12-16"
+"c84270fa4fcef000",
+"2026-12-20"
 ],
 "titan-dms-vehicle-feed.html": [
 "131ac7778bda6fd6",
@@ -1032,11 +1032,11 @@
 "2026-12-20"
 ],
 "woocommerce-google-shopping.html": [
-"bef050f47795554f",
-"2026-12-14"
+"05b9948222f9ade8",
+"2026-12-20"
 ],
 "woocommerce-product-feed.html": [
-"5448940da32fbb67",
-"2026-12-16"
+"5e65ca9880742a1e",
+"2026-12-20"
 ]
 }

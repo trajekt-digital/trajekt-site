@@ -96,6 +96,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </style>
 <meta name="theme-color" content="#08080a">
 <link rel="preconnect" href="https://images.unsplash.com">
+
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What should I do if a product has no barcode at all?","acceptedAnswer":{"@type":"Answer","text":"Custom-made, handmade and own-brand products may genuinely have no GTIN. In that case, provide brand and MPN instead, and set the identifier exists field to false. That tells the channel not to expect a barcode for that product."}},{"@type":"Question","name":"Why is my barcode being flagged as invalid?","acceptedAnswer":{"@type":"Answer","text":"GTINs include a check digit, so a single typo makes the number invalid. Trajekt flags malformed identifiers for you. Correct them at source, or if the same mistake repeats across many products, fix it in bulk with a find and replace rule."}},{"@type":"Question","name":"My barcodes are stored in a Shopify metafield. Can Trajekt use them?","acceptedAnswer":{"@type":"Answer","text":"Yes. Make sure the field is read from your source and mapped to the feed's GTIN field. If the codes live in a Shopify metafield or a spare column, point a rule at that field so the values reach your output."}}]}</script>
 </head>
 <body>

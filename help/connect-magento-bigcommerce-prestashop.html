@@ -27,11 +27,11 @@
 <meta name="google-site-verification" content="mYo0kZVYjmc0syCSaVZJQ_J5CDAWYcdjkKAEsZ6JhR0">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Connect Magento, BigCommerce or PrestaShop | Trajekt Help</title>
-<meta name="description" content="How to connect Magento (Adobe Commerce), BigCommerce and PrestaShop stores to Trajekt so your full catalogue syncs automatically.">
+<meta name="description" content="Connect a Magento, BigCommerce or PrestaShop store to Trajekt by pasting the product feed link your store publishes. No API keys needed.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.trajekt.co.uk/help/connect-magento-bigcommerce-prestashop">
 <meta property="og:title" content="Connect Magento, BigCommerce or PrestaShop | Trajekt Help">
-<meta property="og:description" content="How to connect Magento (Adobe Commerce), BigCommerce and PrestaShop stores to Trajekt so your full catalogue syncs automatically.">
+<meta property="og:description" content="Connect a Magento, BigCommerce or PrestaShop store to Trajekt by pasting the product feed link your store publishes. No API keys needed.">
 <meta property="og:url" content="https://www.trajekt.co.uk/help/connect-magento-bigcommerce-prestashop">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Trajekt">
@@ -96,7 +96,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </style>
 <meta name="theme-color" content="#08080a">
 <link rel="preconnect" href="https://images.unsplash.com">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What permissions do the API credentials need?","acceptedAnswer":{"@type":"Answer","text":"None for Magento: Trajekt reads the product feed file your store publishes, so no Magento integration or access token is needed, only a username and password if the file is protected. For BigCommerce, use read scopes for Products and Inventory. For PrestaShop, generate a webservice key with read permissions. Trajekt does not need write access to orders, customers or checkout."}},{"@type":"Question","name":"Does Trajekt import configurable products and their variants from Magento?","acceptedAnswer":{"@type":"Answer","text":"Yes, as long as your source feed lists the simple products with a parent SKU or parent ID column. Map that column to item_group_id and each variant appears as its own row, grouped under its parent. If your feed extension only exports parent products, change its setting to include child products. Adobe Commerce stores work in the same way."}},{"@type":"Question","name":"My platform is not one of these. Can I still use Trajekt?","acceptedAnswer":{"@type":"Answer","text":"Yes. If your store runs on a different platform, you can feed Trajekt a CSV or XML file, or a Google Sheet, instead. A hosted file URL works best, because Trajekt re-fetches it on every run so catalogue updates flow through automatically."}}]}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need to create API credentials?","acceptedAnswer":{"@type":"Answer","text":"No. Trajekt reads the product feed file your store publishes. You only need a username and password if the file itself is protected."}},{"@type":"Question","name":"Will my variants come through?","acceptedAnswer":{"@type":"Answer","text":"Yes, as long as the file lists each variant on its own row with a parent ID or parent SKU. If it only lists parent products, change that setting in your extension, app or module."}},{"@type":"Question","name":"My platform is not one of these. Can I still use Trajekt?","acceptedAnswer":{"@type":"Answer","text":"Yes. Use any CSV or XML file, or a Google Sheet. A link works best, because Trajekt reads it again on every run."}}]}</script>
 </head>
 <body>
 <a id="skip-to-content" href="#main-content">Skip to main content</a>
@@ -162,19 +163,26 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <nav class="crumbs crumbs-flow" aria-label="Breadcrumb"><a href="/">Home</a><span class="sl" aria-hidden="true">/</span><a href="/help">Help</a><span class="sl" aria-hidden="true">/</span><span aria-current="page">Connect Magento, BigCommerce or PrestaShop</span></nav>
 <div class="badge badge-blue" style="margin-bottom:14px"> Getting started</div>
 <h1 style="margin-bottom:16px">Connect Magento, BigCommerce or PrestaShop</h1>
-<p class="kb-lede">Magento and Adobe Commerce stores connect through the product feed file they already publish, so there is nothing to install. The steps for BigCommerce and PrestaShop follow.</p>
+<p class="kb-lede">All three connect the same way: your store publishes a product feed file, and you paste its link into Trajekt. There are no API keys to create.</p>
 
-<h2>Magento / Adobe Commerce</h2>
-<p>Trajekt does not connect to the Magento API, so you do not create an integration or share an access token. It reads the XML or CSV product feed your store already publishes, usually made by a Google Shopping or product feed extension, or by a scheduled export your developer sets up.</p><ol><li>Find your feed&#8217;s web address, for example <code>https://www.mystore.co.uk/media/feeds/products.xml</code>, and open it in a browser to check it lists your products.</li><li>In Trajekt, create a feed, choose the <em>XML / Google</em> source (it takes CSV too) and paste the address into <em>Feed URL</em>. If the file is password protected, add its username and password.</li><li>Map the columns: which one is the title, price, image, link and so on. Map a parent SKU column to <code>item_group_id</code> so the variants of configurable products group correctly.</li><li>Choose your outputs, such as Google Shopping, Meta or Awin, and schedule the feed. Set your extension to regenerate its file shortly before each Trajekt run.</li></ol><p>More detail: the <a href="/magento-product-feed">Magento product feed</a> overview and the <a href="/magento-google-shopping">Magento Google Shopping guide</a>.</p>
-<h2>BigCommerce</h2>
-<p>In BigCommerce, create a <em>Store-level API account</em> under <em>Settings to API accounts</em> with read scopes for Products and Inventory. Add the API path and access token to a BigCommerce source in Trajekt.</p>
-<h2>PrestaShop</h2>
-<p>Enable the PrestaShop Webservice under <em>Advanced Parameters to Webservice</em>, generate a key with read permissions, and add it to a PrestaShop source in Trajekt along with your store URL.</p>
+<h2>Find your feed link</h2>
+<h3>Magento and Adobe Commerce</h3>
+<p>Use the feed made by your Google Shopping or product feed extension, or by a scheduled export your developer sets up. The address often looks like <code>https://www.mystore.co.uk/media/feeds/products.xml</code>. See the <a href="/magento-product-feed">Magento product feed</a> overview and the <a href="/magento-google-shopping">Magento Google Shopping guide</a>.</p>
+<h3>BigCommerce</h3>
+<p>Use a feed app from the BigCommerce App Marketplace to create a Google Shopping feed with variants included, then copy the link it gives you. See the <a href="/bigcommerce-product-feed">BigCommerce product feed</a> overview.</p>
+<h3>PrestaShop</h3>
+<p>Install a Google Shopping feed module from PrestaShop Addons, generate a feed with combinations included, and copy its link. See the <a href="/prestashop-product-feed">PrestaShop product feed</a> overview.</p>
+<h2>Add it to Trajekt</h2>
+<ol class="kb-steps">
+<li>Open the link in a browser and check it lists your products.</li>
+<li>In Trajekt, create a feed, choose the <em>XML / Google</em> source (it takes CSV too) and paste the link into <em>Feed URL</em>. If the file is password protected, add its username and password.</li>
+<li>Map the columns: title, price, image, link and so on. Map the parent ID or parent SKU to <code>item_group_id</code> so variants group correctly.</li>
+<li>Choose your outputs, such as Google Shopping, Meta or Awin, and set a schedule that runs shortly after your store rebuilds its file.</li>
+</ol>
 <h2>Not listed?</h2>
-<p>If you're on a different platform, you can still use Trajekt by feeding it a <a href="/help/import-from-file">CSV, XML file or Google Sheet</a>.</p>
+<p>Any platform that can publish a CSV or XML file works the same way. You can also <a href="/help/import-from-file">upload a file or use a Google Sheet</a>.</p>
 
-
-<div class="kb-faq"><h2>Common questions</h2><div class="x-faq"><details><summary>What permissions do the API credentials need?</summary><div class="a"><p>None for Magento: Trajekt reads the product feed file your store publishes, so no Magento integration or access token is needed, only a username and password if the file is protected. For BigCommerce, use read scopes for Products and Inventory. For PrestaShop, generate a webservice key with read permissions. Trajekt does not need write access to orders, customers or checkout.</p></div></details><details><summary>Does Trajekt import configurable products and their variants from Magento?</summary><div class="a"><p>Yes, as long as your source feed lists the simple products with a parent SKU or parent ID column. Map that column to item_group_id and each variant appears as its own row, grouped under its parent. If your feed extension only exports parent products, change its setting to include child products. Adobe Commerce stores work in the same way.</p></div></details><details><summary>My platform is not one of these. Can I still use Trajekt?</summary><div class="a"><p>Yes. If your store runs on a different platform, you can feed Trajekt a CSV or XML file, or a Google Sheet, instead. A hosted file URL works best, because Trajekt re-fetches it on every run so catalogue updates flow through automatically.</p></div></details></div></div>
+<div class="kb-faq"><h2>Common questions</h2><div class="x-faq"><details><summary>Do I need to create API credentials?</summary><div class="a"><p>No. Trajekt reads the product feed file your store publishes. You only need a username and password if the file itself is protected.</p></div></details><details><summary>Will my variants come through?</summary><div class="a"><p>Yes, as long as the file lists each variant on its own row with a parent ID or parent SKU. If it only lists parent products, change that setting in your extension, app or module.</p></div></details><details><summary>My platform is not one of these. Can I still use Trajekt?</summary><div class="a"><p>Yes. Use any CSV or XML file, or a Google Sheet. A link works best, because Trajekt reads it again on every run.</p></div></details></div></div>
 <div class="kb-related"><h3>Related articles</h3><a href="/magento-product-feed">Magento feed overview <span style="color:var(--t3)"></span></a><a href="/bigcommerce-product-feed">BigCommerce feed overview <span style="color:var(--t3)"></span></a><a href="/prestashop-product-feed">PrestaShop feed overview <span style="color:var(--t3)"></span></a></div>
 <div class="kb-contact"><div><strong>Still stuck?</strong> We answer fast, and we&#8217;re UK-based.</div><a href="/contact" class="btn btn-primary">Contact support</a></div>
 </article>

@@ -4,8 +4,8 @@
   "url": "/about",
   "title": "About Trajekt: UK-Built Product Feed Management | Trajekt",
   "tlen": 57,
-  "desc": "Meet Trajekt, the UK-built product feed platform for Google Shopping, ChatGPT, Meta, TikTok and 12+ channels. Built by UK merchants, for UK merchants.",
-  "dlen": 150,
+  "desc": "Meet Trajekt, the UK product feed company. Run Google, Meta, ChatGPT and Awin feeds yourself, or have our specialists build and manage every feed for you.",
+  "dlen": 154,
   "h1": [
    "Built in the UK for UK merchants"
   ],
@@ -17,7 +17,7 @@
    "Gav Lowther, founder",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 527,
+  "words": 533,
   "kw": "about trajekt",
   "kw_title_front": true,
   "kw_h1": false,
@@ -39,7 +39,7 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
-  "desc_has_number": true,
+  "desc_has_number": false,
   "title_has_number": false
  },
  {
@@ -282,8 +282,8 @@
   "url": "/amazon-product-feed",
   "title": "Amazon Product Feed UK: Automate Your Flat Files | Trajekt",
   "tlen": 58,
-  "desc": "Stop hand-editing Amazon flat files. Build your Amazon UK product feed from Shopify or WooCommerce with the right category template, stock and prices in sync.",
-  "dlen": 158,
+  "desc": "Amazon UK product data prepared in the right category template: titles, bullet points, barcodes, variations and prices, built by our team from your products.",
+  "dlen": 157,
   "h1": [
    "Amazon product feed with the right category templates and fields"
   ],
@@ -296,11 +296,11 @@
    "Get your products onto Amazon UK today",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1265,
+  "words": 1309,
   "kw": "amazon product feed uk",
   "kw_title_front": true,
   "kw_h1": true,
-  "kw_desc": true,
+  "kw_desc": false,
   "kw_first100": true,
   "kw_h2": true,
   "kw_url": true,
@@ -490,7 +490,7 @@
    "Connect BigCommerce to Google Shopping today",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 957,
+  "words": 899,
   "kw": "bigcommerce google shopping",
   "kw_title_front": true,
   "kw_h1": true,
@@ -521,8 +521,8 @@
   "url": "/bigcommerce-product-feed",
   "title": "BigCommerce Product Feed for Every Channel | Trajekt",
   "tlen": 52,
-  "desc": "Run Google Shopping, ChatGPT, Meta and TikTok feeds from one BigCommerce connection. Trajekt builds and updates every channel automatically. Free to start.",
-  "dlen": 155,
+  "desc": "Turn your BigCommerce product feed into clean Google, Meta, ChatGPT and Awin feeds, with variants, barcodes and sale prices right. Free for 90 days.",
+  "dlen": 148,
   "h1": [
    "All your channel feeds from one BigCommerce connection"
   ],
@@ -533,15 +533,15 @@
    "How BigCommerce data maps to feed attributes",
    "Common BigCommerce feed problems: and how Trajekt fixes them",
    "Prefer a specialist to run your feeds?",
-   "Connect your BigCommerce store to every channel today",
+   "Put your BigCommerce feed to work",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1428,
+  "words": 1462,
   "kw": "bigcommerce product feed for every channel",
   "kw_title_front": true,
   "kw_h1": false,
   "kw_desc": false,
-  "kw_first100": true,
+  "kw_first100": false,
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 0,
@@ -558,7 +558,7 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
-  "desc_has_number": false,
+  "desc_has_number": true,
   "title_has_number": false
  },
  {
@@ -986,7 +986,7 @@
    "A BigCommerce feed setup checklist",
    "Related reading"
   ],
-  "words": 5595,
+  "words": 5605,
   "kw": "bigcommerce feed management guide for uk stores",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2886,7 +2886,7 @@
    "Setup checklist for a UK WooCommerce store",
    "Related reading"
   ],
-  "words": 5685,
+  "words": 5677,
   "kw": "woocommerce google shopping guide (2026)",
   "kw_title_front": true,
   "kw_h1": true,
@@ -3145,8 +3145,8 @@
   "url": "/criteo-product-feed",
   "title": "Criteo Product Feed: Set Up Dynamic Retargeting | Trajekt",
   "tlen": 57,
-  "desc": "Build a Criteo product feed for dynamic retargeting: the fields Criteo needs, how to keep prices and stock in sync, and automatic updates from your store.",
-  "dlen": 154,
+  "desc": "Criteo product feeds for dynamic retargeting: the fields Criteo needs, image sizes, categories and prices, and a custom feed built by our team.",
+  "dlen": 143,
   "h1": [
    "Power your Criteo dynamic retargeting with a clean, complete feed"
   ],
@@ -3158,7 +3158,7 @@
    "Power your Criteo retargeting with a clean, complete product feed",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1100,
+  "words": 1144,
   "kw": "criteo product feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3167,7 +3167,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 3,
-  "density": 0.82,
+  "density": 0.79,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -3371,10 +3371,10 @@
   "url": "/ebay-product-feed",
   "title": "eBay Product Feed: List Your Catalogue on eBay | Trajekt",
   "tlen": 56,
-  "desc": "Build an eBay product feed from Shopify or WooCommerce: the fields eBay UK needs, category mapping, and keeping stock and prices in sync automatically.",
-  "dlen": 151,
+  "desc": "eBay UK product data prepared for you: the fields eBay needs, item specifics for each category, titles and prices, built by our team from your products.",
+  "dlen": 152,
   "h1": [
-   "Your products on eBay: synced automatically from your store"
+   "Your product data, ready for eBay"
   ],
   "n_h1": 1,
   "h2": [
@@ -3385,16 +3385,16 @@
    "List your products on eBay UK today",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1245,
+  "words": 1288,
   "kw": "ebay product feed",
   "kw_title_front": true,
   "kw_h1": false,
-  "kw_desc": true,
+  "kw_desc": false,
   "kw_first100": true,
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 2,
-  "density": 0.48,
+  "density": 0.47,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -3562,7 +3562,7 @@
    "Manage all your clients' feeds in one place",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1615,
+  "words": 1619,
   "kw": "feed management for ppc agencies, white-label",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3642,8 +3642,8 @@
   "url": "/for-ecommerce",
   "title": "Product Feed Management for Ecommerce Teams | Trajekt",
   "tlen": 53,
-  "desc": "Manage every channel feed without a developer. Connect Shopify, WooCommerce or Magento and run Google, ChatGPT, Meta and TikTok from one place. Free to start.",
-  "dlen": 158,
+  "desc": "Run your Google, Meta, ChatGPT and Awin product feeds without a developer. Connect Shopify in one click, or paste a feed link from any other platform.",
+  "dlen": 150,
   "h1": [
    "All your feeds managed without a developer"
   ],
@@ -3655,7 +3655,7 @@
    "Start managing all your feeds in one place",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1294,
+  "words": 1232,
   "kw": "product feed management for ecommerce teams",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3676,7 +3676,7 @@
   "faq_schema": 14,
   "faq_only_schema": [],
   "faq_only_visible": [],
-  "desc_has_cta": true,
+  "desc_has_cta": false,
   "desc_has_number": false,
   "title_has_number": false
  },
@@ -3700,12 +3700,12 @@
    "Fashion feed management that handles the hard parts",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1112,
+  "words": 1126,
   "kw": "fashion product feed management",
   "kw_title_front": true,
   "kw_h1": false,
   "kw_desc": false,
-  "kw_first100": true,
+  "kw_first100": false,
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 0,
@@ -3747,7 +3747,7 @@
    "Start for free: no card, no expiry, no catch",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 958,
+  "words": 977,
   "kw": "free product feed tool",
   "kw_title_front": true,
   "kw_h1": true,
@@ -3756,7 +3756,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.42,
+  "density": 0.41,
   "schema_types": {
    "WebPage": 1,
    "BreadcrumbList": 1,
@@ -3881,7 +3881,7 @@
    "Optimise your product feed for Google AI Mode today",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1305,
+  "words": 1294,
   "kw": "google ai mode shopping",
   "kw_title_front": true,
   "kw_h1": false,
@@ -3993,8 +3993,8 @@
    "WebPage": 1,
    "BreadcrumbList": 1,
    "SoftwareApplication": 1,
-   "FAQPage": 1,
-   "WebApplication": 1
+   "WebApplication": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [
@@ -4549,21 +4549,20 @@
   "url": "/help/connect-magento-bigcommerce-prestashop",
   "title": "Connect Magento, BigCommerce or PrestaShop | Trajekt Help",
   "tlen": 57,
-  "desc": "How to connect Magento (Adobe Commerce), BigCommerce and PrestaShop stores to Trajekt so your full catalogue syncs automatically.",
-  "dlen": 129,
+  "desc": "Connect a Magento, BigCommerce or PrestaShop store to Trajekt by pasting the product feed link your store publishes. No API keys needed.",
+  "dlen": 136,
   "h1": [
    "Connect Magento, BigCommerce or PrestaShop"
   ],
   "n_h1": 1,
   "h2": [
-   "Magento / Adobe Commerce",
-   "BigCommerce",
-   "PrestaShop",
+   "Find your feed link",
+   "Add it to Trajekt",
    "Not listed?",
    "Common questions",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 565,
+  "words": 444,
   "kw": "connect magento, bigcommerce or prestashop",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4572,7 +4571,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.88,
+  "density": 1.13,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4638,20 +4637,21 @@
   "url": "/help/connect-woocommerce",
   "title": "Connect Your WooCommerce Store | Trajekt Help",
   "tlen": 45,
-  "desc": "Connect a WooCommerce (WordPress) store to Trajekt using REST API keys so your products, variations and categories flow through automatically.",
-  "dlen": 142,
+  "desc": "Connect a WooCommerce store to Trajekt with the product feed link from your feed plugin: what to export, where to paste it and how to fix common problems.",
+  "dlen": 154,
   "h1": [
    "Connect your WooCommerce store"
   ],
   "n_h1": 1,
   "h2": [
-   "Generate your API keys",
-   "Add the connection to Trajekt",
-   "If your host blocks the API",
+   "1. Create a product feed in WordPress",
+   "2. Copy the feed link",
+   "3. Paste it into Trajekt",
+   "If Trajekt cannot read the link",
    "Common questions",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 410,
+  "words": 464,
   "kw": "connect your woocommerce store",
   "kw_title_front": true,
   "kw_h1": true,
@@ -4660,7 +4660,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.98,
+  "density": 0.86,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -4673,7 +4673,7 @@
   "faq_schema": 3,
   "faq_only_schema": [],
   "faq_only_visible": [],
-  "desc_has_cta": false,
+  "desc_has_cta": true,
   "desc_has_number": false,
   "title_has_number": false
  },
@@ -5136,7 +5136,7 @@
    "Can’t find your answer?",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1170,
+  "words": 1164,
   "kw": "help centre",
   "kw_title_front": true,
   "kw_h1": false,
@@ -5658,7 +5658,7 @@
    "Common questions",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 354,
+  "words": 347,
   "kw": "plans and limits",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5667,7 +5667,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.85,
+  "density": 0.86,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -5834,7 +5834,7 @@
    "Common questions",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 487,
+  "words": 459,
   "kw": "quick start",
   "kw_title_front": true,
   "kw_h1": true,
@@ -5843,7 +5843,7 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.41,
+  "density": 0.44,
   "schema_types": {
    "TechArticle": 1,
    "BreadcrumbList": 1,
@@ -6230,7 +6230,7 @@
    "See it working on your own products",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1000,
+  "words": 990,
   "kw": "how trajekt works",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6274,7 +6274,7 @@
    "Get your products listed on Idealo today",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1089,
+  "words": 1109,
   "kw": "idealo product feed for uk price comparison",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6411,7 +6411,7 @@
    "Connect your Instagram Shop to your product catalogue today",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1261,
+  "words": 1251,
   "kw": "instagram product catalogue feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -6441,23 +6441,23 @@
   "url": "/integrations",
   "title": "Integrations: Every Store & Channel | Trajekt",
   "tlen": 45,
-  "desc": "Connect Shopify, WooCommerce, Magento or any file, and publish to Google, ChatGPT, Meta, TikTok, Amazon and 20+ more. Every Trajekt integration in one place.",
-  "dlen": 157,
+  "desc": "Connect Shopify in one click or any platform by feed link. Ready-made Google, Meta, ChatGPT and Awin feeds, with custom feeds built for other channels.",
+  "dlen": 151,
   "h1": [
    "Every store in. Every channel out."
   ],
   "n_h1": 1,
   "h2": [
    "Connect your store or any file",
-   "Publish to 20+ channels",
+   "Channels we build feeds for",
    "One connection, not twenty",
    "Integration questions",
    "Related reading",
    "Prefer a specialist to run your feeds?",
-   "Connect your store, reach every channel",
+   "Connect your store and build your first feed",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 953,
+  "words": 940,
   "kw": "integrations",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6465,8 +6465,8 @@
   "kw_first100": false,
   "kw_h2": false,
   "kw_url": true,
-  "kw_count": 1,
-  "density": 0.1,
+  "kw_count": 0,
+  "density": 0.0,
   "schema_types": {
    "WebPage": 1,
    "BreadcrumbList": 1,
@@ -6479,7 +6479,7 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
-  "desc_has_number": true,
+  "desc_has_number": false,
   "title_has_number": false
  },
  {
@@ -6487,8 +6487,8 @@
   "url": "/kelkoo-feed",
   "title": "Kelkoo Shopping Feed: Price Comparison Feed UK | | Trajekt",
   "tlen": 58,
-  "desc": "Get listed on Kelkoo, a leading UK price-comparison engine. Trajekt builds the Kelkoo XML from your Shopify or WooCommerce catalogue and refreshes it daily.",
-  "dlen": 156,
+  "desc": "Get listed on Kelkoo, a leading UK price comparison engine: the fields Kelkoo needs, how matching works, and a custom feed built by our team.",
+  "dlen": 141,
   "h1": [
    "Get your products listed on the Kelkoo price comparison network"
   ],
@@ -6500,7 +6500,7 @@
    "Get your products listed on Kelkoo today",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1137,
+  "words": 1187,
   "kw": "kelkoo shopping feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -6509,7 +6509,7 @@
   "kw_h2": true,
   "kw_url": false,
   "kw_count": 1,
-  "density": 0.26,
+  "density": 0.25,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -10020,7 +10020,7 @@
    "Capture the Bing audience your Google ads are missing",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1302,
+  "words": 1339,
   "kw": "microsoft merchant center",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10029,7 +10029,7 @@
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 10,
-  "density": 2.3,
+  "density": 2.24,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -10063,7 +10063,7 @@
    "Get your vehicle inventory live on Microsoft Bing today",
    "How healthy is your vehicle feed?"
   ],
-  "words": 1331,
+  "words": 1376,
   "kw": "microsoft vehicle ads",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10072,7 +10072,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 6,
-  "density": 1.35,
+  "density": 1.31,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -10323,8 +10323,8 @@
   "url": "/onbuy-product-feed",
   "title": "OnBuy Product Feed: UK Marketplace Setup | Trajekt",
   "tlen": 50,
-  "desc": "List your products on OnBuy with a correctly formatted product feed: the fields OnBuy needs, category mapping and automatic stock and price updates.",
-  "dlen": 148,
+  "desc": "OnBuy product data prepared for you: the CSV fields OnBuy needs, barcode matching, category mapping, fees and plans explained for UK sellers.",
+  "dlen": 141,
   "h1": [
    "Get your products on OnBuy"
   ],
@@ -10337,16 +10337,16 @@
    "List your products on OnBuy today",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1275,
+  "words": 1310,
   "kw": "onbuy product feed",
   "kw_title_front": true,
   "kw_h1": false,
-  "kw_desc": true,
+  "kw_desc": false,
   "kw_first100": true,
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 2,
-  "density": 0.47,
+  "density": 0.46,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -10384,7 +10384,7 @@
    "Prefer a specialist to run your feeds?",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 2137,
+  "words": 2136,
   "kw": "chatgpt ads (openai ads)",
   "kw_title_front": true,
   "kw_h1": true,
@@ -10427,7 +10427,7 @@
    "Get your products visible in Perplexity AI shopping",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1186,
+  "words": 1223,
   "kw": "perplexity product feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -10457,8 +10457,8 @@
   "url": "/pinterest-product-feed",
   "title": "Pinterest Product Feed: Catalogue Setup Guide | Trajekt",
   "tlen": 55,
-  "desc": "Set up a Pinterest product feed and turn your catalogue into shoppable Pins. Built from Shopify or WooCommerce and updated automatically. Free for 90 days.",
-  "dlen": 155,
+  "desc": "Set up a Pinterest product feed and turn your catalogue into shoppable Pins: the fields Pinterest needs, and a feed built for you by our team.",
+  "dlen": 142,
   "h1": [
    "Pinterest product feed: turn your whole catalogue into shoppable Pins"
   ],
@@ -10471,7 +10471,7 @@
    "Turn your product catalogue into shoppable Pinterest Pins",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1115,
+  "words": 1152,
   "kw": "pinterest product feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -10480,7 +10480,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 4,
-  "density": 1.08,
+  "density": 1.04,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -10492,8 +10492,8 @@
   "faq_schema": 14,
   "faq_only_schema": [],
   "faq_only_visible": [],
-  "desc_has_cta": true,
-  "desc_has_number": true,
+  "desc_has_cta": false,
+  "desc_has_number": false,
   "title_has_number": false
  },
  {
@@ -10516,7 +10516,7 @@
    "Connect PrestaShop to Google Shopping today",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 938,
+  "words": 876,
   "kw": "prestashop google shopping feed setup",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10547,8 +10547,8 @@
   "url": "/prestashop-product-feed",
   "title": "PrestaShop Product Feed for Every Channel | Trajekt",
   "tlen": 51,
-  "desc": "Run Google Shopping, Meta and ChatGPT feeds from PrestaShop automatically. Trajekt connects via the API and keeps every channel current. Free to start.",
-  "dlen": 151,
+  "desc": "Turn your PrestaShop module's feed into clean Google, Meta, ChatGPT and Awin feeds, with combinations, EANs and prices right. Free for 90 days.",
+  "dlen": 143,
   "h1": [
    "PrestaShop feeds for every channel: generated automatically"
   ],
@@ -10559,10 +10559,10 @@
    "How PrestaShop data maps to feed attributes",
    "Common PrestaShop feed problems: and how Trajekt fixes them",
    "Prefer a specialist to run your feeds?",
-   "Connect your PrestaShop store to every channel",
+   "Put your PrestaShop feed to work",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1455,
+  "words": 1420,
   "kw": "prestashop product feed for every channel",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10584,7 +10584,7 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
-  "desc_has_number": false,
+  "desc_has_number": true,
   "title_has_number": false
  },
  {
@@ -10609,7 +10609,7 @@
    "How healthy is your Google Shopping feed?",
    "Related reading"
   ],
-  "words": 1468,
+  "words": 1529,
   "kw": "pricing",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10618,7 +10618,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 6,
-  "density": 0.41,
+  "density": 0.39,
   "schema_types": {
    "WebPage": 1,
    "SoftwareApplication": 1,
@@ -10702,7 +10702,7 @@
    "Get every field right, automatically",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1353,
+  "words": 1364,
   "kw": "google shopping feed specification",
   "kw_title_front": true,
   "kw_h1": false,
@@ -10852,7 +10852,7 @@
    "Product feed management, answered.",
    "Related reading"
   ],
-  "words": 3085,
+  "words": 3060,
   "kw": "product feed management software and service",
   "kw_title_front": true,
   "kw_h1": false,
@@ -11039,7 +11039,7 @@
    "Connect your Shopify store to Google Shopping today",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1294,
+  "words": 1298,
   "kw": "shopify google shopping feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -11071,8 +11071,8 @@
   "url": "/shopify-product-feed",
   "title": "Shopify Product Feed for Google, Meta and ChatGPT | Trajekt",
   "tlen": 59,
-  "desc": "One Shopify connection, every feed: Google Shopping, Meta, ChatGPT, TikTok and more, built from the Admin API and refreshed daily. Free for 90 days, no card.",
-  "dlen": 157,
+  "desc": "Connect Shopify in one click and build Google Shopping, Meta, ChatGPT and Awin feeds with your variants and metafields. Free for 90 days, no card needed.",
+  "dlen": 153,
   "h1": [
    "Shopify product feed for every channel, from one connection"
   ],
@@ -11083,10 +11083,10 @@
    "How Shopify data maps to feed attributes",
    "Common Shopify feed problems: and how Trajekt fixes them",
    "Prefer a specialist to run your feeds?",
-   "Connect your Shopify store to every channel today",
+   "Connect your Shopify store today",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1623,
+  "words": 1614,
   "kw": "shopify product feed for google, meta and chatgpt",
   "kw_title_front": true,
   "kw_h1": false,
@@ -11116,8 +11116,8 @@
   "url": "/snapchat-product-feed",
   "title": "Snapchat Product Feed: Dynamic Ads Catalogue UK | Trajekt",
   "tlen": 57,
-  "desc": "Reach 18-34s on Snapchat with Dynamic Product Ads. Trajekt builds the Snapchat catalogue feed from your Shopify or WooCommerce store and keeps it current.",
-  "dlen": 154,
+  "desc": "Snapchat product catalogue feeds for UK shops: the fields Snapchat needs for Dynamic Product Ads, and a custom feed built for you by our team.",
+  "dlen": 142,
   "h1": [
    "Reach 18-34 year olds with personalised Dynamic Product Ads"
   ],
@@ -11129,7 +11129,7 @@
    "Reach UK's youth market with Snapchat Dynamic Ads",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1154,
+  "words": 1191,
   "kw": "snapchat product feed",
   "kw_title_front": true,
   "kw_h1": false,
@@ -11138,7 +11138,7 @@
   "kw_h2": true,
   "kw_url": true,
   "kw_count": 2,
-  "density": 0.52,
+  "density": 0.5,
   "schema_types": {
    "BreadcrumbList": 1,
    "WebPage": 1,
@@ -11151,7 +11151,7 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
-  "desc_has_number": true,
+  "desc_has_number": false,
   "title_has_number": false
  },
  {
@@ -11250,8 +11250,8 @@
   "url": "/tiktok-shopping-feed",
   "title": "TikTok Shop Product Feed for UK Sellers | Trajekt",
   "tlen": 49,
-  "desc": "Build your TikTok Shop UK product feed in the right CSV format from Shopify or WooCommerce, and keep stock and prices updated daily. Free for 90 days.",
-  "dlen": 150,
+  "desc": "TikTok product feeds for UK shops: required fields, price format, titles and video links, built for you by our team from your existing products.",
+  "dlen": 144,
   "h1": [
    "TikTok Shop product feed: get discovered on the For You page"
   ],
@@ -11264,7 +11264,7 @@
    "Get your products discovered on TikTok Shop today",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1296,
+  "words": 1367,
   "kw": "tiktok shop product feed for uk sellers",
   "kw_title_front": true,
   "kw_h1": false,
@@ -11285,8 +11285,8 @@
   "faq_schema": 14,
   "faq_only_schema": [],
   "faq_only_visible": [],
-  "desc_has_cta": true,
-  "desc_has_number": true,
+  "desc_has_cta": false,
+  "desc_has_number": false,
   "title_has_number": false
  },
  {
@@ -11847,8 +11847,8 @@
   "url": "/woocommerce-google-shopping",
   "title": "WooCommerce Google Shopping: Connect Your Store | Trajekt",
   "tlen": 57,
-  "desc": "Connect WooCommerce to Google Merchant Center with full custom-attribute access, correct variable-product handling and title rules. Keep your feed current.",
-  "dlen": 155,
+  "desc": "Connect WooCommerce to Google Merchant Center step by step: export variations, map barcodes, improve titles with rules and keep the feed current each day.",
+  "dlen": 154,
   "h1": [
    "Connect WooCommerce to Google Shopping: the complete guide"
   ],
@@ -11862,7 +11862,7 @@
    "Connect WooCommerce to Google Shopping today",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1068,
+  "words": 1078,
   "kw": "woocommerce google shopping",
   "kw_title_front": true,
   "kw_h1": true,
@@ -11894,8 +11894,8 @@
   "url": "/woocommerce-product-feed",
   "title": "WooCommerce Product Feed for Every Channel | Trajekt",
   "tlen": 52,
-  "desc": "Run Google Shopping, ChatGPT, Meta and TikTok feeds from one WooCommerce connection. Trajekt builds and updates every channel automatically. Free to start.",
-  "dlen": 155,
+  "desc": "Turn your WooCommerce feed plugin's link into clean Google, Meta, ChatGPT and Awin feeds, with variations, barcodes and sale prices right. Free for 90 days.",
+  "dlen": 156,
   "h1": [
    "All your channel feeds from one WooCommerce connection"
   ],
@@ -11906,15 +11906,15 @@
    "How WooCommerce data maps to feed attributes",
    "Common WooCommerce feed problems: and how Trajekt fixes them",
    "Prefer a specialist to run your feeds?",
-   "Connect your WooCommerce store to every channel",
+   "Put your WooCommerce feed to work",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 1503,
+  "words": 1542,
   "kw": "woocommerce product feed for every channel",
   "kw_title_front": true,
   "kw_h1": false,
   "kw_desc": false,
-  "kw_first100": true,
+  "kw_first100": false,
   "kw_h2": false,
   "kw_url": false,
   "kw_count": 0,
@@ -11931,7 +11931,7 @@
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,
-  "desc_has_number": false,
+  "desc_has_number": true,
   "title_has_number": false
  }
 ]

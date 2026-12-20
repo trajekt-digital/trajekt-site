@@ -25,6 +25,7 @@ import faqx  # noqa: E402
 import corrections  # noqa: E402
 import claims  # noqa: E402
 import helpfix  # noqa: E402
+import truth  # noqa: E402
 import llms  # noqa: E402
 CORR_MISS = []
 
@@ -1204,9 +1205,12 @@ def build_page(path):
         elif _new not in h:
             CORR_MISS.append((path, 'claim: ' + _old[:60]))
     # Merged pages (MERGED): runs last so links added by blog rewrites and claims are caught too.
+    h = truth.apply(h, path, CORR_MISS)  # what the app really does: connections and channels
+    h = structured.sync_faq(h)  # answers may have changed, so rebuild the FAQ data from the page
     h = rewrite_merged(h, path)
     h = autolink(h, path)
     h = insert_checker_promo(h, path)
+    truth.check(h, path, CORR_MISS)
     return h, (n1, n2)
 
 

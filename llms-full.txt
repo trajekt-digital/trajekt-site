@@ -18,7 +18,7 @@ Google Shopping, Meta and ChatGPT feeds as standard, with Microsoft, TikTok, pri
 
 ## The self-serve platform
 
-Trajekt also offers a self-serve platform for UK ecommerce merchants, dealers and agencies. It connects to Shopify in one click, reads products from WooCommerce, BigCommerce and Squarespace by store address, reads vehicle stock from Navigator DMS, and reads any other platform or system from an XML or CSV link or file. It builds correctly formatted feeds for Google, Meta, Awin and ChatGPT, checks them, and refreshes them daily or twice a day depending on plan.
+Trajekt also offers a self-serve platform for UK ecommerce merchants, dealers and agencies. It connects to Shopify in one click, reads vehicle stock from Navigator DMS, and reads every other platform, including WooCommerce, BigCommerce, PrestaShop and Magento, from the XML or CSV product feed it publishes. It builds correctly formatted feeds for Google, Meta, Awin and ChatGPT, checks them, and refreshes them daily or twice a day depending on plan.
 
 ## Who Trajekt is for
 
@@ -58,9 +58,8 @@ Microsoft, TikTok, Pinterest, Criteo, Kelkoo, Idealo, marketplaces, other affili
 ## Where product data comes from
 
 - Shopify: one-click connection with read-only access (products, variants, metafields, inventory)
-- WooCommerce, BigCommerce and Squarespace: by store address
 - Navigator DMS: vehicle stock
-- Magento / Adobe Commerce, PrestaShop and anything else: an XML or CSV link or file the system already produces. Guides: https://www.trajekt.co.uk/magento-product-feed and https://www.trajekt.co.uk/prestashop-product-feed
+- WooCommerce, BigCommerce, PrestaShop, Magento / Adobe Commerce and anything else: an XML or CSV link or file from a feed plugin, app, module or extension. No API keys. Guides: https://www.trajekt.co.uk/magento-product-feed and https://www.trajekt.co.uk/prestashop-product-feed
 
 ## Key features
 
@@ -213,7 +212,7 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
 ## Every page
 
 - About Trajekt: UK-Built Product Feed Management | Trajekt: https://www.trajekt.co.uk/about
-  Meet Trajekt, the UK-built product feed platform for Google Shopping, ChatGPT, Meta, TikTok and 12+ channels. Built by UK merchants, for UK merchants.
+  Meet Trajekt, the UK product feed company. Run Google, Meta, ChatGPT and Awin feeds yourself, or have our specialists build and manage every feed for you.
 - Advertise Campervans Online: UK Dealer Guide | Trajekt: https://www.trajekt.co.uk/advertise-campervans
   How UK dealers advertise campervans on Google and Meta: van or camper categories, titles that show the conversion, photo order and labels for campaigns.
 - Advertise Caravans Online: Options for UK Dealers | Trajekt: https://www.trajekt.co.uk/advertise-caravans
@@ -225,7 +224,7 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
 - AI Product Feed Rules: Enrich Your Feed with AI | Trajekt: https://www.trajekt.co.uk/ai-product-feed-rules
   Rewrite titles, enrich descriptions and fill missing attributes across thousands of products overnight with AI, no developer, you only pay for what changes.
 - Amazon Product Feed UK: Automate Your Flat Files | Trajekt: https://www.trajekt.co.uk/amazon-product-feed
-  Stop hand-editing Amazon flat files. Build your Amazon UK product feed from Shopify or WooCommerce with the right category template, stock and prices in sync.
+  Amazon UK product data prepared in the right category template: titles, bullet points, barcodes, variations and prices, built by our team from your products.
 - Autopromotor Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/autopromotor-vehicle-feed
   Get your Autopromotor stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
 - Auto Trader Alternatives for Dealers: Costs Compared | Trajekt: https://www.trajekt.co.uk/autotrader-alternatives
@@ -235,7 +234,7 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
 - BigCommerce Google Shopping: Feed Setup Guide | Trajekt: https://www.trajekt.co.uk/bigcommerce-google-shopping
   Connect BigCommerce to Google Shopping the right way, GTIN/UPC access, correct variant grouping and daily-refreshed feeds, with no developer time.
 - BigCommerce Product Feed for Every Channel | Trajekt: https://www.trajekt.co.uk/bigcommerce-product-feed
-  Run Google Shopping, ChatGPT, Meta and TikTok feeds from one BigCommerce connection. Trajekt builds and updates every channel automatically. Free to start.
+  Turn your BigCommerce product feed into clean Google, Meta, ChatGPT and Awin feeds, with variants, barcodes and sale prices right. Free for 90 days.
 - Advertise Caravans and Motorhomes Online: UK Guide | Trajekt: https://www.trajekt.co.uk/blog/advertise-leisure-vehicles-online
   Where UK caravan, motorhome and campervan dealers can advertise online: Google and Meta vehicle ads, feed fields for berths and MTPLM, UK price rules and costs.
 - Agentic Commerce Protocol (ACP) Explained | Trajekt: https://www.trajekt.co.uk/blog/agentic-commerce-protocol-explained
@@ -341,7 +340,7 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
 - Contact Trajekt: Get in Touch | Trajekt: https://www.trajekt.co.uk/contact
   Contact the Trajekt team. Questions about feed management, agency partnerships, enterprise pricing, or technical support, we respond personally.
 - Criteo Product Feed: Set Up Dynamic Retargeting | Trajekt: https://www.trajekt.co.uk/criteo-product-feed
-  Build a Criteo product feed for dynamic retargeting: the fields Criteo needs, how to keep prices and stock in sync, and automatic updates from your store.
+  Criteo product feeds for dynamic retargeting: the fields Criteo needs, image sizes, categories and prices, and a custom feed built by our team.
 - Custom Product Feeds for Any Platform | Trajekt: https://www.trajekt.co.uk/custom-product-feed
   Need your product data in a format nobody else supports? We build custom product feeds for any platform, marketplace or partner, then run and maintain them.
 - DealerKit Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/dealerkit-vehicle-feed
@@ -351,7 +350,7 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
 - DragonDMS Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/dragondms-vehicle-feed
   Get your DragonDMS stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
 - eBay Product Feed: List Your Catalogue on eBay | Trajekt: https://www.trajekt.co.uk/ebay-product-feed
-  Build an eBay product feed from Shopify or WooCommerce: the fields eBay UK needs, category mapping, and keeping stock and prices in sync automatically.
+  eBay UK product data prepared for you: the fields eBay needs, item specifics for each category, titles and prices, built by our team from your products.
 - Free Google Shopping Feed Checker and Validator | Trajekt: https://www.trajekt.co.uk/feed-audit
   Free product feed checker and validator for Google Shopping, Meta and Awin. Paste a feed URL to score titles, GTINs, prices, images and required fields.
 - Fix Google Shopping Feed Disapprovals | Trajekt: https://www.trajekt.co.uk/feed-disapprovals
@@ -363,7 +362,7 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
 - Automotive Feed Management: UK Dealers, Done for You | Trajekt: https://www.trajekt.co.uk/for-automotive
   We turn your DMS stock into accurate, approved vehicle feeds for Meta, Google and Microsoft, with sold stock removed automatically. From £300 a month.
 - Product Feed Management for Ecommerce Teams | Trajekt: https://www.trajekt.co.uk/for-ecommerce
-  Manage every channel feed without a developer. Connect Shopify, WooCommerce or Magento and run Google, ChatGPT, Meta and TikTok from one place. Free to start.
+  Run your Google, Meta, ChatGPT and Awin product feeds without a developer. Connect Shopify in one click, or paste a feed link from any other platform.
 - Fashion Product Feed Management: Apparel Feeds | Trajekt: https://www.trajekt.co.uk/for-fashion
   Product feeds built for fashion, colour variants, item_group_id, UK sizing and seasonal labels handled right for Google, Meta, Pinterest and TikTok.
 - Free Product Feed Tool: A Free Plan, Not a Trial | Trajekt: https://www.trajekt.co.uk/free-product-feed-tool
@@ -403,11 +402,11 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
 - Set Up a ChatGPT Shopping Feed | Trajekt Help: https://www.trajekt.co.uk/help/chatgpt-shopping-setup
   Publish your catalogue to ChatGPT Shopping with Trajekt, an OpenAI-compliant JSONL feed delivered by SFTP. Step-by-step help from the Trajekt feed team.
 - Connect Magento, BigCommerce or PrestaShop | Trajekt Help: https://www.trajekt.co.uk/help/connect-magento-bigcommerce-prestashop
-  How to connect Magento (Adobe Commerce), BigCommerce and PrestaShop stores to Trajekt so your full catalogue syncs automatically.
+  Connect a Magento, BigCommerce or PrestaShop store to Trajekt by pasting the product feed link your store publishes. No API keys needed.
 - Connect Your Shopify Store | Trajekt Help: https://www.trajekt.co.uk/help/connect-shopify
   How to connect a Shopify store to Trajekt in one click: approve read-only access in Shopify and your catalogue imports.
 - Connect Your WooCommerce Store | Trajekt Help: https://www.trajekt.co.uk/help/connect-woocommerce
-  Connect a WooCommerce (WordPress) store to Trajekt using REST API keys so your products, variations and categories flow through automatically.
+  Connect a WooCommerce store to Trajekt with the product feed link from your feed plugin: what to export, where to paste it and how to fix common problems.
 - Set Custom Labels for Smarter Bidding | Trajekt Help: https://www.trajekt.co.uk/help/custom-labels
   Use custom labels in Trajekt to segment your feed by margin, season, bestseller status and more, so you can bid on what matters.
 - Delivery: Feed URL vs SFTP | Trajekt Help: https://www.trajekt.co.uk/help/feed-delivery
@@ -489,9 +488,9 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
 - Instagram Product Catalogue Feed: Tag Your Products | Trajekt: https://www.trajekt.co.uk/instagram-shopping-feed
   Set up the product catalogue feed Instagram needs to tag products in posts, Reels and Stories, kept accurate automatically from your store. Free for 90 days.
 - Integrations: Every Store & Channel | Trajekt: https://www.trajekt.co.uk/integrations
-  Connect Shopify, WooCommerce, Magento or any file, and publish to Google, ChatGPT, Meta, TikTok, Amazon and 20+ more. Every Trajekt integration in one place.
+  Connect Shopify in one click or any platform by feed link. Ready-made Google, Meta, ChatGPT and Awin feeds, with custom feeds built for other channels.
 - Kelkoo Shopping Feed: Price Comparison Feed UK | | Trajekt: https://www.trajekt.co.uk/kelkoo-feed
-  Get listed on Kelkoo, a leading UK price-comparison engine. Trajekt builds the Kelkoo XML from your Shopify or WooCommerce catalogue and refreshes it daily.
+  Get listed on Kelkoo, a leading UK price comparison engine: the fields Kelkoo needs, how matching works, and a custom feed built by our team.
 - Keyloop Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/keyloop-vehicle-feed
   Get your Keyloop stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
 - Magento Google Shopping Feed: Setup Guide | Trajekt: https://www.trajekt.co.uk/magento-google-shopping
@@ -655,17 +654,17 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
 - Navigator DMS Vehicle Feeds for Google and Meta | Trajekt: https://www.trajekt.co.uk/navigator-feed
   Turn your Navigator DMS stock list into Google Vehicle ads, Meta and other feeds directly, with no website in the middle. Sold stock removed automatically.
 - OnBuy Product Feed: UK Marketplace Setup | Trajekt: https://www.trajekt.co.uk/onbuy-product-feed
-  List your products on OnBuy with a correctly formatted product feed: the fields OnBuy needs, category mapping and automatic stock and price updates.
+  OnBuy product data prepared for you: the CSV fields OnBuy needs, barcode matching, category mapping, fees and plans explained for UK sellers.
 - ChatGPT Ads (OpenAI Ads): UK Merchant Guide | Trajekt: https://www.trajekt.co.uk/openai-ads
   ChatGPT ads for UK merchants: where they appear, UK self-serve status, product feed campaigns, budgets and what your feed needs before you spend.
 - Perplexity Product Feed: Get Your Products Listed | Trajekt: https://www.trajekt.co.uk/perplexity-product-feed
   How to get your products into Perplexity shopping results: the feed Perplexity reads, the fields that matter and how to keep it accurate. Free for 90 days.
 - Pinterest Product Feed: Catalogue Setup Guide | Trajekt: https://www.trajekt.co.uk/pinterest-product-feed
-  Set up a Pinterest product feed and turn your catalogue into shoppable Pins. Built from Shopify or WooCommerce and updated automatically. Free for 90 days.
+  Set up a Pinterest product feed and turn your catalogue into shoppable Pins: the fields Pinterest needs, and a feed built for you by our team.
 - PrestaShop Google Shopping Feed Setup | Trajekt: https://www.trajekt.co.uk/prestashop-google-shopping
   Connect PrestaShop to Google Shopping the right way, correct combinations, attribute mapping and daily-refreshed Merchant Center feeds, with no developer time.
 - PrestaShop Product Feed for Every Channel | Trajekt: https://www.trajekt.co.uk/prestashop-product-feed
-  Run Google Shopping, Meta and ChatGPT feeds from PrestaShop automatically. Trajekt connects via the API and keeps every channel current. Free to start.
+  Turn your PrestaShop module's feed into clean Google, Meta, ChatGPT and Awin feeds, with combinations, EANs and prices right. Free for 90 days.
 - Pricing: Managed Feed Management or Self-Serve | Trajekt: https://www.trajekt.co.uk/pricing
   Fully managed from £300 a month after a free audit, or run it yourself: every platform plan free for 90 days, no card. Then from £19 a month.
 - Privacy Policy | Trajekt Product Feed Management: https://www.trajekt.co.uk/privacy
@@ -689,9 +688,9 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
 - Shopify Google Shopping Feed: Easy Setup | Trajekt: https://www.trajekt.co.uk/shopify-google-shopping
   Connect Shopify to Google Shopping the right way, full metafield access, title rules and custom labels. Get a feed that converts, not just one that validates.
 - Shopify Product Feed for Google, Meta and ChatGPT | Trajekt: https://www.trajekt.co.uk/shopify-product-feed
-  One Shopify connection, every feed: Google Shopping, Meta, ChatGPT, TikTok and more, built from the Admin API and refreshed daily. Free for 90 days, no card.
+  Connect Shopify in one click and build Google Shopping, Meta, ChatGPT and Awin feeds with your variants and metafields. Free for 90 days, no card needed.
 - Snapchat Product Feed: Dynamic Ads Catalogue UK | Trajekt: https://www.trajekt.co.uk/snapchat-product-feed
-  Reach 18-34s on Snapchat with Dynamic Product Ads. Trajekt builds the Snapchat catalogue feed from your Shopify or WooCommerce store and keeps it current.
+  Snapchat product catalogue feeds for UK shops: the fields Snapchat needs for Dynamic Product Ads, and a custom feed built for you by our team.
 - Merchant Center Supplemental Feeds: How and When | Trajekt: https://www.trajekt.co.uk/supplemental-feed
   What a Google Shopping supplemental feed is, when to use one, and how to set it up in Merchant Center to fix and enrich data without touching your primary feed.
 - Tekion ARC Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/tekion-vehicle-feed
@@ -699,7 +698,7 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
 - Terms of Service | Trajekt Product Feed Management: https://www.trajekt.co.uk/terms
   The terms that govern your use of Trajekt's product feed platform and managed feed services, including accounts, billing, acceptable use and liability.
 - TikTok Shop Product Feed for UK Sellers | Trajekt: https://www.trajekt.co.uk/tiktok-shopping-feed
-  Build your TikTok Shop UK product feed in the right CSV format from Shopify or WooCommerce, and keep stock and prices updated daily. Free for 90 days.
+  TikTok product feeds for UK shops: required fields, price format, titles and video links, built for you by our team from your existing products.
 - Titan DMS Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/titan-dms-vehicle-feed
   Get your Titan DMS stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
 - Free Product Feed Tools: Checkers and Error Guides | Trajekt: https://www.trajekt.co.uk/tools
@@ -725,6 +724,6 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
 - Simprosys Alternative: Trajekt vs Simprosys | Trajekt: https://www.trajekt.co.uk/vs/simprosys
   Simprosys vs Trajekt on price, store platforms, channels, Awin and managed help, checked December 2026. When the cheaper app is enough, and when it is not.
 - WooCommerce Google Shopping: Connect Your Store | Trajekt: https://www.trajekt.co.uk/woocommerce-google-shopping
-  Connect WooCommerce to Google Merchant Center with full custom-attribute access, correct variable-product handling and title rules. Keep your feed current.
+  Connect WooCommerce to Google Merchant Center step by step: export variations, map barcodes, improve titles with rules and keep the feed current each day.
 - WooCommerce Product Feed for Every Channel | Trajekt: https://www.trajekt.co.uk/woocommerce-product-feed
-  Run Google Shopping, ChatGPT, Meta and TikTok feeds from one WooCommerce connection. Trajekt builds and updates every channel automatically. Free to start.
+  Turn your WooCommerce feed plugin's link into clean Google, Meta, ChatGPT and Awin feeds, with variations, barcodes and sale prices right. Free for 90 days.

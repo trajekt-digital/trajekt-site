@@ -96,6 +96,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </style>
 <meta name="theme-color" content="#08080a">
 <link rel="preconnect" href="https://images.unsplash.com">
+
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does my feed URL change every time the feed refreshes?","acceptedAnswer":{"@type":"Answer","text":"No. Trajekt hosts your generated feed at a stable URL, so you paste it into the channel once and it keeps working. The channel fetches it on its own schedule and always gets the latest build, without you updating anything after each run."}},{"@type":"Question","name":"Which channels need files pushed by SFTP?","acceptedAnswer":{"@type":"Answer","text":"ChatGPT Shopping is the notable example. It requires the file to be delivered to its server, so Trajekt pushes it on every run using a stable filename. You enter the SFTP host and credentials the channel provides, and each channel's setup guide states which method it uses."}},{"@type":"Question","name":"What should I check if an SFTP upload fails?","acceptedAnswer":{"@type":"Answer","text":"A delivery failure usually means the feed built correctly but could not be published, typically because of an SFTP credential or host problem. Confirm the details the channel gave you are entered exactly, then re-run. The run log names the failure, so you know where to look."}}]}</script>
 </head>
 <body>

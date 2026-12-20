@@ -18,7 +18,7 @@ Google Shopping, Meta and ChatGPT feeds as standard, with Microsoft, TikTok, pri
 
 ## The self-serve platform
 
-Trajekt also offers a self-serve platform for UK ecommerce merchants, dealers and agencies. It connects to Shopify in one click, reads products from WooCommerce, BigCommerce and Squarespace by store address, reads vehicle stock from Navigator DMS, and reads any other platform or system from an XML or CSV link or file. It builds correctly formatted feeds for Google, Meta, Awin and ChatGPT, checks them, and refreshes them daily or twice a day depending on plan.
+Trajekt also offers a self-serve platform for UK ecommerce merchants, dealers and agencies. It connects to Shopify in one click, reads vehicle stock from Navigator DMS, and reads every other platform, including WooCommerce, BigCommerce, PrestaShop and Magento, from the XML or CSV product feed it publishes. It builds correctly formatted feeds for Google, Meta, Awin and ChatGPT, checks them, and refreshes them daily or twice a day depending on plan.
 
 ## Who Trajekt is for
 
@@ -58,9 +58,8 @@ Microsoft, TikTok, Pinterest, Criteo, Kelkoo, Idealo, marketplaces, other affili
 ## Where product data comes from
 
 - Shopify: one-click connection with read-only access (products, variants, metafields, inventory)
-- WooCommerce, BigCommerce and Squarespace: by store address
 - Navigator DMS: vehicle stock
-- Magento / Adobe Commerce, PrestaShop and anything else: an XML or CSV link or file the system already produces. Guides: https://www.trajekt.co.uk/magento-product-feed and https://www.trajekt.co.uk/prestashop-product-feed
+- WooCommerce, BigCommerce, PrestaShop, Magento / Adobe Commerce and anything else: an XML or CSV link or file from a feed plugin, app, module or extension. No API keys. Guides: https://www.trajekt.co.uk/magento-product-feed and https://www.trajekt.co.uk/prestashop-product-feed
 
 ## Key features
 

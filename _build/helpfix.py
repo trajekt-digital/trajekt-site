@@ -143,6 +143,54 @@ PAGES = {
     faqs=[("Can one stock file feed both Google and Meta?", "Yes. Create one feed for each from the same source. Both update when your stock file does, so prices and sold vehicles stay in step."),
           ("Do I need to show the VIN in the UK?", "Not if you would rather leave it out. The VIN is optional for Google vehicle ads in the UK, as long as the vehicle's ID from your feed appears on its page."),
           ("How many vehicles do I need for Google?", "Google asks for at least 10 eligible vehicles for its first review. If your stock dips in winter, apply while it is high.")]),
+"help/connect-woocommerce.html": dict(
+    h1="Connect your WooCommerce store",
+    lede="WooCommerce connects to Trajekt with a product feed link from a feed plugin. There are no API keys to create, and Trajekt gets no access to your WordPress admin.",
+    body="""<h2>1. Create a product feed in WordPress</h2>
+<p>Many WooCommerce shops already have a feed plugin. If yours does not, install one such as Product Feed PRO or CTX Feed, then create a Google Shopping feed. Set it up like this:</p>
+<ul>
+<li>Export <strong>variations</strong>, not only parent products, so every size and colour has its own row.</li>
+<li>Include the product ID, parent ID, title, description, link, full-size image, price, sale price, stock status, brand and barcode.</li>
+<li>Choose XML or CSV, and set the plugin to rebuild the file every day.</li>
+</ul>
+<h2>2. Copy the feed link</h2>
+<p>Copy the link the plugin gives you and open it in a browser. You should see your products. The Google for WooCommerce plugin sends products straight to Google and gives you no link, so you need a feed plugin even if you already use it.</p>
+<h2>3. Paste it into Trajekt</h2>
+<ol class="kb-steps">
+<li>Create a feed and choose the <em>XML / Google</em> source. It takes CSV too.</li>
+<li>Paste the link into <em>Feed URL</em>. If the file is password protected, add its username and password.</li>
+<li>Map the columns. Match your barcode column to <code>gtin</code> and the parent ID to <code>item_group_id</code>.</li>
+<li>Choose Google, Meta, ChatGPT or Awin, then set a schedule that runs shortly after the plugin rebuilds its file.</li>
+</ol>
+<h2>If Trajekt cannot read the link</h2>
+<p>Open the link in a private browser window. If you are asked to sign in or see a block page, your host or a security plugin is stopping visitors. Ask your host to allow the file. You can also <a href="/help/import-from-file">upload the file</a>, although an upload does not update itself.</p>
+""",
+    faqs=[("Does Trajekt need access to my WordPress admin?", "No. It only reads the feed link you paste. It cannot see orders or customers, and it cannot change anything in your shop."),
+          ("Why are my sizes and colours missing?", "The plugin is probably exporting parent products only. Turn on variations in the plugin, rebuild the feed, then run Trajekt again."),
+          ("Why are prices out of date?", "Trajekt reads whatever is in the file. Check when the plugin last rebuilt it, then set your Trajekt schedule to run just after.")]),
+"help/connect-magento-bigcommerce-prestashop.html": dict(
+    h1="Connect Magento, BigCommerce or PrestaShop",
+    lede="All three connect the same way: your store publishes a product feed file, and you paste its link into Trajekt. There are no API keys to create.",
+    body="""<h2>Find your feed link</h2>
+<h3>Magento and Adobe Commerce</h3>
+<p>Use the feed made by your Google Shopping or product feed extension, or by a scheduled export your developer sets up. The address often looks like <code>https://www.mystore.co.uk/media/feeds/products.xml</code>. See the <a href="/magento-product-feed">Magento product feed</a> overview and the <a href="/magento-google-shopping">Magento Google Shopping guide</a>.</p>
+<h3>BigCommerce</h3>
+<p>Use a feed app from the BigCommerce App Marketplace to create a Google Shopping feed with variants included, then copy the link it gives you. See the <a href="/bigcommerce-product-feed">BigCommerce product feed</a> overview.</p>
+<h3>PrestaShop</h3>
+<p>Install a Google Shopping feed module from PrestaShop Addons, generate a feed with combinations included, and copy its link. See the <a href="/prestashop-product-feed">PrestaShop product feed</a> overview.</p>
+<h2>Add it to Trajekt</h2>
+<ol class="kb-steps">
+<li>Open the link in a browser and check it lists your products.</li>
+<li>In Trajekt, create a feed, choose the <em>XML / Google</em> source (it takes CSV too) and paste the link into <em>Feed URL</em>. If the file is password protected, add its username and password.</li>
+<li>Map the columns: title, price, image, link and so on. Map the parent ID or parent SKU to <code>item_group_id</code> so variants group correctly.</li>
+<li>Choose your outputs, such as Google Shopping, Meta or Awin, and set a schedule that runs shortly after your store rebuilds its file.</li>
+</ol>
+<h2>Not listed?</h2>
+<p>Any platform that can publish a CSV or XML file works the same way. You can also <a href="/help/import-from-file">upload a file or use a Google Sheet</a>.</p>
+""",
+    faqs=[("Do I need to create API credentials?", "No. Trajekt reads the product feed file your store publishes. You only need a username and password if the file itself is protected."),
+          ("Will my variants come through?", "Yes, as long as the file lists each variant on its own row with a parent ID or parent SKU. If it only lists parent products, change that setting in your extension, app or module."),
+          ("My platform is not one of these. Can I still use Trajekt?", "Yes. Use any CSV or XML file, or a Google Sheet. A link works best, because Trajekt reads it again on every run.")]),
 }
 
 

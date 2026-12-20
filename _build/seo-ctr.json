@@ -40,10 +40,11 @@
  },
  "amazon-product-feed.html": {
   "title": "Amazon Product Feed UK: Automate Your Flat Files | Trajekt",
-  "description": "Stop hand-editing Amazon flat files. Build your Amazon UK product feed from Shopify or WooCommerce with the right category template, stock and prices in sync."
+  "description": "Amazon UK product data prepared in the right category template: titles, bullet points, barcodes, variations and prices, built by our team from your products."
  },
  "criteo-product-feed.html": {
-  "title": "Criteo Product Feed: Set Up Dynamic Retargeting | Trajekt"
+  "title": "Criteo Product Feed: Set Up Dynamic Retargeting | Trajekt",
+  "description": "Criteo product feeds for dynamic retargeting: the fields Criteo needs, image sizes, categories and prices, and a custom feed built by our team."
  },
  "supplemental-feed.html": {
   "title": "Merchant Center Supplemental Feeds: How and When | Trajekt"
@@ -53,5 +54,53 @@
  },
  "blog/gtin-mpn-ean-which-identifiers.html": {
   "title": "GTIN, MPN or EAN? Which Identifiers You Need | Trajekt"
+ },
+ "woocommerce-product-feed.html": {
+  "description": "Turn your WooCommerce feed plugin's link into clean Google, Meta, ChatGPT and Awin feeds, with variations, barcodes and sale prices right. Free for 90 days."
+ },
+ "bigcommerce-product-feed.html": {
+  "description": "Turn your BigCommerce product feed into clean Google, Meta, ChatGPT and Awin feeds, with variants, barcodes and sale prices right. Free for 90 days."
+ },
+ "prestashop-product-feed.html": {
+  "description": "Turn your PrestaShop module's feed into clean Google, Meta, ChatGPT and Awin feeds, with combinations, EANs and prices right. Free for 90 days."
+ },
+ "woocommerce-google-shopping.html": {
+  "description": "Connect WooCommerce to Google Merchant Center step by step: export variations, map barcodes, improve titles with rules and keep the feed current each day."
+ },
+ "shopify-product-feed.html": {
+  "description": "Connect Shopify in one click and build Google Shopping, Meta, ChatGPT and Awin feeds with your variants and metafields. Free for 90 days, no card needed."
+ },
+ "for-ecommerce.html": {
+  "description": "Run your Google, Meta, ChatGPT and Awin product feeds without a developer. Connect Shopify in one click, or paste a feed link from any other platform."
+ },
+ "integrations.html": {
+  "description": "Connect Shopify in one click or any platform by feed link. Ready-made Google, Meta, ChatGPT and Awin feeds, with custom feeds built for other channels."
+ },
+ "about.html": {
+  "description": "Meet Trajekt, the UK product feed company. Run Google, Meta, ChatGPT and Awin feeds yourself, or have our specialists build and manage every feed for you."
+ },
+ "help/connect-woocommerce.html": {
+  "description": "Connect a WooCommerce store to Trajekt with the product feed link from your feed plugin: what to export, where to paste it and how to fix common problems."
+ },
+ "help/connect-magento-bigcommerce-prestashop.html": {
+  "description": "Connect a Magento, BigCommerce or PrestaShop store to Trajekt by pasting the product feed link your store publishes. No API keys needed."
+ },
+ "ebay-product-feed.html": {
+  "description": "eBay UK product data prepared for you: the fields eBay needs, item specifics for each category, titles and prices, built by our team from your products."
+ },
+ "onbuy-product-feed.html": {
+  "description": "OnBuy product data prepared for you: the CSV fields OnBuy needs, barcode matching, category mapping, fees and plans explained for UK sellers."
+ },
+ "tiktok-shopping-feed.html": {
+  "description": "TikTok product feeds for UK shops: required fields, price format, titles and video links, built for you by our team from your existing products."
+ },
+ "pinterest-product-feed.html": {
+  "description": "Set up a Pinterest product feed and turn your catalogue into shoppable Pins: the fields Pinterest needs, and a feed built for you by our team."
+ },
+ "snapchat-product-feed.html": {
+  "description": "Snapchat product catalogue feeds for UK shops: the fields Snapchat needs for Dynamic Product Ads, and a custom feed built for you by our team."
+ },
+ "kelkoo-feed.html": {
+  "description": "Get listed on Kelkoo, a leading UK price comparison engine: the fields Kelkoo needs, how matching works, and a custom feed built by our team."
  }
 }

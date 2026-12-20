@@ -96,6 +96,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </style>
 <meta name="theme-color" content="#08080a">
 <link rel="preconnect" href="https://images.unsplash.com">
+
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How can I tell whether missing products are a source problem or a rule problem?","acceptedAnswer":{"@type":"Answer","text":"Compare products read with products converted in the run log. If the read figure is already low or zero, Trajekt is not getting data from your source. If read looks normal but converted is low, a filter or rule is removing products."}},{"@type":"Question","name":"Why would a feed read zero products?","acceptedAnswer":{"@type":"Answer","text":"The usual causes are an expired or wrong API token, an incorrect source URL, or the source returning something unexpected, such as an error page instead of the file. For Shopify, use your .myshopify.com domain; for a file source, check the URL loads and returns data."}},{"@type":"Question","name":"Could one rule cause another to remove products?","acceptedAnswer":{"@type":"Answer","text":"Yes. Rules run in order, so a rule earlier in the list can change a value that a later filter then catches. Adjust the suspect rule, re-run and watch the converted count. Change one thing at a time so you know what fixed it."}}]}</script>
 </head>
 <body>
