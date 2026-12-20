@@ -1,8 +1,9 @@
 /* Trajekt site script (2026). Mega menu, measurement, feed-audit form.
    Measurement note: GA4 (G-VV5KEK1JLX) is loaded through GTM-WCT2PCQT, while the page-level
    gtag (GT-M3KMQZWH) routes to Google Ads. So every event is pushed to the GTM dataLayer (for GA4,
-   via a GTM event tag) AND sent with gtag (for Ads). The gtag copy is addressed to Ads only: without
-   send_to it also reached GA4, and every site event was counted twice (found 20 Dec 2026). */
+   via a GTM event tag) AND sent with gtag (for Ads). GTM also reads gtag calls, whatever their send_to,
+   and its GA4 tag fires on the event names we use. So the Ads copy must have its own name (ads_ prefix):
+   with the same name every site event reached GA4 twice (measured on the live site, 20 Dec 2026). */
 (function () {
   var dl = (window.dataLayer = window.dataLayer || []);
   var ADS_ID = 'AW-16511670068';
@@ -13,7 +14,7 @@
     try { dl.push(Object.assign({ event: name }, params)); } catch (e) {}
     try {
       if (typeof window.gtag === 'function') {
-        window.gtag('event', name, Object.assign({}, params, { send_to: ADS_ID }));
+        window.gtag('event', 'ads_' + name, Object.assign({}, params, { send_to: ADS_ID }));
         if (name === 'generate_lead') window.gtag('event', 'conversion', { send_to: ADS_AUDIT, value: 50, currency: 'GBP' });
       }
     } catch (e) {}
