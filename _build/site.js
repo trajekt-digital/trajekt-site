@@ -1,14 +1,22 @@
 /* Trajekt site script (2026). Mega menu, measurement, feed-audit form.
    Measurement note: GA4 (G-VV5KEK1JLX) is loaded through GTM-WCT2PCQT, while the page-level
-   gtag (GT-M3KMQZWH) only routes to Google Ads. So every event is pushed to the GTM dataLayer
-   (for GA4 via a GTM event tag) AND sent with gtag (for Ads), never to only one of them. */
+   gtag (GT-M3KMQZWH) routes to Google Ads. So every event is pushed to the GTM dataLayer (for GA4,
+   via a GTM event tag) AND sent with gtag (for Ads). The gtag copy is addressed to Ads only: without
+   send_to it also reached GA4, and every site event was counted twice (found 20 Dec 2026). */
 (function () {
   var dl = (window.dataLayer = window.dataLayer || []);
+  var ADS_ID = 'AW-16511670068';
+  var ADS_AUDIT = 'AW-16511670068/B1gUCPqJytAdELSusME9'; /* Google Ads conversion "Audit request" (GBP 50, count one) */
   function track(name, params) {
     params = params || {};
     params.page_path = location.pathname;
     try { dl.push(Object.assign({ event: name }, params)); } catch (e) {}
-    try { if (typeof window.gtag === 'function') window.gtag('event', name, params); } catch (e) {}
+    try {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', name, Object.assign({}, params, { send_to: ADS_ID }));
+        if (name === 'generate_lead') window.gtag('event', 'conversion', { send_to: ADS_AUDIT, value: 50, currency: 'GBP' });
+      }
+    } catch (e) {}
     try { metaEvent(name, params); } catch (e) {}
   }
   window.trajektTrack = track;
@@ -134,9 +142,15 @@
     if (!a || !granted()) return;
     try { if (!sessionStorage.getItem('tj_attr')) sessionStorage.setItem('tj_attr', JSON.stringify(a)); } catch (e) {}
   })();
-  function decorateAppLink(a) {
+  /* Where this visit came from: the current URL, or (only with consent) the remembered landing. */
+  function visitAttr() {
     var attr = landingAttr();
     if (!attr && granted()) { try { attr = JSON.parse(sessionStorage.getItem('tj_attr') || 'null'); } catch (e) {} }
+    return attr;
+  }
+  window.trajektAttr = visitAttr;   /* sent with audit and help requests, so the lead email names the ad */
+  function decorateAppLink(a) {
+    var attr = visitAttr();
     if (!attr) return;
     try {
       var u = new URL(a.href);
@@ -191,6 +205,7 @@
     var fd = new FormData(form), o = {};
     fd.forEach(function (v, k) { o[k] = o[k] ? o[k] + ', ' + v : v; });
     o.elapsed = Date.now() - started;
+    var src = visitAttr(); if (src) o.src = src;
     return o;
   }
   function mailtoFallback(o) {
@@ -462,6 +477,7 @@
     e.preventDefault();
     var g = e.target, box = g.parentNode, st = box.querySelector('.form-status'), b = g.querySelector('button'), mine = token;
     var body = { token: token, name: g.name.value.trim(), email: g.email.value.trim(), company: g.company.value.trim(), hp: g.hp.value };
+    var src = window.trajektAttr && window.trajektAttr(); if (src) body.src = src;
     if (!body.name) { st.textContent = 'Please add your name.'; return; }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(body.email)) { st.textContent = 'Please add a valid work email.'; return; }
     b.disabled = true; b.textContent = 'Sending...'; st.textContent = '';
