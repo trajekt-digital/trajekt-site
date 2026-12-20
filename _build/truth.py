@@ -452,7 +452,7 @@ for _p, _n, _v in (("bigcommerce", "BigCommerce", "feed app"), ("prestashop", "P
         ("Copy your Trajekt feed URL", "Copy the Google Shopping feed URL from Trajekt."),
         ("Add it to Merchant Center", "Add the URL as a scheduled fetch and set it to daily.")]
 
-BANNED = re.compile(r"Consumer (?:Key|Secret)|(?:WooCommerce|BigCommerce|PrestaShop)(?:'s)?(?: built-in)? (?:REST |V3 |V2/V3 |Catalog )?API(?! documentation)|V3 (?:Catalog|Products) API|"
+BANNED = re.compile(r"Consumer (?:Key|Secret)|using REST API keys|(?:WooCommerce|BigCommerce|PrestaShop)(?:'s)?(?: built-in)? (?:REST |V3 |V2/V3 |Catalog )?API(?! documentation)|V3 (?:Catalog|Products) API|"
                     r"Webservice (?:API|key)|uses Amazon SP-API|connects? (?:natively|directly) to Shopify, WooCommerce|9 more channels|[Aa]ll channels from one|"
                     r"Shopify, WooCommerce, Magento, or BigCommerce store, with|supports hourly|syncs? your stock levels|by store address", re.I)
 
@@ -534,12 +534,12 @@ def apply(h, path, warn):
             return m.group(0)
         d = _walk(d, lambda s: changed.get(_n(s), s))
         for it in (d.get("@graph", [d]) if isinstance(d, dict) else d):
-            if it.get("@type") in ("WebPage", "TechArticle", "HowTo") and it.get("description") and (path in NODES or name):
+            if it.get("@type") in ("WebPage", "TechArticle", "HowTo") and it.get("description"):
                 it["description"] = desc  # the old page data repeated the old claims
             if it.get("@type") == "HowTo" and path in HOWTO:
                 it["step"] = [{"@type": "HowToStep", "position": i, "name": x, "text": y} for i, (x, y) in enumerate(HOWTO[path], 1)]
         return m.group(1) + json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + m.group(3)
-    if changed or path in HOWTO or path in NODES or name:
+    if not blog:
         h = re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', block, h, flags=re.S)
     return h
 
