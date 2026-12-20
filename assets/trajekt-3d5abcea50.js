@@ -168,7 +168,9 @@
     var text = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100);
     if (href.indexOf('app.trajekt.co.uk') > -1) {
       decorateAppLink(a);
-      track(/sign in/i.test(text) ? 'sign_in_click' : 'sign_up_click', { link_text: text, destination: href });
+      var clicked = { link_text: text, destination: href };
+      if (a.getAttribute('data-fc')) clicked.tool = 'feed_check';   /* the sign-up button in a feed check result */
+      track(/sign in/i.test(text) ? 'sign_in_click' : 'sign_up_click', clicked);
     } else if (href.indexOf('/feed-audit') === 0 || a.getAttribute('data-cta') === 'audit') {
       track('audit_cta_click', { link_text: text, destination: href });
     } else if (href.indexOf('mailto:') === 0) {
@@ -374,7 +376,7 @@
     out.querySelectorAll('[data-fc]').forEach(function (a) {
       a.addEventListener('click', function () {
         var kind = a.getAttribute('data-fc');
-        if (kind === 'signup') track('sign_up_click', { link_text: a.textContent, destination: 'app', tool: 'feed_check' });
+        /* 'signup' is counted by the click measurement above, like every other app link (counting it here too doubled it) */
         if (kind === 'specialist') {
           var site = document.querySelector('#audit-form [name="website"]');
           if (site && !site.value) site.value = r.source.host;
