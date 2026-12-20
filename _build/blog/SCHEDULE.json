@@ -227,16 +227,16 @@
  },
  {
   "date": "2027-02-09",
-  "slug": "best-product-feed-management-tools-uk",
+  "slug": "switch-product-feed-tool",
   "category": "Comparisons",
-  "working_title": "Best product feed management tools for UK retailers (2027)",
-  "angle": "An honest, dated roundup of the main feed tools and services a UK retailer will shortlist (DataFeedWatch, Channable, Feedonomics, Productsup, Feedoptimise, Simprosys, Trajekt; never name or mention Shoptimised): who each suits, service model (self-serve, managed, hybrid), UK presence, published pricing taken only from each vendor's own pricing page on the day of writing, and a comparison table. Trajekt is included with the same honesty, including what it does not do (no CSS, no marketplace order sync). This is the format Google AI Mode and ChatGPT cite for 'best feed management software UK' questions. Added by the SEO/GEO review 16 Dec 2026 (reports/seo-review-2026-12/demand-research.md).",
+  "working_title": "How to switch product feed tools without losing your Google history",
+  "angle": "Practical migration guide for a UK retailer changing feed tool or bringing a feed back from an agency: keeping product IDs the same, exporting rules, running old and new side by side, swapping the source in Merchant Center, what happens to history, Meta and Awin steps, contract and notice checks, a rollback plan. Replaces a 'best tools' list, which would compete with /product-feed-management-software (rebuilt 20 Dec 2026 with ten tools compared). Do not rank tools here: link to that page.",
   "target_queries": [
-   "best product feed management software uk",
-   "product feed management tools",
-   "feed management software"
+   "switch product feed tool",
+   "change google shopping feed provider",
+   "migrate google merchant center feed"
   ],
-  "supports": "/product-feed-management-software",
+  "supports": "/vs",
   "status": "planned"
  },
  {
@@ -258,7 +258,7 @@
   "slug": "google-shopping-feed-template",
   "category": "Google",
   "working_title": "Google Shopping feed template (CSV and XML) with a worked UK example",
-  "angle": "A downloadable Google Shopping feed template in CSV and XML, with a filled-in UK example row per common product type, the required vs recommended columns, and the mistakes that cause disapprovals. Autocomplete shows 'google shopping feed template download', 'example', 'xml example' and 'csv'. Host the template files under /assets or /data and link from /product-feed-fields. Added by the SEO/GEO review 16 Dec 2026 (reports/seo-review-2026-12/demand-research.md).",
+  "angle": "A downloadable Google Shopping feed template in CSV and XML, with a filled-in UK example row per common product type, the required vs recommended columns, and the mistakes that cause disapprovals. Autocomplete shows 'google shopping feed template download', 'example', 'xml example' and 'csv'. Host the template files under /assets or /data and link from /product-feed-fields. Added by the SEO/GEO review 16 Dec 2026 (reports/seo-review-2026-12/demand-research.md). Note 20 Dec 2026: /google-shopping-feed now has the required-field table and one XML example. This post must go further (downloadable-style CSV and XML with several product types, variants, sale price, shipping) and link back to that page for requirements.",
   "target_queries": [
    "google shopping feed template",
    "google shopping feed example",
@@ -286,7 +286,7 @@
   "slug": "datafeedwatch-vs-channable-vs-feedonomics",
   "category": "Comparisons",
   "working_title": "DataFeedWatch vs Channable vs Feedonomics: a neutral comparison",
-  "angle": "A neutral three-way comparison for searchers who have shortlisted these vendors: service model, channels, rules, pricing as published, support and who each suits, with sources from each vendor's own site. Trajekt appears only as a closing note. Head-to-head 'X vs Y' queries are autocompleted, and an 'X vs Trajekt' page cannot rank for them. Added by the SEO/GEO review 16 Dec 2026 (reports/seo-review-2026-12/demand-research.md).",
+  "angle": "A neutral three-way comparison for searchers who have shortlisted these vendors: service model, channels, rules, pricing as published, support and who each suits, with sources from each vendor's own site. Trajekt appears only as a closing note. Head-to-head 'X vs Y' queries are autocompleted, and an 'X vs Trajekt' page cannot rank for them. Added by the SEO/GEO review 16 Dec 2026 (reports/seo-review-2026-12/demand-research.md). Note 20 Dec 2026: verified facts and sources are on /vs/datafeedwatch, /vs/channable and /vs/feedonomics. Re-check every price and feature at source on the day. All three support ChatGPT feeds or ads.",
   "target_queries": [
    "datafeedwatch vs channable",
    "feedonomics vs datafeedwatch",

@@ -1,6 +1,6 @@
 # Trajekt blog rewrite brief (14 December 2026)
 
-You are rewriting ONE existing post on www.trajekt.co.uk, the site of Trajekt: a UK product feed management company. Its main offer is a **managed feed service** (a human-run feed desk, priced on scope after a free feed audit). It also has a **self-serve platform** (every plan free for 90 days, no card, then from £19 a month, or stay on the free plan). Automotive (Google Vehicle Ads, Meta Automotive Inventory Ads, dealer DMS feeds) and Awin affiliate feeds are the specialist areas.
+You are rewriting ONE existing post on www.trajekt.co.uk, the site of Trajekt: a UK product feed management company. Its main offer is a **managed feed service** (a human-run feed desk, from £300 a month, quoted after a free feed audit). It also has a **self-serve platform** (every plan free for 90 days, no card, then from £19 a month, or stay on the free plan). Automotive (Google Vehicle Ads, Meta Automotive Inventory Ads, dealer DMS feeds) and Awin affiliate feeds are the specialist areas.
 
 Readers: UK ecommerce managers, PPC and paid social specialists, agency account managers, and vehicle dealer marketing teams. They know what a product feed is. They want specifics they can act on.
 
@@ -19,6 +19,17 @@ The bar: the depth of a 4,000-word reference guide that a specialist would bookm
 - **A clear position**, argued with evidence, with the strongest counter-argument acknowledged, landed in the verdict box.
 - Lead with the answer. Short paragraphs (3 to 4 sentences max). Sentences under 25 words where possible. UK English (optimise, colour, catalogue, programme).
 - 6 to 8 FAQs from real search questions ("People also ask" style). Factual 2 to 4 sentence answers. They go in the `faqs` key, NOT in the body.
+
+## What makes it a review someone finishes (added 20 December 2026)
+The depth is already right. These five things are what separate a post people finish from one they skim. Every new post must have them:
+1. **Open with the reader's situation, not the definition.** Two or three sentences on what has gone wrong or what they are about to decide, then the direct answer.
+2. **Say where sources disagree.** If two official pages conflict, show both and say what to do about it.
+3. **"Who this suits, and who should not bother."** Name at least three kinds of reader and give each a plain recommendation.
+4. **The cost in pounds and in time**, when there is one, and what happens if the reader does nothing.
+5. **A verdict with a condition that would change it.** "Do X, unless Y."
+Aim for 3,500 to 4,200 words. Cut a section before you pad one.
+
+**What the app really makes:** Google Shopping, local inventory, vehicles and promotions; Meta products and vehicles; Awin; ChatGPT; a master feed. Anything else (Microsoft, TikTok, Pinterest, Criteo, marketplaces) is a custom feed built by the team. Never write that it is self-serve.
 
 ## Hard rules (never break)
 - NEVER claim or imply first-hand testing, client work or results: no "we tested", "we found", "in our experience", "we've seen", "our clients", "one of our customers", "case study", "our data shows". Attribute instead: "Google's documentation says", "Search Engine Land reported", "advertisers in Google's community forum report", "on paper".

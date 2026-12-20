@@ -111,3 +111,7 @@ Done 15 Dec 2026 (overnight): the first three rows below are merged (MERGED in b
 - /contact, /tools, /privacy, /terms: utility pages.
 
 These actions are in the refresh rotation (runs 7 to 10 in _build/data/REFRESH-ROTATION.json), so the every-other-day task carries them out, with the Search Console check before each merge.
+
+## 6. Social plan, January 2027 (added 20 Dec 2026)
+
+Sixteen posts are written and drawn in trajekt-marketing: copy in content/2027-01/posts.json, images in out/posts-2027-01, source in design/v4_info.py. Twelve for the company pages (Mon, Wed, Fri 08:30) and four for the founder's own LinkedIn (Thu 12:15). Nothing is published without Gav's approval. Re-check the five tool prices on the day of the 20 January post.
