@@ -10,6 +10,7 @@
   var ADS_AUDIT = 'AW-16511670068/B1gUCPqJytAdELSusME9'; /* Google Ads conversion "Audit request" (GBP 50, count one) */
   function track(name, params) {
     params = params || {};
+    var eid = params.event_id; delete params.event_id;   /* Meta only: the server sends the same lead with this id */
     params.page_path = location.pathname;
     try { dl.push(Object.assign({ event: name }, params)); } catch (e) {}
     try {
@@ -18,7 +19,7 @@
         if (name === 'generate_lead') window.gtag('event', 'conversion', { send_to: ADS_AUDIT, value: 50, currency: 'GBP' });
       }
     } catch (e) {}
-    try { metaEvent(name, params); } catch (e) {}
+    try { metaEvent(name, params, eid); } catch (e) {}
   }
   window.trajektTrack = track;
 
@@ -45,9 +46,9 @@
   }
   function scoreBand(s) { s = Number(s); if (!isFinite(s) || s <= 0) return ''; return s < 50 ? 'under_50' : s < 70 ? '50_69' : '70_plus'; }
   /* site event -> Meta event. Standard events where one fits, custom events otherwise. */
-  function metaEvent(name, p) {
+  function metaEvent(name, p, eid) {
     if (!window.fbq || !granted()) return;
-    var id = name + '.' + Date.now().toString(36) + '.' + Math.random().toString(36).slice(2, 8); /* eventID: dedupe with CAPI later */
+    var id = eid || (name + '.' + Date.now().toString(36) + '.' + Math.random().toString(36).slice(2, 8)); /* eventID: Meta dedupes the pixel and server copies on it */
     var opt = { eventID: id };
     if (name === 'generate_lead') window.fbq('track', 'Lead', { content_name: p.service || p.tool || 'audit', content_category: p.vertical || '', score_band: scoreBand(p.avg_score) }, opt);
     else if (name === 'booking_click') window.fbq('track', 'Schedule', {}, opt);
@@ -132,9 +133,10 @@
     var q = new URLSearchParams(location.search), out = {}, any = false;
     ATTR_KEYS.forEach(function (k) { var v = q.get(k); if (v) { out[k] = v.slice(0, 200); any = true; } });
     if (any) {
-      out.tj_lp = location.pathname.slice(0, 200);
+      out.tj_lp = (q.get('tj_lp') || location.pathname).slice(0, 200);   /* tj_lp / tj_ref: carried from the page the ad opened */
       var ref = document.referrer || '';
-      if (ref && !/^https?:\/\/([^/]*\.)?trajekt\.co\.uk/i.test(ref)) { try { out.tj_ref = new URL(ref).hostname; } catch (e) {} }
+      if (q.get('tj_ref')) out.tj_ref = q.get('tj_ref').slice(0, 200);
+      else if (ref && !/^https?:\/\/([^/]*\.)?trajekt\.co\.uk/i.test(ref)) { try { out.tj_ref = new URL(ref).hostname; } catch (e) {} }
     }
     return any ? out : null;
   }
@@ -150,6 +152,29 @@
     return attr;
   }
   window.trajektAttr = visitAttr;   /* sent with audit and help requests, so the lead email names the ad */
+  /* A visitor who declines cookies keeps nothing in storage, so without this the ad's parameters were lost
+     as soon as they clicked from the ad's page to /feed-audit (how the 17 Dec 2026 audit request arrived).
+     On click, a link to another page of this site carries the parameters already in this page's address,
+     as app links do. Only at click time, so crawlers never see the extra URLs; nothing is stored. */
+  function carryAttr(a) {
+    var attr = landingAttr();
+    if (!attr) return;
+    try {
+      var u = new URL(a.href, location.href);
+      if (u.origin !== location.origin || (u.pathname === location.pathname && u.search === location.search)) return;
+      Object.keys(attr).forEach(function (k) { if (!u.searchParams.has(k)) u.searchParams.set(k, attr[k]); });
+      a.href = u.toString();
+    } catch (e) {}
+  }
+  /* For a website lead: an event id shared by the pixel and the server copy (so Meta counts it once), the
+     visitor's cookie choice, Meta's browser cookies (only with consent) and the form's page. */
+  window.trajektMetaIds = function () {
+    var c = function (n) { var m = document.cookie.match(new RegExp('(?:^|; )' + n + '=([^;]+)')); return m ? decodeURIComponent(m[1]) : undefined; };
+    var o = { consent: granted() ? 'granted' : 'denied', lp: location.pathname,
+      eid: 'lead.' + Date.now().toString(36) + '.' + Math.random().toString(36).slice(2, 10) };
+    if (o.consent === 'granted') { o.fbp = c('_fbp'); o.fbc = c('_fbc'); }
+    return o;
+  };
   function decorateAppLink(a) {
     var attr = visitAttr();
     if (!attr) return;
@@ -166,6 +191,7 @@
     if (!a) return;
     var href = a.getAttribute('href') || '';
     var text = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100);
+    if (href.indexOf('app.trajekt.co.uk') === -1) carryAttr(a);
     if (href.indexOf('app.trajekt.co.uk') > -1) {
       decorateAppLink(a);
       var clicked = { link_text: text, destination: href };
@@ -209,6 +235,7 @@
     fd.forEach(function (v, k) { o[k] = o[k] ? o[k] + ', ' + v : v; });
     o.elapsed = Date.now() - started;
     var src = visitAttr(); if (src) o.src = src;
+    var ids = window.trajektMetaIds(); Object.keys(ids).forEach(function (k) { if (ids[k] !== undefined) o[k] = ids[k]; });
     return o;
   }
   function mailtoFallback(o) {
@@ -222,7 +249,7 @@
     form.classList.add('is-done');
     var ok = document.getElementById('audit-success');
     if (ok) { ok.hidden = false; ok.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
-    track('generate_lead', { vertical: o.vertical || '', service: o.service || '', spend: o.spend || '' });
+    track('generate_lead', { vertical: o.vertical || '', service: o.service || '', spend: o.spend || '', event_id: o.eid });
   }
 
   form.addEventListener('submit', function (e) {
@@ -481,13 +508,14 @@
     var g = e.target, box = g.parentNode, st = box.querySelector('.form-status'), b = g.querySelector('button'), mine = token;
     var body = { token: token, name: g.name.value.trim(), email: g.email.value.trim(), company: g.company.value.trim(), hp: g.hp.value };
     var src = window.trajektAttr && window.trajektAttr(); if (src) body.src = src;
+    var ids = window.trajektMetaIds ? window.trajektMetaIds() : {}; Object.keys(ids).forEach(function (k) { if (ids[k] !== undefined) body[k] = ids[k]; });
     if (!body.name) { st.textContent = 'Please add your name.'; return; }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(body.email)) { st.textContent = 'Please add a valid work email.'; return; }
     b.disabled = true; b.textContent = 'Sending...'; st.textContent = '';
     post(body).then(function (res) {
       if (mine !== token) return;                       // a new check was run while this one was sending
       if (!res.ok) { b.disabled = false; b.textContent = 'Get help with this'; st.textContent = res.error || 'Something went wrong. Try again.'; return; }
-      track('generate_lead', { service: 'Feed check', vertical: '', spend: '', tool: 'feed_check', placement: box.getAttribute('data-place'), avg_score: teaser ? teaser.score : '' });
+      track('generate_lead', { service: 'Feed check', vertical: '', spend: '', tool: 'feed_check', placement: box.getAttribute('data-place'), avg_score: teaser ? teaser.score : '', event_id: body.eid });
       helpAsked = true;
       var thanks = '<h4 tabindex="-1">Thanks, ' + esc(body.name.split(' ')[0]) + '. We have your results.</h4><p>A feed specialist will be in touch within one working day. If you would rather pick a time now, <a href="https://calendar.app.google/1wCfDuNrQB5SVvS88" target="_blank" rel="noopener">book a walkthrough</a>.</p>';
       out.querySelectorAll('.fc-gate').forEach(function (x) { x.innerHTML = thanks; });   // both copies, so nobody is asked twice
