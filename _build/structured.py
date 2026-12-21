@@ -114,9 +114,17 @@ def append_faq(h, extra):
     return h[:i + len(last)] + add + h[i + len(last):]
 
 
-def sync_faq(h):
+# Repeats of another question on the same page. claims.py takes them off the page; the last sync must not
+# bring them back from the old structured data (21 Dec 2026, /chatgpt-product-feed).
+DROP_FAQ = {
+    "Does ChatGPT Shopping cost money for merchants?", "How many products can I submit to the ChatGPT product feed?",
+    "Can I use my existing Shopify store to feed ChatGPT Shopping?", "What is the variant_dict field in the ChatGPT feed?",
+    "My products are getting disapproved in ChatGPT, what's wrong?"}
+
+
+def sync_faq(h, final=False):
     vis = visible_faq(h)
-    seen = {_norm(q) for q, _ in vis}
+    seen = {_norm(q) for q, _ in vis} | ({_norm(q) for q in DROP_FAQ} if final else set())
     extra = []
     for q, a in schema_faq(h):
         if _norm(q) not in seen:

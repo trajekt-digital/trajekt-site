@@ -333,8 +333,8 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   Why approved products get zero impressions in Google Shopping and Performance Max, and a four-gate diagnostic flow using Merchant Center and Ads reports.
 - Car Dealer 5 Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/cardealer5-vehicle-feed
   Get your Car Dealer 5 stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
-- ChatGPT Shopping Feed: Submit Products to ChatGPT | Trajekt: https://www.trajekt.co.uk/chatgpt-product-feed
-  How to submit your products to ChatGPT Shopping: the product feed format OpenAI reads, required fields, and automatic delivery from Shopify or WooCommerce.
+- ChatGPT Product Feed: Spec, Setup and UK Status | Trajekt: https://www.trajekt.co.uk/chatgpt-product-feed
+  ChatGPT product feed guide: the 11 fields OpenAI requires, how to apply and submit your products, and whether ChatGPT shopping feeds work in the UK yet.
 - ClickDMS Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/clickdms-vehicle-feed
   Get your ClickDMS stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
 - Contact Trajekt: Get in Touch | Trajekt: https://www.trajekt.co.uk/contact
@@ -677,8 +677,8 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   54 product feed terms explained in plain English, from GTIN and item_group_id to custom labels, supplemental feeds and vehicle ads. UK focused.
 - Product Feed Management Software: UK Tools Compared | Trajekt: https://www.trajekt.co.uk/product-feed-management-software
   Compare 10 product feed management tools on published price, ChatGPT and Awin support, and who does the work. With a worked cost example for 5,000 products.
-- Product Feed Management Software and Service | Trajekt: https://www.trajekt.co.uk/product-feed-management
-  Product feed management for UK brands: specialists run your Google, Meta, Awin and AI feeds from £300 a month, or run them yourself, free for 90 days.
+- Product Feed Management: What It Is and UK Service | Trajekt: https://www.trajekt.co.uk/product-feed-management
+  What product feed management is, what it costs and who should run it. Feed specialists for UK brands on Google, Meta, Awin and AI shopping. Free audit.
 - Product Feed Optimisation: What to Fix First | Trajekt: https://www.trajekt.co.uk/product-feed-optimisation
   Product feed optimisation in the order that pays: identifiers, titles, images, categories and labels, with before and after examples and how to test each one.
 - Product Title Optimisation: Google Shopping | Trajekt: https://www.trajekt.co.uk/product-title-optimisation

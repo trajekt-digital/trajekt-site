@@ -1206,7 +1206,7 @@ def build_page(path):
             CORR_MISS.append((path, 'claim: ' + _old[:60]))
     # Merged pages (MERGED): runs last so links added by blog rewrites and claims are caught too.
     h = truth.apply(h, path, CORR_MISS)  # what the app really does: connections and channels
-    h = structured.sync_faq(h)  # answers may have changed, so rebuild the FAQ data from the page
+    h = structured.sync_faq(h, final=True)  # answers may have changed, so rebuild the FAQ data from the page
     h = rewrite_merged(h, path)
     h = autolink(h, path)
     h = insert_checker_promo(h, path)
