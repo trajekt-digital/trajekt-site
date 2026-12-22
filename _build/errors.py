@@ -225,7 +225,7 @@ def page(e, by_slug, BASE):
   <h2 class="x-h2">Prevent it.</h2>
   <ul class="x-list" style="margin-top:22px">{_li(e["prevent"])}</ul>
   {uk}
-  <div class="x-callout">{{{{ICON:shield}}}}<div><strong>How we handle it:</strong> {E(e.get("trajekt_help", ""))} <a href="/managed-feed-management">See the managed service</a>.</div></div>
+  <div class="x-callout">{{{{ICON:shield}}}}<div><strong>How we handle it:</strong> {E(e.get("trajekt_help", ""))} {'For UK dealers this is part of our <a href="/for-automotive">automotive feed management</a> service.' if slug.startswith("vehicle-") else '<a href="/managed-feed-management">See the managed service</a>.'}</div></div>
   {f'<p style="margin-top:22px">Full guide: <a href="{guide[0]}">{E(guide[1])}</a>.</p>' if e.get("guide") else ""}
   <p class="x-micro" style="margin-top:26px">Based on {L["help"]}: {src}</p>
  </div>

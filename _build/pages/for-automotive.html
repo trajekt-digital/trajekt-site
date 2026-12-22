@@ -12,6 +12,7 @@
    "description": "Managed vehicle feeds from a dealer DMS or stock file to Meta Automotive Inventory Ads, Google Vehicle ads and Microsoft automotive ads, monitored and kept accurate daily."},
   {"@type": "FAQPage", "mainEntity": [
    {"@type": "Question", "name": "What is automotive feed management?", "acceptedAnswer": {"@type": "Answer", "text": "Automotive feed management is the work of turning a dealer's stock into correctly formatted vehicle feeds for each advertising channel, then keeping those feeds accurate as vehicles arrive, sell and change price. It covers sourcing the data from a DMS or website, mapping it to each channel's vehicle specification, meeting UK pricing and landing page rules, and refreshing it so sold vehicles drop out."}},
+   {"@type": "Question", "name": "What is an automotive product feed?", "acceptedAnswer": {"@type": "Answer", "text": "An automotive product feed is a file of your vehicle stock, one row per vehicle, in the format an ad channel reads: identifier, make, model, year, mileage, price, condition, images, the vehicle page link and the dealership location. Meta and Google name several of these fields differently, so each channel needs its own version, refreshed as stock sells and prices change."}},
    {"@type": "Question", "name": "Are Google Vehicle ads available in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "Google Vehicle ads are in open beta in the UK. Dealers apply through Google and must be allowlisted before the add-on can be enabled in Merchant Center. During allowlisting the Merchant Center account must be dedicated to vehicles, with no Shopping ads, free listings or Google Ads link."}},
    {"@type": "Question", "name": "Do I need a VIN in my vehicle feed?", "acceptedAnswer": {"@type": "Answer", "text": "For Google Vehicle ads in the UK and EEA you can use your own vehicle id as the identifier, and that id must also appear on the vehicle's landing page. For Meta, vin is optional; vehicle_id is required and can be your stock number."}},
    {"@type": "Question", "name": "Should vehicle prices in the feed include VAT?", "acceptedAnswer": {"@type": "Answer", "text": "Google requires UK vehicle prices to include all taxes and non-optional charges, and the price must match the landing page. We set the feed price to the same consumer price your website shows."}},
@@ -86,8 +87,8 @@
 <section class="x-sec">
  <div class="x-wrap">
   <span class="x-eyebrow">Field reference</span>
-  <h2 class="x-h2">Meta and Google vehicle fields, side by side.</h2>
-  <p class="x-sub">The same vehicle, described two different ways. This is where most hand-built feeds go wrong.</p>
+  <h2 class="x-h2">Your automotive product feed: Meta and Google fields, side by side.</h2>
+  <p class="x-sub">An automotive product feed is your stock list in the exact format each ad channel reads. The same vehicle is described two different ways, and this is where most hand-built feeds go wrong.</p>
   <div class="x-tablewrap"><table class="x-table">
    <thead><tr><th>Data</th><th>Meta Automotive Inventory Ads</th><th>Google Vehicle ads</th></tr></thead>
    <tbody>
@@ -171,6 +172,7 @@
   <h2 class="x-h2">What dealers ask us.</h2>
   <div class="x-faq">
    <details open><summary>What is automotive feed management?</summary><div class="a"><p>Automotive feed management is the work of turning a dealer's stock into correctly formatted vehicle feeds for each advertising channel, then keeping those feeds accurate as vehicles arrive, sell and change price. It covers sourcing the data from a DMS or website, mapping it to each channel's vehicle specification, meeting UK pricing and landing page rules, and refreshing it so sold vehicles drop out.</p></div></details>
+   <details><summary>What is an automotive product feed?</summary><div class="a"><p>An automotive product feed is a file of your vehicle stock, one row per vehicle, in the format an ad channel reads: identifier, make, model, year, mileage, price, condition, images, the vehicle page link and the dealership location. Meta and Google name several of these fields differently, so each channel needs its own version, refreshed as stock sells and prices change.</p></div></details>
    <details><summary>Are Google Vehicle ads available in the UK?</summary><div class="a"><p>Google Vehicle ads are in open beta in the UK. Dealers apply through Google and must be allowlisted before the add-on can be enabled in Merchant Center. During allowlisting the Merchant Center account must be dedicated to vehicles, with no Shopping ads, free listings or Google Ads link.</p></div></details>
    <details><summary>Do I need a VIN in my vehicle feed?</summary><div class="a"><p>For Google Vehicle ads in the UK and EEA you can use your own vehicle id as the identifier, and that id must also appear on the vehicle's landing page. For Meta, <code>vin</code> is optional; <code>vehicle_id</code> is required and can be your stock number.</p></div></details>
    <details><summary>Should vehicle prices in the feed include VAT?</summary><div class="a"><p>Google requires UK vehicle prices to include all taxes and non-optional charges, and the price must match the landing page. We set the feed price to the same consumer price your website shows.</p></div></details>

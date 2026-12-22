@@ -92,7 +92,8 @@
   "description": "OnBuy product data prepared for you: the CSV fields OnBuy needs, barcode matching, category mapping, fees and plans explained for UK sellers."
  },
  "tiktok-shopping-feed.html": {
-  "description": "TikTok product feeds for UK shops: required fields, price format, titles and video links, built for you by our team from your existing products."
+  "description": "TikTok Shop feed management for UK sellers: required fields, price format, titles and video links, built and kept accurate by our team from your products.",
+  "title": "TikTok Shop Feed Management for UK Sellers | Trajekt"
  },
  "pinterest-product-feed.html": {
   "description": "Set up a Pinterest product feed and turn your catalogue into shoppable Pins: the fields Pinterest needs, and a feed built for you by our team."
