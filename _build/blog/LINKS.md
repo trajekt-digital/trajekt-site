@@ -17,6 +17,7 @@
 /blog/ai-enrich-10000-descriptions | How to Enrich 10,000 Product Descriptions with AI
 /blog/ai-feed-rules-guide | AI Rules vs Manual Rules: When to Use Each
 /blog/ai-product-description-optimisation | Product Descriptions for AI Shopping Assistants
+/blog/auto-trader-stock-to-vehicle-ads | Auto Trader Stock Feed for Google and Meta Ads
 /blog/awin-affiliate-feed-guide | Awin Affiliate Feed Setup: Complete UK Guide
 /blog/bid-by-margin-google-shopping-custom-labels | Bid by Margin in Google Shopping Using Custom Labels
 /blog/bigcommerce-feed-management | BigCommerce Feed Management: The Full Guide

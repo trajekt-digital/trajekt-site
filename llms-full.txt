@@ -249,6 +249,8 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   When to use fixed feed rules or AI rules: a decision test, failure modes, Google's AI labelling, cost maths and 12 IF/THEN rules that combine both safely.
 - Product Descriptions for Google Shopping and AI | Trajekt: https://www.trajekt.co.uk/blog/ai-product-description-optimisation
   Description rules from Google, Meta, Microsoft and OpenAI in one place: limits, banned content, AI labelling, UK claim law and examples by vertical.
+- Auto Trader Stock Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/blog/auto-trader-stock-to-vehicle-ads
+  Can UK dealers reuse Auto Trader stock for Google Vehicle ads and Meta? What Autotrader Connect returns, what its terms allow, field mapping and rules.
 - Bid by Margin in Google Shopping with Custom Labels | Trajekt: https://www.trajekt.co.uk/blog/bid-by-margin-google-shopping-custom-labels
   How to bid by margin in Google Shopping and Performance Max: custom label tiers, break-even ROAS maths, the UK VAT trap, COGS reporting and learning pitfalls.
 - BigCommerce Feed Management Guide for UK Stores | Trajekt: https://www.trajekt.co.uk/blog/bigcommerce-feed-management

@@ -586,7 +586,7 @@
    "Specialist portals and marketplaces: what they still do better",
    "Costs per channel, side by side"
   ],
-  "words": 5662,
+  "words": 5671,
   "kw": "advertise caravans and motorhomes online",
   "kw_title_front": true,
   "kw_h1": false,
@@ -786,7 +786,7 @@
    "Step 7: size the human sample properly",
    "Step 8: label, release and monitor"
   ],
-  "words": 5532,
+  "words": 5534,
   "kw": "enrich 10,000 product descriptions with ai",
   "kw_title_front": true,
   "kw_h1": true,
@@ -896,6 +896,56 @@
   "kw_url": false,
   "kw_count": 1,
   "density": 0.12,
+  "schema_types": {
+   "BlogPosting": 1,
+   "BreadcrumbList": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 8,
+  "faq_schema": 8,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
+  "path": "blog/auto-trader-stock-to-vehicle-ads.html",
+  "url": "/blog/auto-trader-stock-to-vehicle-ads",
+  "title": "Auto Trader Stock Feed for Google and Meta Ads | Trajekt",
+  "tlen": 56,
+  "desc": "Can UK dealers reuse Auto Trader stock for Google Vehicle ads and Meta? What Autotrader Connect returns, what its terms allow, field mapping and rules.",
+  "dlen": 151,
+  "h1": [
+   "Using Your Auto Trader Stock for Google and Meta Vehicle Ads: What the Terms Allow"
+  ],
+  "n_h1": 1,
+  "h2": [
+   "The short answer, route by route",
+   "What Autotrader Connect is, and who gets access",
+   "What the stock API actually returns",
+   "What Auto Trader's terms let you send to Google and Meta",
+   "Mapping Auto Trader fields to Google and Meta",
+   "Rules to apply between Auto Trader and the ad feed",
+   "Images: the part that can quietly break",
+   "The landing page decides everything",
+   "Who this suits, and who should not bother",
+   "The cost in pounds and time, and the cost of doing nothing",
+   "A setup checklist",
+   "Related reading"
+  ],
+  "words": 5328,
+  "kw": "auto trader stock feed for google and meta ads",
+  "kw_title_front": true,
+  "kw_h1": false,
+  "kw_desc": false,
+  "kw_first100": false,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 0,
+  "density": 0.0,
   "schema_types": {
    "BlogPosting": 1,
    "BreadcrumbList": 1,
@@ -1236,7 +1286,7 @@
    "Errors you will see, in the platforms' own words",
    "How to choose your feed source: a checklist"
   ],
-  "words": 5503,
+  "words": 5512,
   "kw": "uk dms to google and meta vehicle ads",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1624,6 +1674,7 @@
   "n_h1": 1,
   "h2": [
    "Google Vehicle Ads UK: the complete dealer guide to access, feeds and approval",
+   "Using Your Auto Trader Stock for Google and Meta Vehicle Ads: What the Terms Allow",
    "How to Optimise an Awin Product Data Feed for the Publishers Who Use It",
    "Demand Gen Product Feeds: What Your Merchant Center Data Needs (UK Guide)",
    "Google Shopping Keyword Research: Find Feed Gaps in Your Search Terms Data",
@@ -1633,10 +1684,9 @@
    "Seasonal Google Shopping Bidding: Using Your Feed for UK Peaks and Sales",
    "10 Product Feed Rules That Improve Shopping ROAS, and Why Each Works",
    "Bid by Margin in Google Shopping: Custom Labels, Target ROAS and COGS",
-   "Vehicle Ad Feeds: Why They Should Come From Your DMS, Not Your Website",
-   "What Trajekt Does for UK Car, Caravan and Motorhome Dealers, Stage by Stage"
+   "Vehicle Ad Feeds: Why They Should Come From Your DMS, Not Your Website"
   ],
-  "words": 3053,
+  "words": 3114,
   "kw": "product feed blog",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1736,7 +1786,7 @@
    "Performance on large catalogues",
    "A Magento feed checklist"
   ],
-  "words": 5443,
+  "words": 5452,
   "kw": "magento product feed pitfalls and how to fix them",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1886,7 +1936,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5528,
+  "words": 5537,
   "kw": "chatgpt ads (openai ads) explained for uk merchants",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1936,7 +1986,7 @@
    "Feed rules that fix the common gaps",
    "Mistakes that make publishers drop a feed"
   ],
-  "words": 5566,
+  "words": 5568,
   "kw": "optimise an awin product data feed for publishers",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2086,7 +2136,7 @@
    "Common mistakes in Shopping keyword work",
    "A monthly checklist"
   ],
-  "words": 5193,
+  "words": 5195,
   "kw": "shopping keyword gaps",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2486,7 +2536,7 @@
    "A launch checklist for UK merchants",
    "Related reading"
   ],
-  "words": 5472,
+  "words": 5476,
   "kw": "tiktok shop uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2536,7 +2586,7 @@
    "What the dealer still does",
    "Caravans, motorhomes and campervans"
   ],
-  "words": 5639,
+  "words": 5648,
   "kw": "managed vehicle feeds for uk dealers explained",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2586,7 +2636,7 @@
    "Which to run first: recommendation by dealer type",
    "A launch checklist for both channels"
   ],
-  "words": 5612,
+  "words": 5621,
   "kw": "google vs meta vehicle ads",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2636,7 +2686,7 @@
    "Where to next",
    "Sources"
   ],
-  "words": 5513,
+  "words": 5517,
   "kw": "vehicle feed from your dms or your website?",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2686,7 +2736,7 @@
    "Dealer groups and the split match rate",
    "Common issues, what they mean, and the fix"
   ],
-  "words": 5312,
+  "words": 5314,
   "kw": "meta vehicle ads not matching? fix the vehicle id",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2836,7 +2886,7 @@
    "A weekly accuracy check",
    "The counter-argument: \"Google fixes it for me\""
   ],
-  "words": 5900,
+  "words": 5901,
   "kw": "what incorrect product data costs uk retailers",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2886,7 +2936,7 @@
    "Setup checklist for a UK WooCommerce store",
    "Related reading"
   ],
-  "words": 5677,
+  "words": 5682,
   "kw": "woocommerce google shopping guide (2026)",
   "kw_title_front": true,
   "kw_h1": true,
