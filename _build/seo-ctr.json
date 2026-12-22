@@ -1,5 +1,5 @@
 {
- "_note": "CTR pass, 16 Dec 2026. Applied LAST in build_page (after seo.json, page META and blog seo_title), so these win. Chosen from Search Console, 28 days to 14 Dec: pages ranking roughly top 30 with impressions but ~0% CTR. Title = main query first, then a concrete promise; description = answer + offer. Edit or remove an entry here rather than in seo.json.",
+ "_note": "CTR pass, 16 Dec 2026. Applied LAST in build_page (after seo.json, page META and blog seo_title), so these win. Chosen from Search Console, 28 days to 14 Dec: pages ranking roughly top 30 with impressions but ~0% CTR. Title = main query first, then a concrete promise; description = answer + offer. Edit or remove an entry here rather than in seo.json. 22 Dec 2026: second pass on page-one queries with 0 clicks (for-automotive, perplexity, google-merchant-center); the 16 Dec titles were not yet in Google, so indexing was requested.",
  "index.html": {
   "description": "UK specialists who run your product and vehicle feeds on Google, Meta, Awin and AI shopping. Fully managed from £300 a month, or self-serve free for 90 days."
  },
@@ -15,8 +15,8 @@
   "description": "Get your Awin product data feed right: the columns publishers rely on, the feed API and the Feed Health errors to fix first. Run it free, or we run it for you."
  },
  "for-automotive.html": {
-  "title": "Automotive Feed Management: UK Dealers, Done for You | Trajekt",
-  "description": "We turn your DMS stock into accurate, approved vehicle feeds for Meta, Google and Microsoft, with sold stock removed automatically. From £300 a month."
+  "title": "Automotive Feed Management for UK Dealers | Free Feed Audit",
+  "description": "Automotive feed management for UK dealers: your stock in Google, Meta and Microsoft vehicle ads, sold cars removed automatically. Managed from £300 a month."
  },
  "blog/advertise-leisure-vehicles-online.html": {
   "title": "Advertise Caravans and Motorhomes Online: UK Guide | Trajekt",
@@ -28,15 +28,15 @@
  },
  "perplexity-product-feed.html": {
   "title": "Perplexity Product Feed: Get Your Products Listed | Trajekt",
-  "description": "How to get your products into Perplexity shopping results: the feed Perplexity reads, the fields that matter and how to keep it accurate. Free for 90 days."
+  "description": "Perplexity shopping feed management: we build your Perplexity product feed from the same data as your Google feed and keep it accurate. Free for 90 days."
  },
  "instagram-shopping-feed.html": {
   "title": "Instagram Product Catalogue Feed: Tag Your Products | Trajekt",
   "description": "Set up the product catalogue feed Instagram needs to tag products in posts, Reels and Stories, kept accurate automatically from your store. Free for 90 days."
  },
  "google-merchant-center.html": {
-  "title": "Google Merchant Center Setup UK: Step-by-Step Guide | Trajekt",
-  "description": "Set up Google Merchant Center in the UK step by step: account and website checks, feed submission, free listings and fixing disapprovals before they cost sales."
+  "title": "Google Merchant Centre UK: Setup, Fixes and Management",
+  "description": "Set up Google Merchant Center in the UK step by step and fix disapprovals before they cost sales, or have our UK feed team run it for you. Free feed audit."
  },
  "amazon-product-feed.html": {
   "title": "Amazon Product Feed UK: Automate Your Flat Files | Trajekt",

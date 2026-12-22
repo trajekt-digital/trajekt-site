@@ -361,8 +361,8 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   Paste a Google Merchant Center or Meta catalogue error and get a plain-English explanation and step-by-step fix. Free, instant and runs in your browser.
 - Feed Management for PPC Agencies, White-Label | Trajekt: https://www.trajekt.co.uk/for-agencies
   Product feed management for PPC agencies: run every client's Google, Meta and Awin feeds from one account, white-label options, and specialist support.
-- Automotive Feed Management: UK Dealers, Done for You | Trajekt: https://www.trajekt.co.uk/for-automotive
-  We turn your DMS stock into accurate, approved vehicle feeds for Meta, Google and Microsoft, with sold stock removed automatically. From £300 a month.
+- Automotive Feed Management for UK Dealers | Free Feed Audit: https://www.trajekt.co.uk/for-automotive
+  Automotive feed management for UK dealers: your stock in Google, Meta and Microsoft vehicle ads, sold cars removed automatically. Managed from £300 a month.
 - Product Feed Management for Ecommerce Teams | Trajekt: https://www.trajekt.co.uk/for-ecommerce
   Run your Google, Meta, ChatGPT and Awin product feeds without a developer. Connect Shopify in one click, or paste a feed link from any other platform.
 - Fashion Product Feed Management: Apparel Feeds | Trajekt: https://www.trajekt.co.uk/for-fashion
@@ -375,8 +375,8 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   Can UK motorbike dealers use Google Vehicle ads or Shopping? Motorcycles are excluded from both. What bike dealers can run on Google, and the alternatives.
 - Google AI Mode Shopping: Product Feed Guide (UK) | Trajekt: https://www.trajekt.co.uk/google-ai-mode-feed
   Be visible in Google's AI Mode and AI Overviews. Trajekt structures your product data so Google's AI search can find, understand and recommend your products.
-- Google Merchant Center Setup UK: Step-by-Step Guide | Trajekt: https://www.trajekt.co.uk/google-merchant-center
-  Set up Google Merchant Center in the UK step by step: account and website checks, feed submission, free listings and fixing disapprovals before they cost sales.
+- Google Merchant Centre UK: Setup, Fixes and Management: https://www.trajekt.co.uk/google-merchant-center
+  Set up Google Merchant Center in the UK step by step and fix disapprovals before they cost sales, or have our UK feed team run it for you. Free feed audit.
 - Google Product Category Finder: Search Every ID | Trajekt: https://www.trajekt.co.uk/google-product-category
   Search all 5,595 Google product categories in UK English and copy the ID. Plus how to map google_product_category correctly, with checked UK examples.
 - Google Shopping Feed UK: Requirements and Setup | Trajekt: https://www.trajekt.co.uk/google-shopping-feed
@@ -660,7 +660,7 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
 - ChatGPT Ads (OpenAI Ads): UK Merchant Guide | Trajekt: https://www.trajekt.co.uk/openai-ads
   ChatGPT ads for UK merchants: where they appear, UK self-serve status, product feed campaigns, budgets and what your feed needs before you spend.
 - Perplexity Product Feed: Get Your Products Listed | Trajekt: https://www.trajekt.co.uk/perplexity-product-feed
-  How to get your products into Perplexity shopping results: the feed Perplexity reads, the fields that matter and how to keep it accurate. Free for 90 days.
+  Perplexity shopping feed management: we build your Perplexity product feed from the same data as your Google feed and keep it accurate. Free for 90 days.
 - Pinterest Product Feed: Catalogue Setup Guide | Trajekt: https://www.trajekt.co.uk/pinterest-product-feed
   Set up a Pinterest product feed and turn your catalogue into shoppable Pins: the fields Pinterest needs, and a feed built for you by our team.
 - PrestaShop Google Shopping Feed Setup | Trajekt: https://www.trajekt.co.uk/prestashop-google-shopping
