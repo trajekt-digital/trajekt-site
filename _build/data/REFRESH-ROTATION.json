@@ -1,5 +1,5 @@
 {
- "next_run": 3,
+ "next_run": 4,
  "runs": [
   [
    "/meta-vehicle-ads-feed",
@@ -126,7 +126,7 @@
   "/chatgpt-product-feed": "Add dated, sourced FAQs for autocompleted questions: 'how do I apply to the ChatGPT merchant program', 'is ChatGPT shopping available in the UK', 'what is the ChatGPT product feed spec', and 'was ChatGPT shopping research removed'. Link the planned ACP vs UCP post. [SEO/GEO review 16 Dec 2026, reports/seo-review-2026-12]",
   "/managed-feed-management": "Conversion page, not a traffic page (no autocomplete demand for 'managed feed management'). Keep the H1 but put 'product feed management service' and 'feed specialist' in the eyebrow or subhead. It is the Meta-ads landing page: 1.0 pages per visit on 16 Dec, so test a stronger above-the-fold proof point and a second CTA to the free checker. [SEO/GEO review 16 Dec 2026, reports/seo-review-2026-12]",
   "/feed-audit": "Retitled 16 Dec to 'Free Google Shopping Feed Checker and Validator' (searchers say checker/validator, not audit). Measure CTR from 15 Jan before changing again. [SEO/GEO review 16 Dec 2026, reports/seo-review-2026-12]",
-  "/meta-shopping-feed": "Add FAQs: 'is Facebook catalogue free', 'how to create a Facebook catalogue', 'Facebook catalogue image size'; link the planned facebook-catalogue-feed-template post. [SEO/GEO review 16 Dec 2026, reports/seo-review-2026-12]",
+  "/meta-shopping-feed": "DONE 23 Dec 2026: FAQs on creating a Facebook catalogue, cost and image size added. Still to do: link /blog/facebook-catalogue-feed-template once it publishes (23 Feb 2027).",
   "/tiktok-shopping-feed": "Add 'TikTok product feed specifications' section; link the planned tiktok-shop-fees-uk post. [SEO/GEO review 16 Dec 2026, reports/seo-review-2026-12]",
   "/google-shopping-feed": "DONE 20 Dec 2026: rebuilt from primary sources. Do not rewrite before 1 Feb 2027; only correct facts.",
   "/product-feed-optimisation": "DONE 20 Dec 2026: rebuilt from primary sources. Do not rewrite before 1 Feb 2027; only correct facts.",

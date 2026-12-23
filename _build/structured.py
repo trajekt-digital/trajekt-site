@@ -119,7 +119,25 @@ def append_faq(h, extra):
 DROP_FAQ = {
     "Does ChatGPT Shopping cost money for merchants?", "How many products can I submit to the ChatGPT product feed?",
     "Can I use my existing Shopify store to feed ChatGPT Shopping?", "What is the variant_dict field in the ChatGPT feed?",
-    "My products are getting disapproved in ChatGPT, what's wrong?"}
+    "My products are getting disapproved in ChatGPT, what's wrong?",
+    # 23 Dec 2026: Perplexity, Pinterest and Meta feed pages (repeats, or questions reworded in claims.py)
+    'How do AI search engines decide which products to show?',
+    'Is Perplexity a significant commerce channel for UK merchants?',
+    'What types of products perform well in Perplexity shopping?',
+    'How does Perplexity handle product pricing?',
+    'What format does Perplexity AI use for product feeds?',
+    'How do images affect Pinterest performance?',
+    'What is the checkout_link field?',
+    'What are the image requirements for Pinterest Shopping Ads?',
+    'What format does Pinterest use for product feeds?',
+    'How often should I update my Pinterest product feed?',
+    'What is a Meta shopping catalogue?',
+    'What image requirements does Meta have?',
+    'How do I set up a Meta product catalogue?',
+    'What format does Meta Shopping use?',
+    'How often should I update my Meta product catalogue?',
+    'Does Trajekt support Meta Advantage+ Shopping?',
+}
 
 
 def sync_faq(h, final=False):

@@ -27,8 +27,8 @@
   "description": "Google Vehicle Ads or Meta Automotive Inventory Ads? Eligibility, feed attributes, costs and measurement compared for UK dealers, and which one to launch first."
  },
  "perplexity-product-feed.html": {
-  "title": "Perplexity Product Feed: Get Your Products Listed | Trajekt",
-  "description": "Perplexity shopping feed management: we build your Perplexity product feed from the same data as your Google feed and keep it accurate. Free for 90 days."
+  "title": "Perplexity Product Feed for Shopping: UK Guide | Trajekt",
+  "description": "Product feeds for Perplexity shopping: what Perplexity has published, whether UK stores can join, the data to get ready, and feed management if you want help."
  },
  "instagram-shopping-feed.html": {
   "title": "Instagram Product Catalogue Feed: Tag Your Products | Trajekt",
@@ -50,7 +50,8 @@
   "title": "Merchant Center Supplemental Feeds: How and When | Trajekt"
  },
  "meta-shopping-feed.html": {
-  "title": "Facebook Product Feed: Set Up Your Meta Catalogue | Trajekt"
+  "title": "Facebook Product Feed and Meta Catalogue Setup | Trajekt",
+  "description": "Set up a Facebook product feed for your Meta catalogue: required fields, file formats, image sizes and upload steps, or let Trajekt build and refresh it."
  },
  "blog/gtin-mpn-ean-which-identifiers.html": {
   "title": "GTIN, MPN or EAN? Which Identifiers You Need | Trajekt"
@@ -96,7 +97,8 @@
   "title": "TikTok Shop Feed Management for UK Sellers | Trajekt"
  },
  "pinterest-product-feed.html": {
-  "description": "Set up a Pinterest product feed and turn your catalogue into shoppable Pins: the fields Pinterest needs, and a feed built for you by our team."
+  "description": "How to set up a Pinterest product feed: the seven required fields, image size, daily updates and common errors, plus Pinterest feed management by our UK team.",
+  "title": "How to Set Up a Pinterest Product Feed (UK) | Trajekt"
  },
  "snapchat-product-feed.html": {
   "description": "Snapchat product catalogue feeds for UK shops: the fields Snapchat needs for Dynamic Product Ads, and a custom feed built for you by our team."

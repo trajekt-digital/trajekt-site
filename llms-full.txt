@@ -637,8 +637,8 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   price is required for every vehicle and must be the cost followed by a space and the ISO currency code, for example 18000 USD.
 - Meta Inventory Ads for Motorbike Dealers: Feed | Trajekt: https://www.trajekt.co.uk/meta-motorbike-inventory-ads
   How UK motorbike dealers list bikes in Meta automotive inventory ads: vehicle_type motorcycle, body style, required fields, licence labels and ad rules.
-- Facebook Product Feed: Set Up Your Meta Catalogue | Trajekt: https://www.trajekt.co.uk/meta-shopping-feed
-  Build a Facebook product feed for your Meta catalogue: the fields Advantage+ catalogue ads and Shops need, updated daily from your store. Free for 90 days.
+- Facebook Product Feed and Meta Catalogue Setup | Trajekt: https://www.trajekt.co.uk/meta-shopping-feed
+  Set up a Facebook product feed for your Meta catalogue: required fields, file formats, image sizes and upload steps, or let Trajekt build and refresh it.
 - Meta Automotive Inventory Ads UK: Setup and Fixes | Trajekt: https://www.trajekt.co.uk/meta-vehicle-ads-feed
   How UK dealers get stock into Facebook and Instagram Automotive Inventory Ads: the vehicle fields Meta needs, common rejections and the fixes. Free feed audit.
 - Microsoft Merchant Center: Bing Shopping Feed | Trajekt: https://www.trajekt.co.uk/microsoft-shopping-feed
@@ -659,10 +659,10 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   OnBuy product data prepared for you: the CSV fields OnBuy needs, barcode matching, category mapping, fees and plans explained for UK sellers.
 - ChatGPT Ads (OpenAI Ads): UK Merchant Guide | Trajekt: https://www.trajekt.co.uk/openai-ads
   ChatGPT ads for UK merchants: where they appear, UK self-serve status, product feed campaigns, budgets and what your feed needs before you spend.
-- Perplexity Product Feed: Get Your Products Listed | Trajekt: https://www.trajekt.co.uk/perplexity-product-feed
-  Perplexity shopping feed management: we build your Perplexity product feed from the same data as your Google feed and keep it accurate. Free for 90 days.
-- Pinterest Product Feed: Catalogue Setup Guide | Trajekt: https://www.trajekt.co.uk/pinterest-product-feed
-  Set up a Pinterest product feed and turn your catalogue into shoppable Pins: the fields Pinterest needs, and a feed built for you by our team.
+- Perplexity Product Feed for Shopping: UK Guide | Trajekt: https://www.trajekt.co.uk/perplexity-product-feed
+  Product feeds for Perplexity shopping: what Perplexity has published, whether UK stores can join, the data to get ready, and feed management if you want help.
+- How to Set Up a Pinterest Product Feed (UK) | Trajekt: https://www.trajekt.co.uk/pinterest-product-feed
+  How to set up a Pinterest product feed: the seven required fields, image size, daily updates and common errors, plus Pinterest feed management by our UK team.
 - PrestaShop Google Shopping Feed Setup | Trajekt: https://www.trajekt.co.uk/prestashop-google-shopping
   Connect PrestaShop to Google Shopping the right way, correct combinations, attribute mapping and daily-refreshed Merchant Center feeds, with no developer time.
 - PrestaShop Product Feed for Every Channel | Trajekt: https://www.trajekt.co.uk/prestashop-product-feed

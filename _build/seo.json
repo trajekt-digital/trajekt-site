@@ -174,8 +174,8 @@
     "description": "Present Trajekt under your own agency branding on the Agency plan, with sub-accounts for each client. Step-by-step help from the Trajekt feed team."
   },
   "perplexity-product-feed.html": {
-    "title": "Perplexity Product Feed: Shopping Feed Setup | Trajekt",
-    "description": "Get your products into Perplexity shopping results: the product feed it reads, the fields that matter, and how to keep it accurate. Do it yourself or we run it.",
+    "title": "Perplexity Product Feed for Shopping: UK Guide | Trajekt",
+    "description": "Product feeds for Perplexity shopping: what Perplexity has published, whether UK stores can join, the data to get ready, and feed management if you want help.",
     "h1": "Perplexity product feed: get into Perplexity's AI shopping results"
   },
   "pricing.html": {
@@ -201,13 +201,13 @@
     "h1": "ChatGPT shopping feed: put your products inside ChatGPT"
   },
   "pinterest-product-feed.html": {
-    "title": "Pinterest Product Feed: Catalogue Setup Guide | Trajekt",
-    "description": "Set up a Pinterest product feed and turn your catalogue into shoppable Pins. Built from Shopify or WooCommerce and updated automatically. Free for 90 days.",
+    "title": "How to Set Up a Pinterest Product Feed (UK) | Trajekt",
+    "description": "How to set up a Pinterest product feed: the seven required fields, image size, daily updates and common errors, plus Pinterest feed management by our UK team.",
     "h1": "Pinterest product feed: turn your whole catalogue into shoppable Pins"
   },
   "meta-shopping-feed.html": {
-    "title": "Facebook Product Feed: Meta Catalogue Setup | Trajekt",
-    "description": "Build a Facebook product feed for your Meta catalogue: the fields Advantage+ catalogue ads and Shops need, updated daily from your store. Free for 90 days.",
+    "title": "Facebook Product Feed and Meta Catalogue Setup | Trajekt",
+    "description": "Set up a Facebook product feed for your Meta catalogue: required fields, file formats, image sizes and upload steps, or let Trajekt build and refresh it.",
     "h1": "Facebook and Instagram product feed, updated daily"
   },
   "instagram-shopping-feed.html": {
