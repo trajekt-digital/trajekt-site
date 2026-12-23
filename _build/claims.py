@@ -1492,7 +1492,7 @@ CLAIMS.setdefault('pinterest-product-feed.html', []).extend([
     ("Trajekt converts your catalogue to Pinterest's CSV format with correct item_group_id handling, Google taxonomy mapping, and daily refresh.",
      'A Pinterest product feed needs seven fields and a link Pinterest can fetch every day. Our team builds it from your existing products, with variants grouped and categories mapped.'),
     ('2:3</span></div><div class="stat-lbl">recommended image ratio for Pinterest shopping ads (1000 x 1500 pixels)',
-     '1000 x 1500</span></div><div class="stat-lbl">pixels, the minimum main image size in Pinterest\'s catalogue specification'),
+     '2:3</span></div><div class="stat-lbl">main image shape. Pinterest asks for at least 1000 x 1500 pixels'),
     ('Key fields Trajekt generates from your Shopify or WooCommerce product data.',
      'Pinterest also accepts TSV, XML and Google Sheets. These are the main fields we send from your store data.'),
     ('in stock / out of stock / preorder',
