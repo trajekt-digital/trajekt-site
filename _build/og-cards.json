@@ -222,6 +222,12 @@
   "photo": "1513884923967-4b182ef167ab"
  },
  {
+  "slug": "blog-microsoft-merchant-center-feed-requirements",
+  "title": "Bing Shopping Feed Requirements: Microsoft Merchant Center, Field by Field",
+  "eyebrow": "Trajekt blog",
+  "photo": "1542831371-29b0f74f9713"
+ },
+ {
   "slug": "blog-microsoft-shopping-overlooked",
   "title": "Microsoft Shopping for UK Retailers: Reach, Costs, Feeds and Setup",
   "eyebrow": "Trajekt blog",
@@ -285,7 +291,7 @@
   "slug": "blog-seasonal-feed-bidding-strategy-google-shopping",
   "title": "Seasonal Google Shopping Bidding: Using Your Feed for UK Peaks and Sales",
   "eyebrow": "Trajekt blog",
-  "photo": "1542831371-29b0f74f9713"
+  "photo": "1548031061-76f86064a5ff"
  },
  {
   "slug": "blog-shopify-feed-management",
@@ -303,7 +309,7 @@
   "slug": "blog-shopify-to-chatgpt",
   "title": "How to Get Your Shopify Store into ChatGPT: The Short Path for UK Merchants",
   "eyebrow": "Trajekt blog",
-  "photo": "1548031061-76f86064a5ff"
+  "photo": "1506399558188-acca6f8cbf41"
  },
  {
   "slug": "blog-tiktok-shop-uk-guide",
@@ -363,7 +369,7 @@
   "slug": "blog-zero-impression-products-google-shopping",
   "title": "Zero-impression products in Google Shopping and PMax: a diagnostic guide",
   "eyebrow": "Trajekt blog",
-  "photo": "1506399558188-acca6f8cbf41"
+  "photo": "1618386230353-3631c1365be2"
  },
  {
   "slug": "cardealer5-vehicle-feed",
@@ -375,7 +381,7 @@
   "slug": "chatgpt-product-feed",
   "title": "ChatGPT Product Feed: Spec, Setup and UK Status",
   "eyebrow": "Product feed management",
-  "photo": "1618386230353-3631c1365be2"
+  "photo": "1461749280684-dccba630e2f6"
  },
  {
   "slug": "clickdms-vehicle-feed",
@@ -435,7 +441,7 @@
   "slug": "feed-disapprovals",
   "title": "Fix Google Shopping Feed Disapprovals",
   "eyebrow": "Product feed management",
-  "photo": "1461749280684-dccba630e2f6"
+  "photo": "1792164559462-425260f43099"
  },
  {
   "slug": "feed-error-decoder",
@@ -495,7 +501,7 @@
   "slug": "google-merchant-center",
   "title": "Google Merchant Centre UK: Setup, Fixes and Management",
   "eyebrow": "Product feed management",
-  "photo": "1792164559462-425260f43099"
+  "photo": "1483104879057-379b6c2fe5a2"
  },
  {
   "slug": "google-product-category",
@@ -507,13 +513,13 @@
   "slug": "google-shopping-feed",
   "title": "Google Shopping Feed UK: Requirements and Setup",
   "eyebrow": "Product feed management",
-  "photo": "1483104879057-379b6c2fe5a2"
+  "photo": "1688494930045-328d0f95efe9"
  },
  {
   "slug": "google-shopping-title-checker",
   "title": "Free Google Shopping Title Checker",
   "eyebrow": "Product feed management",
-  "photo": "1688494930045-328d0f95efe9"
+  "photo": "1675100328680-c953220a0143"
  },
  {
   "slug": "google-vehicle-ads-feed",
@@ -627,7 +633,7 @@
   "slug": "help-filtering-products",
   "title": "Filter and Exclude Products",
   "eyebrow": "Help centre",
-  "photo": "1675100328680-c953220a0143"
+  "photo": "1516321318423-f06f85e504b3"
  },
  {
   "slug": "help-find-replace-static",
@@ -651,19 +657,19 @@
   "slug": "help-import-from-file",
   "title": "Import From CSV, XML or Google Sheet",
   "eyebrow": "Help centre",
-  "photo": "1516321318423-f06f85e504b3"
+  "photo": "1763568258143-904ea924ac53"
  },
  {
   "slug": "help",
   "title": "Help Centre: Guides & Support",
   "eyebrow": "Help centre",
-  "photo": "1763568258143-904ea924ac53"
+  "photo": "1613909207039-6b173b755cc1"
  },
  {
   "slug": "help-invite-team",
   "title": "Invite Your Team",
   "eyebrow": "Help centre",
-  "photo": "1613909207039-6b173b755cc1"
+  "photo": "1768471125958-78556538fadc"
  },
  {
   "slug": "help-manual-reruns",
@@ -681,7 +687,7 @@
   "slug": "help-merchant-center-disapprovals",
   "title": "Fixing Merchant Center Disapprovals",
   "eyebrow": "Help centre",
-  "photo": "1768471125958-78556538fadc"
+  "photo": "1633218388467-539651dcf81f"
  },
  {
   "slug": "help-meta-catalogue-setup",
@@ -753,7 +759,7 @@
   "slug": "help-quick-start",
   "title": "Quick Start: Your First Feed in 15 Minutes",
   "eyebrow": "Help centre",
-  "photo": "1633218388467-539651dcf81f"
+  "photo": "1603793510575-a8cf24361baa"
  },
  {
   "slug": "help-rule-order",
@@ -951,7 +957,7 @@
   "slug": "merchant-center-errors-invalid-product-category",
   "title": "Invalid product category: How to Fix It",
   "eyebrow": "Merchant Center errors",
-  "photo": "1603793510575-a8cf24361baa"
+  "photo": "1749836851384-24dbcfa77f08"
  },
  {
   "slug": "merchant-center-errors-mismatched-availability",
@@ -969,7 +975,7 @@
   "slug": "merchant-center-errors-misrepresentation",
   "title": "Misrepresentation in Merchant Center: How to Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1749836851384-24dbcfa77f08"
+  "photo": "1591960058276-b524ab3d402d"
  },
  {
   "slug": "merchant-center-errors-missing-apparel-attributes",
@@ -981,13 +987,13 @@
   "slug": "merchant-center-errors-missing-brand",
   "title": "Missing brand in Merchant Center: How to Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1591960058276-b524ab3d402d"
+  "photo": "1760344594784-60ff14035eb0"
  },
  {
   "slug": "merchant-center-errors-missing-gtin",
   "title": "Missing or incorrect GTIN: How to Fix It",
   "eyebrow": "Merchant Center errors",
-  "photo": "1760344594784-60ff14035eb0"
+  "photo": "1504384308090-c894fdcc538d"
  },
  {
   "slug": "merchant-center-errors-missing-image",
@@ -999,13 +1005,13 @@
   "slug": "merchant-center-errors-missing-shipping",
   "title": "Missing shipping costs: How to Fix It",
   "eyebrow": "Merchant Center errors",
-  "photo": "1504384308090-c894fdcc538d"
+  "photo": "1758640920659-0bb864175983"
  },
  {
   "slug": "merchant-center-errors-missing-variant-attribute",
   "title": "Missing Variant Attribute Value: How to Fix It",
   "eyebrow": "Merchant Center errors",
-  "photo": "1758640920659-0bb864175983"
+  "photo": "1636190742981-8a2e4885da65"
  },
  {
   "slug": "merchant-center-errors-product-limit",
@@ -1041,7 +1047,7 @@
   "slug": "merchant-center-errors-unable-to-show-image",
   "title": "Unable to show image in Merchant Center: How to Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1636190742981-8a2e4885da65"
+  "photo": "1521737604893-d14cc237f11d"
  },
  {
   "slug": "merchant-center-errors-unsupported-gtin",
@@ -1125,7 +1131,7 @@
   "slug": "meta-catalogue-errors-broken-link",
   "title": "Broken Links in Meta Catalogue: How to Fix",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1521737604893-d14cc237f11d"
+  "photo": "1603201667230-bd139210db18"
  },
  {
   "slug": "meta-catalogue-errors-description-uppercase-or-same-as-title",
@@ -1155,7 +1161,7 @@
   "slug": "meta-catalogue-errors-image-too-small",
   "title": "Meta Catalogue Image Too Small: How to Fix",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1603201667230-bd139210db18"
+  "photo": "1675100328680-c953220a0143"
  },
  {
   "slug": "meta-catalogue-errors-incorrect-number-of-columns",
@@ -1173,7 +1179,7 @@
   "slug": "meta-catalogue-errors",
   "title": "Meta Catalogue Errors: Commerce Manager Fix Guide",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1675100328680-c953220a0143"
+  "photo": "1584169417032-d34e8d805e8b"
  },
  {
   "slug": "meta-catalogue-errors-invalid-gtin",
@@ -1191,7 +1197,7 @@
   "slug": "meta-catalogue-errors-low-catalogue-match-rate",
   "title": "Low Meta Catalogue Match Rate: How to Fix",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1584169417032-d34e8d805e8b"
+  "photo": "1594915440248-1e419eba6611"
  },
  {
   "slug": "meta-catalogue-errors-missing-or-invalid-image",
@@ -1215,7 +1221,7 @@
   "slug": "meta-catalogue-errors-policy-violation",
   "title": "Meta Catalogue Policy Violations: How to Fix",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1594915440248-1e419eba6611"
+  "photo": "1783115259399-3a5a3e0e4592"
  },
  {
   "slug": "meta-catalogue-errors-universal-identifier-missing",
@@ -1407,7 +1413,7 @@
   "slug": "product-feed-management",
   "title": "Product Feed Management: What It Is and UK Service",
   "eyebrow": "Product feed management",
-  "photo": "1783115259399-3a5a3e0e4592"
+  "photo": "1526628953301-3e589a6a8b74"
  },
  {
   "slug": "product-feed-optimisation",

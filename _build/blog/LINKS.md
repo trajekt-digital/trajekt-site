@@ -38,6 +38,7 @@
 /blog/kelkoo-vs-google-shopping | Kelkoo vs Google Shopping for UK Retailers
 /blog/magento-product-feed-pitfalls | Magento Product Feed: Avoiding the Pitfalls
 /blog/meta-automotive-inventory-ads-uk-setup | Meta Automotive Inventory Ads: UK Setup Guide
+/blog/microsoft-merchant-center-feed-requirements | Bing Shopping Feed Requirements, Field by Field
 /blog/microsoft-shopping-overlooked | Microsoft Shopping: The Channel UK Retailers Ignore
 /blog/onbuy-uk-marketplace-guide | OnBuy Product Feed Setup: UK Marketplace Guide
 /blog/openai-ads-explained | OpenAI Ads Explained: What UK Merchants Need to Know

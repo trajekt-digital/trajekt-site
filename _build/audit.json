@@ -686,7 +686,7 @@
    "A prioritised checklist",
    "Common errors and what they look like"
   ],
-  "words": 5160,
+  "words": 5162,
   "kw": "ai shopping feed optimisation, field by field",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1136,7 +1136,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5203,
+  "words": 5210,
   "kw": "how much shopping happens in chatgpt? the evidence",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1236,7 +1236,7 @@
    "Common Demand Gen feed errors and fixes",
    "UK Demand Gen feed checklist"
   ],
-  "words": 5490,
+  "words": 5494,
   "kw": "demand gen product feed guide for uk merchants",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1386,7 +1386,7 @@
    "Common segmentation mistakes",
    "Related reading"
   ],
-  "words": 5264,
+  "words": 5268,
   "kw": "segment shopping and pmax campaigns with feed data",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1436,7 +1436,7 @@
    "How Trajekt handles schedules",
    "Related reading"
   ],
-  "words": 5262,
+  "words": 5261,
   "kw": "feed refresh schedules by channel (2026 guide)",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1636,7 +1636,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5874,
+  "words": 5876,
   "kw": "gtin, mpn or ean? which identifiers you need",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1674,6 +1674,7 @@
   "n_h1": 1,
   "h2": [
    "Google Vehicle Ads UK: the complete dealer guide to access, feeds and approval",
+   "Bing Shopping Feed Requirements: Microsoft Merchant Center, Field by Field",
    "Using Your Auto Trader Stock for Google and Meta Vehicle Ads: What the Terms Allow",
    "How to Optimise an Awin Product Data Feed for the Publishers Who Use It",
    "Demand Gen Product Feeds: What Your Merchant Center Data Needs (UK Guide)",
@@ -1683,10 +1684,9 @@
    "Google Shopping Title Formulas for UK Merchants: Rules, Verticals and Testing",
    "Seasonal Google Shopping Bidding: Using Your Feed for UK Peaks and Sales",
    "10 Product Feed Rules That Improve Shopping ROAS, and Why Each Works",
-   "Bid by Margin in Google Shopping: Custom Labels, Target ROAS and COGS",
-   "Vehicle Ad Feeds: Why They Should Come From Your DMS, Not Your Website"
+   "Bid by Margin in Google Shopping: Custom Labels, Target ROAS and COGS"
   ],
-  "words": 3114,
+  "words": 3159,
   "kw": "product feed blog",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1736,7 +1736,7 @@
    "Common Kelkoo feed problems and how to avoid them",
    "How to test a CSS switch without risking your campaigns"
   ],
-  "words": 5853,
+  "words": 5857,
   "kw": "kelkoo vs google shopping",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1786,7 +1786,7 @@
    "Performance on large catalogues",
    "A Magento feed checklist"
   ],
-  "words": 5452,
+  "words": 5459,
   "kw": "magento product feed pitfalls and how to fix them",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1805,6 +1805,56 @@
   "schema_missing": [],
   "faq_visible": 8,
   "faq_schema": 8,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
+  "path": "blog/microsoft-merchant-center-feed-requirements.html",
+  "url": "/blog/microsoft-merchant-center-feed-requirements",
+  "title": "Bing Shopping Feed Requirements, Field by Field | Trajekt",
+  "tlen": 57,
+  "desc": "Every Microsoft Merchant Center feed field: which are required in the UK, the limits, where Microsoft differs from Google, and what the Google import misses.",
+  "dlen": 157,
+  "h1": [
+   "Bing Shopping Feed Requirements: Microsoft Merchant Center, Field by Field"
+  ],
+  "n_h1": 1,
+  "h2": [
+   "Which fields are required in the UK",
+   "The defaults that quietly cause trouble",
+   "Where Microsoft differs from Google",
+   "Every optional field, and whether to bother",
+   "The three fields people ask about",
+   "Images: four Microsoft pages, four answers",
+   "Links, tracking and the free listings trap",
+   "A worked UK example",
+   "File format: what Microsoft will and will not read",
+   "Google import: what goes wrong",
+   "Price checks and the structured data catch",
+   "Common errors and the field behind each one"
+  ],
+  "words": 5177,
+  "kw": "bing shopping feed requirements, field by field",
+  "kw_title_front": true,
+  "kw_h1": true,
+  "kw_desc": false,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 0,
+  "density": 0.0,
+  "schema_types": {
+   "BlogPosting": 1,
+   "BreadcrumbList": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 7,
+  "faq_schema": 7,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": false,
@@ -1836,7 +1886,7 @@
    "Vehicle dealers: a different product",
    "Who Microsoft Shopping suits, and who should wait"
   ],
-  "words": 5626,
+  "words": 5629,
   "kw": "microsoft shopping uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2086,7 +2136,7 @@
    "Measurement: the tag, the Conversions API and verified status",
    "Getting products in: app, plugin or feed tool"
   ],
-  "words": 5967,
+  "words": 5970,
   "kw": "pinterest shopping uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2186,7 +2236,7 @@
    "Related reading",
    "Prefer a specialist to run your feeds?"
   ],
-  "words": 5439,
+  "words": 5441,
   "kw": "10 product feed rules that improve shopping roas",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2336,7 +2386,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5560,
+  "words": 5567,
   "kw": "seasonal google shopping bidding with your feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2536,7 +2586,7 @@
    "A launch checklist for UK merchants",
    "Related reading"
   ],
-  "words": 5476,
+  "words": 5478,
   "kw": "tiktok shop uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2936,7 +2986,7 @@
    "Setup checklist for a UK WooCommerce store",
    "Related reading"
   ],
-  "words": 5682,
+  "words": 5680,
   "kw": "woocommerce google shopping guide (2026)",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2986,7 +3036,7 @@
    "When zero impressions are not worth fixing",
    "Related reading"
   ],
-  "words": 5441,
+  "words": 5443,
   "kw": "zero impressions in google shopping",
   "kw_title_front": true,
   "kw_h1": false,

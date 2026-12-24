@@ -285,6 +285,8 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   Kelkoo vs Google Shopping for UK retailers in 2026: Kelkoo as a Google CSS and as a network, how clicks are charged, feed fields compared and how to test.
 - Magento Product Feed Pitfalls and How to Fix Them | Trajekt: https://www.trajekt.co.uk/blog/magento-product-feed-pitfalls
   Magento and Adobe Commerce feed pitfalls explained: configurable and bundle products, VAT, price rules, store views, URLs, image roles, stock and API limits.
+- Bing Shopping Feed Requirements, Field by Field | Trajekt: https://www.trajekt.co.uk/blog/microsoft-merchant-center-feed-requirements
+  Every Microsoft Merchant Center feed field: which are required in the UK, the limits, where Microsoft differs from Google, and what the Google import misses.
 - Microsoft Shopping UK: Reach, Costs and Feed Setup | Trajekt: https://www.trajekt.co.uk/blog/microsoft-shopping-overlooked
   Is Microsoft Shopping worth it for UK retailers? Sourced UK reach, real costs in GBP, Merchant Center setup, Google import pitfalls and feed differences.
 - OnBuy for UK Sellers: Listing, Fees and Feeds | Trajekt: https://www.trajekt.co.uk/blog/onbuy-uk-marketplace-guide
