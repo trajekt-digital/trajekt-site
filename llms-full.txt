@@ -223,8 +223,8 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   Affiliate product feed specs for every UK network: Awin, CJ, Rakuten, Webgains, impact.com, Tradedoubler and more, with formats, fields and Google support.
 - AI Product Feed Rules: Enrich Your Feed with AI | Trajekt: https://www.trajekt.co.uk/ai-product-feed-rules
   Rewrite titles, enrich descriptions and fill missing attributes across thousands of products overnight with AI, no developer, you only pay for what changes.
-- Amazon Product Feed UK: Automate Your Flat Files | Trajekt: https://www.trajekt.co.uk/amazon-product-feed
-  Amazon UK product data prepared in the right category template: titles, bullet points, barcodes, variations and prices, built by our team from your products.
+- Amazon Product Feed UK: Templates, Upload, Errors | Trajekt: https://www.trajekt.co.uk/amazon-product-feed
+  How an Amazon product feed works in the UK: the Seller Central template, required fields, bulk upload steps and common errors, or have our team prepare it.
 - Autopromotor Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/autopromotor-vehicle-feed
   Get your Autopromotor stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
 - Auto Trader Alternatives for Dealers: Costs Compared | Trajekt: https://www.trajekt.co.uk/autotrader-alternatives
@@ -489,8 +489,8 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   Get your Incadea stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
 - Trajekt: Managed Product Feed Management for UK Brands: https://www.trajekt.co.uk
   UK specialists who run your product and vehicle feeds on Google, Meta, Awin and AI shopping. Fully managed from £300 a month, or self-serve free for 90 days.
-- Instagram Product Catalogue Feed: Tag Your Products | Trajekt: https://www.trajekt.co.uk/instagram-shopping-feed
-  Set up the product catalogue feed Instagram needs to tag products in posts, Reels and Stories, kept accurate automatically from your store. Free for 90 days.
+- Instagram Product Catalogue Feed: UK Setup Guide | Trajekt: https://www.trajekt.co.uk/instagram-shopping-feed
+  Set up an Instagram product catalogue feed in the UK: connect it to Meta, tag products, fix missing tags and keep stock and prices right. Free for 90 days.
 - Integrations: Every Store & Channel | Trajekt: https://www.trajekt.co.uk/integrations
   Connect Shopify in one click or any platform by feed link. Ready-made Google, Meta, ChatGPT and Awin feeds, with custom feeds built for other channels.
 - Kelkoo Feed UK: Get Your Offers Listed on Kelkoo | Trajekt: https://www.trajekt.co.uk/kelkoo-feed

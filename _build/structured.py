@@ -137,6 +137,24 @@ DROP_FAQ = {
     'What format does Meta Shopping use?',
     'How often should I update my Meta product catalogue?',
     'Does Trajekt support Meta Advantage+ Shopping?',
+    # 25 Dec 2026: Amazon and Instagram feed pages (questions reworded in claims.py)
+    'How does Amazon product listing work?',
+    'What is the Amazon Marketplace Web Service (MWS)?',
+    'Does Amazon accept Google Shopping XML?',
+    'What Amazon policies should I know about?',
+    'How long does Amazon take to process product feeds?',
+    'What format does Amazon UK use for product feeds?',
+    'How does Instagram Shopping work?',
+    'What are the requirements for Instagram Shopping?',
+    'What image format works best for Instagram Shopping?',
+    'What is Instagram Checkout?',
+    'What products are not allowed on Instagram Shopping?',
+    'How do I connect Shopify to Instagram Shopping?',
+    'What are Instagram Shopping Ads?',
+    'How long does Instagram Shopping approval take?',
+    'Can I use Instagram Shopping for fashion and apparel?',
+    'What format does Instagram Shopping use for product feeds?',
+    'How often should I update my Instagram Shopping product feed?',
 }
 
 
