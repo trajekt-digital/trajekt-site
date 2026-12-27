@@ -67,7 +67,7 @@ Commit c0b14171. Search Console, last 28 days (26 Nov to 23 Dec), URL containing
 
 ## 2026-12-27 (run 5)
 
-Commit COMMITHASH. Search Console, 28 Nov to 25 Dec, URL containing the page path; all three pages indexed (URL Inspection).
+Commit d225d5a0. Search Console, 28 Nov to 25 Dec, URL containing the page path; all three pages indexed (URL Inspection).
 
 - /managed-feed-management: 67 impressions, 0 clicks, avg position 44.7. Top queries: automotive feed management (14 @15.8), feed management service (10 @21.5), feed management services (10 @80.2), auto's feed management (8 @18.2). Changed (page_actions): "product feed management service" in the eyebrow and intro, "feed specialist" in the intro; link to the free checker under the hero; FAQs on automotive feeds (links to /for-automotive and /blog/auto-trader-stock-to-vehicle-ads) and on what we need to get started. The cost question no longer appears twice. Title, description, H1 and prices left alone.
 - /feed-audit: 28 impressions, 0 clicks, avg position 33.1. Top queries: free shopping feed audit (4 @21.2), google shopping checker (4 @25.0), verify shopping app provider results (4 @45.8), check my feed (3 @34.3). Title and description not touched: page_actions says measure CTR from 15 Jan first. Changed: two FAQs that appeared twice now appear once; new FAQs on whether the checker compares the feed with the website (it reads the feed only, app api/feed-check.js) and on Microsoft feeds (links to /blog/microsoft-merchant-center-feed-requirements); Google's 500 x 500 pixel image minimum from 31 January 2027 (Merchant Center Help 6324350).
