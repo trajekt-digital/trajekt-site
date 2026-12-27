@@ -103,7 +103,8 @@ FIX = {
 REWRITTEN = {"product-feed-management-software.html", "product-feed-optimisation.html", "product-feed-automation.html",
              "google-shopping-feed.html", "vs/feedonomics.html", "vs/datafeedwatch.html", "vs/channable.html",
              "vs/feedoptimise.html", "vs/simprosys.html", "vs/channeladvisor.html",
-             "advertise-caravans.html", "advertise-motorhomes.html", "advertise-campervans.html"}
+             "advertise-caravans.html", "advertise-motorhomes.html", "advertise-campervans.html",
+             "used-car-dealer-feed.html"}  # used-car-dealer-feed: 27 Dec 2026
 
 
 def apply(h, path, warn):

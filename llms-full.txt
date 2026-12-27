@@ -707,8 +707,8 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   Get your Titan DMS stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
 - Free Product Feed Tools: Checkers and Error Guides | Trajekt: https://www.trajekt.co.uk/tools
   Free tools for product feeds: score your feed in seconds, decode Merchant Center and Meta errors, validate GTINs in bulk and check Shopping titles.
-- Used Car Dealer Feed: Google & Meta Vehicle Ads | Trajekt: https://www.trajekt.co.uk/used-car-dealer-feed
-  Independent used car dealer? Get your forecourt into Google and Meta Vehicle Ads with an auto-updating feed, UK VIN handling and sold-stock removal.
+- Used Car Dealer Feeds for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/used-car-dealer-feed
+  How UK used car dealers turn stock into a vehicle feed for Google and Meta ads: the fields Google requires, VIN rules, page checks and sold cars. Free audit.
 - Vehicle Ads UK: Google, Meta and Microsoft Compared | Trajekt: https://www.trajekt.co.uk/vehicle-ads-guide
   Vehicle ads for UK dealers compared: Google, Meta and Microsoft side by side, with UK status, feed fields, costs and which to launch first by dealer type.
 - Vehiso Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/vehiso-vehicle-feed

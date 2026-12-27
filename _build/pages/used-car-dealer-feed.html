@@ -1,0 +1,163 @@
+<!--META
+{
+ "title": "Used Car Dealer Feeds for Google and Meta Ads | Trajekt",
+ "description": "How UK used car dealers turn stock into a vehicle feed for Google and Meta ads: the fields Google requires, VIN rules, page checks and sold cars. Free audit.",
+ "path": "/used-car-dealer-feed",
+ "breadcrumb": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Automotive",
+   "/for-automotive"
+  ],
+  [
+   "Used car dealer feeds",
+   "/used-car-dealer-feed"
+  ]
+ ],
+ "schema": [
+  {
+   "@type": "Service",
+   "@id": "https://www.trajekt.co.uk/used-car-dealer-feed#service",
+   "name": "Used car dealer feeds",
+   "serviceType": "Vehicle feed management",
+   "provider": {
+    "@id": "https://www.trajekt.co.uk/#organization"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "United Kingdom"
+   },
+   "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "Used car dealers"
+   },
+   "description": "How UK used car dealers turn stock into a vehicle feed for Google and Meta ads: the fields Google requires, VIN rules, page checks and sold cars. Free audit."
+  }
+ ]
+}
+-->
+<section class="x-hero">
+ <div class="x-wrap">
+  {{BREADCRUMB}}
+  <span class="pill"><span class="d"></span>For UK used car dealers</span>
+  <h1 class="x-h1">Used car dealer feeds <span class="soft">for Google and Meta vehicle ads.</span></h1>
+  <p class="x-lead">A dealer feed turns your stock list into ads for individual cars, each one linking to that car's page on your own website. This page covers what the feed must contain, what Google checks on your site, and how to keep sold cars out of it.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=used-car-dealer-feed&amp;v=auto" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="https://app.trajekt.co.uk" data-cta="selfserve">Start free on the platform</a></div>
+  <div class="x-micro"><span>{{ICON:car}}Google and Meta feeds from one stock file</span><span>{{ICON:pound}}Prices in pounds, mileage in miles</span><span>{{ICON:shield}}No VIN needed for Google in the UK</span></div>
+ </div>
+</section>
+
+<section class="x-sec tight">
+ <div class="x-wrap x-narrow">
+  <div class="x-callout" style="margin-top:0">{{ICON:bulb}}<div><strong>The short version.</strong> You need three things: a stock file with one entry per car, a page on your own website for every car, and the same details in both. Google Vehicle Ads are in open beta in the UK, so you apply first. Meta uses its own vehicles catalogue.</div></div>
+  <div class="x-chips" aria-label="On this page"><a href="#fields">Feed fields</a><a href="#page">Your car pages</a><a href="#sold">Sold cars</a><a href="#stock">Getting stock in</a><a href="#portals">Portals</a><a href="#faq">Questions</a></div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="fields">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Feed fields</span>
+  <h2 class="x-h2">What Google needs for each used car.</h2>
+  <p class="x-sub">Google has a separate specification for vehicles. These are the fields that matter most for a used car in the UK.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col">Field</th><th scope="col">Example</th><th scope="col">What to watch</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">id</th><td>UC10482</td><td>Your stock number. In the UK it must also show on the car's page</td></tr>
+    <tr><th scope="row">VIN</th><td>Leave out, or send it</td><td>Optional in the UK. If you send it, never use the same one twice</td></tr>
+    <tr><th scope="row">google_product_category</th><td>916</td><td>Cars, trucks and vans. A wrong code files the car as something else</td></tr>
+    <tr><th scope="row">condition</th><td>Used</td><td>Required</td></tr>
+    <tr><th scope="row">brand and model</th><td>Ford, Focus</td><td>Keep the trim out of the model. It has its own optional field</td></tr>
+    <tr><th scope="row">year</th><td>2021</td><td>Four digits. Google lists it as optional in some countries, so send it</td></tr>
+    <tr><th scope="row">mileage</th><td>28450 miles</td><td>Always include the unit</td></tr>
+    <tr><th scope="row">price</th><td>14995.00 GBP</td><td>In the UK it must include all taxes and any charge the buyer cannot avoid, such as a compulsory admin fee</td></tr>
+    <tr><th scope="row">color</th><td>Blue</td><td>Note the US spelling in the field name</td></tr>
+    <tr><th scope="row">image_link</th><td>One photo of this car</td><td>No logos, text or watermarks laid over it, and no "coming soon" pictures. At least 500 x 500 pixels</td></tr>
+    <tr><th scope="row">vehicle_fulfillment, store_code</th><td>in_store, LEEDS1</td><td>The code must match your Google Business Profile exactly, including capitals</td></tr>
+    <tr><th scope="row">link_template</th><td>A page address containing {store_code}</td><td>Required for cars sold from a forecourt</td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-note">The stock number, store code and car are invented examples. Meta has its own field names and values, listed in our <a href="/meta-vehicle-ads-feed">Meta vehicle ads feed guide</a>. Every Google field is in the <a href="/google-vehicle-ads-feed">Google Vehicle Ads guide</a>.</p>
+ </div>
+</section>
+
+<section class="x-sec" id="page">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Your car pages</span>
+  <h2 class="x-h2">Google checks the feed against your website.</h2>
+  <p class="x-sub">Your ads do not start until Google has compared the two, which it says can take three to five working days. Mismatches later on can lead to a warning or an account suspension.</p>
+  <div class="x-grid3">
+   <div class="x-card">{{ICON:pound}}<h3>Price</h3><p>The main price on the page must be the price in the feed. Watch for a cash price in one and a finance price in the other. <a href="/merchant-center-errors/vehicle-price-mismatch">Fix a price mismatch</a>.</p></div>
+   <div class="x-card">{{ICON:scale}}<h3>Mileage</h3><p>Google acts when the two differ by more than 3%. Test drives rarely cause that. An old stock file might. <a href="/merchant-center-errors/vehicle-mileage-mismatch">Fix a mileage mismatch</a>.</p></div>
+   <div class="x-card">{{ICON:eye}}<h3>Visible without a click</h3><p>Dealer name, location, price, stock ID and availability must show when the page loads, not behind a "more details" tab.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="sold">
+ <div class="x-wrap x-narrow">
+  <span class="x-eyebrow">Sold and reserved cars</span>
+  <h2 class="x-h2">Used stock moves. The feed has to keep up.</h2>
+  <div class="x-txt">
+   <p>Every used car is a stock level of one. Google does not allow pages that show a car as sold, reserved or unavailable, and tells dealers to remove a vehicle from the feed once it has gone.</p>
+   <p style="margin-top:18px">Two clocks decide how fast that happens: how often your stock file updates, and how often the feed is read. A feed that refreshes every hour from a file exported once a night can still be a day behind. Ask your website or dealer system supplier when the export runs, then set the feed to follow it.</p>
+   <p style="margin-top:18px">Decide what to do with reserved cars as well. If your site marks them as reserved, take them out of the feed at the same moment.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec" id="stock">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Getting your stock in</span>
+  <h2 class="x-h2">Where the feed data comes from.</h2>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col">Where your stock lives</th><th scope="col">How it gets into a feed</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">Your website</th><td>Ask your web provider for a stock export link in CSV or XML. It usually matches your pages best, because both come from the same place</td></tr>
+    <tr><th scope="row">A dealer management system</th><td>Use its stock export. See <a href="/dms-vehicle-feeds">dealer system feeds</a> for the route with each supplier</td></tr>
+    <tr><th scope="row">Auto Trader</th><td>Through an approved integration that you authorise, not by copying adverts. Our guide explains <a href="/blog/auto-trader-stock-to-vehicle-ads">what Auto Trader's terms allow</a></td></tr>
+    <tr><th scope="row">A spreadsheet</th><td>Works for a small forecourt, as long as somebody updates it on the day a car sells</td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-note">Trajekt reads the file, renames and tidies the fields, and makes one feed for Google and one for Meta. You can run it yourself, or have our <a href="/for-automotive">automotive feed management</a> team do it for you.</p>
+ </div>
+</section>
+
+<section class="x-sec alt" id="portals">
+ <div class="x-wrap x-narrow">
+  <span class="x-eyebrow">Portals and used car leads</span>
+  <h2 class="x-h2">Does this replace a portal?</h2>
+  <div class="x-txt">
+   <p>Not on day one. A portal gives you buyers who are already there. Vehicle ads send people to your own site, where the enquiry comes straight to you and you set the budget. Many of the same cars can run in both.</p>
+   <p style="margin-top:18px">A sensible test is to keep the portal, run vehicle ads alongside it, and compare the cost of an enquiry from each over the same weeks. Our guide to <a href="/autotrader-alternatives">Auto Trader alternatives</a> sets out what dealers pay and the other options, and the <a href="/vehicle-ads-guide">vehicle ads guide</a> compares Google, Meta and Microsoft.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec" id="faq">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Questions</span>
+  <h2 class="x-h2">Used car dealer feeds, answered.</h2>
+  <div class="x-faq">
+   <details open><summary>What is a used car dealer feed?</summary><div class="a"><p>A file or link that lists every car you have for sale, one entry per car, with its make, model, year, mileage, price, photos and web page. Google and Meta read it to build an ad for each car. It is not a website feed or a portal listing, although it can be built from the same stock data.</p></div></details>
+   <details><summary>Do I have to give Google the VIN?</summary><div class="a"><p>Not in the UK. Google lists VIN as optional for UK vehicle ads. You send your own stock ID instead, and that ID must also appear on the car's page on your website.</p></div></details>
+   <details><summary>Can any used car dealer run Google Vehicle Ads in the UK?</summary><div class="a"><p>Not straight away. The UK is in open beta, so you check Google's prerequisites, submit its contact form and wait for a dedicated Merchant Center account to be approved. You also need premises that customers can visit. Brokers and private sellers are not allowed.</p></div></details>
+   <details><summary>What happens when a car sells?</summary><div class="a"><p>It should leave the feed. Google's advice for a vehicle that is out of stock is to remove it from the data source. Trajekt drops a car on the next refresh after it disappears from your stock file, so how quickly it goes depends on how often both are updated.</p></div></details>
+   <details><summary>Can I advertise repaired write-offs?</summary><div class="a"><p>Google's policy says every vehicle must have a clean title, and names salvage as an example that is not accepted. The wording follows US practice and does not mention UK write-off categories, so ask Google before you include them.</p></div></details>
+   <details><summary>Can one stock file supply both Google and Meta?</summary><div class="a"><p>Yes. Trajekt makes a separate feed for each from the same stock file, because the two use different field names and values. You set up each channel once in its own account.</p></div></details>
+   <details><summary>Will a feed bring me used car leads?</summary><div class="a"><p>A feed puts your cars in front of buyers and sends them to your own pages. Whether they enquire depends on the car, the price, the photos and the page. Nobody can promise a number of leads from a feed alone.</p></div></details>
+  </div>
+  <p class="x-note"><strong>Sources.</strong> Google Merchant Center Help: <a href="https://support.google.com/merchants/answer/11192663?hl=en-GB" rel="nofollow noopener" target="_blank">vehicle data specification</a>, <a href="https://support.google.com/merchants/answer/14154510?hl=en-GB" rel="nofollow noopener" target="_blank">VIN</a>, <a href="https://support.google.com/merchants/answer/15560833?hl=en-GB" rel="nofollow noopener" target="_blank">UK prerequisites</a>, <a href="https://support.google.com/merchants/answer/15312145?hl=en-GB" rel="nofollow noopener" target="_blank">activation</a>, <a href="https://support.google.com/merchants/answer/11544533?hl=en-GB" rel="nofollow noopener" target="_blank">vehicle ad policies</a>, <a href="https://support.google.com/merchants/answer/11190670?hl=en-GB" rel="nofollow noopener" target="_blank">image guidelines</a>, <a href="https://support.google.com/merchants/answer/15779838?hl=en-GB" rel="nofollow noopener" target="_blank">data quality review</a>, <a href="https://support.google.com/merchants/answer/16635591?hl=en-GB" rel="nofollow noopener" target="_blank">mileage mismatch</a>, <a href="https://support.google.com/merchants/answer/16636260?hl=en-GB" rel="nofollow noopener" target="_blank">availability mismatch</a>. All opened 27 December 2026.</p>
+ </div>
+</section>
+
+<section class="x-band">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Free feed audit</span>
+  <h2>Find out if your stock is ready for vehicle ads.</h2>
+  <p>Send us your website and stock link. A specialist checks both against Google's and Meta's rules and tells you what to fix first.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=used-car-dealer-feed&amp;v=auto" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="/google-vehicle-ads-feed">Read the Google guide</a></div>
+ </div>
+</section>
