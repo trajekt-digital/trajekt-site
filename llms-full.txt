@@ -259,8 +259,8 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   A dated timeline of ChatGPT's Instant Checkout, the March 2026 pivot and the agent checkout that followed, and what it means for UK feeds and site traffic.
 - How Much Shopping Happens in ChatGPT? The Evidence | Trajekt: https://www.trajekt.co.uk/blog/chatgpt-processes-50m-shopping-queries
   Where the '50 million shopping queries a day' figure comes from, what it measures, how ChatGPT compares with Google Shopping, and what it means for UK stores.
-- Google Custom Labels: Advanced Strategy Guide | Trajekt: https://www.trajekt.co.uk/blog/custom-labels-advanced-guide
-  Design Google custom labels properly: the documented limits, naming rules, label schemes by business model, and how labels map to Shopping and PMax groups.
+- Google Custom Labels: Shopping and PMax Guide | Trajekt: https://www.trajekt.co.uk/blog/custom-labels-advanced-guide
+  Set up Google Shopping custom labels for margin, stock, season and price: the limits, naming rules, worked examples and how to use them in Performance Max.
 - Demand Gen Product Feed Guide for UK Merchants | Trajekt: https://www.trajekt.co.uk/blog/demand-gen-product-feed-guide
   How Demand Gen uses your Merchant Center feed: placements, short_title, image specs, product groups, PMax differences and fair measurement for UK stores.
 - UK DMS to Google and Meta Vehicle Ads: 15 Systems | Trajekt: https://www.trajekt.co.uk/blog/dms-google-meta-vehicle-ads
@@ -277,8 +277,8 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   The Google Shopping disapprovals UK merchants hit most, with Google's exact issue names and fixes, plus misrepresentation suspensions and how appeals work.
 - Google Shopping Title Formula: UK Guide by Vertical | Trajekt: https://www.trajekt.co.uk/blog/google-shopping-title-formula-uk
   Google Shopping title formulas for 13 UK verticals: Google's rules, 70-character truncation, UK sizes and units, IF/THEN rules and how to test changes.
-- GTIN, MPN or EAN? Which Identifiers You Need | Trajekt: https://www.trajekt.co.uk/blog/gtin-mpn-ean-which-identifiers
-  Which identifiers each product needs: GTIN formats, MPN, brand, identifier_exists, GS1 UK costs, check digits, Merchant Center errors and channel rules.
+- MPN vs EAN vs GTIN: Which Does Your Feed Need? | Trajekt: https://www.trajekt.co.uk/blog/gtin-mpn-ean-which-identifiers
+  MPN vs EAN vs GTIN explained: what each one is, which ones Google, eBay and Meta ask for, what GS1 UK charges and what to do when there is no barcode.
 - Product Feed Blog: UK ecommerce & AI | Trajekt: https://www.trajekt.co.uk/blog
   Expert guides on product feed management, Google Shopping, ChatGPT commerce, Meta DPA, TikTok Shop, and more. Written by UK ecommerce and PPC practitioners.
 - Kelkoo vs Google Shopping: UK CSS and Feed Guide | Trajekt: https://www.trajekt.co.uk/blog/kelkoo-vs-google-shopping
@@ -359,8 +359,8 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   Free product feed checker and validator for Google Shopping, Meta and Awin. Paste a feed URL to score titles, GTINs, prices, images and required fields.
 - Fix Google Shopping Feed Disapprovals | Trajekt: https://www.trajekt.co.uk/feed-disapprovals
   Why Google Shopping disapproves products and how to fix each cause: GTINs, prices, availability, images and policy. Look up your error or get a free audit.
-- Feed Error Decoder: Paste an Error, Get the Fix | Trajekt: https://www.trajekt.co.uk/feed-error-decoder
-  Paste a Google Merchant Center or Meta catalogue error and get a plain-English explanation and step-by-step fix. Free, instant and runs in your browser.
+- Feed Error Decoder: Fix Product Feed Errors | Trajekt: https://www.trajekt.co.uk/feed-error-decoder
+  Paste a product feed error from Google Merchant Center, Meta or Microsoft (Bing) Shopping and see what it means and how to fix it. Free, no sign-up.
 - Feed Management for PPC Agencies, White-Label | Trajekt: https://www.trajekt.co.uk/for-agencies
   Product feed management for PPC agencies: run every client's Google, Meta and Awin feeds from one account, white-label options, and specialist support.
 - Automotive Feed Management for UK Dealers | Free Feed Audit: https://www.trajekt.co.uk/for-automotive

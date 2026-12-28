@@ -1,14 +1,14 @@
 <!--META
 {
- "title": "Feed Error Decoder: Paste an Error, Get the Fix | Trajekt",
- "description": "Paste a Google Merchant Center or Meta catalogue error and get a plain-English explanation and step-by-step fix. Free, instant and runs in your browser.",
+ "title": "Feed Error Decoder: Fix Product Feed Errors | Trajekt",
+ "description": "Paste a product feed error from Google Merchant Center, Meta or Microsoft (Bing) Shopping and see what it means and how to fix it. Free, no sign-up.",
  "path": "/feed-error-decoder",
  "breadcrumb": [["Home", "/"], ["Feed error decoder", "/feed-error-decoder"]],
  "schema": [
   {"@type": "WebApplication", "@id": "https://www.trajekt.co.uk/feed-error-decoder#app", "name": "Trajekt feed error decoder",
    "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript",
    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"},
-   "description": "Paste a product feed error from Google Merchant Center or Meta Commerce Manager and get the matching explanation and fix from Trajekt's error library.",
+   "description": "Paste a product feed error from Google Merchant Center, Meta Commerce Manager or Microsoft Merchant Center and get the matching explanation and fix.",
    "provider": {"@id": "https://www.trajekt.co.uk/#organization"}}
  ]
 }
@@ -17,8 +17,8 @@
  <div class="x-wrap">
   {{BREADCRUMB}}
   <span class="pill"><span class="d"></span>Free tool</span>
-  <h1 class="x-h1">Feed error decoder: paste the error, get the fix.</h1>
-  <p class="x-lead">Copy the issue text from Google Merchant Center or Meta Commerce Manager and paste it below. You get what it means, why it happens and how to fix it, from our error library. Nothing you paste leaves your browser.</p>
+  <h1 class="x-h1">Product feed error decoder: paste the error, get the fix.</h1>
+  <p class="x-lead">Copy the issue text from Google Merchant Center, Meta Commerce Manager or Microsoft Merchant Center and paste it below. You get what it means and how to fix it. Nothing you paste leaves your browser.</p>
  </div>
 </section>
 
@@ -29,7 +29,7 @@
    <textarea id="ed-in" rows="3" spellcheck="false" placeholder="For example: Mismatched value (page crawl) [price]"></textarea>
    <div class="x-tool-bar">
     <button type="button" class="btn btn-primary" id="ed-run">Decode error</button>
-    <span class="x-tool-note">Try: <a href="#" data-try="Missing value [gtin]">Missing value [gtin]</a>, <a href="#" data-try="Image too small">Image too small</a>, <a href="#" data-try="Limited performance due to missing identifiers">missing identifiers</a></span>
+    <span class="x-tool-note">Try: <a href="#" data-try="Missing value [gtin]">Missing value [gtin]</a>, <a href="#" data-try="Image too small">Image too small</a>, <a href="#" data-try="Limited performance due to missing identifiers">missing identifiers</a>, <a href="#" data-try="Too many words in brand">Too many words in brand</a></span>
    </div>
   </div>
   <div id="ed-out" class="x-grid2 x-tool-out" style="margin-top:28px" hidden></div>
@@ -45,15 +45,90 @@
  </div>
 </section>
 
-<section class="x-sec">
+<section class="x-sec" id="common">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Product feed errors</span>
+  <h2 class="x-h2">Common product feed errors and the first fix to try.</h2>
+  <p class="x-sub">Google and Meta often use different names for the same fault. Find the fault, then open the page for its causes and full steps.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col">What is wrong</th><th scope="col">What the channel calls it</th><th scope="col">First fix</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">Wrong or missing barcode</th><td><a href="/merchant-center-errors/missing-gtin">Missing or incorrect GTIN</a>, <a href="/meta-catalogue-errors/universal-identifier-missing">Universal identifier missing</a></td><td>Send the maker's barcode, or brand plus part number</td></tr>
+    <tr><th scope="row">Price does not match the page</th><td><a href="/merchant-center-errors/mismatched-price">Mismatched product price</a></td><td>Refresh the feed when prices change, and check VAT and sale dates</td></tr>
+    <tr><th scope="row">Stock does not match the page</th><td><a href="/merchant-center-errors/mismatched-availability">Mismatched product availability</a></td><td>Update the feed more often than once a day if stock moves quickly</td></tr>
+    <tr><th scope="row">Image too small or missing</th><td><a href="/merchant-center-errors/image-too-small">Image too small</a>, <a href="/meta-catalogue-errors/missing-or-invalid-image">Missing or invalid images</a></td><td>Use the full-size image, not a thumbnail</td></tr>
+    <tr><th scope="row">No delivery cost</th><td><a href="/merchant-center-errors/missing-shipping">Missing shipping costs</a></td><td>Set up a UK delivery policy that covers every product</td></tr>
+    <tr><th scope="row">Product page will not load</th><td><a href="/merchant-center-errors/product-page-unavailable">Product page unavailable</a>, <a href="/meta-catalogue-errors/broken-link">Broken links</a></td><td>Remove deleted products and correct changed addresses</td></tr>
+    <tr><th scope="row">Same ID used twice</th><td><a href="/meta-catalogue-errors/duplicate-ids">IDs can't be duplicated</a></td><td>Give every size and colour its own ID</td></tr>
+    <tr><th scope="row">The whole file fails</th><td><a href="/meta-catalogue-errors/feed-file-cannot-be-accessed">Data feed file couldn't be accessed</a>, <a href="/meta-catalogue-errors/incorrect-number-of-columns">Incorrect number of columns</a></td><td>Open the feed link yourself, then check for commas that are not inside quotes</td></tr>
+   </tbody>
+  </table></div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="bing-shopping-feed-errors">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Microsoft Merchant Center</span>
+  <h2 class="x-h2">How to fix Bing Shopping feed errors.</h2>
+  <p class="x-sub">Bing Shopping feeds run through Microsoft Merchant Center. These messages come from <a href="https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_bmcerrormessages" rel="noopener" target="_blank">Microsoft's own error list</a>, checked on 28 December 2026.</p>
+  <div class="x-tablewrap"><table class="x-table" id="ed-ms">
+   <thead><tr><th scope="col">Microsoft's message</th><th scope="col">What to do</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">Too many words in brand.</th><td>Microsoft allows 10 words at most in <code>brand</code>. Shorten it.</td></tr>
+    <tr><th scope="row">The offer is a duplicate based on the merchant product ID field.</th><td>Two offers in your account share an ID. Give each its own, or remove the second copy.</td></tr>
+    <tr><th scope="row">The product URL should be a sub-path of the store's domain.</th><td>Link to a page on the same domain as your Microsoft store.</td></tr>
+    <tr><th scope="row">The product URL shouldn't redirect to another URL.</th><td>The link ends up on a different domain. Send the final product page address.</td></tr>
+    <tr><th scope="row">The condition field only accepts new, used, and refurbished as values.</th><td>Change any other wording, such as ex-display, to one of those three.</td></tr>
+    <tr><th scope="row">The offer expiration date is in the past.</th><td>Update <code>expiration_date</code> to a date that has not passed.</td></tr>
+    <tr><th scope="row">The product price submitted in the feed does not match the price on the landing page of the product found via microdata.</th><td>The price in your page's structured data differs from the feed. Find which one is wrong and correct it.</td></tr>
+    <tr><th scope="row">The image cannot be downloaded because the server's robots.txt doesn't allow access.</th><td>Allow <code>adixbot</code>, Microsoft's crawler, in your robots.txt file.</td></tr>
+    <tr><th scope="row">We were unable to map your file to one of the feeds in the store</th><td>The file name must exactly match the name registered with the feed. For a zipped file, that means the name of the file inside.</td></tr>
+    <tr><th scope="row">Offer is currently under review.</th><td>Review takes up to 3 business days. Contact Microsoft support if it is still there after that.</td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-sub" style="margin-top:22px">Our guide to <a href="/blog/microsoft-merchant-center-feed-requirements">Bing Shopping feed requirements</a> covers every field, including where Microsoft differs from Google.</p>
+ </div>
+</section>
+
+<section class="x-sec" id="disappeared">
+ <div class="x-wrap x-narrow">
+  <span class="x-eyebrow">No error to paste?</span>
+  <h2 class="x-h2">Products disappeared from Google Shopping.</h2>
+  <p class="x-sub">Products can stop showing without a clear error. Check these in order.</p>
+  <ul class="x-list" style="margin-top:22px">
+   <li><span><strong>Has the feed stopped updating?</strong> Google removes products <a href="https://support.google.com/merchants/answer/6324499?hl=en-GB" rel="noopener" target="_blank">30 days after their last refresh</a>, unless you added them by hand in Merchant Center. Look at when your feed was last read.</span></li>
+   <li><span><strong>Is the account suspended?</strong> If every product went at once, look for an account notice in Merchant Center. See <a href="/merchant-center-errors/account-suspended">Merchant Center account suspended</a>.</span></li>
+   <li><span><strong>Are the products disapproved or out of stock?</strong> Google says either one <a href="https://support.google.com/google-ads/answer/6275319?hl=en-GB" rel="noopener" target="_blank">stops a product serving in ads</a>. Open Products and filter to Needs attention.</span></li>
+   <li><span><strong>Are Google Ads and Merchant Center still linked?</strong> Without the link, products cannot serve in Shopping campaigns.</span></li>
+   <li><span><strong>Were the products just added or changed?</strong> Google says review takes 24 to 48 hours.</span></li>
+  </ul>
+  <p class="x-sub" style="margin-top:22px">For a sudden wave of disapprovals, follow our <a href="/blog/google-shopping-disapprovals">guide to Google Shopping disapprovals</a>. If products are approved but nobody sees them, read about <a href="/blog/zero-impression-products-google-shopping">products with no impressions</a>.</p>
+ </div>
+</section>
+
+<section class="x-sec alt">
  <div class="x-wrap x-narrow">
   <span class="x-eyebrow">How to use it</span>
   <h2 class="x-h2">Where to copy the error from.</h2>
   <ul class="x-list" style="margin-top:22px">
    <li><span><strong>Google Merchant Center:</strong> open Products, filter to Needs attention and copy the issue name. It often ends with the attribute in square brackets, such as [gtin] or [price].</span></li>
    <li><span><strong>Meta Commerce Manager:</strong> open your catalogue, go to Issues and copy the issue title shown against the affected items.</span></li>
+   <li><span><strong>Microsoft Merchant Center:</strong> copy the message from the Product issues table for your store.</span></li>
    <li><span><strong>Older or translated wording</strong> usually still matches: the library lists the alternative names Google and Meta have used.</span></li>
   </ul>
+ </div>
+</section>
+
+<section class="x-sec" id="faq">
+ <div class="x-wrap x-narrow">
+  <span class="x-eyebrow">Questions</span>
+  <h2 class="x-h2">Product feed errors: common questions.</h2>
+  <div class="x-faq">
+   <details open><summary>What is a product feed error?</summary><div class="a"><p>A message from Google, Meta or Microsoft saying that something in your product data is missing, wrong or different from your website. Some errors stop a product showing. Others are warnings that limit where it can appear.</p></div></details>
+   <details><summary>How do I fix Facebook product feed errors?</summary><div class="a"><p>Open your catalogue in Meta Commerce Manager, go to Issues and copy the issue title into the box at the top of this page. Our <a href="/meta-catalogue-errors">Meta catalogue error library</a> has the causes and steps for each one. Correct the data in your shop or feed, because an edit made only to the file can be lost at the next update.</p></div></details>
+   <details><summary>Should I fix feed errors in my shop or in the feed?</summary><div class="a"><p>In your shop when the data itself is wrong, such as a missing barcode or an old price. In the feed when the shop is right but the channel wants another format, such as a different word for condition.</p></div></details>
+   <details><summary>Can the decoder check my whole feed?</summary><div class="a"><p>No. It explains one message at a time. The <a href="/feed-audit#check">free feed checker</a> reads a whole feed and lists the problems it finds.</p></div></details>
+  </div>
  </div>
 </section>
 
@@ -68,6 +143,10 @@
 <script>
 (function () {
   var INDEX = {{ERROR_INDEX}}
+  // Microsoft messages are read from the table on this page, so there is one copy to maintain.
+  document.querySelectorAll('#ed-ms tbody tr').forEach(function (r) {
+    INDEX.push({ slug: 'microsoft', lib: 'Microsoft Merchant Center error', url: '#bing-shopping-feed-errors', error: r.cells[0].textContent, aka: [], attribute: '', summary: r.cells[1].textContent })
+  })
   var STOP = { the: 1, and: 1, for: 1, with: 1, value: 1, your: 1, this: 1, that: 1, are: 1, not: 1, item: 1, items: 1, product: 1, products: 1, due: 1, from: 1 }
   var input = document.getElementById('ed-in'), out = document.getElementById('ed-out'), none = document.getElementById('ed-none')
   function norm(s) { return String(s || '').toLowerCase().replace(/[_]/g, ' ').replace(/[^a-z0-9\[\] ]+/g, ' ').replace(/\s+/g, ' ').trim() }
@@ -96,7 +175,7 @@
     out.hidden = !ranked.length
     out.innerHTML = ranked.map(function (x, i) {
       var e = x.e
-      return '<a class="x-card" href="' + e.url + '"><span class="x-tag">' + esc(e.lib) + (i === 0 ? ' &middot; best match' : '') + '</span><h3>' + esc(e.error) + '</h3><p>' + esc(e.summary) + '</p><span class="x-more">See causes and the fix</span></a>'
+      return '<a class="x-card" href="' + e.url + '"><span class="x-tag">' + esc(e.lib) + (i === 0 ? ' &middot; best match' : '') + '</span><h3>' + esc(e.error) + '</h3><p>' + esc(e.summary) + '</p><span class="x-more">' + (e.slug === 'microsoft' ? 'See it in the Microsoft list' : 'See causes and the fix') + '</span></a>'
     }).join('')
     try { (window.dataLayer = window.dataLayer || []).push({ event: 'tool_use', tool: 'error_decoder', matched: ranked.length ? ranked[0].e.slug : 'none' }) } catch (e) {}
   }

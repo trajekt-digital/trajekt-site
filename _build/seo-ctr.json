@@ -54,7 +54,7 @@
   "description": "Set up a Facebook product feed for your Meta catalogue: required fields, file formats, image sizes and upload steps, or let Trajekt build and refresh it."
  },
  "blog/gtin-mpn-ean-which-identifiers.html": {
-  "title": "GTIN, MPN or EAN? Which Identifiers You Need | Trajekt"
+  "title": "MPN vs EAN vs GTIN: Which Does Your Feed Need? | Trajekt"
  },
  "woocommerce-product-feed.html": {
   "description": "Turn your WooCommerce feed plugin's link into clean Google, Meta, ChatGPT and Awin feeds, with variations, barcodes and sale prices right. Free for 90 days."

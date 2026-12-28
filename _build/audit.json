@@ -688,7 +688,7 @@
    "A prioritised checklist",
    "Common errors and what they look like"
   ],
-  "words": 5162,
+  "words": 5160,
   "kw": "ai shopping feed optimisation, field by field",
   "kw_title_front": true,
   "kw_h1": true,
@@ -888,7 +888,7 @@
    "A step-by-step for fixing descriptions across a catalogue",
    "Where descriptions fit in the bigger AI picture"
   ],
-  "words": 5795,
+  "words": 5791,
   "kw": "product descriptions for google shopping and ai",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1138,7 +1138,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5210,
+  "words": 5203,
   "kw": "how much shopping happens in chatgpt? the evidence",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1166,9 +1166,9 @@
  {
   "path": "blog/custom-labels-advanced-guide.html",
   "url": "/blog/custom-labels-advanced-guide",
-  "title": "Google Custom Labels: Advanced Strategy Guide | Trajekt",
+  "title": "Google Custom Labels: Shopping and PMax Guide | Trajekt",
   "tlen": 55,
-  "desc": "Design Google custom labels properly: the documented limits, naming rules, label schemes by business model, and how labels map to Shopping and PMax groups.",
+  "desc": "Set up Google Shopping custom labels for margin, stock, season and price: the limits, naming rules, worked examples and how to use them in Performance Max.",
   "dlen": 155,
   "h1": [
    "Google Custom Labels: Advanced Strategy, Naming and PMax Mapping for UK Stores"
@@ -1188,7 +1188,7 @@
    "Where to next",
    "Sources"
   ],
-  "words": 5468,
+  "words": 5598,
   "kw": "google custom labels",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1238,7 +1238,7 @@
    "Common Demand Gen feed errors and fixes",
    "UK Demand Gen feed checklist"
   ],
-  "words": 5494,
+  "words": 5490,
   "kw": "demand gen product feed guide for uk merchants",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1338,7 +1338,7 @@
    "Area 9: landing pages",
    "Area 10: the other channels"
   ],
-  "words": 5654,
+  "words": 5661,
   "kw": "product feed audit checklist for uk merchants",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1388,7 +1388,7 @@
    "Common segmentation mistakes",
    "Related reading"
   ],
-  "words": 5268,
+  "words": 5261,
   "kw": "segment shopping and pmax campaigns with feed data",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1438,7 +1438,7 @@
    "How Trajekt handles schedules",
    "Related reading"
   ],
-  "words": 5261,
+  "words": 5262,
   "kw": "feed refresh schedules by channel (2026 guide)",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1616,16 +1616,17 @@
  {
   "path": "blog/gtin-mpn-ean-which-identifiers.html",
   "url": "/blog/gtin-mpn-ean-which-identifiers",
-  "title": "GTIN, MPN or EAN? Which Identifiers You Need | Trajekt",
-  "tlen": 54,
-  "desc": "Which identifiers each product needs: GTIN formats, MPN, brand, identifier_exists, GS1 UK costs, check digits, Merchant Center errors and channel rules.",
-  "dlen": 152,
+  "title": "MPN vs EAN vs GTIN: Which Does Your Feed Need? | Trajekt",
+  "tlen": 56,
+  "desc": "MPN vs EAN vs GTIN explained: what each one is, which ones Google, eBay and Meta ask for, what GS1 UK charges and what to do when there is no barcode.",
+  "dlen": 150,
   "h1": [
    "GTIN, MPN or EAN: which product identifiers your UK feed needs, and when"
   ],
   "n_h1": 1,
   "h2": [
    "The answer by product type",
+   "MPN vs EAN vs GTIN: the difference",
    "What each identifier actually is",
    "How Google uses identifiers, and what goes wrong",
    "Check digits, prefixes and spreadsheet damage",
@@ -1635,19 +1636,18 @@
    "How each channel treats identifiers",
    "Feed rules that keep identifiers clean",
    "A step-by-step identifier audit",
-   "Related reading",
-   "Where to next"
+   "Related reading"
   ],
-  "words": 5876,
-  "kw": "gtin, mpn or ean? which identifiers you need",
+  "words": 6097,
+  "kw": "mpn vs ean vs gtin",
   "kw_title_front": true,
   "kw_h1": true,
-  "kw_desc": false,
+  "kw_desc": true,
   "kw_first100": true,
-  "kw_h2": false,
-  "kw_url": false,
-  "kw_count": 0,
-  "density": 0.0,
+  "kw_h2": true,
+  "kw_url": true,
+  "kw_count": 1,
+  "density": 0.08,
   "schema_types": {
    "BlogPosting": 1,
    "BreadcrumbList": 1,
@@ -1659,7 +1659,7 @@
   "faq_schema": 8,
   "faq_only_schema": [],
   "faq_only_visible": [],
-  "desc_has_cta": true,
+  "desc_has_cta": false,
   "desc_has_number": true,
   "title_has_number": false
  },
@@ -1738,7 +1738,7 @@
    "Common Kelkoo feed problems and how to avoid them",
    "How to test a CSS switch without risking your campaigns"
   ],
-  "words": 5857,
+  "words": 5853,
   "kw": "kelkoo vs google shopping",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1788,7 +1788,7 @@
    "Performance on large catalogues",
    "A Magento feed checklist"
   ],
-  "words": 5450,
+  "words": 5446,
   "kw": "magento product feed pitfalls and how to fix them",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2038,7 +2038,7 @@
    "Feed rules that fix the common gaps",
    "Mistakes that make publishers drop a feed"
   ],
-  "words": 5566,
+  "words": 5562,
   "kw": "optimise an awin product data feed for publishers",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2138,7 +2138,7 @@
    "Measurement: the tag, the Conversions API and verified status",
    "Getting products in: app, plugin or feed tool"
   ],
-  "words": 5970,
+  "words": 5967,
   "kw": "pinterest shopping uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2188,7 +2188,7 @@
    "Common mistakes in Shopping keyword work",
    "A monthly checklist"
   ],
-  "words": 5193,
+  "words": 5186,
   "kw": "shopping keyword gaps",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2238,7 +2238,7 @@
    "Related reading",
    "Prefer a specialist to run your feeds?"
   ],
-  "words": 5441,
+  "words": 5439,
   "kw": "10 product feed rules that improve shopping roas",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2388,7 +2388,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5567,
+  "words": 5560,
   "kw": "seasonal google shopping bidding with your feed",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2588,7 +2588,7 @@
    "A launch checklist for UK merchants",
    "Related reading"
   ],
-  "words": 5474,
+  "words": 5476,
   "kw": "tiktok shop uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -3604,21 +3604,25 @@
  {
   "path": "feed-error-decoder.html",
   "url": "/feed-error-decoder",
-  "title": "Feed Error Decoder: Paste an Error, Get the Fix | Trajekt",
-  "tlen": 57,
-  "desc": "Paste a Google Merchant Center or Meta catalogue error and get a plain-English explanation and step-by-step fix. Free, instant and runs in your browser.",
-  "dlen": 152,
+  "title": "Feed Error Decoder: Fix Product Feed Errors | Trajekt",
+  "tlen": 53,
+  "desc": "Paste a product feed error from Google Merchant Center, Meta or Microsoft (Bing) Shopping and see what it means and how to fix it. Free, no sign-up.",
+  "dlen": 148,
   "h1": [
-   "Feed error decoder: paste the error, get the fix."
+   "Product feed error decoder: paste the error, get the fix."
   ],
   "n_h1": 1,
   "h2": [
    "Every error, explained and fixed.",
+   "Common product feed errors and the first fix to try.",
+   "How to fix Bing Shopping feed errors.",
+   "Products disappeared from Google Shopping.",
    "Where to copy the error from.",
+   "Product feed errors: common questions.",
    "Too many errors to fix one by one?",
    "How healthy is your Google Shopping feed?"
   ],
-  "words": 346,
+  "words": 1240,
   "kw": "feed error decoder",
   "kw_title_front": true,
   "kw_h1": true,
@@ -3627,16 +3631,17 @@
   "kw_h2": false,
   "kw_url": true,
   "kw_count": 1,
-  "density": 0.87,
+  "density": 0.24,
   "schema_types": {
    "Organization": 1,
    "BreadcrumbList": 1,
-   "WebApplication": 1
+   "WebApplication": 1,
+   "FAQPage": 1
   },
   "schema_bad": [],
   "schema_missing": [],
-  "faq_visible": 0,
-  "faq_schema": 0,
+  "faq_visible": 4,
+  "faq_schema": 4,
   "faq_only_schema": [],
   "faq_only_visible": [],
   "desc_has_cta": true,

@@ -199,7 +199,7 @@
  },
  {
   "slug": "blog-gtin-mpn-ean-which-identifiers",
-  "title": "GTIN, MPN or EAN? Which Identifiers You Need",
+  "title": "MPN vs EAN vs GTIN: Which Does Your Feed Need?",
   "eyebrow": "Trajekt blog",
   "photo": "1451187580459-43490279c0fa"
  },
@@ -445,7 +445,7 @@
  },
  {
   "slug": "feed-error-decoder",
-  "title": "Feed Error Decoder: Paste an Error, Get the Fix",
+  "title": "Feed Error Decoder: Fix Product Feed Errors",
   "eyebrow": "Product feed management",
   "photo": "1604869515882-4d10fa4b0492"
  },
