@@ -44,6 +44,7 @@
 /blog/openai-ads-explained | OpenAI Ads Explained: What UK Merchants Need to Know
 /blog/optimise-awin-product-data-feed | Optimise an Awin Product Data Feed for Publishers
 /blog/performance-max-feed-guide | Performance Max vs Standard Shopping Feeds
+/blog/perplexity-shopping-uk-retailers | Perplexity Shopping Feed: UK Retailer Guide
 /blog/pinterest-shopping-uk-guide | Pinterest Shopping Feed: Is It Worth It in the UK?
 /blog/product-feed-keyword-research-google-shopping | Find Google Shopping Keyword Gaps in Your Feed
 /blog/product-feed-rules-that-improve-roas | 8 Product Feed Rules That Improve Shopping ROAS

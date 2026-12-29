@@ -738,7 +738,7 @@
    "Where to next",
    "Sources"
   ],
-  "words": 5630,
+  "words": 5633,
   "kw": "conversational commerce uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1088,7 +1088,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5175,
+  "words": 5170,
   "kw": "chatgpt instant checkout pivot",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1338,7 +1338,7 @@
    "Area 9: landing pages",
    "Area 10: the other channels"
   ],
-  "words": 5661,
+  "words": 5657,
   "kw": "product feed audit checklist for uk merchants",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1676,6 +1676,7 @@
   "n_h1": 1,
   "h2": [
    "Google Vehicle Ads UK: the complete dealer guide to access, feeds and approval",
+   "Perplexity Shopping Feed: How UK Retailers Get Products In",
    "Bing Shopping Feed Requirements: Microsoft Merchant Center, Field by Field",
    "Using Your Auto Trader Stock for Google and Meta Vehicle Ads: What the Terms Allow",
    "How to Optimise an Awin Product Data Feed for the Publishers Who Use It",
@@ -1685,10 +1686,9 @@
    "Feed-Driven Campaign Segmentation for Google Shopping and Performance Max",
    "Google Shopping Title Formulas for UK Merchants: Rules, Verticals and Testing",
    "Seasonal Google Shopping Bidding: Using Your Feed for UK Peaks and Sales",
-   "10 Product Feed Rules That Improve Shopping ROAS, and Why Each Works",
-   "Bid by Margin in Google Shopping: Custom Labels, Target ROAS and COGS"
+   "10 Product Feed Rules That Improve Shopping ROAS, and Why Each Works"
   ],
-  "words": 3159,
+  "words": 3208,
   "kw": "product feed blog",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1888,7 +1888,7 @@
    "Vehicle dealers: a different product",
    "Who Microsoft Shopping suits, and who should wait"
   ],
-  "words": 5629,
+  "words": 5627,
   "kw": "microsoft shopping uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -1988,7 +1988,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5528,
+  "words": 5531,
   "kw": "chatgpt ads (openai ads) explained for uk merchants",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2114,6 +2114,56 @@
   "title_has_number": false
  },
  {
+  "path": "blog/perplexity-shopping-uk-retailers.html",
+  "url": "/blog/perplexity-shopping-uk-retailers",
+  "title": "Perplexity Shopping Feed: UK Retailer Guide | Trajekt",
+  "tlen": 53,
+  "desc": "Is there a Perplexity product feed? What UK retailers can do now that Instant Buy has gone: crawler access, the merchant programme, PayPal and page data.",
+  "dlen": 153,
+  "h1": [
+   "Perplexity Shopping Feed: How UK Retailers Get Products In"
+  ],
+  "n_h1": 1,
+  "h2": [
+   "What changed in December 2026",
+   "Is Perplexity shopping available in the UK?",
+   "The four ways products get into Perplexity",
+   "Is there a Perplexity product feed specification?",
+   "What PayPal Store Sync offers a UK shop",
+   "Shopify stores: do not assume you are in",
+   "How to let Perplexity read your shop",
+   "What to put on the product page",
+   "One feed that will be ready for Perplexity",
+   "Perplexity compared with ChatGPT for a UK retailer",
+   "What it costs, and what happens if you do nothing",
+   "How to check whether you already appear"
+  ],
+  "words": 5470,
+  "kw": "perplexity shopping feed",
+  "kw_title_front": true,
+  "kw_h1": true,
+  "kw_desc": false,
+  "kw_first100": true,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 2,
+  "density": 0.11,
+  "schema_types": {
+   "BlogPosting": 1,
+   "BreadcrumbList": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 8,
+  "faq_schema": 8,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
   "path": "blog/pinterest-shopping-uk-guide.html",
   "url": "/blog/pinterest-shopping-uk-guide",
   "title": "Pinterest Shopping UK: Catalogue, Ads and Costs | Trajekt",
@@ -2138,7 +2188,7 @@
    "Measurement: the tag, the Conversions API and verified status",
    "Getting products in: app, plugin or feed tool"
   ],
-  "words": 5967,
+  "words": 5966,
   "kw": "pinterest shopping uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2588,7 +2638,7 @@
    "A launch checklist for UK merchants",
    "Related reading"
   ],
-  "words": 5476,
+  "words": 5470,
   "kw": "tiktok shop uk",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2938,7 +2988,7 @@
    "A weekly accuracy check",
    "The counter-argument: \"Google fixes it for me\""
   ],
-  "words": 5900,
+  "words": 5895,
   "kw": "what incorrect product data costs uk retailers",
   "kw_title_front": true,
   "kw_h1": false,

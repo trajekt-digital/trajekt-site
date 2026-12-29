@@ -297,6 +297,8 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   What Awin publishers see and filter on in your product data feed: categories, search_price, stock, savings, delivery, images, custom fields and the feed APIs.
 - Performance Max vs Standard Shopping Feeds | Trajekt: https://www.trajekt.co.uk/blog/performance-max-feed-guide
   How Performance Max and Standard Shopping use your feed: listing groups, asset groups, brand exclusions, key attributes, migration and when Shopping wins.
+- Perplexity Shopping Feed: UK Retailer Guide | Trajekt: https://www.trajekt.co.uk/blog/perplexity-shopping-uk-retailers
+  Is there a Perplexity product feed? What UK retailers can do now that Instant Buy has gone: crawler access, the merchant programme, PayPal and page data.
 - Pinterest Shopping UK: Catalogue, Ads and Costs | Trajekt: https://www.trajekt.co.uk/blog/pinterest-shopping-uk-guide
   Pinterest catalogues and shopping ads for UK retailers: required fields, the 1000x1500 image rule, ad formats, budgets, VAT pricing and which stores it suits.
 - Shopping Keyword Gaps: Search Terms to Feed | Trajekt: https://www.trajekt.co.uk/blog/product-feed-keyword-research-google-shopping

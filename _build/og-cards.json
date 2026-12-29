@@ -258,6 +258,12 @@
   "photo": "1620662892011-f5c2d523fae2"
  },
  {
+  "slug": "blog-perplexity-shopping-uk-retailers",
+  "title": "Perplexity Shopping Feed: How UK Retailers Get Products In",
+  "eyebrow": "Trajekt blog",
+  "photo": "1523374228107-6e44bd2b524e"
+ },
+ {
   "slug": "blog-pinterest-shopping-uk-guide",
   "title": "Pinterest Shopping in the UK: Catalogue Specs, Ad Formats, Costs and Who It Suits",
   "eyebrow": "Trajekt blog",
@@ -495,7 +501,7 @@
   "slug": "google-ai-mode-feed",
   "title": "Google AI Mode Shopping: Product Feed Guide (UK)",
   "eyebrow": "Product feed management",
-  "photo": "1523374228107-6e44bd2b524e"
+  "photo": "1658660854207-8886b1d69bb8"
  },
  {
   "slug": "google-merchant-center",
@@ -507,13 +513,13 @@
   "slug": "google-product-category",
   "title": "Google Product Category Finder: Search Every ID",
   "eyebrow": "Product feed management",
-  "photo": "1658660854207-8886b1d69bb8"
+  "photo": "1688494930045-328d0f95efe9"
  },
  {
   "slug": "google-shopping-feed",
   "title": "Google Shopping Feed UK: Requirements and Setup",
   "eyebrow": "Product feed management",
-  "photo": "1688494930045-328d0f95efe9"
+  "photo": "1580863651130-346cbc74189f"
  },
  {
   "slug": "google-shopping-title-checker",
@@ -603,13 +609,13 @@
   "slug": "help-custom-labels",
   "title": "Set Custom Labels for Smarter Bidding",
   "eyebrow": "Help centre",
-  "photo": "1580863651130-346cbc74189f"
+  "photo": "1630487656049-6db93a53a7e9"
  },
  {
   "slug": "help-feed-delivery",
   "title": "Delivery: Feed URL vs SFTP",
   "eyebrow": "Help centre",
-  "photo": "1630487656049-6db93a53a7e9"
+  "photo": "1603201667230-bd139210db18"
  },
  {
   "slug": "help-feed-errors",
@@ -627,19 +633,19 @@
   "slug": "help-feed-schedules",
   "title": "Feed Refresh Schedules",
   "eyebrow": "Help centre",
-  "photo": "1603201667230-bd139210db18"
+  "photo": "1516321318423-f06f85e504b3"
  },
  {
   "slug": "help-filtering-products",
   "title": "Filter and Exclude Products",
   "eyebrow": "Help centre",
-  "photo": "1516321318423-f06f85e504b3"
+  "photo": "1766066014237-00645c74e9c6"
  },
  {
   "slug": "help-find-replace-static",
   "title": "Find & Replace and Static Values",
   "eyebrow": "Help centre",
-  "photo": "1766066014237-00645c74e9c6"
+  "photo": "1763568258143-904ea924ac53"
  },
  {
   "slug": "help-google-merchant-center-setup",
@@ -657,7 +663,7 @@
   "slug": "help-import-from-file",
   "title": "Import From CSV, XML or Google Sheet",
   "eyebrow": "Help centre",
-  "photo": "1763568258143-904ea924ac53"
+  "photo": "1768471125958-78556538fadc"
  },
  {
   "slug": "help",
@@ -669,13 +675,13 @@
   "slug": "help-invite-team",
   "title": "Invite Your Team",
   "eyebrow": "Help centre",
-  "photo": "1768471125958-78556538fadc"
+  "photo": "1758691737124-05c5bffe46f0"
  },
  {
   "slug": "help-manual-reruns",
   "title": "Manual and Partial Re-Runs",
   "eyebrow": "Help centre",
-  "photo": "1758691737124-05c5bffe46f0"
+  "photo": "1461749280684-dccba630e2f6"
  },
  {
   "slug": "help-marketplace-feeds",
@@ -897,7 +903,7 @@
   "slug": "merchant-center-errors-duplicate-variant",
   "title": "Duplicate variant in Merchant Center: How to Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1461749280684-dccba630e2f6"
+  "photo": "1772214832215-5597cc76876e"
  },
  {
   "slug": "merchant-center-errors-excessive-capitalization",
@@ -933,7 +939,7 @@
   "slug": "merchant-center-errors-incorrect-gtin",
   "title": "Incorrect GTIN in Merchant Center: How to Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1772214832215-5597cc76876e"
+  "photo": "1688494963827-9f9dc1c51bd0"
  },
  {
   "slug": "merchant-center-errors",
@@ -963,31 +969,31 @@
   "slug": "merchant-center-errors-mismatched-availability",
   "title": "Mismatched product availability: How to Fix It",
   "eyebrow": "Merchant Center errors",
-  "photo": "1688494963827-9f9dc1c51bd0"
+  "photo": "1620662892011-f5c2d523fae2"
  },
  {
   "slug": "merchant-center-errors-mismatched-price",
   "title": "Mismatched product price: How to Fix It",
   "eyebrow": "Merchant Center errors",
-  "photo": "1620662892011-f5c2d523fae2"
+  "photo": "1591960058276-b524ab3d402d"
  },
  {
   "slug": "merchant-center-errors-misrepresentation",
   "title": "Misrepresentation in Merchant Center: How to Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1591960058276-b524ab3d402d"
+  "photo": "1624280433509-b01afeaf68e5"
  },
  {
   "slug": "merchant-center-errors-missing-apparel-attributes",
   "title": "Missing Size, Color, Gender, Age Group: Fix It",
   "eyebrow": "Merchant Center errors",
-  "photo": "1624280433509-b01afeaf68e5"
+  "photo": "1760344594784-60ff14035eb0"
  },
  {
   "slug": "merchant-center-errors-missing-brand",
   "title": "Missing brand in Merchant Center: How to Fix",
   "eyebrow": "Merchant Center errors",
-  "photo": "1760344594784-60ff14035eb0"
+  "photo": "1758873269013-d914addd5d3b"
  },
  {
   "slug": "merchant-center-errors-missing-gtin",
@@ -1023,7 +1029,7 @@
   "slug": "merchant-center-errors-product-page-unavailable",
   "title": "Product page unavailable: How to Fix It",
   "eyebrow": "Merchant Center errors",
-  "photo": "1758873269013-d914addd5d3b"
+  "photo": "1503945438517-f65904a52ce6"
  },
  {
   "slug": "merchant-center-errors-text-on-image",
@@ -1137,7 +1143,7 @@
   "slug": "meta-catalogue-errors-description-uppercase-or-same-as-title",
   "title": "Meta Description Uppercase or Same as Title",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1503945438517-f65904a52ce6"
+  "photo": "1580863651130-346cbc74189f"
  },
  {
   "slug": "meta-catalogue-errors-duplicate-ids",
@@ -1149,7 +1155,7 @@
   "slug": "meta-catalogue-errors-feed-file-cannot-be-accessed",
   "title": "Meta Data Feed File Couldn't Be Accessed: Fix",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1580863651130-346cbc74189f"
+  "photo": "1675100328680-c953220a0143"
  },
  {
   "slug": "meta-catalogue-errors-id-conflicts-with-group-id",
@@ -1161,7 +1167,7 @@
   "slug": "meta-catalogue-errors-image-too-small",
   "title": "Meta Catalogue Image Too Small: How to Fix",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1675100328680-c953220a0143"
+  "photo": "1766066014237-00645c74e9c6"
  },
  {
   "slug": "meta-catalogue-errors-incorrect-number-of-columns",
@@ -1173,7 +1179,7 @@
   "slug": "meta-catalogue-errors-incorrect-product-data",
   "title": "Meta Ads Showing Wrong Product Data: Fix",
   "eyebrow": "Meta catalogue errors",
-  "photo": "1766066014237-00645c74e9c6"
+  "photo": "1618386230353-3631c1365be2"
  },
  {
   "slug": "meta-catalogue-errors",
