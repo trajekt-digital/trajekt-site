@@ -36,6 +36,7 @@
 /blog/gtin-mpn-ean-which-identifiers | GTIN, MPN or EAN: Which Does Your Feed Need?
 /blog | Product Feed Blog: UK ecommerce &amp; AI
 /blog/kelkoo-vs-google-shopping | Kelkoo vs Google Shopping for UK Retailers
+/blog/leisure-vehicle-dealer-pricing-online | Caravan and Motorhome Dealer Pricing Online
 /blog/magento-product-feed-pitfalls | Magento Product Feed: Avoiding the Pitfalls
 /blog/meta-automotive-inventory-ads-uk-setup | Meta Automotive Inventory Ads: UK Setup Guide
 /blog/microsoft-merchant-center-feed-requirements | Bing Shopping Feed Requirements, Field by Field

@@ -588,7 +588,7 @@
    "Specialist portals and marketplaces: what they still do better",
    "Costs per channel, side by side"
   ],
-  "words": 5675,
+  "words": 5674,
   "kw": "advertise caravans and motorhomes online",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1676,6 +1676,7 @@
   "n_h1": 1,
   "h2": [
    "Google Vehicle Ads UK: the complete dealer guide to access, feeds and approval",
+   "How Caravan and Motorhome Dealers Should Show Prices Online",
    "Perplexity Shopping Feed: How UK Retailers Get Products In",
    "Bing Shopping Feed Requirements: Microsoft Merchant Center, Field by Field",
    "Using Your Auto Trader Stock for Google and Meta Vehicle Ads: What the Terms Allow",
@@ -1685,10 +1686,9 @@
    "AI Shopping Feed Optimisation: Which Fields ChatGPT, Google and Copilot Use",
    "Feed-Driven Campaign Segmentation for Google Shopping and Performance Max",
    "Google Shopping Title Formulas for UK Merchants: Rules, Verticals and Testing",
-   "Seasonal Google Shopping Bidding: Using Your Feed for UK Peaks and Sales",
-   "10 Product Feed Rules That Improve Shopping ROAS, and Why Each Works"
+   "Seasonal Google Shopping Bidding: Using Your Feed for UK Peaks and Sales"
   ],
-  "words": 3208,
+  "words": 3256,
   "kw": "product feed blog",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1764,6 +1764,56 @@
   "title_has_number": false
  },
  {
+  "path": "blog/leisure-vehicle-dealer-pricing-online.html",
+  "url": "/blog/leisure-vehicle-dealer-pricing-online",
+  "title": "Caravan and Motorhome Dealer Pricing Online | Trajekt",
+  "tlen": 53,
+  "desc": "What UK caravan and motorhome dealers must include in an online price: VAT, admin and prep fees, on the road costs, finance, sold stock and feed matching.",
+  "dlen": 154,
+  "h1": [
+   "How Caravan and Motorhome Dealers Should Show Prices Online"
+  ],
+  "n_h1": 1,
+  "h2": [
+   "The short answer: what must be in the price",
+   "What happens if you leave a fee out",
+   "New stock: \"on the road\" and \"ready for use\"",
+   "VAT: three situations leisure dealers meet",
+   "Finance: keep the cash price separate",
+   "Sold, reserved and deposit-taken stock",
+   "Google and Meta: what each wants in the price field",
+   "Put the fee in once, at the source",
+   "Four pricing habits worth dropping",
+   "Where official sources disagree",
+   "Who should act now, and who can leave it",
+   "What it costs to fix, and what it costs to ignore"
+  ],
+  "words": 5012,
+  "kw": "caravan and motorhome dealer pricing online",
+  "kw_title_front": true,
+  "kw_h1": false,
+  "kw_desc": false,
+  "kw_first100": false,
+  "kw_h2": false,
+  "kw_url": false,
+  "kw_count": 0,
+  "density": 0.0,
+  "schema_types": {
+   "BlogPosting": 1,
+   "BreadcrumbList": 1,
+   "FAQPage": 1
+  },
+  "schema_bad": [],
+  "schema_missing": [],
+  "faq_visible": 8,
+  "faq_schema": 8,
+  "faq_only_schema": [],
+  "faq_only_visible": [],
+  "desc_has_cta": false,
+  "desc_has_number": false,
+  "title_has_number": false
+ },
+ {
   "path": "blog/magento-product-feed-pitfalls.html",
   "url": "/blog/magento-product-feed-pitfalls",
   "title": "Magento Product Feed Pitfalls and How to Fix Them | Trajekt",
@@ -1788,7 +1838,7 @@
    "Performance on large catalogues",
    "A Magento feed checklist"
   ],
-  "words": 5446,
+  "words": 5452,
   "kw": "magento product feed pitfalls and how to fix them",
   "kw_title_front": true,
   "kw_h1": false,
@@ -1938,7 +1988,7 @@
    "Launch checklist",
    "Related reading"
   ],
-  "words": 5224,
+  "words": 5227,
   "kw": "onbuy for uk sellers",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2038,7 +2088,7 @@
    "Feed rules that fix the common gaps",
    "Mistakes that make publishers drop a feed"
   ],
-  "words": 5562,
+  "words": 5561,
   "kw": "optimise an awin product data feed for publishers",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2688,7 +2738,7 @@
    "What the dealer still does",
    "Caravans, motorhomes and campervans"
   ],
-  "words": 5652,
+  "words": 5658,
   "kw": "managed vehicle feeds for uk dealers explained",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2788,7 +2838,7 @@
    "Where to next",
    "Sources"
   ],
-  "words": 5521,
+  "words": 5527,
   "kw": "vehicle feed from your dms or your website?",
   "kw_title_front": true,
   "kw_h1": true,
@@ -2938,7 +2988,7 @@
    "Related reading",
    "Where to next"
   ],
-  "words": 5200,
+  "words": 5203,
   "kw": "why a chatgpt product feed matters for uk stores",
   "kw_title_front": true,
   "kw_h1": false,
@@ -2988,7 +3038,7 @@
    "A weekly accuracy check",
    "The counter-argument: \"Google fixes it for me\""
   ],
-  "words": 5895,
+  "words": 5897,
   "kw": "what incorrect product data costs uk retailers",
   "kw_title_front": true,
   "kw_h1": false,

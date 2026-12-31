@@ -283,6 +283,8 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   Expert guides on product feed management, Google Shopping, ChatGPT commerce, Meta DPA, TikTok Shop, and more. Written by UK ecommerce and PPC practitioners.
 - Kelkoo vs Google Shopping: UK CSS and Feed Guide | Trajekt: https://www.trajekt.co.uk/blog/kelkoo-vs-google-shopping
   Kelkoo vs Google Shopping for UK retailers in 2026: Kelkoo as a Google CSS and as a network, how clicks are charged, feed fields compared and how to test.
+- Caravan and Motorhome Dealer Pricing Online | Trajekt: https://www.trajekt.co.uk/blog/leisure-vehicle-dealer-pricing-online
+  What UK caravan and motorhome dealers must include in an online price: VAT, admin and prep fees, on the road costs, finance, sold stock and feed matching.
 - Magento Product Feed Pitfalls and How to Fix Them | Trajekt: https://www.trajekt.co.uk/blog/magento-product-feed-pitfalls
   Magento and Adobe Commerce feed pitfalls explained: configurable and bundle products, VAT, price rules, store views, URLs, image roles, stock and API limits.
 - Bing Shopping Feed Requirements, Field by Field | Trajekt: https://www.trajekt.co.uk/blog/microsoft-merchant-center-feed-requirements
