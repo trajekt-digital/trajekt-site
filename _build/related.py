@@ -15,10 +15,10 @@ E = html.escape
 STOP = set("a an and are as at be by for from how in into is it its of on or the to vs what when which why with your you our we uk feed feeds product products guide complete trajekt".split())
 
 EXTRA = {
-    "google-shopping-feed.html": ["/shopify-google-shopping", "/woocommerce-google-shopping", "/magento-google-shopping",
+    "google-shopping-feed.html": ["/shopify-product-feed", "/woocommerce-google-shopping", "/magento-google-shopping",
                                   "/bigcommerce-google-shopping", "/prestashop-google-shopping", "/blog/demand-gen-product-feed-guide",
                                   "/product-feed-glossary"],
-    "shopify-product-feed.html": ["/shopify-google-shopping", "/blog/shopify-to-chatgpt-end-to-end"],
+    "shopify-product-feed.html": ["/blog/shopify-to-chatgpt-end-to-end", "/vs/simprosys"],
     "woocommerce-product-feed.html": ["/woocommerce-google-shopping"],
     "magento-product-feed.html": ["/magento-google-shopping", "/blog/magento-product-feed-pitfalls"],
     "bigcommerce-product-feed.html": ["/bigcommerce-google-shopping", "/blog/bigcommerce-feed-management"],
@@ -55,7 +55,6 @@ EXTRA = {
 # 20 Dec 2026: pages the technical audit found with fewer than three content links pointing at them.
 for _p, _us in {
     "blog/optimise-awin-product-data-feed.html": ["/affiliate-product-feeds"],
-    "shopify-google-shopping.html": ["/vs/simprosys"],
     "awin-product-feed.html": [
         "/affiliate-product-feeds"
     ],

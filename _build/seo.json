@@ -246,10 +246,6 @@
     "title": "OnBuy Product Feed: UK Marketplace Setup | Trajekt",
     "description": "List your products on OnBuy with a correctly formatted product feed: the fields OnBuy needs, category mapping and automatic stock and price updates."
   },
-  "idealo-feed.html": {
-    "title": "Idealo Product Feed for UK Price Comparison | Trajekt",
-    "description": "Build an Idealo product feed to list on the UK price comparison site: required fields, delivery costs and keeping prices accurate automatically."
-  },
   "feed-disapprovals.html": {
     "title": "Fix Google Shopping Feed Disapprovals | Trajekt",
     "description": "Why Google Shopping disapproves products and how to fix each cause: GTINs, prices, availability, images and policy. Look up your error or get a free audit."

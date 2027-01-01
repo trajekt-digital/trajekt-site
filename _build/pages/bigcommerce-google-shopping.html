@@ -1,0 +1,181 @@
+<!--META
+{
+ "title": "BigCommerce Google Shopping Feed: How to Add It | Trajekt",
+ "description": "How to add a Google Shopping feed to BigCommerce: connect Google Merchant Center with Feedonomics Surface or a feed link, then fix variants, GTINs and VAT.",
+ "path": "/bigcommerce-google-shopping",
+ "breadcrumb": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "BigCommerce",
+   "/bigcommerce-product-feed"
+  ],
+  [
+   "Google Shopping",
+   "/bigcommerce-google-shopping"
+  ]
+ ],
+ "schema": [
+  {
+   "@type": "HowTo",
+   "name": "How to add a Google Shopping feed to BigCommerce",
+   "description": "How to add a Google Shopping feed to BigCommerce: connect Google Merchant Center with Feedonomics Surface or a feed link, then fix variants, GTINs and VAT.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Open Feedonomics Surface",
+     "text": "In your BigCommerce control panel go to Channels, then Feedonomics Surface. Choose Google and your storefront, and click Set up."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Pick a plan",
+     "text": "Basic is free, with two channels and up to 100,000 SKUs. Retail is paid and adds custom rules and field mapping."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Connect Merchant Center",
+     "text": "Wait for your products to export, click Connect, then choose your Google Merchant Center account. You need admin access to it."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Check the data, then sync",
+     "text": "Look through titles, categories and errors first. Nothing is sent until you turn on auto-sync or start a manual sync. Auto-sync then refreshes the feed every 4 hours."
+    }
+   ]
+  }
+ ]
+}
+-->
+<section class="x-hero">
+ <div class="x-wrap">
+  {{BREADCRUMB}}
+  <span class="pill"><span class="d"></span>BigCommerce to Google Shopping</span>
+  <h1 class="x-h1">How to add a Google Shopping feed <span class="soft">to BigCommerce.</span></h1>
+  <p class="x-lead">There are two ways to connect BigCommerce to Google Merchant Center: BigCommerce's own Feedonomics Surface app, or a feed link that Google collects every day. Here are the steps for both, how to choose, and what to check on a UK store.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="https://app.trajekt.co.uk" data-cta="selfserve">Start free on the platform</a><a class="btn btn-outline btn-lg" href="/feed-audit?ref=bigcommerce-google-shopping" data-cta="audit">Book a free feed audit</a></div>
+ </div>
+</section>
+
+<section class="x-sec tight">
+ <div class="x-wrap x-narrow">
+  <div class="x-callout" style="margin-top:0">{{ICON:bulb}}<div><strong>The short version.</strong> Open Channels, then Feedonomics Surface in BigCommerce, choose Google, connect your Merchant Center account and turn on auto-sync. It is free for two channels. Use a separate feed when you need your own title rules on a free plan, price lists, product modifiers or a channel it does not cover.</div></div>
+  <div class="x-chips" aria-label="On this page"><a href="#surface">BigCommerce's own app</a><a href="#feed-link">A feed link</a><a href="#choose">Which to use</a><a href="#check">What to check</a><a href="#variants">Variants</a><a href="#faq">Questions</a></div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="surface">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Route 1</span>
+  <h2 class="x-h2">Connect BigCommerce to Google Merchant Center with Surface.</h2>
+  <div class="x-steps">
+   <div class="x-step"><span class="n">01</span><h3>Open Feedonomics Surface</h3><p>In your BigCommerce control panel go to Channels, then Feedonomics Surface. Choose Google and your storefront, and click Set up.</p></div>
+   <div class="x-step"><span class="n">02</span><h3>Pick a plan</h3><p>Basic is free, with two channels and up to 100,000 SKUs. Retail is paid and adds custom rules and field mapping.</p></div>
+   <div class="x-step"><span class="n">03</span><h3>Connect Merchant Center</h3><p>Wait for your products to export, click Connect, then choose your Google Merchant Center account. You need admin access to it.</p></div>
+   <div class="x-step"><span class="n">04</span><h3>Check the data, then sync</h3><p>Look through titles, categories and errors first. Nothing is sent until you turn on auto-sync or start a manual sync. Auto-sync then refreshes the feed every 4 hours.</p></div>
+  </div>
+  <p class="x-note">Before you start, your storefront must be live, with terms, a returns policy and contact details that are easy to find. If another app already sends products to Google, pause it first, or the two will keep overwriting each other. The old Ads and Listings on Google app has been replaced by Surface.</p>
+ </div>
+</section>
+
+<section class="x-sec" id="feed-link">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Route 2</span>
+  <h2 class="x-h2">Add a BigCommerce product feed by link.</h2>
+  <div class="x-steps">
+   <div class="x-step"><span class="n">01</span><h3>Publish a feed from BigCommerce</h3><p>Install a feed app from the BigCommerce App Marketplace and make a Google Shopping feed. Include variants, GTIN, brand and the custom fields you need, then copy its link.</p></div>
+   <div class="x-step"><span class="n">02</span><h3>Paste the link into Trajekt</h3><p>Create a feed, choose the XML / Google source, which also takes CSV, and paste the link into Feed URL. Add the username and password if the file has them.</p></div>
+   <div class="x-step"><span class="n">03</span><h3>Map fields and add rules</h3><p>Match barcode to gtin and parent ID to item_group_id. Then set rules for titles, categories and custom labels.</p></div>
+   <div class="x-step"><span class="n">04</span><h3>Add it to Merchant Center</h3><p>Go to Settings, Data sources, Add product source, then Add products from a file. Enter your Trajekt feed link and set a daily schedule.</p></div>
+  </div>
+  <p class="x-note">Set the feed app to rebuild its file shortly before Trajekt reads it, and Trajekt to run before Google collects. Google's scheduled updates run daily, weekly or monthly. To push a change sooner, select Update on the data source in Merchant Center.</p>
+ </div>
+</section>
+
+<section class="x-sec alt" id="choose">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Which to use</span>
+  <h2 class="x-h2">Surface or a separate feed?</h2>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col"></th><th scope="col">Feedonomics Surface</th><th scope="col">A feed link through Trajekt</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">Cost</th><td>Basic is free. Retail starts at $29 a month</td><td>Free for 90 days on every plan, plus the cost of your feed app</td></tr>
+    <tr><th scope="row">Refresh</th><td>Every 4 hours with auto-sync</td><td>Daily or twice a day, depending on your plan</td></tr>
+    <tr><th scope="row">Your own title rules</th><td>On the paid Retail plan</td><td>Yes</td></tr>
+    <tr><th scope="row">Price lists and modifiers</th><td>Not supported</td><td>Only if your feed app exports the final price</td></tr>
+    <tr><th scope="row">Currency</th><td>Your storefront's default currency only</td><td>Whatever your feed app exports</td></tr>
+    <tr><th scope="row">Channels</th><td>Google, Meta, Microsoft, Pinterest and TikTok ads</td><td>Google, Meta, ChatGPT and Awin ready-made. Others built by our team</td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-note">For one UK storefront with clean data and one or two channels, start with Surface. It is free and refreshes more often. Our <a href="/blog/bigcommerce-feed-management">BigCommerce feed management guide</a> goes deeper on price lists, multi-storefront and VAT.</p>
+ </div>
+</section>
+
+<section class="x-sec" id="check">
+ <div class="x-wrap">
+  <span class="x-eyebrow">What to check</span>
+  <h2 class="x-h2">The BigCommerce settings that cause Google errors.</h2>
+  <div class="x-grid3">
+   <div class="x-card">{{ICON:scale}}<h3>Barcodes on variants</h3><p>BigCommerce does not show the variant GTIN in its control panel. Check a product export, or Google may see no barcode, or the parent's, on every size. <a href="/merchant-center-errors/invalid-gtin">Fix an invalid GTIN</a>.</p></div>
+   <div class="x-card">{{ICON:pound}}<h3>VAT in the price</h3><p>UK prices must reach Google with VAT included. If you enter prices without VAT, check that the feed sends the price shoppers see. <a href="/merchant-center-errors/mismatched-price">Fix a price mismatch</a>.</p></div>
+   <div class="x-card">{{ICON:eye}}<h3>Size and colour</h3><p>Set these up as variant options, not modifiers, and name them Size and Colour. Clothing also needs gender and age group, which Surface reads from custom fields.</p></div>
+   <div class="x-card">{{ICON:shield}}<h3>No barcode at all</h3><p>For handmade or custom products, Surface looks for a custom field called Identifier Exists set to No. Do not use it on branded products that do have a barcode.</p></div>
+   <div class="x-card">{{ICON:bulb}}<h3>Menu order</h3><p>Surface builds product type from the first menu a product was added to. Changing categories can change campaigns that are split by product type.</p></div>
+   <div class="x-card">{{ICON:eye}}<h3>Image size</h3><p>Google needs at least 500 x 500 pixels for every product from 31 January 2027, and recommends about 1500 x 1500. Make sure your feed is not sending thumbnails.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="variants">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Variants</span>
+  <h2 class="x-h2">What a BigCommerce variant looks like in the feed.</h2>
+  <div class="x-txt">
+   <p>Each size or colour is its own row, with its own ID, price and stock. The rows share an item_group_id, which tells Google they are one product.</p>
+  </div>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col">Feed field</th><th scope="col">Example</th><th scope="col">Where it comes from</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">id</th><td>DRS-LIN-NAV-12</td><td>Variant SKU. Keep it the same, because a new ID starts again with no history</td></tr>
+    <tr><th scope="row">item_group_id</th><td>4821</td><td>Parent product ID</td></tr>
+    <tr><th scope="row">title</th><td>Linen Midi Dress, Navy, UK 12</td><td>Product name, plus colour and size added by a rule</td></tr>
+    <tr><th scope="row">price</th><td>79.00 GBP</td><td>Variant price, or the product price if the variant has none</td></tr>
+    <tr><th scope="row">color, size</th><td>Navy, 12</td><td>Variant options</td></tr>
+    <tr><th scope="row">availability</th><td>in_stock</td><td>Stock level. Products you do not track always show as in stock</td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-note">The product is an invented example.</p>
+ </div>
+</section>
+
+<section class="x-sec" id="faq">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Questions</span>
+  <h2 class="x-h2">BigCommerce and Google Shopping, answered.</h2>
+  <div class="x-faq">
+   <details open><summary>How do I add a Google Shopping feed to BigCommerce?</summary><div class="a"><p>Go to Channels, then Feedonomics Surface in your control panel. Choose Google and your storefront, connect your Merchant Center account, check the products and turn on auto-sync. Or publish a feed link with a feed app and add that link in Merchant Center as a product source.</p></div></details>
+   <details><summary>Is BigCommerce Google Shopping free?</summary><div class="a"><p>Free listings cost nothing, and Surface Basic is free for two channels and up to 100,000 SKUs. You pay Google for clicks if you run Shopping or Performance Max campaigns. Surface's paid plans start at $29 a month.</p></div></details>
+   <details><summary>How do I connect BigCommerce to Google Merchant Center for Shopping ads?</summary><div class="a"><p>Connect your products first, using either route on this page. Then link Merchant Center to your Google Ads account and create a Shopping or Performance Max campaign. Connecting the feed does not start any ads.</p></div></details>
+   <details><summary>Where is the BigCommerce product feed file for Google?</summary><div class="a"><p>BigCommerce's own route sends products straight to Merchant Center through Surface, so you do not get a file to copy. If you want a file or link, use a feed app from the App Marketplace.</p></div></details>
+   <details><summary>How often does BigCommerce update Google Shopping?</summary><div class="a"><p>With auto-sync on, Surface refreshes every 4 hours. A feed link changes when your feed app rebuilds it, and Google then collects it on the schedule you set, which can be daily at most.</p></div></details>
+   <details><summary>Why are my BigCommerce products not showing on Google?</summary><div class="a"><p>Check that auto-sync is on, then look at the status in Merchant Center. Pending means still under review. Limited means it can show but is restricted. Rejected means it is not showing and needs a fix. Our <a href="/feed-error-decoder">feed error decoder</a> explains the messages.</p></div></details>
+   <details><summary>Can I use Surface and Trajekt together?</summary><div class="a"><p>Yes, for different channels. Do not send the same products to Google from both. Pause Google in one of them, and keep the same product IDs when you switch.</p></div></details>
+   <details><summary>Does Trajekt need access to my BigCommerce account?</summary><div class="a"><p>No. Trajekt does not connect to the BigCommerce API. It reads the feed link your feed app publishes, so it never sees your orders or customers.</p></div></details>
+  </div>
+  <p class="x-note"><strong>Sources.</strong> BigCommerce: <a href="https://help.bigcommerce.com/hc/en-us/articles/56474406604564-Feedonomics-for-Google" rel="nofollow noopener" target="_blank">Feedonomics for Google</a> and the <a href="https://www.bigcommerce.com/apps/feedonomics-surface/" rel="nofollow noopener" target="_blank">Feedonomics Surface app listing</a>. Google Merchant Center Help: <a href="https://support.google.com/merchants/answer/1219255?hl=en-GB" rel="nofollow noopener" target="_blank">scheduled updates</a> and <a href="https://support.google.com/merchants/answer/6324350?hl=en-GB" rel="nofollow noopener" target="_blank">image requirements</a>. All opened 1 January 2027.</p>
+ </div>
+</section>
+
+<section class="x-band">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Free feed audit</span>
+  <h2>Not sure what Google sees from your store?</h2>
+  <p>Send us your store or feed link. A specialist checks your variants, barcodes and prices and tells you what to fix first. For Meta, ChatGPT and Awin as well, see <a href="/bigcommerce-product-feed">BigCommerce product feeds</a>.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=bigcommerce-google-shopping" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="https://app.trajekt.co.uk" data-cta="selfserve">Start free on the platform</a></div>
+ </div>
+</section>

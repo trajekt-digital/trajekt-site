@@ -1,0 +1,192 @@
+<!--META
+{
+ "title": "idealo Product Feed UK: Fields, Costs and Setup | Trajekt",
+ "description": "idealo product feed guide for UK shops: the fields idealo requires, UK click prices, the monthly minimum, how to join, and why offers go missing.",
+ "path": "/idealo-feed",
+ "breadcrumb": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Channels",
+   "/integrations"
+  ],
+  [
+   "idealo feed",
+   "/idealo-feed"
+  ]
+ ],
+ "schema": [
+  {
+   "@type": "Service",
+   "@id": "https://www.trajekt.co.uk/idealo-feed#service",
+   "name": "idealo product feeds",
+   "serviceType": "Product feed management",
+   "provider": {
+    "@id": "https://www.trajekt.co.uk/#organization"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "United Kingdom"
+   },
+   "description": "idealo product feed guide for UK shops: the fields idealo requires, UK click prices, the monthly minimum, how to join, and why offers go missing."
+  }
+ ]
+}
+-->
+<section class="x-hero">
+ <div class="x-wrap">
+  {{BREADCRUMB}}
+  <span class="pill"><span class="d"></span>idealo.co.uk for UK shops</span>
+  <h1 class="x-h1">idealo product feed: <span class="soft">fields, UK costs and setup.</span></h1>
+  <p class="x-lead">idealo is a price comparison site. Shops send it a product feed, shoppers compare offers, and you pay when one of them clicks through to you. This page covers what the feed must contain, what UK clicks cost, and how to get approved.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=idealo-feed" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="/custom-product-feed">How custom feeds work</a></div>
+  <div class="x-micro"><span>{{ICON:pound}}UK clicks listed at £0.30 to £0.45</span><span>{{ICON:bulb}}CSV feed or API</span><span>{{ICON:eye}}Feed usually read every 30 minutes</span></div>
+ </div>
+</section>
+
+<section class="x-sec tight">
+ <div class="x-wrap x-narrow">
+  <div class="x-callout" style="margin-top:0">{{ICON:bulb}}<div><strong>The short version.</strong> An idealo feed is a CSV with one line per offer. Six things are required: sku, title, url, price, delivery time and at least one delivery cost. Barcodes are only recommended, but idealo uses them to put you on the right comparison page, so treat them as required too.</div></div>
+  <div class="x-chips" aria-label="On this page"><a href="#fields">Feed fields</a><a href="#costs">UK costs</a><a href="#join">How to join</a><a href="#missing">Missing offers</a><a href="#google">Reusing a Google feed</a><a href="#faq">Questions</a></div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="fields">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Feed fields</span>
+  <h2 class="x-h2">What idealo needs for each product.</h2>
+  <p class="x-sub">These come from idealo's own CSV documentation, last updated on 21 December 2026.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col">Field</th><th scope="col">Status</th><th scope="col">What to send</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">sku</th><td>Required</td><td>Your own unique article number</td></tr>
+    <tr><th scope="row">title</th><td>Required</td><td>Manufacturer, then model name or number, then size or colour. No promotional text</td></tr>
+    <tr><th scope="row">url</th><td>Required</td><td>The product page. For a variant, the link must open with that variant already selected</td></tr>
+    <tr><th scope="row">price</th><td>Required</td><td>Including VAT, with a full stop for the decimal and no currency sign</td></tr>
+    <tr><th scope="row">delivery</th><td>Required</td><td>A definite time in working days, such as "1-3 working days". idealo rejects vague wording like "ready for shipment"</td></tr>
+    <tr><th scope="row">deliveryCosts_...</th><td>At least one required</td><td>One column for each carrier, such as deliveryCosts_dpd. Send 0.00 if delivery is free</td></tr>
+    <tr><th scope="row">eans</th><td>Recommended</td><td>One EAN or GTIN per offer</td></tr>
+    <tr><th scope="row">brand</th><td>Recommended</td><td>The manufacturer. For own-brand products, use your shop name. idealo stopped requiring it on 28 September 2026</td></tr>
+    <tr><th scope="row">hans</th><td>Recommended</td><td>The manufacturer's part number. Send brand with it</td></tr>
+    <tr><th scope="row">categoryPath</th><td>Recommended</td><td>Your own category path, starting at the top level. Leave out labels like "Sale"</td></tr>
+    <tr><th scope="row">description</th><td>Recommended</td><td>Plain text, up to 1,000 characters</td></tr>
+    <tr><th scope="row">imageUrls</th><td>Recommended</td><td>PNG or JPG up to 3 MB. idealo says images with a white background rank higher</td></tr>
+    <tr><th scope="row">size, colour</th><td>Recommended</td><td>One offer per variant. Mark UK shoe sizes as UK, for example UK 9.5</td></tr>
+    <tr><th scope="row">paymentCosts_...</th><td>One method needed</td><td>The table marks it optional, but the notes ask for at least one payment method, such as paymentCosts_paypal</td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-note">idealo wants UTF-8, commas between columns and semicolons between values inside a column. You can zip the file and put a password on the link. Its documentation is written mainly for the German site and describes delivery amounts in euros, so confirm the currency for your UK listing with idealo before you go live. Wine, tyres, car parts, cosmetics, lenses, speakers and medical products have extra fields.</p>
+ </div>
+</section>
+
+<section class="x-sec" id="costs">
+ <div class="x-wrap">
+  <span class="x-eyebrow">UK costs</span>
+  <h2 class="x-h2">What idealo charges UK shops.</h2>
+  <p class="x-sub">idealo publishes a fixed price per click for each category. These are the UK prices, before VAT.</p>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col">UK category</th><th scope="col">Price per click</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">Standard rate</th><td>£0.35</td></tr>
+    <tr><th scope="row">Electronics</th><td>£0.45</td></tr>
+    <tr><th scope="row">Beverages and snacks</th><td>£0.45</td></tr>
+    <tr><th scope="row">Pet supplies</th><td>£0.40</td></tr>
+    <tr><th scope="row">Home and garden</th><td>£0.35</td></tr>
+    <tr><th scope="row">Toys and gaming</th><td>£0.35</td></tr>
+    <tr><th scope="row">Leisure and outdoors</th><td>£0.35</td></tr>
+    <tr><th scope="row">Fashion and accessories</th><td>£0.30</td></tr>
+    <tr><th scope="row">Health and pharmacy</th><td>£0.30</td></tr>
+    <tr><th scope="row">Baby and child</th><td>£0.30</td></tr>
+    <tr><th scope="row">Car and motorcycle</th><td>£0.30</td></tr>
+   </tbody>
+  </table></div>
+  <div class="x-txt">
+   <p><strong>Monthly minimum.</strong> idealo lists a minimum fee of £20 a month for the UK. If your clicks come to less, you still pay £20. A part month counts as a full one.</p>
+   <p style="margin-top:18px"><strong>Yearly increase.</strong> The click price goes up by £0.02 each year of your contract.</p>
+   <p style="margin-top:18px"><strong>Deposit.</strong> idealo takes a refundable security deposit in case invoices go unpaid. Its public pages do not give the amount, so ask before you sign.</p>
+   <p style="margin-top:18px"><strong>Is it worth it?</strong> Work it out per order, not per click. At £0.45 a click, if 2 in every 100 visitors buy, each order costs £22.50 in clicks. At 4 in 100 it costs £11.25. Those conversion rates are examples, so use your own figures and compare the result with your margin.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="join">
+ <div class="x-wrap">
+  <span class="x-eyebrow">How to join</span>
+  <h2 class="x-h2">Getting your shop onto idealo.</h2>
+  <div class="x-steps">
+   <div class="x-step"><span class="n">01</span><h3>Register your shop</h3><p>Send idealo your shop address and email, then finish the form from the link in its confirmation email.</p></div>
+   <div class="x-step"><span class="n">02</span><h3>Pass the shop check</h3><p>idealo reviews the shop. You need a working checkout, legal details on the site, prices including VAT, and at least two ways to pay, one of them PayPal or a credit card with no surcharge.</p></div>
+   <div class="x-step"><span class="n">03</span><h3>Send your products</h3><p>Give idealo the link to your CSV feed, or connect through its API or a technology partner. Large shops with fast-moving prices may prefer the API.</p></div>
+   <div class="x-step"><span class="n">04</span><h3>Check, then go live</h3><p>Finish your shop profile in the idealo Business Center. Look at prices, delivery and matching on a few products first, and agree a monthly budget.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec" id="missing">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Missing offers</span>
+  <h2 class="x-h2">Why products or whole shops disappear.</h2>
+  <div class="x-grid3">
+   <div class="x-card">{{ICON:eye}}<h3>Not on the comparison page</h3><p>Without a matching EAN, GTIN or part number, idealo puts the offer in its open catalogue and not beside the same product from other shops. Check your codes with our <a href="/gtin-checker">GTIN checker</a>.</p></div>
+   <div class="x-card">{{ICON:pound}}<h3>Price looks wrong</h3><p>idealo can pull an offer for a manual check if its price is far above or below the average. Its Price Validator also compares your feed with your product pages.</p></div>
+   <div class="x-card">{{ICON:shield}}<h3>Whole shop offline</h3><p>idealo gives four causes: the monthly budget has run out, the feed has an error, prices or delivery times were wrong, or an invoice is unpaid.</p></div>
+  </div>
+  <div class="x-txt">
+   <p>Out of stock products are filtered out automatically. idealo also warns that a big change to the feed can hide products for a few hours, so tell it before you change product IDs or switch to a new file.</p>
+  </div>
+ </div>
+</section>
+
+<section class="x-sec alt" id="google">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Reusing a Google feed</span>
+  <h2 class="x-h2">Can you send idealo your Google Shopping feed?</h2>
+  <div class="x-txt">
+   <p>Not as it is. Most of the data is the same, but the column names and some of the values are different.</p>
+  </div>
+  <div class="x-tablewrap"><table class="x-table">
+   <thead><tr><th scope="col">Google Shopping</th><th scope="col">idealo</th><th scope="col">What changes</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">id</th><td>sku</td><td>Usually the same value</td></tr>
+    <tr><th scope="row">link</th><td>url</td><td>Check that it opens on the right variant</td></tr>
+    <tr><th scope="row">image_link</th><td>imageUrls</td><td>Several images can share the one column</td></tr>
+    <tr><th scope="row">gtin</th><td>eans</td><td>Same barcode, different name</td></tr>
+    <tr><th scope="row">mpn</th><td>hans</td><td>Same part number, different name</td></tr>
+    <tr><th scope="row">price: 49.99 GBP</th><td>price: 49.99</td><td>Remove the currency code</td></tr>
+    <tr><th scope="row">shipping</th><td>deliveryCosts_...</td><td>One column per carrier</td></tr>
+    <tr><th scope="row">No direct match</th><td>delivery</td><td>Add a delivery time in working days</td></tr>
+    <tr><th scope="row">product_type</th><td>categoryPath</td><td>Your own categories, not Google's</td></tr>
+   </tbody>
+  </table></div>
+  <p class="x-note">Our team builds the idealo file from the products you already send to Google, Meta or Awin, so you keep one source. How often idealo reads the file matters less than how often the file is rebuilt, so tell us if your prices change during the day. See also <a href="/kelkoo-feed">Kelkoo feeds</a>, <a href="/awin-product-feed">Awin product feeds</a> and our guide to <a href="/blog/kelkoo-vs-google-shopping">Kelkoo and Google Shopping</a>.</p>
+ </div>
+</section>
+
+<section class="x-sec" id="faq">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Questions</span>
+  <h2 class="x-h2">idealo feeds, answered.</h2>
+  <div class="x-faq">
+   <details open><summary>What is an idealo product feed?</summary><div class="a"><p>A CSV file that lists the products you want on idealo, one line per offer, with the price, delivery cost, delivery time and a link to your page. idealo usually collects it every 30 minutes and uses it to show your offers beside other shops.</p></div></details>
+   <details><summary>How much does idealo cost in the UK?</summary><div class="a"><p>idealo lists a standard UK price of £0.35 a click before VAT, from £0.30 in categories such as fashion to £0.45 for electronics. There is a £20 monthly minimum, a yearly rise of £0.02 a click, and a refundable deposit.</p></div></details>
+   <details><summary>Can I set my own bids on idealo?</summary><div class="a"><p>Not for a normal listing. The click price is fixed by country and category. You control spend with a monthly budget. idealo sells sponsored placements separately.</p></div></details>
+   <details><summary>Does idealo need EAN barcodes?</summary><div class="a"><p>They are recommended, not required. In practice you want them. idealo uses the EAN, GTIN or manufacturer part number to match your offer to a product page where shoppers compare prices.</p></div></details>
+   <details><summary>How often does idealo update prices?</summary><div class="a"><p>idealo says it usually imports feeds every 30 minutes. If your own file is only rebuilt once a day, your prices on idealo can still be a day old.</p></div></details>
+   <details><summary>Do shoppers buy on idealo or on my website?</summary><div class="a"><p>On your website. idealo's merchant pages describe shoppers clicking through to your shop to complete the order, and it removed the direct checkout fields from its feed documentation in January 2023.</p></div></details>
+   <details><summary>Can I list on idealo in other countries?</summary><div class="a"><p>Yes. idealo's price list covers Germany, Austria, the UK, France, Italy, Spain, Switzerland and Ireland, each with its own click prices. You register each new country in the Business Center.</p></div></details>
+   <details><summary>Is idealo a ready-made feed in Trajekt?</summary><div class="a"><p>No. The ready-made feeds in the app are Google, Meta, ChatGPT and Awin. Our team builds idealo as a custom feed from the same products, and quotes for it after a free audit.</p></div></details>
+  </div>
+  <p class="x-note"><strong>Sources.</strong> idealo: <a href="https://idealo.github.io/csv-importer/en/csv/" rel="nofollow noopener" target="_blank">CSV feed documentation</a>, <a href="https://solutions.idealo.com/idealo-listing/costs-conditions" rel="nofollow noopener" target="_blank">costs and conditions</a>, <a href="https://solutions.idealo.com/idealo-listing" rel="nofollow noopener" target="_blank">listing requirements</a> and <a href="https://solutions.idealo.com/faqs" rel="nofollow noopener" target="_blank">merchant FAQs</a>. All opened 1 January 2027.</p>
+ </div>
+</section>
+
+<section class="x-band">
+ <div class="x-wrap">
+  <span class="x-eyebrow">Free feed audit</span>
+  <h2>Find out if your product data is ready for idealo.</h2>
+  <p>Send us your store or feed link. A specialist checks barcodes, prices and delivery data, and tells you what to fix before you pay for a click.</p>
+  <div class="x-cta"><a class="btn btn-primary btn-lg" href="/feed-audit?ref=idealo-feed" data-cta="audit">Book a free feed audit</a><a class="btn btn-outline btn-lg" href="/managed-feed-management">How the managed service works</a></div>
+ </div>
+</section>

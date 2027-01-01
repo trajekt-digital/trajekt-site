@@ -3,6 +3,22 @@
 Each entry is (old, new) on the built HTML of that page. build.py warns if an `old` string is no
 longer found, so a fix never silently stops applying after the source page changes.
 """
+SHOPIFY_GOOGLE = (
+    '<section id="google-shopping" style="padding:64px 24px"><div style="max-width:var(--max);margin:0 auto">\n'
+    ' <h2 style="margin-bottom:12px">How to connect Shopify to Google Shopping</h2>\n'
+    ' <p style="font-size:16px;margin-bottom:24px;max-width:680px">Shopify\'s own Google &amp; YouTube app is free and sends your products to Google for you. It suits a small shop with tidy product data. '
+    'Use a separate feed when you want to change titles for Google only, set custom labels or reuse the same products for other channels. With Trajekt it takes four steps.</p>\n'
+    ' <ol style="max-width:680px;padding-left:22px;line-height:1.7">\n'
+    '  <li style="margin-bottom:12px"><strong>Connect your shop.</strong> Create a feed, choose Shopify, enter your .myshopify.com address, click Connect with Shopify and approve read-only access.</li>\n'
+    '  <li style="margin-bottom:12px"><strong>Set your rules.</strong> Put the brand at the front of each title, add colour and size, and set custom labels from price, collection or stock.</li>\n'
+    '  <li style="margin-bottom:12px"><strong>Run the feed.</strong> Check the products it flags, then copy the Google Shopping feed link.</li>\n'
+    '  <li style="margin-bottom:12px"><strong>Add it to Merchant Center.</strong> Go to Settings, Data sources, Add product source, then Add products from a file. Paste the link and set a daily schedule.</li>\n'
+    ' </ol>\n'
+    ' <p style="max-width:680px;margin-top:16px">If the Google &amp; YouTube app is already sending products, stop it from sending them before you switch. Two sources with different product IDs can list everything twice.</p>\n'
+    ' <h3 style="margin:32px 0 12px">Shopify products not showing on Google Shopping?</h3>\n'
+    ' <p style="max-width:680px">Work through these in order: the product has an issue under Needs attention in Merchant Center, a rule has left it out of the feed, Merchant Center is not linked to Google Ads, or the campaign is paused or out of budget. '
+    'Our guide to <a href="/blog/google-shopping-disapprovals">Google Shopping disapprovals</a> covers the first one.</p>\n'
+    '</div></section>\n')
 FIX = {
     # Cookie consent banner + Meta pixel (Dec 2026): the policy must name what runs and how to choose.
     "privacy.html": [
@@ -24,10 +40,29 @@ FIX = {
     ],
     # One-click Connect with Shopify replaced the manual custom-app setup.
     "shopify-product-feed.html": [
+        # 1 Jan 2027: /shopify-google-shopping merged in. Limits match the app's importer (api/importers/shopify.js).
+        ('Step-by-step Shopify to Google Shopping connection guide <a href="/shopify-google-shopping">Shopify Google Shopping</a>',
+         'Only need Google? Jump to <a href="#google-shopping">how to connect Shopify to Google Shopping</a>.'),
+        ('<section style="background:var(--card);padding:64px 24px;border-top:1px solid var(--border)">\n<div style="max-width:var(--max);margin:0 auto">\n <h2 style="margin-bottom:12px">How Shopify data maps to feed attributes</h2>',
+         SHOPIFY_GOOGLE + '<section style="background:var(--card);padding:64px 24px;border-top:1px solid var(--border)">\n<div style="max-width:var(--max);margin:0 auto">\n <h2 style="margin-bottom:12px">How Shopify data maps to feed attributes</h2>'),
+        ('No Shopify app install needed', 'Connects in one click'),
+        ('Trajekt pulls all product images (up to 5 per product) including featuredImage with altText.', 'Trajekt reads up to 11 images per product, the main image plus 10 more, which is the most Google accepts.'),
+        ('Trajekt pulls all product metafields and makes them available as rules variables for feed enrichment.', 'Trajekt reads up to 50 metafields per product and you can use any of them in a rule.'),
+        ('images (including featured image with alt text)', 'up to 11 images'),
+        ('collections (up to 5 per product)', 'up to 20 collections per product'),
+        ('metafields (up to 10 per product)', 'up to 50 metafields per product'),
+        ('Trajekt pulls up to 5 collections per product via GraphQL.', 'Trajekt reads up to 20 collections per product.'),
+        ('Yes. Trajekt pulls all product metafields accessible via the Admin GraphQL API. This includes', 'Yes. Trajekt reads up to 50 metafields per product. This includes'),
+        ('twice daily, daily, or every few hours. Pricing', 'daily or twice a day depending on your plan. Pricing'),
+        ('Trajekt supports scheduled sync intervals from every 30 minutes to once daily.', 'Daily or twice a day, depending on your plan, and you can start a run yourself at any time.'),
+        ('The most common schedule is twice daily, enough to capture price changes, new arrivals, and stock updates.', 'If you are about to start a sale, run the feed by hand once the new prices are live.'),
+        ('Trajekt requires read permissions for: Products and their variants, Inventory, Collections, Product metafields, and Storefront content (for published status). Write permissions are never requested, Trajekt only reads your product data.',
+         'Read-only access to products, inventory and discounts. The products permission covers variants, collections and metafields. Discounts are used for Google promotions feeds. Trajekt never asks for permission to change your store.'),
+        ('ensuring images meet Google&#8217;s 800&#215;800px recommended minimum.', 'so Google gets the original. Google needs at least 500 x 500 pixels for every product from 31 January 2027 and recommends about 1500 x 1500.'),
         ("Trajekt connects to your Shopify store via the Admin GraphQL API using Client ID and Client Secret credentials. You create a Custom App in your Shopify admin, grant read permissions for products and inventory, and paste the credentials into Trajekt. No app installation or Shopify app store review is required.",
          "Click Connect with Shopify in Trajekt, enter your store address and approve the read-only access Shopify shows you. Trajekt then reads your catalogue through the Shopify Admin GraphQL API. If you would rather not use the one-click connection, you can still create a custom app in your Shopify admin and paste its Client ID and Client Secret into Trajekt."),
         ("No. Trajekt uses Shopify's Admin API directly, no app installation, no Shopify app store listing, no partner account needed. You simply create a Custom App in your Shopify admin panel and paste the Client ID and Secret into Trajekt.",
-         "Connecting is one click: Connect with Shopify adds Trajekt to your store with read-only access to products, inventory and collections, and you can remove it from your Shopify admin at any time. You do not need a Shopify Partner account or any code."),
+         "Connecting is one click: Connect with Shopify adds Trajekt to your store with read-only access to products, inventory and discounts, and you can remove it from your Shopify admin at any time. You do not need a Shopify Partner account or any code."),
     ],
     # Never a real client in examples (standing rule): generic store instead.
     "chatgpt-product-feed.html": [
@@ -104,7 +139,8 @@ REWRITTEN = {"product-feed-management-software.html", "product-feed-optimisation
              "google-shopping-feed.html", "vs/feedonomics.html", "vs/datafeedwatch.html", "vs/channable.html",
              "vs/feedoptimise.html", "vs/simprosys.html", "vs/channeladvisor.html",
              "advertise-caravans.html", "advertise-motorhomes.html", "advertise-campervans.html",
-             "used-car-dealer-feed.html"}  # used-car-dealer-feed: 27 Dec 2026
+             "used-car-dealer-feed.html",  # 27 Dec 2026
+             "idealo-feed.html", "bigcommerce-google-shopping.html"}  # 1 Jan 2027
 
 
 def apply(h, path, warn):

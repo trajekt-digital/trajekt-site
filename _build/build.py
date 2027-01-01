@@ -774,6 +774,7 @@ MERGED = {
     "blog/google-vehicle-ads-uk-guide": "google-vehicle-ads-feed",
     "blog/awin-affiliate-feed-guide": "awin-product-feed",
     "blog/meta-automotive-inventory-ads-uk-setup": "meta-vehicle-ads-feed",
+    "shopify-google-shopping": "shopify-product-feed",  # 1 Jan 2027: never indexed, 0 impressions in 28 days
 }
 
 

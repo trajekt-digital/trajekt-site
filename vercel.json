@@ -84,6 +84,11 @@
       "permanent": true
     },
     {
+      "source": "/shopify-google-shopping",
+      "destination": "/shopify-product-feed",
+      "permanent": true
+    },
+    {
       "source": "/product-feed-errors",
       "destination": "/feed-error-decoder",
       "permanent": true

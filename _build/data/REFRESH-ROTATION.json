@@ -1,5 +1,5 @@
 {
- "next_run": 7,
+ "next_run": 8,
  "runs": [
   [
    "/meta-vehicle-ads-feed",
@@ -37,7 +37,7 @@
   ],
   [
    "/bigcommerce-google-shopping",
-   "/shopify-google-shopping",
+   "/shopify-product-feed",
    "/idealo-feed"
   ],
   [
@@ -104,12 +104,12 @@
   "/gtin-mpn-ean-guide": "DONE 15 Dec 2026: merged into /blog/gtin-mpn-ean-which-identifiers (301 in vercel.json, MERGED in build.py)",
   "/custom-labels-guide": "DONE 15 Dec 2026: merged into /blog/custom-labels-advanced-guide (301 in vercel.json, MERGED in build.py)",
   "/product-feed-errors": "DONE 15 Dec 2026: merged into /feed-error-decoder (301 in vercel.json, MERGED in build.py)",
-  "/bigcommerce-google-shopping": "MERGE into /bigcommerce-product-feed (301)",
-  "/shopify-google-shopping": "MERGE into /shopify-product-feed (301)",
+  "/bigcommerce-google-shopping": "DONE 1 Jan 2027: KEPT, not merged. Google started showing it about 20 Dec (58 impressions, avg 18.4, how-to queries near position 10). Rewritten as the how-to page; /bigcommerce-product-feed stays the all-channels page",
+  "/shopify-google-shopping": "DONE 1 Jan 2027: merged into /shopify-product-feed#google-shopping (301 in vercel.json, MERGED in build.py)",
   "/magento-google-shopping": "MERGE into /magento-product-feed (301) if under 20 impressions in 3 months, else improve",
   "/prestashop-google-shopping": "MERGE into /prestashop-product-feed (301) if under 20 impressions in 3 months, else improve",
   "/woocommerce-google-shopping": "MERGE into /woocommerce-product-feed (301) if under 20 impressions in 3 months, else improve",
-  "/idealo-feed": "IMPROVE with UK-specific setup, or merge into /kelkoo-feed",
+  "/idealo-feed": "DONE 1 Jan 2027: rewritten from idealo's own spec and UK price list. Recheck indexing from mid February",
   "/product-feed-fields": "IMPROVE around UK examples and most-disapproved fields; noindex if not done by 31 Jan 2027",
   "/google-product-category": "IMPROVE (UK examples, finder); noindex if not done by 31 Jan 2027",
   "/feed-disapprovals": "RETITLE to a distinct service query so it stops competing with /blog/google-shopping-disapprovals and /merchant-center-errors",

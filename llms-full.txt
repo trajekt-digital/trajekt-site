@@ -231,8 +231,8 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   Auto Trader alternatives for UK car dealers: what Auto Trader costs on average, every rival site including the closed ones, and vehicle ads on Google and Meta.
 - Awin Product Data Feeds: Setup, API and Fixes | Trajekt: https://www.trajekt.co.uk/awin-product-feed
   Get your Awin product data feed right: the columns publishers rely on, the feed API and the Feed Health errors to fix first. Run it free, or we run it for you.
-- BigCommerce Google Shopping: Feed Setup Guide | Trajekt: https://www.trajekt.co.uk/bigcommerce-google-shopping
-  Connect BigCommerce to Google Shopping the right way, GTIN/UPC access, correct variant grouping and daily-refreshed feeds, with no developer time.
+- BigCommerce Google Shopping Feed: How to Add It | Trajekt: https://www.trajekt.co.uk/bigcommerce-google-shopping
+  How to add a Google Shopping feed to BigCommerce: connect Google Merchant Center with Feedonomics Surface or a feed link, then fix variants, GTINs and VAT.
 - BigCommerce Product Feed for Every Channel | Trajekt: https://www.trajekt.co.uk/bigcommerce-product-feed
   Turn your BigCommerce product feed into clean Google, Meta, ChatGPT and Awin feeds, with variants, barcodes and sale prices right. Free for 90 days.
 - Advertise Caravans and Motorhomes Online: UK Guide | Trajekt: https://www.trajekt.co.uk/blog/advertise-leisure-vehicles-online
@@ -487,8 +487,8 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   Present Trajekt under your own agency branding on the Agency plan, with sub-accounts for each client. Step-by-step help from the Trajekt feed team.
 - How Trajekt Works: Store to Every Channel | Trajekt: https://www.trajekt.co.uk/how-it-works
   See how Trajekt works: connect your store once, build no-code optimisation rules, enrich with AI, and go live on Google, ChatGPT, Meta and more automatically.
-- Idealo Product Feed for UK Price Comparison | Trajekt: https://www.trajekt.co.uk/idealo-feed
-  Build an Idealo product feed to list on the UK price comparison site: required fields, delivery costs and keeping prices accurate automatically.
+- idealo Product Feed UK: Fields, Costs and Setup | Trajekt: https://www.trajekt.co.uk/idealo-feed
+  idealo product feed guide for UK shops: the fields idealo requires, UK click prices, the monthly minimum, how to join, and why offers go missing.
 - Incadea Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/incadea-vehicle-feed
   Get your Incadea stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
 - Trajekt: Managed Product Feed Management for UK Brands: https://www.trajekt.co.uk
@@ -693,8 +693,6 @@ One page per Meta Commerce Manager catalogue issue, for product catalogues and v
   Write Google Shopping titles that get clicked. The optimal structure for every UK product category, the mistakes to avoid, and how to apply it at scale.
 - Reynolds POWER Vehicle Feed for Google and Meta Ads | Trajekt: https://www.trajekt.co.uk/reynolds-power-vehicle-feed
   Get your Reynolds POWER stock onto Google Vehicle ads and Meta. We build UK-compliant vehicle feeds from your DMS and remove sold stock automatically. Free audit.
-- Shopify Google Shopping Feed: Easy Setup | Trajekt: https://www.trajekt.co.uk/shopify-google-shopping
-  Connect Shopify to Google Shopping the right way, full metafield access, title rules and custom labels. Get a feed that converts, not just one that validates.
 - Shopify Product Feed for Google, Meta and ChatGPT | Trajekt: https://www.trajekt.co.uk/shopify-product-feed
   Connect Shopify in one click and build Google Shopping, Meta, ChatGPT and Awin feeds with your variants and metafields. Free for 90 days, no card needed.
 - Snapchat Product Feed: Dynamic Ads Catalogue UK | Trajekt: https://www.trajekt.co.uk/snapchat-product-feed

@@ -61,7 +61,7 @@
  },
  {
   "slug": "bigcommerce-google-shopping",
-  "title": "BigCommerce Google Shopping: Connect Your Store the Right Way",
+  "title": "BigCommerce Google Shopping Feed: How to Add It",
   "eyebrow": "Product feed management",
   "photo": "1774273177345-ff6a25515a3c"
  },
@@ -829,7 +829,7 @@
  },
  {
   "slug": "idealo-feed",
-  "title": "Idealo Product Feed for UK Price Comparison",
+  "title": "idealo Product Feed UK: Fields, Costs and Setup",
   "eyebrow": "Product feed management",
   "photo": "1631856955350-77f4023dff2b"
  },
@@ -1444,12 +1444,6 @@
   "title": "Reynolds POWER Vehicle Feed for Google and Meta Ads",
   "eyebrow": "Automotive",
   "photo": "1594467426116-d6736feaff3b"
- },
- {
-  "slug": "shopify-google-shopping",
-  "title": "Shopify Google Shopping: Connect Your Store the Right Way",
-  "eyebrow": "Product feed management",
-  "photo": "1758351507026-71ad3645cb43"
  },
  {
   "slug": "shopify-product-feed",

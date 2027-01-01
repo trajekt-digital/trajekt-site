@@ -138,17 +138,6 @@ NODES = {
     ("Connect your BigCommerce store to every channel today", "Put your BigCommerce feed to work"),
     ("Trajekt connects to BigCommerce's API and generates", "Paste your feed link and build Google, Meta, ChatGPT and Awin feeds from it, refreshed on a schedule."),
 ],
-"bigcommerce-google-shopping.html": _mc("BigCommerce", BIG, "") + [
-    ("BigCommerce's native Google integration gets you listed.", "BigCommerce's own Google integration gets you listed. Trajekt takes the product feed your store publishes, fixes titles, identifiers and variants with rules, adds custom labels and gives Merchant Center a cleaner file every day."),
-    ("In BigCommerce Admin: Settings > API > API Accounts > Create API Account (V2/V3). Set OAuth", f"Use {BIG} to build a Google Shopping feed. Include variants, GTIN, brand and any custom fields you want to use, set it to rebuild daily, and copy its link."),
-    ("BigCommerce's native Google Shopping integration (via", "Variant barcodes are easy to miss, because BigCommerce does not show the variant GTIN field in its control panel. Check them in a product export before you build the feed, or Google may see one barcode on every size."),
-    ("BigCommerce product variants (called SKUs in their API)", "BigCommerce variants become individual feed rows. Each has its own ID, its own colour and size, and a shared item_group_id that matches the parent product. Your feed app must be set to export variants for this to work."),
-    ("Yes. Trajekt uses BigCommerce's V3 Catalog API", "There is nothing of ours to install. You do need a feed app in BigCommerce that publishes your products as an XML or CSV link, which Trajekt then reads."),
-    ("BigCommerce offers a Google Channel app", "Yes. BigCommerce has its own route to Google, now through the Feedonomics Surface app. It suits one or two channels with clean data. A separate feed layer such as Trajekt earns its place when you want title rules, custom labels or different data for each channel."),
-    ("Yes. BigCommerce has native UPC and MPN fields", "Yes. BigCommerce has GTIN, UPC and MPN fields on products and on variants. Include them in your export and map them once in Trajekt to gtin and mpn."),
-    ("How do I generate BigCommerce API credentials for Trajekt?", "Do I need BigCommerce API credentials for Trajekt?"),
-    ("In BigCommerce Admin: Settings > API > API Accounts > Create API Account (V2/V3). Set Product", "No. Trajekt does not connect to the BigCommerce API. Copy the product feed link from your feed app and paste it into Trajekt."),
-],
 "prestashop-product-feed.html": [
     ("Sale prices changing in PrestaShop", "PrestaShop's specific prices can start and stop at a set time, but your module's file only changes when it is rebuilt. Schedule the module's cron job to run just before each Trajekt run, and start a manual run when a promotion goes live."),
     ("PrestaShop has EAN-13 or JAN, UPC", "PrestaShop has EAN-13, UPC, ISBN and MPN fields on products and on combinations, but the combination ones are often empty. Fill those in first, because a size or colour does not borrow its parent's barcode in most exports."),
@@ -223,13 +212,6 @@ NODES = {
     ("Trajekt is a more capable alternative", "Trajekt does more than the Google & YouTube sales channel. It has rules for titles and custom labels, reads metafields, and builds Meta, ChatGPT and Awin feeds from the same connection. The Google & YouTube channel is simpler and free, and suits a small catalogue with clean data."),
     ("Connect your Shopify store to every channel today", "Connect your Shopify store today"),
     ("Trajekt pulls your complete Shopify catalogue via GraphQL", "One connection for your Google, Meta, ChatGPT and Awin feeds, refreshed daily or twice a day depending on your plan."),
-],
-"shopify-google-shopping.html": [
-    ("All channels from one connection", "Google, Meta, ChatGPT and Awin"),
-    ("Create your Shopify API credentials", "Click Connect with Shopify"),
-    ("Meta, TikTok, Awin, Pinterest from same data", "Meta, ChatGPT and Awin from the same data"),
-    ("No. Trajekt uses a direct Admin API connection", "Connecting is one click. Connect with Shopify adds Trajekt to your store with read-only access, and you can remove it from your Shopify admin at any time. You do not need a partner account or any code."),
-    ("And ChatGPT, Meta, TikTok, and 9 more", "Use the same connection for your Meta, ChatGPT and Awin feeds. Every plan free for 90 days. No card needed."),
 ],
 "for-ecommerce.html": [
     ("Ecommerce teams spend hours on product feeds", "Ecommerce teams lose hours to manual exports, format conversions and channel uploads. Connect Shopify or paste a feed link, and Trajekt builds and refreshes your Google, Meta, ChatGPT and Awin feeds. Our team can build any other channel for you."),
@@ -406,7 +388,6 @@ NODES = {
 ],
 "openai-ads.html": [("Same connection for Google + Meta + TikTok", "Same products for Google, Meta and Awin")],
 "product-feed-fields.html": [("Trajekt maps your product data to all Google", "Trajekt maps your product data to Google's attributes, checks the required fields, and builds Google, Meta, ChatGPT and Awin feeds from one source.")],
-"idealo-feed.html": [("The underlying data is the same but the format", "The product data is the same, but the format, field names and categories differ. Our team can build both feeds from one source.")],
 "kelkoo-feed.html": [
     ("Kelkoo Group says it operates in 29 markets. From one", "Kelkoo Group says it operates in 29 markets. We can build a separate feed for each country you sell to, with its own currency and prices."),
     ("Yes. Kelkoo Group says it operates in 29", "Yes. Kelkoo Group says it operates in 29 markets, including the UK. Each country needs its own feed with local currency and prices, and our team can build them from one product source."),
@@ -438,11 +419,6 @@ HOWTO = {
 "help/connect-woocommerce.html": [("Create a product feed", "In WordPress, create a Google Shopping feed with a feed plugin and include variations."),
     ("Copy the feed link", "Copy the XML or CSV link and open it in a browser to check it lists your products."),
     ("Paste it into Trajekt", "Create a feed, choose the XML / Google source and paste the link into Feed URL.")],
-"shopify-google-shopping.html": [("Connect with Shopify", "Enter your store address and approve read-only access."),
-    ("Let Trajekt read your catalogue", "Trajekt loads products, variants, metafields and images."),
-    ("Build rules", "Set titles, categories and custom labels."),
-    ("Copy your feed URL", "Copy the Google Shopping feed URL from Trajekt."),
-    ("Add it to Merchant Center", "Add the URL as a scheduled fetch and set it to daily.")],
 }
 for _p, _n, _v in (("bigcommerce", "BigCommerce", "feed app"), ("prestashop", "PrestaShop", "feed module")):
     HOWTO[f"{_p}-google-shopping.html"] = [(f"Create a product feed in {_n}", f"Use a {_v} to create a Google Shopping feed with variants included, and copy its link."),
